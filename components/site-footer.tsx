@@ -1,30 +1,46 @@
 import { Logo } from '@/components/logo'
+import Link from 'next/link'
 
 const columns = [
   {
-    heading: 'Platform',
-    links: ['On-Page SEO', 'AEO', 'GEO', 'AIO'],
+    heading: 'Services',
+    links: [
+      { label: 'SEO & Marketing', href: '/services/digital-marketing' },
+      { label: 'Web Development', href: '/services/web-development' },
+      { label: 'Branding & Design', href: '/services/branding-design' },
+      { label: 'Public Relations', href: '/services/public-relations' },
+    ],
   },
   {
-    heading: 'Growth',
-    links: ['Link Building', 'Social Media', 'The Economics', 'Process'],
+    heading: 'DIY Outsourcing',
+    links: [
+      { label: 'Local SEO Guide', href: '/diy/local-seo' },
+      { label: 'On-Page SEO Guide', href: '/diy/on-page' },
+      { label: 'Claim Google Map', href: '/diy/claim-google-map' },
+      { label: 'Clean Phone Number', href: '/diy/clean-phone-number' },
+    ],
   },
   {
     heading: 'Company',
-    links: ['About', 'Careers', 'Contact', 'Privacy'],
+    links: [
+      { label: 'Agency Story', href: '/agency' },
+      { label: 'Q&A Help center', href: '/qa' },
+      { label: 'Contact Us', href: '/contact' },
+      { label: 'Articles', href: '/blog' },
+    ],
   },
 ]
 
 export function SiteFooter() {
   return (
-    <footer className="bg-background">
+    <footer className="bg-background border-t border-border/60">
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-4">
-            <a href="#top" className="flex items-center gap-2" aria-label="Lionheart home">
+            <Link href="/" className="flex items-center gap-2" aria-label="Lionheart home">
               <Logo className="size-6 text-primary" />
-              <span className="text-base font-semibold tracking-tight">Lionheart</span>
-            </a>
+              <span className="text-base font-semibold tracking-tight text-foreground">Lionheart</span>
+            </Link>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
               AI-powered web ecosystems. Technically perfect foundations that
               let you spend smarter.
@@ -39,13 +55,13 @@ export function SiteFooter() {
                 </h3>
                 <ul className="mt-4 space-y-3">
                   {col.links.map((link) => (
-                    <li key={link}>
-                      <a
-                        href="#"
+                    <li key={link.label}>
+                      <Link
+                        href={link.href}
                         className="text-sm text-foreground/80 transition-colors hover:text-primary"
                       >
-                        {link}
-                      </a>
+                        {link.label}
+                      </Link>
                     </li>
                   ))}
                 </ul>
