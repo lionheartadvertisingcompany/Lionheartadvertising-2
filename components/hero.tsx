@@ -8,11 +8,13 @@ export function Hero() {
     >
       {/* Background visual */}
       <div className="pointer-events-none absolute inset-0">
-        <img
-          src="/hero-mesh.png"
-          alt=""
-          aria-hidden="true"
-          className="h-full w-full object-cover opacity-40"
+        <video
+          src="/assets/lion-heart-video.mp4"
+          autoPlay
+          muted
+          loop
+          playsInline
+          className="h-full w-full object-cover opacity-30"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-background/70 via-background/40 to-background" />
       </div>
