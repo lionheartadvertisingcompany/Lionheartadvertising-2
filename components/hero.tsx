@@ -28,17 +28,17 @@ export function Hero() {
           </span>
         </div>
 
-        <h1 className="mt-8 max-w-4xl text-balance text-5xl font-semibold leading-[0.95] tracking-tight sm:text-6xl lg:text-7xl">
-          AI-driven perfection.
+        <h1 className="mt-8 max-w-5xl text-balance text-5xl font-semibold leading-[0.95] tracking-tight sm:text-6xl lg:text-7xl">
+          Stop funding dead marketing.
           <br />
-          <span className="text-primary">At a fraction</span> of the cost.
+          <span className="text-primary">Start compounding</span> AI-powered profit.
         </h1>
 
-        <p className="mt-6 max-w-xl text-pretty text-lg leading-relaxed text-muted-foreground">
-          We let cutting-edge AI handle 100% of the heavy lifting for On-Page
-          SEO, AEO, GEO, and AIO. Your foundation is technically flawless, so you
-          stop throwing good money after bad and reinvest where humans still
-          win.
+        <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground">
+          Lion Heart builds technically flawless AI ecosystems that automate
+          100% of the heavy lifting across On-Page SEO, AEO, GEO, and AIO—so you
+          keep more of your money and invest only where human expertise still
+          wins.
         </p>
 
         <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
@@ -46,7 +46,7 @@ export function Hero() {
             href="#contact"
             className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-3.5 text-base font-medium text-primary-foreground transition-opacity hover:opacity-90"
           >
-            Book a Strategy Call
+            Stop Wasting My Marketing Budget
             <ArrowUpRight className="size-4" />
           </a>
           <a
