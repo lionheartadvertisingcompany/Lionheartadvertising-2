@@ -33,7 +33,7 @@ export function Hero() {
         <h1 className="mt-8 max-w-5xl text-balance text-5xl font-semibold leading-[0.95] tracking-tight sm:text-6xl lg:text-7xl">
           Stop funding dead marketing.
           <br />
-          <span className="text-primary">Start compounding</span> AI-powered profit.
+          <span className="text-secondary font-bold">Start compounding</span> AI-powered profit.
         </h1>
 
         <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-muted-foreground">
@@ -46,14 +46,14 @@ export function Hero() {
         <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
           <a
             href="#contact"
-            className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-3.5 text-base font-medium text-primary-foreground transition-opacity hover:opacity-90"
+            className="inline-flex items-center justify-center gap-2 rounded-full bg-accent px-6 py-3.5 text-base font-semibold text-accent-foreground shadow-lg transition-transform hover:scale-[1.02] hover:opacity-95"
           >
             Stop Wasting My Marketing Budget
             <ArrowUpRight className="size-4" />
           </a>
           <a
             href="#economics"
-            className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card/40 px-6 py-3.5 text-base font-medium text-foreground backdrop-blur transition-colors hover:bg-muted"
+            className="inline-flex items-center justify-center gap-2 rounded-full border border-border bg-card/60 px-6 py-3.5 text-base font-medium text-foreground backdrop-blur transition-colors hover:bg-muted"
           >
             See the math
           </a>

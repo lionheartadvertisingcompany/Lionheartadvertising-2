@@ -49,68 +49,68 @@
 
 :root {
   color-scheme: light dark;
-  --background: oklch(0.97 0.015 85); /* Cream background */
-  --foreground: oklch(0.25 0.02 240); /* Royal Grey text */
-  --card: oklch(0.94 0.02 85); /* Slightly darker cream for cards */
-  --card-foreground: oklch(0.25 0.02 240);
-  --popover: oklch(0.97 0.015 85);
-  --popover-foreground: oklch(0.25 0.02 240);
-  --primary: oklch(0.28 0.23 250); /* Royal Blue brand highlight (#0504aa) */
-  --primary-foreground: oklch(0.97 0.015 85); /* Cream text on blue */
-  --secondary: oklch(0.48 0.12 85); /* Gold brand accent (#806f26) */
-  --secondary-foreground: oklch(0.97 0.015 85);
-  --muted: oklch(0.9 0.015 85);
-  --muted-foreground: oklch(0.45 0.02 240); /* Subdued grey */
-  --accent: oklch(0.48 0.12 85); /* Gold brand accent */
-  --accent-foreground: oklch(0.97 0.015 85);
+  --background: oklch(1 0 0); /* Pure Clean White from live site (#ffffff) */
+  --foreground: oklch(0.22 0.015 280); /* Deep Charcoal Text (#1f1b2d / #2a2a2a) */
+  --card: oklch(0.975 0.005 85); /* Clean Neutral Card (#f7f7f7) */
+  --card-foreground: oklch(0.22 0.015 280);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.22 0.015 280);
+  --primary: oklch(0.28 0.23 250); /* Signature Royal Blue (#0504aa) */
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.53 0.11 86); /* Signature Metallic Gold / Lion Bronze (#8c742b) */
+  --secondary-foreground: oklch(1 0 0);
+  --muted: oklch(0.95 0.005 85); /* (#ebebeb) */
+  --muted-foreground: oklch(0.42 0.02 280); /* Subdued Slate (#454056) */
+  --accent: oklch(0.68 0.17 48); /* Vibrant CTA Tangerine Accent (#ec7834) */
+  --accent-foreground: oklch(1 0 0);
   --destructive: oklch(0.63 0.2 25);
-  --border: oklch(0.28 0.23 250 / 12%);
+  --border: oklch(0.28 0.23 250 / 12%); /* Subtle Blue-tinted border */
   --input: oklch(0.28 0.23 250 / 16%);
   --ring: oklch(0.28 0.23 250);
-  --chart-1: oklch(0.28 0.23 250);
-  --chart-2: oklch(0.48 0.12 85);
-  --chart-3: oklch(0.35 0.2 250);
-  --chart-4: oklch(0.55 0.1 85);
-  --chart-5: oklch(0.25 0.15 250);
+  --chart-1: oklch(0.28 0.23 250); /* Royal Blue #0504aa */
+  --chart-2: oklch(0.53 0.11 86);  /* Gold #8c742b */
+  --chart-3: oklch(0.68 0.17 48);  /* Tangerine #ec7834 */
+  --chart-4: oklch(0.62 0.14 240); /* Sky Cerulean #3993d5 */
+  --chart-5: oklch(0.42 0.02 280); /* Slate #454056 */
   --radius: 0.75rem;
-  --sidebar: oklch(0.94 0.02 85);
-  --sidebar-foreground: oklch(0.25 0.02 240);
+  --sidebar: oklch(0.975 0.005 85);
+  --sidebar-foreground: oklch(0.22 0.015 280);
   --sidebar-primary: oklch(0.28 0.23 250);
-  --sidebar-primary-foreground: oklch(0.97 0.015 85);
-  --sidebar-accent: oklch(0.9 0.015 85);
-  --sidebar-accent-foreground: oklch(0.25 0.02 240);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.95 0.005 85);
+  --sidebar-accent-foreground: oklch(0.22 0.015 280);
   --sidebar-border: oklch(0.28 0.23 250 / 10%);
   --sidebar-ring: oklch(0.28 0.23 250);
 }
 
 .dark {
   color-scheme: dark;
-  --background: oklch(0.18 0.01 85); /* Deep charcoal-bronze dark mode background */
-  --foreground: oklch(0.97 0.015 85); /* Cream text */
-  --card: oklch(0.22 0.012 85); /* Warm charcoal card */
-  --card-foreground: oklch(0.97 0.015 85);
-  --popover: oklch(0.18 0.01 85);
-  --popover-foreground: oklch(0.97 0.015 85);
-  --primary: oklch(0.28 0.23 250); /* Royal Blue brand highlight */
-  --primary-foreground: oklch(0.97 0.015 85);
-  --secondary: oklch(0.48 0.12 85); /* Gold brand accent */
-  --secondary-foreground: oklch(0.97 0.015 85);
-  --muted: oklch(0.23 0.01 85);
-  --muted-foreground: oklch(0.75 0.01 85);
-  --accent: oklch(0.48 0.12 85); /* Gold brand accent */
-  --accent-foreground: oklch(0.97 0.015 85);
+  --background: oklch(0.12 0.015 280); /* Deep Obsidian Backdrop (#09080d) */
+  --foreground: oklch(0.99 0.005 85); /* Crisp White Text (#ffffff) */
+  --card: oklch(0.17 0.02 280); /* Midnight Charcoal Card (#181524) */
+  --card-foreground: oklch(0.99 0.005 85);
+  --popover: oklch(0.14 0.015 280);
+  --popover-foreground: oklch(0.99 0.005 85);
+  --primary: oklch(0.32 0.23 250); /* Luminous Royal Blue (#0504aa) */
+  --primary-foreground: oklch(1 0 0);
+  --secondary: oklch(0.58 0.12 86); /* Luminous Gold Accent (#8c742b) */
+  --secondary-foreground: oklch(0.12 0.015 280);
+  --muted: oklch(0.22 0.015 280);
+  --muted-foreground: oklch(0.72 0.01 280);
+  --accent: oklch(0.68 0.17 48); /* Sunset Tangerine (#ec7834) */
+  --accent-foreground: oklch(1 0 0);
   --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(0.48 0.12 85 / 15%); /* Gold-tinted border in dark mode */
-  --input: oklch(0.48 0.12 85 / 18%);
-  --ring: oklch(0.28 0.23 250);
-  --sidebar: oklch(0.22 0.012 85);
-  --sidebar-foreground: oklch(0.97 0.015 85);
-  --sidebar-primary: oklch(0.28 0.23 250);
-  --sidebar-primary-foreground: oklch(0.97 0.015 85);
-  --sidebar-accent: oklch(0.23 0.01 85);
-  --sidebar-accent-foreground: oklch(0.97 0.015 85);
-  --sidebar-border: oklch(0.48 0.12 85 / 15%);
-  --sidebar-ring: oklch(0.28 0.23 250);
+  --border: oklch(0.53 0.11 86 / 18%); /* Gold-tinted border in dark mode */
+  --input: oklch(0.53 0.11 86 / 22%);
+  --ring: oklch(0.32 0.23 250);
+  --sidebar: oklch(0.17 0.02 280);
+  --sidebar-foreground: oklch(0.99 0.005 85);
+  --sidebar-primary: oklch(0.32 0.23 250);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.22 0.015 280);
+  --sidebar-accent-foreground: oklch(0.99 0.005 85);
+  --sidebar-border: oklch(0.53 0.11 86 / 18%);
+  --sidebar-ring: oklch(0.32 0.23 250);
 }
 
 @layer base {

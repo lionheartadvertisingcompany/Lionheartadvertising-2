@@ -11,7 +11,7 @@ export function CTA() {
             className="pointer-events-none absolute inset-x-0 -top-32 mx-auto h-64 w-64 rounded-full bg-primary/20 blur-3xl"
           />
           <div className="relative">
-            <p className="font-mono text-xs uppercase tracking-widest text-primary font-bold">
+            <p className="font-mono text-xs uppercase tracking-widest text-secondary font-bold">
               Ready when you are
             </p>
             <h2 className="mx-auto mt-5 max-w-2xl text-balance text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">
@@ -24,7 +24,7 @@ export function CTA() {
             <div className="mt-9 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <Link
                 href="/contact"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-primary px-7 py-3.5 text-base font-medium text-primary-foreground transition-opacity hover:opacity-90"
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-accent px-7 py-3.5 text-base font-semibold text-accent-foreground shadow-lg transition-transform hover:scale-[1.02] hover:opacity-95"
               >
                 Book a Strategy Call
                 <ArrowUpRight className="size-4" />
