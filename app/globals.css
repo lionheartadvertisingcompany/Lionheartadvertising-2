@@ -7,6 +7,15 @@
 @theme inline {
   --font-sans: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --color-brand-blue: #0504aa;
+  --color-brand-gold: #8c742b;
+  --color-brand-amber: #dd9933;
+  --color-brand-orange: #ec7834;
+  --color-brand-orange-hover: #d4621f;
+  --color-brand-ocean: #1c66a0;
+  --color-brand-sky: #3993d5;
+  --color-brand-navy: #0b3655;
+  --color-brand-call: #1e73be;
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -48,39 +57,39 @@
 }
 
 :root {
-  color-scheme: light dark;
-  --background: oklch(1 0 0); /* Pure Clean White from live site (#ffffff) */
-  --foreground: oklch(0.22 0.015 280); /* Deep Charcoal Text (#1f1b2d / #2a2a2a) */
-  --card: oklch(0.975 0.005 85); /* Clean Neutral Card (#f7f7f7) */
-  --card-foreground: oklch(0.22 0.015 280);
+  color-scheme: light;
+  --background: oklch(1 0 0); /* Pure Clean White from lionheartadvertising.com (#ffffff) */
+  --foreground: oklch(0.2 0.02 265); /* Deep Navy-Charcoal Text (#181524 / #0b3655) */
+  --card: oklch(0.975 0.004 250); /* Crisp Neutral Card (#f6f7f9 / #f4f4f4) */
+  --card-foreground: oklch(0.2 0.02 265);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.22 0.015 280);
-  --primary: oklch(0.28 0.23 250); /* Signature Royal Blue (#0504aa) */
+  --popover-foreground: oklch(0.2 0.02 265);
+  --primary: oklch(0.32 0.25 264); /* Signature Lion Heart Royal Blue (#0504aa) */
   --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.53 0.11 86); /* Signature Metallic Gold / Lion Bronze (#8c742b) */
+  --secondary: oklch(0.56 0.11 86); /* Signature Metallic Gold / Lion Bronze (#8c742b) */
   --secondary-foreground: oklch(1 0 0);
-  --muted: oklch(0.95 0.005 85); /* (#ebebeb) */
-  --muted-foreground: oklch(0.42 0.02 280); /* Subdued Slate (#454056) */
-  --accent: oklch(0.68 0.17 48); /* Vibrant CTA Tangerine Accent (#ec7834) */
+  --muted: oklch(0.95 0.006 250); /* Soft Section Grey (#eef0f4 / #ebebeb) */
+  --muted-foreground: oklch(0.42 0.025 260); /* Balanced Slate (#454056) */
+  --accent: oklch(0.68 0.17 48); /* Sunset Tangerine Action CTA (#ec7834) */
   --accent-foreground: oklch(1 0 0);
-  --destructive: oklch(0.63 0.2 25);
-  --border: oklch(0.28 0.23 250 / 12%); /* Subtle Blue-tinted border */
-  --input: oklch(0.28 0.23 250 / 16%);
-  --ring: oklch(0.28 0.23 250);
-  --chart-1: oklch(0.28 0.23 250); /* Royal Blue #0504aa */
-  --chart-2: oklch(0.53 0.11 86);  /* Gold #8c742b */
-  --chart-3: oklch(0.68 0.17 48);  /* Tangerine #ec7834 */
-  --chart-4: oklch(0.62 0.14 240); /* Sky Cerulean #3993d5 */
-  --chart-5: oklch(0.42 0.02 280); /* Slate #454056 */
+  --destructive: oklch(0.6 0.21 25);
+  --border: oklch(0.32 0.25 264 / 14%); /* Royal Blue tinted border */
+  --input: oklch(0.32 0.25 264 / 18%);
+  --ring: oklch(0.32 0.25 264);
+  --chart-1: oklch(0.32 0.25 264); /* Royal Blue #0504aa */
+  --chart-2: oklch(0.56 0.11 86);  /* Metallic Gold #8c742b */
+  --chart-3: oklch(0.68 0.17 48);  /* Sunset Tangerine #ec7834 */
+  --chart-4: oklch(0.52 0.13 242); /* Ocean Cerulean #1c66a0 */
+  --chart-5: oklch(0.65 0.14 240); /* Sky Blue #3993d5 */
   --radius: 0.75rem;
-  --sidebar: oklch(0.975 0.005 85);
-  --sidebar-foreground: oklch(0.22 0.015 280);
-  --sidebar-primary: oklch(0.28 0.23 250);
+  --sidebar: oklch(0.975 0.004 250);
+  --sidebar-foreground: oklch(0.2 0.02 265);
+  --sidebar-primary: oklch(0.32 0.25 264);
   --sidebar-primary-foreground: oklch(1 0 0);
-  --sidebar-accent: oklch(0.95 0.005 85);
-  --sidebar-accent-foreground: oklch(0.22 0.015 280);
-  --sidebar-border: oklch(0.28 0.23 250 / 10%);
-  --sidebar-ring: oklch(0.28 0.23 250);
+  --sidebar-accent: oklch(0.95 0.006 250);
+  --sidebar-accent-foreground: oklch(0.2 0.02 265);
+  --sidebar-border: oklch(0.32 0.25 264 / 12%);
+  --sidebar-ring: oklch(0.32 0.25 264);
 }
 
 .dark {
@@ -91,31 +100,34 @@
   --card-foreground: oklch(0.99 0.005 85);
   --popover: oklch(0.14 0.015 280);
   --popover-foreground: oklch(0.99 0.005 85);
-  --primary: oklch(0.32 0.23 250); /* Luminous Royal Blue (#0504aa) */
+  --primary: oklch(0.35 0.24 264); /* Luminous Royal Blue (#0504aa) */
   --primary-foreground: oklch(1 0 0);
-  --secondary: oklch(0.58 0.12 86); /* Luminous Gold Accent (#8c742b) */
+  --secondary: oklch(0.62 0.13 86); /* Luminous Gold Accent (#8c742b / #dd9933) */
   --secondary-foreground: oklch(0.12 0.015 280);
   --muted: oklch(0.22 0.015 280);
   --muted-foreground: oklch(0.72 0.01 280);
   --accent: oklch(0.68 0.17 48); /* Sunset Tangerine (#ec7834) */
   --accent-foreground: oklch(1 0 0);
   --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(0.53 0.11 86 / 18%); /* Gold-tinted border in dark mode */
-  --input: oklch(0.53 0.11 86 / 22%);
-  --ring: oklch(0.32 0.23 250);
+  --border: oklch(0.56 0.11 86 / 20%);
+  --input: oklch(0.56 0.11 86 / 24%);
+  --ring: oklch(0.35 0.24 264);
   --sidebar: oklch(0.17 0.02 280);
   --sidebar-foreground: oklch(0.99 0.005 85);
-  --sidebar-primary: oklch(0.32 0.23 250);
+  --sidebar-primary: oklch(0.35 0.24 264);
   --sidebar-primary-foreground: oklch(1 0 0);
   --sidebar-accent: oklch(0.22 0.015 280);
   --sidebar-accent-foreground: oklch(0.99 0.005 85);
-  --sidebar-border: oklch(0.53 0.11 86 / 18%);
-  --sidebar-ring: oklch(0.32 0.23 250);
+  --sidebar-border: oklch(0.56 0.11 86 / 18%);
+  --sidebar-ring: oklch(0.35 0.24 264);
 }
 
 @layer base {
   * {
     @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
   }
   body {
     @apply bg-background text-foreground;

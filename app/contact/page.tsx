@@ -21,19 +21,19 @@ export default function ContactPage() {
   return (
     <>
       <SiteHeader />
-      <main className="bg-background text-foreground min-h-screen pt-24 pb-20">
+      <main className="bg-background text-foreground min-h-screen pt-16 lg:pt-24 pb-20">
         {/* Hero Section */}
-        <section className="relative overflow-hidden border-b border-border/60 py-16 lg:py-24">
+        <section className="relative overflow-hidden border-b border-[#8c742b]/30 bg-gradient-to-br from-[#0b132b] via-[#0b3655] to-[#0504aa] py-16 text-white lg:py-24">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="text-center max-w-3xl mx-auto">
-              <span className="font-mono text-xs uppercase tracking-widest text-primary font-bold">
-                Get in Touch
+              <span className="font-mono text-xs uppercase tracking-widest text-[#dd9933] font-bold">
+                100% Guaranteed ROI • Zero Lock-In Contracts
               </span>
-              <h1 className="mt-4 text-balance text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl text-foreground">
+              <h1 className="mt-4 text-balance text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl text-white">
                 Start Your Campaign
               </h1>
-              <p className="mt-6 text-pretty text-lg leading-relaxed text-muted-foreground">
-                Have a project in mind? Contact us to discuss strategy and pricing.
+              <p className="mt-6 text-pretty text-lg leading-relaxed text-white/85">
+                Claim your custom AI &amp; AEO fix blueprint or speak directly with our Atlantic Highlands, NJ and Delray Beach, FL strategists.
               </p>
             </div>
           </div>
@@ -89,7 +89,7 @@ export default function ContactPage() {
                     <div>
                       <h4 className="text-base font-semibold text-foreground">Florida Hub</h4>
                       <p className="text-sm text-muted-foreground mt-1">
-                        Delray Beach, Florida
+                        2235 Spring Harbor Drive,<br />Delray Beach, FL 33445
                       </p>
                     </div>
                   </div>

@@ -43,19 +43,19 @@ export default function AgencyPage() {
   return (
     <>
       <SiteHeader />
-      <main className="bg-background text-foreground min-h-screen pt-24 pb-20">
+      <main className="bg-background text-foreground min-h-screen pt-16 lg:pt-24 pb-20">
         {/* Hero Section */}
-        <section className="relative overflow-hidden border-b border-border/60 py-16 lg:py-24">
+        <section className="relative overflow-hidden border-b border-[#8c742b]/30 bg-gradient-to-br from-[#0b132b] via-[#0b3655] to-[#0504aa] py-16 text-white lg:py-24">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="text-center max-w-3xl mx-auto">
-              <span className="font-mono text-xs uppercase tracking-widest text-primary font-bold">
+              <span className="font-mono text-xs uppercase tracking-widest text-[#dd9933] font-bold">
                 Who We Are
               </span>
-              <h1 className="mt-4 text-balance text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl text-foreground">
+              <h1 className="mt-4 text-balance text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl text-white">
                 About Our Agency
               </h1>
-              <p className="mt-6 text-pretty text-lg leading-relaxed text-muted-foreground">
-                A marketing company focused on delivering return on investment for 15+ years.
+              <p className="mt-6 text-pretty text-lg leading-relaxed text-white/85">
+                A marketing and AI automation company focused on delivering guaranteed return on investment for 15+ years.
               </p>
             </div>
           </div>
@@ -146,7 +146,7 @@ export default function AgencyPage() {
                   Our southern hub, providing paid advertising, search engine marketing, brand management, and local lead generation services.
                 </p>
                 <div className="mt-6 pt-6 border-t border-border/60 space-y-2 text-sm text-foreground/80">
-                  <div>📍 <strong>Address:</strong> Delray Beach, Florida</div>
+                  <div>📍 <strong>Address:</strong> 2235 Spring Harbor Drive, Delray Beach, FL 33445</div>
                   <div>📞 <strong>Phone:</strong> (732) 757-4841</div>
                 </div>
               </div>

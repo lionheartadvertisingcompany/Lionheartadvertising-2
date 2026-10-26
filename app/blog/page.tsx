@@ -94,18 +94,18 @@ export default function BlogPage() {
   return (
     <>
       <SiteHeader />
-      <main className="bg-background text-foreground min-h-screen pt-24 pb-20">
+      <main className="bg-background text-foreground min-h-screen pt-16 lg:pt-24 pb-20">
         {/* Hero Section */}
-        <section className="relative overflow-hidden border-b border-border/60 py-16 lg:py-24">
+        <section className="relative overflow-hidden border-b border-[#8c742b]/30 bg-gradient-to-br from-[#0b132b] via-[#0b3655] to-[#0504aa] py-16 text-white lg:py-24">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
             <div className="text-center max-w-3xl mx-auto">
-              <span className="font-mono text-xs uppercase tracking-widest text-primary font-bold">
-                Insights & Strategy
+              <span className="font-mono text-xs uppercase tracking-widest text-[#dd9933] font-bold">
+                Insights &amp; Strategy
               </span>
-              <h1 className="mt-4 text-balance text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl text-foreground">
-                Advertising & Marketing Blog
+              <h1 className="mt-4 text-balance text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl text-white">
+                Advertising &amp; Marketing Blog
               </h1>
-              <p className="mt-6 text-pretty text-lg leading-relaxed text-muted-foreground">
+              <p className="mt-6 text-pretty text-lg leading-relaxed text-white/85">
                 Guides, metrics, and actionable advice to help optimize your customer experience and ROI.
               </p>
             </div>
