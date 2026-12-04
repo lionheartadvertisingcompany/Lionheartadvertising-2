@@ -40,6 +40,13 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Lion Heart Advertising' }],
   creator: 'Lion Heart Advertising',
+  icons: {
+    icon: [
+      { url: '/favicon.ico', sizes: 'any' },
+      { url: '/icon-light-32x32.png', type: 'image/png', sizes: '32x32' },
+    ],
+    apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
+  },
   openGraph: {
     type: 'website',
     url: siteUrl,
@@ -47,12 +54,21 @@ export const metadata: Metadata = {
     description:
       'We guarantee you return on investment. Technically perfect AI web ecosystems, ChatGPT/Perplexity citation engineering, and 24/7 AI call rescue in Delray Beach, FL & Atlantic Highlands, NJ.',
     siteName: 'Lion Heart Advertising',
+    images: [
+      {
+        url: '/assets/og-share.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'Lion Heart Advertising — AI-Driven SEO, AEO, GEO & 24/7 Voice Growth Engine',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Lion Heart Advertising — 100% Guaranteed ROI Marketing & AI Engine',
     description:
       'Automated SEO, AEO, GEO, AIO & 24/7 AI Voice Receptionists in Atlantic Highlands, NJ and Delray Beach, FL.',
+    images: ['/assets/og-share.jpg'],
   },
   alternates: { canonical: siteUrl },
 }

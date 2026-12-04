@@ -5,7 +5,8 @@ import { ArrowRight } from 'lucide-react'
 
 const categories = [
   {
-    icon: '✉️',
+    img: '/assets/diy-lead-gen.jpg',
+    alt: 'B2B Lead Generation landing pages, appointment setting, and outbound phone hygiene guides',
     title: 'B2B Lead Generation',
     description: 'Bypass list spammers. Learn how to configure domain records, scrape verified corporate prospects, and clean caller ID flag lists.',
     guides: [
@@ -14,7 +15,8 @@ const categories = [
     ],
   },
   {
-    icon: '🔍',
+    img: '/assets/service-seo-ranking.jpg',
+    alt: 'Search Engine Optimization local map pack rankings, on-page SEO audits, and keyword research guides',
     title: 'Search Engine Optimization',
     description: 'Ditch the monthly contracts. Claim map packs, run audits, optimize content structure, clean assets, and build citation links.',
     guides: [
@@ -26,7 +28,8 @@ const categories = [
     ],
   },
   {
-    icon: '🎥',
+    img: '/assets/diy-local-ads.jpg',
+    alt: 'Google Guaranteed Local Service Ads and commercial video spokesperson outsourcing guide',
     title: 'Local Ads & Video Production',
     description: 'Avoid expensive studios and robocalls. Set up high-ROI Google Local Service Ads and buy professional video spokespersons.',
     guides: [
@@ -34,7 +37,8 @@ const categories = [
     ],
   },
   {
-    icon: '📰',
+    img: '/assets/service-public-relations.jpg',
+    alt: 'Public relations newsroom, AP-style press release formatting, and Google News syndication guides',
     title: 'Public Relations & Press',
     description: 'Bypass wire markups. Write news releases that pass strict media reviews and buy direct syndication on Google News.',
     guides: [
@@ -127,37 +131,42 @@ export default function DiyPage() {
               </p>
             </div>
 
-            <div className="grid gap-6 md:grid-cols-2">
+            <div className="grid gap-7 md:grid-cols-2">
               {categories.map((category) => (
                 <div
                   key={category.title}
-                  className="flex flex-col justify-between rounded-2xl border border-border/60 bg-card p-8 transition-transform hover:-translate-y-1 hover:shadow-lg"
+                  className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-border/60 bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
                 >
                   <div>
-                    <div className="flex items-center gap-3">
-                      <span className="text-3xl" role="img" aria-label={category.title}>
-                        {category.icon}
-                      </span>
-                      <h3 className="text-2xl font-semibold tracking-tight text-foreground">
+                    <div className="relative aspect-[16/9] w-full overflow-hidden bg-[#0b3655]/5">
+                      <img
+                        src={category.img}
+                        alt={category.alt}
+                        loading="lazy"
+                        className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                    <div className="p-8">
+                      <h3 className="text-2xl font-bold tracking-tight text-[#0b3655]">
                         {category.title}
                       </h3>
+                      <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                        {category.description}
+                      </p>
+                      <ul className="mt-6 space-y-3">
+                        {category.guides.map((guide) => (
+                          <li key={guide.slug} className="border-t border-border/40 pt-3 first:border-0 first:pt-0">
+                            <Link
+                              href={`/diy/${guide.slug}`}
+                              className="inline-flex items-start gap-2 text-[#0504aa] font-semibold hover:underline text-sm leading-snug"
+                            >
+                              <span className="text-[#ec7834] mt-0.5">→</span>
+                              <span>{guide.label}</span>
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
                     </div>
-                    <p className="mt-4 text-sm leading-relaxed text-muted-foreground">
-                      {category.description}
-                    </p>
-                    <ul className="mt-6 space-y-3">
-                      {category.guides.map((guide) => (
-                        <li key={guide.slug} className="border-t border-border/40 pt-3 first:border-0 first:pt-0">
-                          <Link
-                            href={`/diy/${guide.slug}`}
-                            className="inline-flex items-start gap-2 text-primary font-medium hover:underline text-sm leading-snug"
-                          >
-                            <span className="text-primary mt-0.5">→</span>
-                            <span>{guide.label}</span>
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
                   </div>
                 </div>
               ))}

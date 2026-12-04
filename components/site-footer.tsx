@@ -42,7 +42,7 @@ export function SiteFooter() {
         <div className="grid gap-10 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <Link href="/" className="inline-flex items-center" aria-label="Lion Heart Advertising Home">
-              <Logo className="h-10 w-auto brightness-110" />
+              <Logo variant="dark" className="h-14 w-auto" />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/80">
               AI-powered web ecosystems, Named Answer Engine Optimization (AEO/GEO),

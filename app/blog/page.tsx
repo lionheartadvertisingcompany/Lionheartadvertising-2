@@ -7,6 +7,8 @@ const articles = [
     date: 'October 26, 2025',
     category: 'Lead Generation',
     author: 'Lion Heart Editorial',
+    img: '/assets/blog-cx.jpg',
+    alt: 'Using lead generation metrics and analytics to improve B2B customer experience and conversion rates',
     title: 'Using Lead Generation Metrics to Improve Customer Experience',
     content: (
       <>
@@ -34,6 +36,8 @@ const articles = [
     date: 'October 26, 2025',
     category: 'Strategies',
     author: 'Lion Heart Editorial',
+    img: '/assets/blog-metrics.jpg',
+    alt: 'Measuring the effectiveness of lead generation strategies using CPL, CAC, and ROI attribution models',
     title: 'Measuring the Effectiveness of Lead Generation Strategies: A Comprehensive Guide',
     content: (
       <>
@@ -61,6 +65,8 @@ const articles = [
     date: 'October 26, 2025',
     category: 'Guides',
     author: 'Lion Heart Editorial',
+    img: '/assets/blog-strategy.jpg',
+    alt: 'Comprehensive guide to modern SEO, PPC, and content-based lead generation strategies',
     title: 'What is Lead Generation? A Comprehensive Guide',
     content: (
       <>
@@ -122,6 +128,14 @@ export default function BlogPage() {
                   id={art.id}
                   className="border-b border-border/60 pb-16 last:border-0 last:pb-0"
                 >
+                  <div className="mb-6 overflow-hidden rounded-2xl border border-border/60 bg-muted/30 shadow-sm">
+                    <img
+                      src={art.img}
+                      alt={art.alt}
+                      loading="lazy"
+                      className="aspect-[16/9] w-full object-cover"
+                    />
+                  </div>
                   <div className="flex flex-wrap gap-x-4 text-xs font-mono text-muted-foreground uppercase tracking-wider mb-4">
                     <span>📅 {art.date}</span>
                     <span>•</span>

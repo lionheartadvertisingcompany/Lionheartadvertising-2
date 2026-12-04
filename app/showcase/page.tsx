@@ -1,6 +1,5 @@
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
-import Image from 'next/image'
 
 const cases = [
   {
@@ -93,13 +92,14 @@ export default function ShowcasePage() {
               {cases.map((c) => (
                 <div
                   key={c.id}
-                  className="flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-transform hover:-translate-y-1 hover:shadow-md"
+                  className="group flex flex-col overflow-hidden rounded-2xl border border-border bg-card shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
                 >
-                  <div className="relative h-48 w-full bg-muted/40">
+                  <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#0b3655]/5">
                     <img
                       src={c.img}
                       alt={c.alt}
-                      className="h-full w-full object-cover"
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                     />
                   </div>
                   <div className="flex flex-1 flex-col justify-between p-6">

@@ -10,6 +10,7 @@ export function Hero() {
       <div className="pointer-events-none absolute inset-0">
         <video
           src="/assets/lion-heart-video.mp4"
+          poster="/assets/hero-bg.jpg"
           autoPlay
           muted
           loop

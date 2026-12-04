@@ -106,6 +106,34 @@ export default function AgencyPage() {
                 </div>
               </div>
             </div>
+            <div className="mt-14 grid gap-6 md:grid-cols-3">
+              {[
+                {
+                  src: '/assets/agency-office-1.jpg',
+                  alt: 'Lion Heart Advertising creative workspace and digital strategy studio',
+                },
+                {
+                  src: '/assets/agency-office-2.jpg',
+                  alt: 'Lion Heart Advertising agency collaboration and SEO engineering hub',
+                },
+                {
+                  src: '/assets/agency-office-3.jpg',
+                  alt: 'Lion Heart Advertising client strategy and campaign analytics team environment',
+                },
+              ].map((photo) => (
+                <div
+                  key={photo.src}
+                  className="overflow-hidden rounded-2xl border border-[#0504aa]/15 bg-card shadow-sm"
+                >
+                  <img
+                    src={photo.src}
+                    alt={photo.alt}
+                    loading="lazy"
+                    className="aspect-[16/10] w-full object-cover"
+                  />
+                </div>
+              ))}
+            </div>
           </div>
         </section>
 

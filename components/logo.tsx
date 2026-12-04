@@ -1,12 +1,16 @@
-import type { SVGProps } from 'react'
+interface LogoProps {
+  className?: string
+  variant?: 'light' | 'dark'
+}
 
-export function Logo(props: SVGProps<SVGSVGElement>) {
+export function Logo({ className = 'h-9 w-auto', variant = 'light' }: LogoProps) {
+  const src = variant === 'dark' ? '/assets/logo-dark-bg.png' : '/assets/logo-main.png'
+
   return (
     <img
-      src="/assets/logo-main.png"
-      alt="Lion Heart Advertising Enterprise Logo"
-      className={props.className}
-      style={{ height: '32px', width: 'auto', objectFit: 'contain' }}
+      src={src}
+      alt="Lion Heart Advertising — AI-Driven Digital Marketing & SEO Agency Logo"
+      className={`object-contain ${className}`}
     />
   )
 }

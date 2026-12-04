@@ -9,6 +9,41 @@ interface PageProps {
   params: Promise<{ slug: string }>
 }
 
+const serviceImages: Record<string, { src: string; alt: string }> = {
+  'digital-marketing': {
+    src: '/assets/service-digital-marketing.jpg',
+    alt: 'Digital marketing, SEO, AEO, and local search visibility campaigns by Lion Heart Advertising',
+  },
+  'branding-design': {
+    src: '/assets/branding-logo-design-scaled-1000x700.jpg',
+    alt: 'Corporate branding, logo design, and brand identity strategy by Lion Heart Advertising',
+  },
+  'web-development': {
+    src: '/assets/service-web-development.jpg',
+    alt: 'High-conversion web design, Core Web Vitals speed engineering, and CRO by Lion Heart Advertising',
+  },
+  'public-relations': {
+    src: '/assets/service-public-relations.jpg',
+    alt: 'Public relations newsroom, press release syndication, and earned media coverage',
+  },
+  'strategy-analytics': {
+    src: '/assets/service-strategy-analytics.jpg',
+    alt: 'Digital marketing strategy, Google Ads analytics, and ROI attribution dashboards',
+  },
+  'custom-app-development': {
+    src: '/assets/service-custom-app.jpg',
+    alt: 'Custom SaaS software engineering, AI agent workflows, and API integrations',
+  },
+  'video-production': {
+    src: '/assets/service-video-social.jpg',
+    alt: 'Commercial video production, social media visual marketing, and YouTube optimization',
+  },
+  'content-creation': {
+    src: '/assets/service-content-creation.jpg',
+    alt: 'SEO copywriting, B2B topic cluster strategy, and multi-channel content creation',
+  },
+}
+
 export async function generateStaticParams() {
   return Object.keys(servicesData).map((slug) => ({
     slug,
@@ -74,8 +109,17 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
 
         {/* Detailed Copy Section */}
         <section className="py-16 border-b border-border/60">
-          <div className="mx-auto max-w-3xl px-4 sm:px-6">
-            <div className="space-y-6 text-base leading-relaxed text-muted-foreground">
+          <div className="mx-auto max-w-4xl px-4 sm:px-6">
+            {serviceImages[slug] && (
+              <div className="mb-10 overflow-hidden rounded-2xl border border-[#0504aa]/15 bg-card shadow-md">
+                <img
+                  src={serviceImages[slug].src}
+                  alt={serviceImages[slug].alt}
+                  className="aspect-[16/9] w-full object-cover"
+                />
+              </div>
+            )}
+            <div className="mx-auto max-w-3xl space-y-6 text-base leading-relaxed text-muted-foreground">
               {service.paragraphs.map((p, i) => (
                 <p key={i}>{p}</p>
               ))}
