@@ -1,5 +1,4 @@
 import { Logo } from '@/components/logo'
-import { Phone, MapPin, Clock } from 'lucide-react'
 import Link from 'next/link'
 
 const columns = [
@@ -14,13 +13,13 @@ const columns = [
     ],
   },
   {
-    heading: 'DIY Outsourcing',
+    heading: 'Monmouth NJ Areas',
     links: [
-      { label: 'Local SEO Guide', href: '/diy/local-seo' },
-      { label: 'On-Page SEO Guide', href: '/diy/on-page' },
-      { label: 'Claim Google Map Pack', href: '/diy/claim-google-map' },
-      { label: 'Clean Phone Number', href: '/diy/clean-phone-number' },
-      { label: 'B2B Lead Generation', href: '/diy/lead-generation' },
+      { label: 'Atlantic Highlands (HQ)', href: '/locations/atlantic-highlands-nj' },
+      { label: 'Highlands & Sea Bright', href: '/locations/highlands-nj' },
+      { label: 'Middletown Township', href: '/locations/middletown-nj' },
+      { label: 'Red Bank & Rumson', href: '/locations/red-bank-nj' },
+      { label: 'All 12 NJ Area Guides', href: '/locations' },
     ],
   },
   {
@@ -28,6 +27,7 @@ const columns = [
     links: [
       { label: 'Agency Story & Locations', href: '/agency' },
       { label: 'Client Case Studies', href: '/showcase' },
+      { label: 'DIY Outsourcing Guides', href: '/diy' },
       { label: 'Q&A Help Center', href: '/qa' },
       { label: 'Strategy Blog', href: '/blog' },
       { label: 'Contact & Free Audit', href: '/contact' },
@@ -50,39 +50,23 @@ export function SiteFooter() {
               zero lock-in contracts.
             </p>
 
-            <div className="mt-6 space-y-2.5 text-xs text-white/85">
-              <div className="flex items-start gap-2">
-                <MapPin className="mt-0.5 size-4 shrink-0 text-[#dd9933]" />
-                <span>
-                  <strong className="text-white">NJ HQ:</strong> 66 West Washington Ave, Atlantic Highlands, NJ 07716
-                </span>
-              </div>
-              <div className="flex items-start gap-2">
-                <MapPin className="mt-0.5 size-4 shrink-0 text-[#dd9933]" />
-                <span>
-                  <strong className="text-white">FL Hub:</strong> 2235 Spring Harbor Drive, Delray Beach, FL 33445
-                </span>
-              </div>
-              <div className="flex items-start gap-2">
-                <MapPin className="mt-0.5 size-4 shrink-0 text-[#dd9933]" />
-                <span>
-                  <strong className="text-white">Metro Hub:</strong> 86 Bloomfield Ave, Newark, NJ 07104
-                </span>
-              </div>
-              <div className="flex items-center gap-4 pt-1">
-                <a
-                  href="tel:7327574841"
-                  className="inline-flex items-center gap-1.5 font-semibold text-[#dd9933] hover:underline"
-                >
-                  <Phone className="size-3.5 text-[#ec7834]" />
+            <address className="mt-6 space-y-2 text-xs not-italic text-white/85">
+              <p>
+                <strong className="text-white">NJ HQ:</strong> 66 West Washington Ave, Atlantic Highlands, NJ 07716
+              </p>
+              <p>
+                <strong className="text-white">FL Hub:</strong> 2235 Spring Harbor Drive, Delray Beach, FL 33445
+              </p>
+              <p>
+                <strong className="text-white">Metro Hub:</strong> 86 Bloomfield Ave, Newark, NJ 07104
+              </p>
+              <p className="pt-1">
+                <a href="tel:7327574841" className="font-semibold text-[#dd9933] hover:underline">
                   (732) 757-4841
-                </a>
-                <span className="inline-flex items-center gap-1.5 text-white/75">
-                  <Clock className="size-3.5 text-[#3993d5]" />
-                  Mon–Fri 9:00 AM – 5:00 PM
-                </span>
-              </div>
-            </div>
+                </a>{' '}
+                • Mon–Fri 9:00 AM – 5:00 PM EST
+              </p>
+            </address>
           </div>
 
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7">
@@ -91,13 +75,10 @@ export function SiteFooter() {
                 <h3 className="font-mono text-xs font-bold uppercase tracking-widest text-[#dd9933]">
                   {col.heading}
                 </h3>
-                <ul className="mt-4 space-y-3">
+                <ul className="mt-4 space-y-2.5">
                   {col.links.map((link) => (
                     <li key={link.label}>
-                      <Link
-                        href={link.href}
-                        className="text-sm text-white/80 transition-colors hover:text-[#ec7834]"
-                      >
+                      <Link href={link.href} className="text-sm text-white/80 hover:text-[#ec7834]">
                         {link.label}
                       </Link>
                     </li>
@@ -118,12 +99,10 @@ export function SiteFooter() {
         </div>
       </div>
 
-      {/* Live Site Mobile Sticky Call Now Bar (#1e73be) */}
       <a
         href="tel:7327574841"
-        className="fixed inset-x-0 bottom-0 z-50 flex items-center justify-center gap-2 bg-[#1e73be] py-3.5 text-sm font-bold uppercase tracking-wider text-white shadow-2xl md:hidden"
+        className="fixed inset-x-0 bottom-0 z-50 block bg-[#1e73be] py-3.5 text-center text-sm font-bold uppercase tracking-wider text-white shadow-2xl md:hidden"
       >
-        <Phone className="size-4 text-[#dd9933]" />
         Call Us Now! (732) 757-4841
       </a>
     </footer>

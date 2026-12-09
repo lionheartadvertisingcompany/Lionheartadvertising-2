@@ -1,0 +1,45 @@
+import type { MetadataRoute } from 'next'
+import { servicesData } from '@/lib/services-data'
+import { diyData } from '@/lib/diy-data'
+import { atlanticHighlandsLocations } from '@/lib/locations-data'
+
+const baseUrl = 'https://lionheartadvertising.com'
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const now = new Date()
+
+  const staticRoutes: MetadataRoute.Sitemap = [
+    { url: baseUrl, lastModified: now, changeFrequency: 'weekly', priority: 1.0 },
+    { url: `${baseUrl}/locations`, lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
+    { url: `${baseUrl}/services`, lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/agency`, lastModified: now, changeFrequency: 'monthly', priority: 0.85 },
+    { url: `${baseUrl}/showcase`, lastModified: now, changeFrequency: 'monthly', priority: 0.85 },
+    { url: `${baseUrl}/qa`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/blog`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/diy`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/contact`, lastModified: now, changeFrequency: 'monthly', priority: 0.75 },
+  ]
+
+  const locationRoutes: MetadataRoute.Sitemap = atlanticHighlandsLocations.map((loc) => ({
+    url: `${baseUrl}/locations/${loc.slug}`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: loc.slug === 'atlantic-highlands-nj' ? 0.95 : 0.88,
+  }))
+
+  const serviceRoutes: MetadataRoute.Sitemap = Object.keys(servicesData).map((slug) => ({
+    url: `${baseUrl}/services/${slug}`,
+    lastModified: now,
+    changeFrequency: 'monthly',
+    priority: 0.85,
+  }))
+
+  const diyRoutes: MetadataRoute.Sitemap = Object.keys(diyData).map((slug) => ({
+    url: `${baseUrl}/diy/${slug}`,
+    lastModified: now,
+    changeFrequency: 'monthly',
+    priority: 0.75,
+  }))
+
+  return [...staticRoutes, ...locationRoutes, ...serviceRoutes, ...diyRoutes]
+}

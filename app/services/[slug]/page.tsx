@@ -58,6 +58,9 @@ export async function generateMetadata({ params }: PageProps) {
   return {
     title: service.metaTitle,
     description: service.metaDesc,
+    alternates: {
+      canonical: `https://lionheartadvertising.com/services/${slug}`,
+    },
   }
 }
 
@@ -119,10 +122,42 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
                 />
               </div>
             )}
-            <div className="mx-auto max-w-3xl space-y-6 text-base leading-relaxed text-muted-foreground">
+            <div className="lh-prose mx-auto max-w-3xl">
               {service.paragraphs.map((p, i) => (
                 <p key={i}>{p}</p>
               ))}
+
+              <h2>How We Deploy {service.h1} Across Atlantic Highlands, Monmouth County &amp; Beyond</h2>
+              <p>
+                Every {service.h1.toLowerCase()} engagement at Lion Heart Advertising starts with real commercial accountability—never vague retainer busywork. Headquartered at 66 West Washington Ave in Atlantic Highlands, NJ 07716 (and operating our South Florida hub in Delray Beach, FL), we engineer your technical foundation so Google Search, Google Maps, ChatGPT, Perplexity, and Google AI Overviews recognize your authority immediately.
+              </p>
+              <p>
+                When local owners compare our model against legacy agencies in Red Bank, Shrewsbury, or Boca Raton, the math is hard to ignore. Traditional retainers demand $5,000 to $15,000 per month on 12-month contracts while billing manually for routine on-page maintenance. We automate On-Page SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AI Optimization (AIO), and clean Next.js performance, keeping plans transparent at $499 to $995/month with zero lock-in.
+              </p>
+              <h3>What Makes Our {service.h1} Execution Different</h3>
+              <ul>
+                <li>
+                  <strong>Built for Both Google &amp; AI Answer Engines:</strong> Every deliverable reinforces clean semantic HTML, healthy text-to-HTML ratios, verified Schema.org structured data, and genuine human-voiced authority copy that earns citations inside ChatGPT, Perplexity, Gemini, and Google AI Overviews.
+                </li>
+                <li>
+                  <strong>Connected Directly to 24/7 Lead Capture:</strong> Visibility only matters when prospects convert. We pair {service.h1.toLowerCase()} with our bilingual English &amp; Spanish 24/7 AI Voice Receptionist and under-60-second missed-call SMS text-back so high-intent leads book appointments live instead of hitting voicemail.
+                </li>
+                <li>
+                  <strong>Hyper-Local Monmouth County &amp; South Florida Reach:</strong> Whether you serve{' '}
+                  <a href="/locations/atlantic-highlands-nj">Atlantic Highlands</a>,{' '}
+                  <a href="/locations/highlands-nj">Highlands</a>,{' '}
+                  <a href="/locations/middletown-nj">Middletown</a>,{' '}
+                  <a href="/locations/rumson-fair-haven-nj">Rumson &amp; Fair Haven</a>,{' '}
+                  <a href="/locations/red-bank-nj">Red Bank</a>,{' '}
+                  <a href="/locations/holmdel-hazlet-nj">Holmdel &amp; Hazlet</a>,{' '}
+                  <a href="/locations/long-branch-nj">Long Branch</a>, or Palm Beach County, we tie every campaign strictly to Cost Per Lead and net profit.
+                </li>
+              </ul>
+              <blockquote>
+                <strong>Ready for Straight Answers?</strong> Call our Atlantic Highlands team directly at{' '}
+                <a href="tel:7327574841">(732) 757-4841</a> or request a custom{' '}
+                <a href="/contact">{service.h1} ROI roadmap</a> with zero lock-in contracts.
+              </blockquote>
             </div>
           </div>
         </section>

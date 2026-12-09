@@ -1,7 +1,6 @@
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
 
 const services = [
   {
@@ -71,9 +70,10 @@ const services = [
 ]
 
 export const metadata = {
-  title: 'Digital Marketing & SEO Services',
+  title: 'SEO, AEO, GEO, Web Design & AI Voice Services | Atlantic Highlands, NJ',
   description:
-    'Explore our B2B digital marketing services: SEO, AEO, web design, PR, video production, strategy consulting, and custom software apps to maximize ROI.',
+    'Explore Lion Heart Advertising’s full suite of AI-first digital marketing services in Atlantic Highlands, NJ, Monmouth County, and Delray Beach, FL: SEO, AEO, GEO, Next.js web design, 24/7 AI Voice, PR, and strategy.',
+  alternates: { canonical: 'https://lionheartadvertising.com/services' },
 }
 
 export default function ServicesPage() {
@@ -138,14 +138,64 @@ export default function ServicesPage() {
                   <div className="p-7 pt-6">
                     <Link
                       href={`/services/${service.slug}`}
-                      className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-[#0504aa] px-5 py-2.5 text-sm font-semibold text-[#0504aa] transition-colors hover:bg-[#0504aa] hover:text-white"
+                      className="block w-full rounded-full border border-[#0504aa] px-5 py-2.5 text-center text-sm font-semibold text-[#0504aa] hover:bg-[#0504aa] hover:text-white"
                     >
-                      Explore Channel
-                      <ArrowRight className="size-4" />
+                      Explore Channel →
                     </Link>
                   </div>
                 </div>
               ))}
+            </div>
+            <div className="mt-20 border-t border-[#0504aa]/15 pt-16">
+              <article className="lh-prose mx-auto max-w-4xl">
+                <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
+                  BUYER’S GUIDE // CHOOSING THE RIGHT GROWTH STACK IN MONMOUTH COUNTY &amp; SOUTH FLORIDA
+                </p>
+                <h2>How Our Eight Marketing Channels Work Together Without Bloated Retainers</h2>
+                <p>
+                  Most business owners we meet around Atlantic Highlands, Red Bank, Middletown, and Delray Beach do not suffer from a lack of marketing options—they suffer from fragmented vendors who refuse to talk to one another. One freelancer built a sluggish WordPress theme four years ago. A second agency bills $2,500 a month for generic SEO reports. A third vendor handles Google Ads without ever fixing the broken landing page absorbing those clicks. Meanwhile, nobody notices that 35% of inbound phone calls roll straight to voicemail after 5:00 PM.
+                </p>
+                <p>
+                  At Lion Heart Advertising, every service channel above plugs into one unified, ROI-accountable growth ecosystem. Rather than charging you separate agency retainers to patch disconnected tools, we automate the technical heavy lifting—On-Page SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AI Optimization (AIO), Core Web Vitals performance, and 24/7 bilingual AI Voice call capture—so your fixed monthly investment stays transparent and predictable starting at $499 to $995/month.
+                </p>
+
+                <h3>Where Automation Owns the Heavy Lifting—And Where Senior Humans Still Win</h3>
+                <p>
+                  Modern search engines and AI models like ChatGPT, Perplexity, Google AI Overviews, and Gemini reward technical clarity and real human authority equally. That is why we split our execution cleanly into two halves:
+                </p>
+                <ul>
+                  <li>
+                    <strong>Automated Technical &amp; Conversion Infrastructure:</strong> Semantic Next.js web builds targeting 100/100 Core Web Vitals, Schema.org JSON-LD entity graphs (LocalBusiness, Service, FAQPage, GeoCircle, Offer), <code>llms.txt</code> indexing, clean text-to-HTML ratios, automated Google Business Profile upkeep, 5-star review velocity, and 24/7 AI Voice + under-60-second missed-call SMS text-back.
+                  </li>
+                  <li>
+                    <strong>High-Leverage Human Strategy &amp; Creative Execution:</strong> Direct-response positioning, corporate branding and visual identity, AP-style Digital PR and earned backlink outreach, commercial video storytelling, closed-loop GA4/CPA analytics, and real local market knowledge built over 15+ years serving{' '}
+                    <Link href="/locations">Atlantic Highlands and Monmouth County, NJ</Link> alongside Delray Beach, FL.
+                  </li>
+                </ul>
+
+                <blockquote>
+                  <strong>Not Sure Which Channel to Start With?</strong> Almost every local service business sees its fastest return in the same order: first, plug missed calls and fix your Google Business Profile ($499/mo); second, upgrade to a fast, AEO/GEO-ready website architecture ($995/mo); third, layer in Digital PR, earned links, and targeted ads once every click converts profitably.
+                </blockquote>
+
+                <h3>Serving Our 20-Mile Atlantic Highlands, NJ Circumference and Nationwide Clients</h3>
+                <p>
+                  Whether you run a local trade business off Route 35 in{' '}
+                  <Link href="/locations/middletown-nj">Middletown</Link>, a medical or legal firm on Broad Street in{' '}
+                  <Link href="/locations/red-bank-nj">Red Bank</Link>, a luxury remodeling or advisory practice in{' '}
+                  <Link href="/locations/rumson-fair-haven-nj">Rumson and Fair Haven</Link>, a B2B team inside Bell Works in{' '}
+                  <Link href="/locations/holmdel-hazlet-nj">Holmdel</Link>, or a multi-location company scaling across South Florida and the Northeast, we tailor every scope strictly around measurable Cost Per Acquisition and net profit.
+                </p>
+                <h3>Why Month-to-Month Accountability Beats Every 12-Month Retainer</h3>
+                <p>
+                  When an agency requires a twelve-month commitment and $20,000 upfront before proving a single lead, all the risk sits on your shoulders. By automating the technical foundation (Next.js performance, semantic SEO, AEO, GEO, llms.txt, and 24/7 AI Voice call handling), we launch fast, keep monthly costs grounded at $499 to $995/month, and let real inbound phone calls and booked calendar appointments earn your renewal every thirty days.
+                </p>
+                <p>
+                  Every channel in our portfolio—from Search Engine Optimization and Next.js Web Development to Corporate Branding, Public Relations, Strategy Analytics, Custom AI Apps, Video Production, and Authority Content Creation—is built with one standard: full asset ownership for the client, transparent attribution from first search impression to closed invoice, and human-written clarity that converts neighbors across Atlantic Highlands, Monmouth County, and Delray Beach. You also get direct access to senior strategists who explain every metric in plain English, show you exact call and citation logs each month, and never hide performance behind confusing vanity dashboards. Call us directly at{' '}
+                  <a href="tel:7327574841">(732) 757-4841</a>, run our{' '}
+                  <Link href="/#ai-audit">Free Instant AI &amp; AEO Visibility Scanner</Link>, or inspect proven results on our{' '}
+                  <Link href="/showcase">Client Showcase</Link>.
+                </p>
+              </article>
             </div>
           </div>
         </section>

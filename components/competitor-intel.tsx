@@ -1,22 +1,9 @@
-import {
-  PhoneIncoming,
-  Sparkles,
-  Workflow,
-  Zap,
-  Award,
-  Users,
-  Lightbulb,
-  Puzzle,
-  TrendingUp,
-  ArrowUpRight,
-  CheckCircle2,
-} from 'lucide-react'
 import Link from 'next/link'
 
 const aiWeapons = [
   {
     badge: 'REVENUE RECOVERY // < 60s RESPONSE',
-    icon: PhoneIncoming,
+    code: '01',
     title: '24/7 AI Voice Receptionist & Missed-Call Text-Back Rescue',
     subtitle: 'Never lose an after-hours or overflow call to the next listing on Google Maps.',
     description:
@@ -31,7 +18,7 @@ const aiWeapons = [
   },
   {
     badge: 'LLM CITATION ENGINE // AEO + GEO',
-    icon: Sparkles,
+    code: '02',
     title: 'Named Answer Engine Optimization (ChatGPT, Perplexity & Gemini)',
     subtitle: 'Be the #1 recommended company when buyers ask AI who to hire.',
     description:
@@ -46,7 +33,7 @@ const aiWeapons = [
   },
   {
     badge: 'AUTONOMOUS WORKFLOWS // CRM AI',
-    icon: Workflow,
+    code: '03',
     title: 'Autonomous "AI Employees" & Database Lead Reactivation',
     subtitle: 'Turn dead estimates and past customers into booked appointments on autopilot.',
     description:
@@ -61,7 +48,7 @@ const aiWeapons = [
   },
   {
     badge: '100/100 CORE WEB VITALS // NEXT.JS',
-    icon: Zap,
+    code: '04',
     title: 'Zero-Bloat High-Conversion Web Ecosystems',
     subtitle: 'Enterprise Next.js speed without the $20,000+ legacy agency price tag.',
     description:
@@ -78,27 +65,27 @@ const aiWeapons = [
 
 const principles = [
   {
-    icon: Award,
+    num: '15+',
     title: '15+ Years Industry Experience',
     desc: 'Battle-tested advertising veterans combining 15+ years of direct-response mastery with modern AI automation.',
   },
   {
-    icon: Users,
+    num: '50+',
     title: '50+ Years Collective Experience',
     desc: 'Senior strategists, engineers, and media buyers across our Atlantic Highlands, NJ and Delray Beach, FL hubs.',
   },
   {
-    icon: Lightbulb,
+    num: 'A+',
     title: 'Creative & Professional',
     desc: 'High-contrast brand authority paired with precision technical execution that commands trust immediately.',
   },
   {
-    icon: Puzzle,
+    num: '4X',
     title: 'Complex Solutions Made Simple',
     desc: 'From multi-location AEO schema to custom AI voice agents and API integrations, we handle the heavy lifting.',
   },
   {
-    icon: TrendingUp,
+    num: 'ROI',
     title: '100% Guaranteed ROI',
     desc: 'Marketing must generate measurable profit. Every campaign is engineered around lowering your CPA and compounding ROI.',
   },
@@ -111,7 +98,6 @@ export function CompetitorIntel() {
       className="border-b border-[#0504aa]/15 bg-[#f4f4f4] py-20 lg:py-28"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
-        {/* Section Header */}
         <div className="max-w-3xl">
           <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
             MAX MODE ARSENAL // CLOSING EVERY COMPETITOR GAP
@@ -121,67 +107,59 @@ export function CompetitorIntel() {
           </h2>
           <p className="mt-5 text-pretty text-lg leading-relaxed text-[#0b3655]/85">
             We audited every AI and digital agency from{' '}
-            <strong className="text-[#0b3655]">Delray Beach &amp; Boca Raton, FL</strong> to{' '}
-            <strong className="text-[#0b3655]">Atlantic Highlands &amp; Red Bank, NJ</strong>.
+            <strong className="text-[#0b3655]">Atlantic Highlands &amp; Red Bank, NJ</strong> to{' '}
+            <strong className="text-[#0b3655]">Delray Beach &amp; Boca Raton, FL</strong>.
             Instead of piecing together separate vendors for web design, AEO audits,
             and AI voice receptionists, Lion Heart gives you the entire autonomous
             stack under one roof.
           </p>
         </div>
 
-        {/* 4 Flagship AI Weapons Grid */}
         <div className="mt-12 grid gap-6 md:grid-cols-2">
-          {aiWeapons.map((weapon) => {
-            const Icon = weapon.icon
-            return (
-              <div
-                key={weapon.title}
-                className={`flex flex-col justify-between rounded-2xl border p-8 shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md ${weapon.accentColor}`}
-              >
-                <div>
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span
-                      className={`inline-flex items-center rounded-full px-3 py-1 font-mono text-[0.68rem] font-bold uppercase tracking-wider ${weapon.badgeColor}`}
-                    >
-                      {weapon.badge}
-                    </span>
-                    <span className="inline-flex size-11 items-center justify-center rounded-xl bg-[#0504aa]/10 text-[#0504aa]">
-                      <Icon className="size-5" />
-                    </span>
-                  </div>
-
-                  <h3 className="mt-5 text-2xl font-bold tracking-tight text-[#0b3655]">
-                    {weapon.title}
-                  </h3>
-                  <p className="mt-1.5 text-sm font-semibold text-[#8c742b]">
-                    {weapon.subtitle}
-                  </p>
-                  <p className="mt-3 text-sm leading-relaxed text-[#0b3655]/80">
-                    {weapon.description}
-                  </p>
+          {aiWeapons.map((weapon) => (
+            <div
+              key={weapon.title}
+              className={`flex flex-col justify-between rounded-2xl border p-8 shadow-sm ${weapon.accentColor}`}
+            >
+              <div>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <span
+                    className={`rounded-full px-3 py-1 font-mono text-[0.68rem] font-bold uppercase tracking-wider ${weapon.badgeColor}`}
+                  >
+                    {weapon.badge}
+                  </span>
+                  <span className="inline-flex size-10 items-center justify-center rounded-xl bg-[#0504aa]/10 font-mono text-sm font-bold text-[#0504aa]">
+                    {weapon.code}
+                  </span>
                 </div>
 
-                <div className="mt-6 border-t border-[#0504aa]/10 pt-5">
-                  <ul className="space-y-2.5">
-                    {weapon.metrics.map((metric) => (
-                      <li
-                        key={metric}
-                        className="flex items-start gap-2.5 text-xs font-semibold text-[#0b3655]"
-                      >
-                        <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-[#ec7834]" />
-                        <span>{metric}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+                <h3 className="mt-5 text-2xl font-bold tracking-tight text-[#0b3655]">
+                  {weapon.title}
+                </h3>
+                <p className="mt-1.5 text-sm font-semibold text-[#8c742b]">
+                  {weapon.subtitle}
+                </p>
+                <p className="mt-3 text-sm leading-relaxed text-[#0b3655]/80">
+                  {weapon.description}
+                </p>
               </div>
-            )
-          })}
+
+              <div className="mt-6 border-t border-[#0504aa]/10 pt-5">
+                <ul className="space-y-2 text-xs font-semibold text-[#0b3655]">
+                  {weapon.metrics.map((metric) => (
+                    <li key={metric} className="flex items-start gap-2">
+                      <span aria-hidden="true" className="font-bold text-[#ec7834]">✓</span>
+                      <span>{metric}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          ))}
         </div>
 
-        {/* Live Site Heritage Block: "Why Work with Us / Principles of our work" */}
         <div className="mt-20 rounded-3xl border border-[#8c742b]/25 bg-white p-8 shadow-md sm:p-12">
-          <div className="text-center max-w-2xl mx-auto">
+          <div className="mx-auto max-w-2xl text-center">
             <p className="font-mono text-sm font-bold uppercase tracking-widest text-[#8c742b]">
               Why Work With Us
             </p>
@@ -195,26 +173,22 @@ export function CompetitorIntel() {
           </div>
 
           <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-5">
-            {principles.map((p) => {
-              const Icon = p.icon
-              return (
-                <div
-                  key={p.title}
-                  className="flex flex-col items-center text-center rounded-2xl border border-[#0504aa]/10 bg-[#f6f7f9] p-5 transition-transform hover:-translate-y-1"
-                >
-                  {/* Signature #ec7834 Tangerine Circle Icon from lionheartadvertising.com */}
-                  <div className="flex size-14 items-center justify-center rounded-full bg-[#ec7834] text-white shadow-md">
-                    <Icon className="size-6" />
-                  </div>
-                  <h4 className="mt-4 text-base font-bold leading-snug text-[#0b3655]">
-                    {p.title}
-                  </h4>
-                  <p className="mt-2 text-xs leading-relaxed text-[#0b3655]/75">
-                    {p.desc}
-                  </p>
+            {principles.map((p) => (
+              <div
+                key={p.title}
+                className="flex flex-col items-center rounded-2xl border border-[#0504aa]/10 bg-[#f6f7f9] p-5 text-center"
+              >
+                <div className="flex size-14 items-center justify-center rounded-full bg-[#ec7834] font-mono text-base font-bold text-white shadow-md">
+                  {p.num}
                 </div>
-              )
-            })}
+                <h4 className="mt-4 text-base font-bold leading-snug text-[#0b3655]">
+                  {p.title}
+                </h4>
+                <p className="mt-2 text-xs leading-relaxed text-[#0b3655]/75">
+                  {p.desc}
+                </p>
+              </div>
+            ))}
           </div>
 
           <div className="mt-10 flex flex-col items-center justify-between gap-4 rounded-2xl bg-[#1c66a0] p-6 text-white sm:flex-row">
@@ -228,10 +202,9 @@ export function CompetitorIntel() {
             </div>
             <Link
               href="/contact"
-              className="inline-flex shrink-0 items-center gap-2 rounded-full bg-[#ec7834] px-6 py-3.5 text-sm font-bold text-white shadow-lg transition-all hover:bg-[#d4621f]"
+              className="shrink-0 rounded-full bg-[#ec7834] px-6 py-3.5 text-sm font-bold text-white shadow-lg hover:bg-[#d4621f]"
             >
-              Claim Your Territory Now
-              <ArrowUpRight className="size-4" />
+              Claim Your Territory Now ↗
             </Link>
           </div>
         </div>

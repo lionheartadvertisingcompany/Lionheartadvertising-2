@@ -48,8 +48,10 @@ const categories = [
 ]
 
 export const metadata = {
-  title: 'DIY Marketing Outsourcing Guides',
-  description: 'Stop paying agency markups. Discover our step-by-step DIY marketing outsourcing guides to hire and manage vetted freelance experts on Legiit.',
+  title: 'DIY Marketing Outsourcing Guides | End Agency Markups | Lion Heart',
+  description:
+    'Stop paying bloated agency markups. Follow Lion Heart Advertising’s free step-by-step DIY marketing outsourcing guides for Local SEO, Google Maps, on-page audits, B2B lead gen, LSA ads, and AP press releases.',
+  alternates: { canonical: 'https://lionheartadvertising.com/diy' },
 }
 
 const faqSchema = {
@@ -103,16 +105,44 @@ export default function DiyPage() {
 
         {/* Empathy Intro & Hook */}
         <section className="py-16 border-b border-border/60">
-          <div className="mx-auto max-w-3xl px-4 sm:px-6 text-center">
-            <h2 className="text-3xl font-semibold tracking-tight text-foreground mb-6">
-              The Death of the &quot;Press-1&quot; Scam
-            </h2>
-            <p className="text-lg leading-relaxed text-muted-foreground mb-6">
-              You have received the robocalls. An automated script promises exclusive leads if you just &quot;press 1.&quot; Or maybe you have signed a monthly retainer with an agency, only to receive boilerplate dashboards while they outsource your SEO to offshore marketplaces for a fraction of the cost.
-            </p>
-            <p className="text-lg font-medium text-foreground">
-              We are ending the agency middleman arbitrage. Below are our complete, step-by-step blueprints showing you how to bypass markups, buy the exact same services, and manage vetted freelancers directly on Legiit.
-            </p>
+          <div className="mx-auto max-w-4xl px-4 sm:px-6">
+            <article className="lh-prose">
+              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
+                END THE MIDDLEMAN ARBITRAGE
+              </p>
+              <h2>The Death of the &ldquo;Press-1&rdquo; Scam and the $3,000 White-Label Retainer</h2>
+              <p>
+                Every local business owner in Monmouth County, New Jersey and Palm Beach County, Florida knows the routine by heart. Your phone rings twice a day with a robocall promising exclusive local leads if you just &ldquo;press 1.&rdquo; Or worse, you sign a twelve-month retainer with a polished marketing agency for $3,500 a month—only to receive boilerplate traffic PDFs while that agency quietly buys $75 freelance gigs overseas and pockets a 2,000% markup.
+              </p>
+              <p>
+                We published this entire DIY Outsourcing library to blow the roof off agency middleman games. If you are a hands-on owner bootstrapping in Atlantic Highlands, Middletown, Red Bank, Keyport, or Delray Beach and you have a few hours a week to manage execution yourself, these nine step-by-step SOPs give you the exact vetting checklists, freelancer brief templates, and QA audits our own specialists use.
+              </p>
+              <blockquote>
+                <strong>When DIY Makes Sense vs. When Automation Wins:</strong> DIY outsourcing is unbeatable for one-off cleanup jobs—like claiming a neglected Google Map listing, cleaning a spam-flagged outbound caller ID, or syndicating an AP-style press release. Once you want continuous 24/7 bilingual AI Voice call answering, under-60-second missed-call text-back, and a 100/100 Core Web Vitals Next.js website running automated SEO, AEO, GEO, and AIO without eating your evenings, our month-to-month plans start at $499 to $995/month.
+              </blockquote>
+              <h3>How to Use These Nine Blueprints Without Getting Burned</h3>
+              <p>
+                Every guide in the directory below follows our battle-tested four-stage outsourcing framework built over 15+ years of managing contractors across New Jersey and Florida: define the exact scope before spending a dollar, screen sellers ruthlessly for verified history and communication, issue a tight copy-and-paste brief that leaves zero room for shortcuts, and audit the finished deliverable with free diagnostic checks before marking the order complete.
+              </p>
+              <p>
+                Whether you run a roofing or plumbing company out of{' '}
+                <Link href="/locations/middletown-nj">Middletown</Link> or{' '}
+                <Link href="/locations/keyport-aberdeen-matawan-nj">Keyport</Link>, an independent brokerage near{' '}
+                <Link href="/locations/red-bank-nj">Red Bank</Link>, or a growing service firm in Delray Beach, mastering these fundamentals permanently protects your marketing budget from agency middleman markups.
+              </p>
+              <h3>Why Transparency Is Our Best Sales Pitch</h3>
+              <p>
+                Colleagues in the advertising industry sometimes ask why Lion Heart gives away our exact internal SOPs, freelancer vetting criteria, AP press release formatting checklists, and local SEO audit instructions for free. The answer is simple: informed business owners make our favorite clients. Once you see behind the curtain—how little time a basic Google Map claim or image compression gig actually takes—you will never fall for a $4,000/month smoke-and-mirrors retainer again.
+              </p>
+              <p>
+                Use these playbooks freely for one-off cleanup jobs, or compare what you spend managing freelancers against our done-for-you autonomous ecosystem. Starting at $499/month for 24/7 bilingual AI Voice call answering, under-60-second missed-call SMS rescue, and Google Business Profile dominance (or $995/month for full SEO, AEO, GEO, AIO, and Next.js engineering), we handle the ongoing execution month-to-month while you stay focused on running your business across Atlantic Highlands, Monmouth County, and South Florida.
+              </p>
+              <h3>What You Should Never Outsource Cheaply</h3>
+              <p>
+                While freelance marketplaces are fantastic for well-scoped tactical tasks like image compression, directory citations, keyword spreadsheets, and Google Business Profile hygiene, three pillars deserve senior accountability: your core brand positioning, your technical site architecture (Core Web Vitals, clean semantic HTML, JSON-LD entity graphs, and llms.txt), and your live inbound phone response. Cutting corners on site architecture or letting cheap templates break mobile conversion rates will cost far more in lost leads than you ever save on the upfront build. Use the nine guides below to eliminate wasted middleman fees on tactical gigs, verify every single deliverable before releasing payment, and keep clean records of your rankings and call counts month by month. Whenever you are ready to hand off technical SEO, Answer Engine Optimization, Generative Engine Optimization, and 24/7 bilingual AI Voice call answering to senior engineers, reach out to our Atlantic Highlands team at{' '}
+                <a href="tel:7327574841">(732) 757-4841</a>.
+              </p>
+            </article>
           </div>
         </section>
 

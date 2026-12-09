@@ -3,6 +3,47 @@ import { SiteFooter } from '@/components/site-footer'
 
 const articles = [
   {
+    id: 'post-monmouth-ai-search',
+    date: 'December 9, 2026',
+    category: 'AEO / GEO / Local SEO',
+    author: 'Lion Heart Strategy Team — Atlantic Highlands, NJ',
+    img: '/assets/service-seo-ranking.jpg',
+    alt: 'Atlantic Highlands and Monmouth County NJ local business guide to ranking in Google Maps, ChatGPT, Perplexity, and Google AI Overviews',
+    title:
+      'How Atlantic Highlands & Monmouth County Businesses Win ChatGPT, Perplexity, and Google AI Overviews (Without a $5,000 Retainer)',
+    content: (
+      <div className="lh-prose">
+        <p>
+          Drive along Route 36 through Atlantic Highlands and Highlands, cross the Oceanic Bridge into Rumson and Fair Haven, or cut down Route 35 through Middletown, Red Bank, and Shrewsbury, and you can feel how fast local buyer behavior has changed. Two years ago, ranking on page one of Google for a handful of two-word keywords was enough to keep a local service business booked solid. Today, a rapidly growing share of Monmouth County homeowners and executives open Google AI Overviews, ChatGPT Search, Perplexity, or Gemini and ask a full, demanding question: <em>&ldquo;Who is a trustworthy local contractor near Atlantic Highlands with real reviews who actually picks up the phone?&rdquo;</em>
+        </p>
+        <h3>Why Traditional Agency Retainers Miss the New Four-Layer Search Stack</h3>
+        <p>
+          Legacy agencies around Red Bank and northern New Jersey still sell the exact playbook they ran in 2016: a $20,000 WordPress website built on heavy page-builder plugins, paired with a $5,000/month annual retainer for manual metadata tweaks and generic 500-word filler blog posts. Under the hood, those sites routinely suffer from sluggish mobile Core Web Vitals, bloated HTML with low text-to-HTML ratios, zero structured <code>GeoCircle</code> or <code>FAQPage</code> schema, no <code>llms.txt</code> discovery files, and—worst of all—zero plan for what happens when a lead calls at 6:15 PM and lands in voicemail.
+        </p>
+        <h3>The Four Concrete Fixes Every 07716 &amp; Monmouth County Business Should Deploy First</h3>
+        <ol>
+          <li>
+            <strong>Fix Your Text-to-HTML Ratio and Mobile Speed:</strong> Strip out heavy WordPress bloat. Clean semantic HTML5 with genuine, human-written long-form prose makes it effortless for both Googlebot and AI crawlers like GPTBot and PerplexityBot to extract accurate facts about your services and territory.
+          </li>
+          <li>
+            <strong>Publish Verifiable Local Entity Proof (GEO + AEO):</strong> Stop hiding behind vague slogans. Spell out your real street address, real zip codes covered across your 20-mile Atlantic Highlands circumference, transparent starting prices, and honest timelines—reinforced by matching JSON-LD <code>LocalBusiness</code>, <code>Service</code>, <code>Offer</code>, and <code>FAQPage</code> markup.
+          </li>
+          <li>
+            <strong>Write Like a Real Neighbor, Not a Keyword Robot:</strong> AI models have become ruthless at filtering out generic synthetic copy. Authentic regional context—referencing real corridors like First Avenue, Route 35, Broad Street, Bell Works in Holmdel, or Fort Monmouth—signals true local authority to humans and LLMs alike.
+          </li>
+          <li>
+            <strong>Close the Phone Leak With 24/7 AI Voice &amp; 60-Second SMS Rescue (AIO):</strong> Search visibility is only half the equation. Pairing your local search footprint with a bilingual 24/7 AI Voice Receptionist and under-60-second missed-call text-back guarantees that every homeowner or patient who discovers your brand turns into a booked calendar appointment instead of dialing the next listing.
+          </li>
+        </ol>
+        <p>
+          Want to see where your own site stands across Monmouth County right now? Explore our{' '}
+          <a href="/locations">Atlantic Highlands 20-Mile Geo-Circumference Service Guides</a> or run our{' '}
+          <a href="/#ai-audit">Free Instant AI &amp; AEO Visibility Scanner</a>.
+        </p>
+      </div>
+    ),
+  },
+  {
     id: 'post-cx',
     date: 'October 26, 2025',
     category: 'Lead Generation',
@@ -92,8 +133,10 @@ const articles = [
 ]
 
 export const metadata = {
-  title: 'Lead Gen & SEO Strategy Blog',
-  description: 'Read our digital advertising blog for B2B guides, keyword research techniques, attribution models, and conversion rate optimization strategies.',
+  title: 'SEO, AEO, GEO & Lead Generation Strategy Blog | Atlantic Highlands, NJ',
+  description:
+    'Read Lion Heart Advertising’s long-form guides on Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Monmouth County local SEO, lead generation metrics, and conversion rate optimization.',
+  alternates: { canonical: 'https://lionheartadvertising.com/blog' },
 }
 
 export default function BlogPage() {

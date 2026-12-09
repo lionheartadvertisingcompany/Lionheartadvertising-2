@@ -59,8 +59,10 @@ const cases = [
 ]
 
 export const metadata = {
-  title: 'Client Marketing Case Studies',
-  description: 'Read our digital marketing case studies showing how we achieved a 300% rank increase for clients and optimized cost per acquisition pipelines.',
+  title: 'Client Marketing Case Studies & Proven ROI Results | NJ & FL',
+  description:
+    'Read Lion Heart Advertising’s verified digital marketing case studies: 300% organic rank increases, $50+ paid CPA drops, lead funnel leak rescues, and local Google Map Pack turnarounds across NJ and FL.',
+  alternates: { canonical: 'https://lionheartadvertising.com/showcase' },
 }
 
 export default function ShowcasePage() {
@@ -122,6 +124,46 @@ export default function ShowcasePage() {
                   </div>
                 </div>
               ))}
+            </div>
+            <div className="mt-20 border-t border-[#0504aa]/15 pt-16">
+              <article className="lh-prose mx-auto max-w-4xl">
+                <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
+                  INSIDE THE NUMBERS // WHAT ACTUALLY CREATED THESE TURNAROUNDS
+                </p>
+                <h2>Why Real Local Proof Matters More Than Vanity Traffic Charts</h2>
+                <p>
+                  Anyone can buy cheap clicks or inflate a monthly report with irrelevant blog traffic from three states away. Every single case study on this page shares a common thread: we started by auditing where real revenue was leaking, fixed the technical and local search foundation first, and measured success strictly by qualified inbound calls, lower Cost Per Acquisition, and profitable local customers.
+                </p>
+                <h3>1. Expanding a 20-Mile Service Radius Without Doubling Ad Spend (AASTRO Roofing)</h3>
+                <p>
+                  Home service companies—whether roofing contractors in Boca Raton and Delray Beach or HVAC, plumbing, and remodeling crews radiating out from{' '}
+                  <a href="/locations/atlantic-highlands-nj">Atlantic Highlands</a> and{' '}
+                  <a href="/locations/middletown-nj">Middletown, NJ</a>—often get trapped ranking only within two miles of their street address. By engineering structured local geo-radius signals, clean service landing pages, and tight search-intent alignment across Google Maps and paid search, we lifted organic rankings by 300% while cutting paid cost per conversion by more than $50 per lead.
+                </p>
+                <h3>2. Catching Silent Conversion Leaks (Diversified Roofing)</h3>
+                <p>
+                  Before touching ad budgets, we inspect every form, phone routing rule, and tracking script. In Diversified Roofing’s case, legacy web routing was quietly syphoning warm homeowner inquiries straight out of the client’s inbox toward third-party competitors. Reclaiming direct form ownership and aligning local organic keywords turned existing web visitors into immediate exclusive phone calls. Today, we take that exact discipline even further by pairing direct web routing with our 24/7 bilingual AI Voice Receptionist and under-60-second missed-call SMS text-back.
+                </p>
+                <h3>3. Applying These Exact Frameworks Across Monmouth County’s 20-Mile Circumference</h3>
+                <p>
+                  Those same battle-tested fundamentals—clean semantic code, verified local entities, conversion-first landing architecture, and disciplined Cost Per Lead math—now power our SEO, AEO, GEO, and AIO campaigns across{' '}
+                  <a href="/locations">Atlantic Highlands, Highlands, Middletown, Rumson, Fair Haven, Red Bank, Holmdel, Long Branch, and Asbury Park</a>.
+                </p>
+                <h3>4. How We Measure Every Modern Client Engagement</h3>
+                <p>
+                  When a local service firm, medical practice, or B2B brand launches with Lion Heart Advertising today, we track four hard numbers from week one: Google Map Pack grid positions across every target zip code, verified brand citations across ChatGPT, Perplexity, and Google AI Overviews, live answered and rescued phone calls captured by our 24/7 bilingual AI Voice Receptionist, and net Cost Per Acquisition.
+                </p>
+                <p>
+                  Because we refuse to hide behind 12-month agency contracts, every case study starts with clear baseline benchmarks before day one and transparent monthly ROI scorecards thereafter. Whether you are a contractor serving{' '}
+                  <a href="/locations/atlantic-highlands-nj">Atlantic Highlands</a>,{' '}
+                  <a href="/locations/middletown-nj">Middletown</a>, and{' '}
+                  <a href="/locations/colts-neck-marlboro-nj">Colts Neck</a>, a hospitality venue in{' '}
+                  <a href="/locations/highlands-nj">Highlands</a> or{' '}
+                  <a href="/locations/asbury-park-ocean-township-nj">Asbury Park</a>, or a growing B2B brand in Red Bank or Delray Beach, our goal is simple: turn your digital footprint into your highest-margin sales channel—owned outright by you, optimized for both human buyers and AI Answer Engines, and answering every single call twenty-four hours a day. Ready to put your business on this board? Run our{' '}
+                  <a href="/#ai-audit">Free Instant AI &amp; AEO Visibility Scanner</a> or call{' '}
+                  <a href="tel:7327574841">(732) 757-4841</a>.
+                </p>
+              </article>
             </div>
           </div>
         </section>

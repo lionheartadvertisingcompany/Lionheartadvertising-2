@@ -1,5 +1,3 @@
-import { ArrowUpRight, Phone, ShieldCheck, Sparkles, Radar } from 'lucide-react'
-
 export function Hero() {
   return (
     <section
@@ -29,7 +27,6 @@ export function Hero() {
       </div>
 
       <div className="relative mx-auto max-w-6xl px-4 pb-20 pt-36 sm:px-6 sm:pt-44 lg:pb-28">
-        {/* Top Live Site Guarantee & Regional Badge */}
         <div className="flex flex-wrap items-center gap-3">
           <div className="inline-flex items-center gap-2 rounded-full border border-[#dd9933]/40 bg-[#0b3655]/80 px-3.5 py-1.5 backdrop-blur-md">
             <span className="relative flex size-2">
@@ -41,9 +38,8 @@ export function Hero() {
             </span>
           </div>
 
-          <div className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 font-mono text-[0.68rem] uppercase tracking-wider text-white/90 backdrop-blur-md">
-            <ShieldCheck className="size-3.5 text-[#3993d5]" />
-            <span>Delray Beach, FL • Atlantic Highlands, NJ • Nationwide</span>
+          <div className="rounded-full border border-white/15 bg-white/10 px-3.5 py-1.5 font-mono text-[0.68rem] uppercase tracking-wider text-white/90 backdrop-blur-md">
+            Atlantic Highlands, NJ • Monmouth County • Delray Beach, FL
           </div>
         </div>
 
@@ -55,7 +51,7 @@ export function Hero() {
         </h1>
 
         <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-white/85 sm:text-xl">
-          While local agencies in South Florida and Monmouth County charge{' '}
+          While local agencies in Monmouth County and South Florida charge{' '}
           <span className="font-semibold text-white">$5,000–$15,000/mo</span> for
           manual busywork, Lion Heart deploys autonomous{' '}
           <span className="font-semibold text-[#dd9933]">
@@ -67,25 +63,21 @@ export function Hero() {
         <div className="mt-10 flex flex-col gap-3.5 sm:flex-row sm:items-center">
           <a
             href="#ai-audit"
-            className="inline-flex items-center justify-center gap-2 rounded-full bg-[#ec7834] px-7 py-4 text-base font-bold text-white shadow-[0_6px_20px_rgba(236,120,52,0.45)] transition-all hover:scale-[1.02] hover:bg-[#d4621f]"
+            className="rounded-full bg-[#ec7834] px-7 py-4 text-center text-base font-bold text-white shadow-[0_6px_20px_rgba(236,120,52,0.45)] transition-all hover:scale-[1.02] hover:bg-[#d4621f]"
           >
-            <Radar className="size-5" />
-            Run Free Instant AI &amp; AEO Audit
-            <ArrowUpRight className="size-4" />
+            Run Free Instant AI &amp; AEO Audit ↗
           </a>
           <a
             href="#economics"
-            className="inline-flex items-center justify-center gap-2 rounded-full border border-[#3993d5]/50 bg-[#0504aa]/80 px-6 py-4 text-base font-semibold text-white backdrop-blur transition-colors hover:bg-[#0504aa]"
+            className="rounded-full border border-[#3993d5]/50 bg-[#0504aa]/80 px-6 py-4 text-center text-base font-semibold text-white backdrop-blur transition-colors hover:bg-[#0504aa]"
           >
-            <Sparkles className="size-4 text-[#dd9933]" />
             Compare Local Agency Pricing
           </a>
           <a
             href="tel:7327574841"
-            className="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-5 py-4 text-sm font-semibold text-white backdrop-blur transition-colors hover:bg-white/20"
+            className="rounded-full border border-white/25 bg-white/10 px-5 py-4 text-center text-sm font-semibold text-white backdrop-blur transition-colors hover:bg-white/20"
           >
-            <Phone className="size-4 text-[#dd9933]" />
-            (732) 757-4841
+            Call (732) 757-4841
           </a>
         </div>
 

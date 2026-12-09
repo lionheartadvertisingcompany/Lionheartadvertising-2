@@ -24,6 +24,9 @@ export async function generateMetadata({ params }: PageProps) {
   return {
     title: guide.metaTitle,
     description: guide.metaDesc,
+    alternates: {
+      canonical: `https://lionheartadvertising.com/diy/${slug}`,
+    },
   }
 }
 
@@ -75,15 +78,25 @@ export default async function DiyDetailsPage({ params }: PageProps) {
 
         {/* The Hook / Burn Statement */}
         <section className="py-16 border-b border-border/60">
-          <div className="mx-auto max-w-3xl px-4 sm:px-6 text-center">
-            <h2 className="text-2xl font-semibold tracking-tight text-foreground mb-6">
-              {guide.burnTitle || 'The Agency Middleman Mark-up'}
-            </h2>
-            <div className="space-y-4 text-muted-foreground leading-relaxed text-base">
+          <div className="mx-auto max-w-3xl px-4 sm:px-6">
+            <article className="lh-prose">
+              <h2>{guide.burnTitle || 'The Agency Middleman Mark-up'}</h2>
               {guide.burnParagraphs.map((p, i) => (
                 <p key={i}>{p}</p>
               ))}
-            </div>
+              <p>
+                Whether you are running a business in{' '}
+                <a href="/locations/atlantic-highlands-nj">Atlantic Highlands</a>,{' '}
+                <a href="/locations/middletown-nj">Middletown</a>,{' '}
+                <a href="/locations/red-bank-nj">Red Bank</a>,{' '}
+                <a href="/locations/holmdel-hazlet-nj">Holmdel</a>, or Delray Beach, following the exact brief and verification steps below saves you thousands in unnecessary agency markups. And whenever you want Lion Heart Advertising to automate your entire SEO, AEO, GEO, and 24/7 AI Voice stack on a simple month-to-month plan ($499–$995/mo), call{' '}
+                <a href="tel:7327574841">(732) 757-4841</a>.
+              </p>
+              <h3>Three Quality-Control Rules Before Approving Any Freelance Order</h3>
+              <p>
+                Even top-rated marketplace freelancers work faster and cleaner when they know the client checks deliverables thoroughly. Before accepting any finished gig, verify three basics: first, confirm all edits are applied directly to your owned accounts rather than hidden inside a third-party vendor dashboard; second, test mobile speed, clickable phone links, and structured data with free browser tools so nothing broke during implementation; and third, document the baseline metrics (rankings, calls, or load time) in a simple spreadsheet so you can measure true return on investment thirty days later.
+              </p>
+            </article>
           </div>
         </section>
 

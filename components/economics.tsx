@@ -1,4 +1,3 @@
-import { Check, X, ShieldCheck, ArrowUpRight, Sparkles } from 'lucide-react'
 import Link from 'next/link'
 
 const legacyAgency = [
@@ -34,7 +33,7 @@ const tiers = [
     price: '$499',
     period: '/mo',
     tag: 'FASTEST REVENUE WIN',
-    desc: 'Stop losing inbound calls and dominate local Google Maps in Delray Beach, Atlantic Highlands, or your home zip code.',
+    desc: 'Stop losing inbound calls and dominate local Google Maps in Atlantic Highlands, Monmouth County, Delray Beach, or your home zip code.',
     features: [
       '24/7 Bilingual AI Voice Receptionist (EN/ES)',
       '<60-Second Missed-Call SMS Text-Back Rescue',
@@ -80,23 +79,21 @@ export function Economics() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="max-w-3xl">
           <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
-            03 — THE ECONOMICS // FL &amp; NJ MARKET RECONNAISSANCE
+            03 — THE ECONOMICS // NJ &amp; FL MARKET RECONNAISSANCE
           </p>
           <h2 className="mt-3 text-balance text-4xl font-bold leading-tight tracking-tight text-[#0504aa] sm:text-5xl">
             See What Local Competitors Charge—And Why Smart Owners Switch to Lion Heart.
           </h2>
           <p className="mt-5 text-pretty text-lg leading-relaxed text-[#0b3655]/85">
             We benchmarked agency pricing across{' '}
-            <strong className="text-[#0b3655]">Palm Beach County, FL</strong> and{' '}
-            <strong className="text-[#0b3655]">Monmouth County, NJ</strong>. When AI
+            <strong className="text-[#0b3655]">Monmouth County, NJ</strong> and{' '}
+            <strong className="text-[#0b3655]">Palm Beach County, FL</strong>. When AI
             automates the repetitive technical heavy lifting, your budget stops
             leaking into bloated retainers.
           </p>
         </div>
 
-        {/* 3-Column Market Showdown */}
         <div className="mt-14 grid gap-6 lg:grid-cols-3">
-          {/* Column 1: Legacy Agencies */}
           <div className="rounded-2xl border border-[#0b3655]/15 bg-[#f6f7f9] p-7">
             <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#0b3655]/60">
               Legacy Red Bank / Boca Agencies
@@ -107,17 +104,16 @@ export function Economics() {
             <p className="mt-1 text-xs font-medium text-red-600">
               + $20,000 Minimum Web Builds &amp; 12-Mo Lock-In
             </p>
-            <ul className="mt-7 space-y-3.5">
+            <ul className="mt-7 space-y-3.5 text-sm text-[#0b3655]/80">
               {legacyAgency.map((item) => (
-                <li key={item} className="flex items-start gap-2.5 text-sm text-[#0b3655]/75">
-                  <X className="mt-0.5 size-4 shrink-0 text-red-600" />
+                <li key={item} className="flex items-start gap-2.5">
+                  <span aria-hidden="true" className="font-bold text-red-600">✕</span>
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          {/* Column 2: Piecemeal AI / AEO Vendors */}
           <div className="rounded-2xl border border-[#0b3655]/15 bg-[#f6f7f9] p-7">
             <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
               Piecemeal AEO &amp; Tool Vendors
@@ -128,17 +124,16 @@ export function Economics() {
             <p className="mt-1 text-xs font-medium text-[#8c742b]">
               + $1,500 Audit Fees &amp; 4 Separate Subscriptions
             </p>
-            <ul className="mt-7 space-y-3.5">
+            <ul className="mt-7 space-y-3.5 text-sm text-[#0b3655]/80">
               {fragmentedVendors.map((item) => (
-                <li key={item} className="flex items-start gap-2.5 text-sm text-[#0b3655]/80">
-                  <X className="mt-0.5 size-4 shrink-0 text-[#ec7834]" />
+                <li key={item} className="flex items-start gap-2.5">
+                  <span aria-hidden="true" className="font-bold text-[#ec7834]">✕</span>
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          {/* Column 3: Lion Heart Max Mode */}
           <div className="relative rounded-2xl border-2 border-[#0504aa] bg-gradient-to-b from-[#0b3655] to-[#0504aa] p-7 text-white shadow-xl">
             <span className="absolute -top-3.5 right-6 rounded-full bg-[#ec7834] px-3.5 py-1 font-mono text-[0.68rem] font-bold uppercase tracking-wider text-white shadow">
               100% Guaranteed ROI
@@ -152,10 +147,10 @@ export function Economics() {
             <p className="mt-1 text-xs font-semibold text-[#dd9933]">
               Month-to-Month • Zero Lock-In • All-In-One AI Stack
             </p>
-            <ul className="mt-7 space-y-3.5">
+            <ul className="mt-7 space-y-3.5 text-sm font-medium text-white">
               {lionheartMax.map((item) => (
-                <li key={item} className="flex items-start gap-2.5 text-sm font-medium text-white">
-                  <Check className="mt-0.5 size-4 shrink-0 text-[#dd9933]" />
+                <li key={item} className="flex items-start gap-2.5">
+                  <span aria-hidden="true" className="font-bold text-[#dd9933]">✓</span>
                   <span>{item}</span>
                 </li>
               ))}
@@ -163,9 +158,8 @@ export function Economics() {
           </div>
         </div>
 
-        {/* Transparent Productized Packages */}
         <div className="mt-20">
-          <div className="text-center max-w-2xl mx-auto">
+          <div className="mx-auto max-w-2xl text-center">
             <span className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
               TRANSPARENT MONTH-TO-MONTH TIERS
             </span>
@@ -179,7 +173,7 @@ export function Economics() {
               <div
                 key={tier.name}
                 className={
-                  'flex flex-col justify-between rounded-2xl border p-8 transition-all ' +
+                  'flex flex-col justify-between rounded-2xl border p-8 ' +
                   (tier.featured
                     ? 'border-2 border-[#ec7834] bg-[#0b3655] text-white shadow-xl'
                     : 'border-[#0504aa]/20 bg-[#f6f7f9] text-[#0b3655]')
@@ -189,57 +183,27 @@ export function Economics() {
                   <span
                     className={
                       'inline-block rounded-full px-3 py-1 font-mono text-[0.65rem] font-bold uppercase tracking-wider ' +
-                      (tier.featured
-                        ? 'bg-[#ec7834] text-white'
-                        : 'bg-[#0504aa]/10 text-[#0504aa]')
+                      (tier.featured ? 'bg-[#ec7834] text-white' : 'bg-[#0504aa]/10 text-[#0504aa]')
                     }
                   >
                     {tier.tag}
                   </span>
-                  <h4
-                    className={
-                      'mt-4 text-xl font-bold tracking-tight ' +
-                      (tier.featured ? 'text-white' : 'text-[#0b3655]')
-                    }
-                  >
-                    {tier.name}
-                  </h4>
+                  <h4 className="mt-4 text-xl font-bold tracking-tight">{tier.name}</h4>
                   <div className="mt-3 flex items-baseline gap-1">
-                    <span
-                      className={
-                        'text-4xl font-bold tracking-tight ' +
-                        (tier.featured ? 'text-[#dd9933]' : 'text-[#0504aa]')
-                      }
-                    >
+                    <span className={'text-4xl font-bold tracking-tight ' + (tier.featured ? 'text-[#dd9933]' : 'text-[#0504aa]')}>
                       {tier.price}
                     </span>
-                    <span
-                      className={
-                        'text-sm font-medium ' +
-                        (tier.featured ? 'text-white/80' : 'text-[#0b3655]/70')
-                      }
-                    >
+                    <span className={'text-sm font-medium ' + (tier.featured ? 'text-white/80' : 'text-[#0b3655]/70')}>
                       {tier.period}
                     </span>
                   </div>
-                  <p
-                    className={
-                      'mt-3 text-sm leading-relaxed ' +
-                      (tier.featured ? 'text-white/85' : 'text-[#0b3655]/80')
-                    }
-                  >
+                  <p className={'mt-3 text-sm leading-relaxed ' + (tier.featured ? 'text-white/85' : 'text-[#0b3655]/80')}>
                     {tier.desc}
                   </p>
-
-                  <ul className="mt-6 space-y-3 border-t border-current/10 pt-5">
+                  <ul className="mt-6 space-y-2.5 border-t border-current/10 pt-5 text-xs font-medium">
                     {tier.features.map((feat) => (
-                      <li key={feat} className="flex items-start gap-2.5 text-xs font-medium">
-                        < ShieldCheck
-                          className={
-                            'mt-0.5 size-4 shrink-0 ' +
-                            (tier.featured ? 'text-[#ec7834]' : 'text-[#0504aa]')
-                          }
-                        />
+                      <li key={feat} className="flex items-start gap-2">
+                        <span aria-hidden="true" className={tier.featured ? 'font-bold text-[#ec7834]' : 'font-bold text-[#0504aa]'}>✓</span>
                         <span>{feat}</span>
                       </li>
                     ))}
@@ -250,15 +214,13 @@ export function Economics() {
                   <Link
                     href="/contact"
                     className={
-                      'inline-flex w-full items-center justify-center gap-2 rounded-full px-5 py-3.5 text-sm font-bold transition-all ' +
+                      'block w-full rounded-full px-5 py-3.5 text-center text-sm font-bold ' +
                       (tier.featured
                         ? 'bg-[#ec7834] text-white shadow-lg hover:bg-[#d4621f]'
                         : 'bg-[#0504aa] text-white hover:bg-[#0b3655]')
                     }
                   >
-                    <Sparkles className="size-4" />
-                    Deploy {tier.name.split(' ')[0]} Plan
-                    <ArrowUpRight className="size-4" />
+                    Deploy {tier.name.split(' ')[0]} Plan ↗
                   </Link>
                 </div>
               </div>

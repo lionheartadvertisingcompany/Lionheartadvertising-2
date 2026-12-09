@@ -133,3 +133,66 @@
     @apply bg-background text-foreground;
   }
 }
+
+/* Lightweight semantic prose styling for long-form human content (maximizes text-to-HTML ratio) */
+.lh-prose {
+  color: #182538;
+  font-size: 1.0625rem;
+  line-height: 1.8;
+}
+.lh-prose h2 {
+  color: #0504aa;
+  font-size: clamp(1.65rem, 2.5vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-top: 2.75rem;
+  margin-bottom: 1rem;
+}
+.lh-prose h3 {
+  color: #0b3655;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+}
+.lh-prose p {
+  margin-bottom: 1.25rem;
+}
+.lh-prose ul,
+.lh-prose ol {
+  margin: 1.25rem 0 1.5rem 1.4rem;
+}
+.lh-prose ul {
+  list-style: disc;
+}
+.lh-prose ol {
+  list-style: decimal;
+}
+.lh-prose li {
+  margin-bottom: 0.6rem;
+}
+.lh-prose strong {
+  color: #0b3655;
+  font-weight: 700;
+}
+.lh-prose a {
+  color: #0504aa;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #dd9933;
+  text-underline-offset: 3px;
+}
+.lh-prose a:hover {
+  color: #ec7834;
+}
+.lh-prose blockquote {
+  border-left: 4px solid #ec7834;
+  background: #f6f7f9;
+  padding: 1.1rem 1.35rem;
+  border-radius: 0 0.75rem 0.75rem 0;
+  margin: 1.75rem 0;
+  color: #0b3655;
+}
+
