@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation'
+import { buildPageMetadata } from '@/lib/seo'
 import { servicesData } from '@/lib/services-data'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
@@ -55,13 +56,13 @@ export async function generateMetadata({ params }: PageProps) {
   const service = servicesData[slug]
   if (!service) return {}
 
-  return {
+  return buildPageMetadata({
+    path: `/services/${slug}`,
     title: service.metaTitle,
     description: service.metaDesc,
-    alternates: {
-      canonical: `https://lionheartadvertising.com/services/${slug}`,
-    },
-  }
+    image: serviceImages[slug]?.src,
+    imageAlt: serviceImages[slug]?.alt,
+  })
 }
 
 export default async function ServiceDetailsPage({ params }: PageProps) {
@@ -118,6 +119,8 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
                 <img
                   src={serviceImages[slug].src}
                   alt={serviceImages[slug].alt}
+                  width={1000}
+                  height={700}
                   className="aspect-[16/9] w-full object-cover"
                 />
               </div>
@@ -158,6 +161,10 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
                 <a href="tel:7327574841">(732) 757-4841</a> or request a custom{' '}
                 <a href="/contact">{service.h1} ROI roadmap</a> with zero lock-in contracts.
               </blockquote>
+              <h3>How We Track Performance Every 30 Days</h3>
+              <p>
+                Transparency is built into every Lion Heart Advertising engagement from day one. Each month, you see exact progress across four commercial KPIs: Google Map Pack and organic keyword positions across your target towns, named citations appearing inside ChatGPT, Perplexity, and Google AI Overviews, verified phone calls and under-60-second missed-call SMS recoveries, and your real Cost Per Acquisition. Because every plan is strictly month-to-month, we prove measurable ROI every thirty days.
+              </p>
             </div>
           </div>
         </section>

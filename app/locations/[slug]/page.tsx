@@ -1,11 +1,12 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
+import { buildPageMetadata, SITE_URL } from '@/lib/seo'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { atlanticHighlandsLocations, locationsBySlug } from '@/lib/locations-data'
 
-const siteUrl = 'https://lionheartadvertising.com'
+const siteUrl = SITE_URL
 
 interface PageProps {
   params: Promise<{ slug: string }>
@@ -20,18 +21,13 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const loc = locationsBySlug[slug]
   if (!loc) return {}
 
-  return {
+  return buildPageMetadata({
+    path: `/locations/${loc.slug}`,
     title: loc.metaTitle,
     description: loc.metaDesc,
-    alternates: { canonical: `${siteUrl}/locations/${loc.slug}` },
-    openGraph: {
-      title: loc.metaTitle,
-      description: loc.metaDesc,
-      url: `${siteUrl}/locations/${loc.slug}`,
-      type: 'article',
-      images: [{ url: '/assets/og-share.jpg', width: 1200, height: 630, alt: loc.h1 }],
-    },
-  }
+    type: 'article',
+    imageAlt: loc.h1,
+  })
 }
 
 export default async function LocationDetailPage({ params }: PageProps) {

@@ -1,3 +1,4 @@
+import { buildPageMetadata } from '@/lib/seo'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import Link from 'next/link'
@@ -69,12 +70,12 @@ const services = [
   },
 ]
 
-export const metadata = {
-  title: 'SEO, AEO, GEO, Web Design & AI Voice Services | Atlantic Highlands, NJ',
+export const metadata = buildPageMetadata({
+  path: '/services',
+  title: 'SEO, AEO, Web Design & AI Voice Services | Lion Heart',
   description:
-    'Explore Lion Heart Advertising’s full suite of AI-first digital marketing services in Atlantic Highlands, NJ, Monmouth County, and Delray Beach, FL: SEO, AEO, GEO, Next.js web design, 24/7 AI Voice, PR, and strategy.',
-  alternates: { canonical: 'https://lionheartadvertising.com/services' },
-}
+    'Explore AI-first digital marketing services in Atlantic Highlands, NJ & Delray Beach, FL: SEO, AEO, GEO, Next.js web design, PR, and AI Voice.',
+})
 
 export default function ServicesPage() {
   return (
@@ -122,6 +123,8 @@ export default function ServicesPage() {
                       <img
                         src={service.img}
                         alt={service.alt}
+                        width={1000}
+                        height={700}
                         loading="lazy"
                         className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                       />
@@ -190,7 +193,7 @@ export default function ServicesPage() {
                   When an agency requires a twelve-month commitment and $20,000 upfront before proving a single lead, all the risk sits on your shoulders. By automating the technical foundation (Next.js performance, semantic SEO, AEO, GEO, llms.txt, and 24/7 AI Voice call handling), we launch fast, keep monthly costs grounded at $499 to $995/month, and let real inbound phone calls and booked calendar appointments earn your renewal every thirty days.
                 </p>
                 <p>
-                  Every channel in our portfolio—from Search Engine Optimization and Next.js Web Development to Corporate Branding, Public Relations, Strategy Analytics, Custom AI Apps, Video Production, and Authority Content Creation—is built with one standard: full asset ownership for the client, transparent attribution from first search impression to closed invoice, and human-written clarity that converts neighbors across Atlantic Highlands, Monmouth County, and Delray Beach. You also get direct access to senior strategists who explain every metric in plain English, show you exact call and citation logs each month, and never hide performance behind confusing vanity dashboards. Call us directly at{' '}
+                  Every channel in our portfolio—from Search Engine Optimization and Next.js Web Development to Corporate Branding, Public Relations, Strategy Analytics, Custom AI Apps, Video Production, and Authority Content Creation—is built with one standard: full asset ownership for the client, transparent attribution from first search impression to closed invoice, and human-written clarity that converts neighbors across Atlantic Highlands, Monmouth County, and Delray Beach. You also get direct access to senior strategists who explain every metric in plain English, show you exact call and citation logs each month, and never hide performance behind confusing vanity dashboards. Every deliverable is verified against Google Search Essentials, Bing Webmaster Guidelines, and modern LLM crawler standards before launch, ensuring fast Core Web Vitals, clean structured data, and compounding local search equity from week one across both traditional Google rankings and modern AI answer engines like ChatGPT, Perplexity, and Gemini. Call us directly at{' '}
                   <a href="tel:7327574841">(732) 757-4841</a>, run our{' '}
                   <Link href="/#ai-audit">Free Instant AI &amp; AEO Visibility Scanner</Link>, or inspect proven results on our{' '}
                   <Link href="/showcase">Client Showcase</Link>.

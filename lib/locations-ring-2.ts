@@ -24,9 +24,9 @@ export const ringTwoLocations: GeoLocationData[] = [
       'Home Services, Roofing, HVAC & Remodeling',
       'Automotive, Retail & Regional Franchises',
     ],
-    metaTitle: 'Holmdel & Hazlet NJ SEO, AEO, GEO & AI Marketing Agency (07733 / 07730)',
+    metaTitle: 'Holmdel & Hazlet NJ SEO, AEO & AI Agency | Lion Heart',
     metaDesc:
-      'Serving Bell Works B2B teams in Holmdel (07733) and Route 35/36 businesses in Hazlet (07730). Win Google Maps, ChatGPT recommendations, and 24/7 AI call capture from $499/mo.',
+      'Serving Bell Works in Holmdel (07733) & Route 35/36 in Hazlet (07730). Win Google Maps, ChatGPT & 24/7 AI calls from $499/mo.',
     h1: 'Holmdel & Hazlet, NJ SEO, AEO, GEO & AI Growth Engine',
     eyebrow: 'BELL WORKS & ROUTE 35/36 CORRIDOR // 8 MILES FROM OUR HQ',
     heroLead:
@@ -116,9 +116,9 @@ export const ringTwoLocations: GeoLocationData[] = [
       'Retail, Hospitality & Corporate Services',
       'B2B Logistics, Tech & Professional Firms',
     ],
-    metaTitle: 'Shrewsbury, Eatontown & Tinton Falls NJ SEO, AEO & AI Agency (07702 / 07724 / 07753)',
+    metaTitle: 'Shrewsbury, Eatontown & Tinton Falls NJ SEO | Lion Heart',
     metaDesc:
-      'Capture growth around Route 35, GSP Exit 105, and the Fort Monmouth / Netflix Studios corridor. SEO, AEO, GEO, Next.js web builds, and 24/7 AI Voice reception from $499/mo.',
+      'Capture Route 35, Exit 105 & Fort Monmouth growth. SEO, AEO, GEO, Next.js web design & 24/7 AI Voice reception from $499/mo.',
     h1: 'Shrewsbury, Eatontown & Tinton Falls, NJ SEO, AEO, GEO & AI Marketing',
     eyebrow: 'ROUTE 35 & FORT MONMOUTH GROWTH CORRIDOR // 9 MILES FROM OUR HQ',
     heroLead:
@@ -208,10 +208,10 @@ export const ringTwoLocations: GeoLocationData[] = [
       'Healthcare, Clinics & Wellness (Monmouth Medical)',
       'Bilingual English/Spanish Home & Commercial Services',
     ],
-    metaTitle: 'Long Branch & West Long Branch NJ SEO, AEO & Bilingual AI Voice (07740 / 07764)',
+    metaTitle: 'Long Branch NJ SEO, AEO & Bilingual AI Voice | Lion Heart',
     metaDesc:
-      'Bilingual English/Spanish 24/7 AI Voice reception, Google Map Pack SEO, AEO, and GEO for Long Branch (07740), Pier Village, West End, and West Long Branch (07764) businesses.',
-    h1: 'Long Branch & West Long Branch, NJ SEO, AEO, GEO & Bilingual AI Lead Capture',
+      'Bilingual EN/ES 24/7 AI Voice, Google Maps SEO, AEO & GEO for Long Branch (07740), Pier Village & West Long Branch (07764).',
+    h1: 'Long Branch, NJ SEO, AEO, GEO & Bilingual AI Lead Capture',
     eyebrow: 'PIER VILLAGE & BROADWAY CORRIDOR // 9.5 MILES FROM OUR HQ',
     heroLead:
       'Long Branch combines oceanfront luxury development, Monmouth Medical Center, Monmouth University, and one of Monmouth County’s most vibrant bilingual business communities. We help you rank across every neighborhood and answer every call in English or Spanish.',
@@ -299,9 +299,9 @@ export const ringTwoLocations: GeoLocationData[] = [
       'Waterfront Dining, Marine & Local Retail',
       'Dental, Chiropractic & Family Medical Offices',
     ],
-    metaTitle: 'Keyport, Aberdeen & Matawan NJ SEO, AEO & AI Voice Agency (07735 / 07747)',
+    metaTitle: 'Keyport, Aberdeen & Matawan NJ SEO & AI | Lion Heart',
     metaDesc:
-      'Capture Bayshore and Route 34/35/36 commuter demand across Keyport (07735), Aberdeen, Matawan (07747), and Keansburg (07734) with autonomous SEO, AEO, GEO & 24/7 AI call capture.',
+      'Capture Bayshore & Route 34/35/36 demand across Keyport (07735), Aberdeen & Matawan (07747) with SEO, AEO, GEO & AI Voice.',
     h1: 'Keyport, Aberdeen & Matawan, NJ SEO, AEO, GEO & 24/7 AI Lead Capture',
     eyebrow: 'BAYSHORE GATEWAY & ROUTE 34/35/36 // 10.5 MILES FROM OUR HQ',
     heroLead:
@@ -391,10 +391,10 @@ export const ringTwoLocations: GeoLocationData[] = [
       'Equestrian, Custom Builders & Architectural Services',
       'Legal, Wealth Advisory & B2B Firms along Route 9 & Route 34',
     ],
-    metaTitle: 'Colts Neck & Marlboro NJ SEO, AEO, GEO & AI Voice Agency (07722 / 07746 / 07751)',
+    metaTitle: 'Colts Neck & Marlboro NJ SEO, AEO & AI | Lion Heart',
     metaDesc:
-      'High-ticket local SEO, ChatGPT/Perplexity AEO & GEO, and 24/7 AI Voice reception for Colts Neck (07722), Marlboro (07746), and Morganville (07751) contractors, clinics, and firms.',
-    h1: 'Colts Neck, Marlboro & Morganville, NJ SEO, AEO, GEO & High-Ticket Lead Capture',
+      'High-ticket local SEO, ChatGPT/Perplexity AEO & GEO & 24/7 AI Voice for Colts Neck (07722), Marlboro & Morganville (07751).',
+    h1: 'Colts Neck & Marlboro, NJ SEO, AEO, GEO & AI Lead Capture',
     eyebrow: 'ROUTE 34, ROUTE 18 & ROUTE 9 CORRIDOR // 12 MILES FROM OUR HQ',
     heroLead:
       'Homeowners and business leaders across Colts Neck, Marlboro, and Morganville invest heavily in quality—and research thoroughly before calling. We engineer the search, AI citation, and 24/7 call authority that wins high-value estate and Route 9 projects.',
@@ -483,9 +483,9 @@ export const ringTwoLocations: GeoLocationData[] = [
       'Route 35 / Route 66 Home Services & Medical Offices',
       'Coastal Real Estate & Short-Term Rentals',
     ],
-    metaTitle: 'Asbury Park & Ocean Township NJ SEO, AEO & AI Voice Agency (07712)',
+    metaTitle: 'Asbury Park & Ocean Township NJ SEO & AI | Lion Heart',
     metaDesc:
-      'Stand out on Cookman Avenue, the Boardwalk, and Route 35/66 in Ocean Township (07712). Human-voiced SEO, AEO, GEO, fast Next.js builds, and 24/7 AI call capture from $499/mo.',
+      'Win Cookman Ave, the Boardwalk & Route 35/66 in Ocean Township (07712) with SEO, AEO, GEO, Next.js builds & 24/7 AI Voice.',
     h1: 'Asbury Park & Ocean Township, NJ SEO, AEO, GEO & AI Growth Systems',
     eyebrow: 'COOKMAN AVE & ROUTE 35/66 // 14 MILES FROM OUR ATLANTIC HIGHLANDS HQ',
     heroLead:

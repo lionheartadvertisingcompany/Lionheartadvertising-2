@@ -1,7 +1,7 @@
+import { buildPageMetadata } from '@/lib/seo'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import Link from 'next/link'
-import { ArrowRight } from 'lucide-react'
 
 const categories = [
   {
@@ -47,12 +47,12 @@ const categories = [
   },
 ]
 
-export const metadata = {
-  title: 'DIY Marketing Outsourcing Guides | End Agency Markups | Lion Heart',
+export const metadata = buildPageMetadata({
+  path: '/diy',
+  title: 'DIY Marketing Outsourcing Guides | Lion Heart',
   description:
-    'Stop paying bloated agency markups. Follow Lion Heart Advertising’s free step-by-step DIY marketing outsourcing guides for Local SEO, Google Maps, on-page audits, B2B lead gen, LSA ads, and AP press releases.',
-  alternates: { canonical: 'https://lionheartadvertising.com/diy' },
-}
+    'Stop paying agency markups. Free step-by-step DIY guides for Local SEO, Google Maps, on-page audits, B2B lead gen, LSA ads, and press releases.',
+})
 
 const faqSchema = {
   '@context': 'https://schema.org',
@@ -139,7 +139,7 @@ export default function DiyPage() {
               </p>
               <h3>What You Should Never Outsource Cheaply</h3>
               <p>
-                While freelance marketplaces are fantastic for well-scoped tactical tasks like image compression, directory citations, keyword spreadsheets, and Google Business Profile hygiene, three pillars deserve senior accountability: your core brand positioning, your technical site architecture (Core Web Vitals, clean semantic HTML, JSON-LD entity graphs, and llms.txt), and your live inbound phone response. Cutting corners on site architecture or letting cheap templates break mobile conversion rates will cost far more in lost leads than you ever save on the upfront build. Use the nine guides below to eliminate wasted middleman fees on tactical gigs, verify every single deliverable before releasing payment, and keep clean records of your rankings and call counts month by month. Whenever you are ready to hand off technical SEO, Answer Engine Optimization, Generative Engine Optimization, and 24/7 bilingual AI Voice call answering to senior engineers, reach out to our Atlantic Highlands team at{' '}
+                While freelance marketplaces are fantastic for well-scoped tactical tasks like image compression, directory citations, keyword spreadsheets, and Google Business Profile hygiene, three pillars deserve senior accountability: your core brand positioning, your technical site architecture (Core Web Vitals, clean semantic HTML, JSON-LD entity graphs, and llms.txt), and your live inbound phone response. Cutting corners on site architecture or letting cheap templates break mobile conversion rates will cost far more in lost leads than you ever save on the upfront build. Use the nine guides below to eliminate wasted middleman fees on tactical gigs, verify every single deliverable before releasing payment, and keep clean records of your rankings and call counts month by month. That way, whether you stay 100% DIY or eventually transition to our done-for-you AI growth engine, you own clean accounts, verified data, and total leverage over every vendor you ever hire. We update these SOPs regularly to match current Google Search Console, Bing Webmaster Tools, and AI Answer Engine standards so small businesses never waste another dollar on outdated link schemes or bloated monthly retainers. Whenever you are ready to hand off technical SEO, Answer Engine Optimization, Generative Engine Optimization, and 24/7 bilingual AI Voice call answering to senior engineers, reach out to our Atlantic Highlands team at{' '}
                 <a href="tel:7327574841">(732) 757-4841</a>.
               </p>
             </article>
@@ -172,6 +172,8 @@ export default function DiyPage() {
                       <img
                         src={category.img}
                         alt={category.alt}
+                        width={1000}
+                        height={700}
                         loading="lazy"
                         className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                       />

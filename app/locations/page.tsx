@@ -1,17 +1,18 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildPageMetadata, SITE_URL } from '@/lib/seo'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { atlanticHighlandsLocations } from '@/lib/locations-data'
 
-const siteUrl = 'https://lionheartadvertising.com'
+const siteUrl = SITE_URL
 
-export const metadata: Metadata = {
-  title: 'Atlantic Highlands, NJ & Monmouth County Service Areas | Geo-Circumference SEO & AI Hub',
+export const metadata: Metadata = buildPageMetadata({
+  path: '/locations',
+  title: 'Atlantic Highlands & Monmouth County NJ Service Areas',
   description:
-    'Explore Lion Heart Advertising’s 20-mile Monmouth County service circumference centered on 66 West Washington Ave, Atlantic Highlands, NJ 07716—covering Highlands, Middletown, Rumson, Fair Haven, Red Bank, Holmdel, Long Branch, and Asbury Park.',
-  alternates: { canonical: `${siteUrl}/locations` },
-}
+    'Explore our 20-mile Monmouth County SEO, AEO, GEO & AI Voice service area centered on Atlantic Highlands, NJ 07716—covering 12 core NJ hubs.',
+})
 
 const innerRing = atlanticHighlandsLocations.filter((l) => l.ring === 'Inner Ring (0–6 Miles)')
 const outerRing = atlanticHighlandsLocations.filter((l) => l.ring === 'Outer Ring (6–15 Miles)')

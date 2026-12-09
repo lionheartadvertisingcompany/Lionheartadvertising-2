@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation'
+import { buildPageMetadata } from '@/lib/seo'
 import { diyData } from '@/lib/diy-data'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
@@ -21,13 +22,12 @@ export async function generateMetadata({ params }: PageProps) {
   const guide = diyData[slug]
   if (!guide) return {}
 
-  return {
+  return buildPageMetadata({
+    path: `/diy/${slug}`,
     title: guide.metaTitle,
     description: guide.metaDesc,
-    alternates: {
-      canonical: `https://lionheartadvertising.com/diy/${slug}`,
-    },
-  }
+    type: 'article',
+  })
 }
 
 export default async function DiyDetailsPage({ params }: PageProps) {
@@ -94,7 +94,7 @@ export default async function DiyDetailsPage({ params }: PageProps) {
               </p>
               <h3>Three Quality-Control Rules Before Approving Any Freelance Order</h3>
               <p>
-                Even top-rated marketplace freelancers work faster and cleaner when they know the client checks deliverables thoroughly. Before accepting any finished gig, verify three basics: first, confirm all edits are applied directly to your owned accounts rather than hidden inside a third-party vendor dashboard; second, test mobile speed, clickable phone links, and structured data with free browser tools so nothing broke during implementation; and third, document the baseline metrics (rankings, calls, or load time) in a simple spreadsheet so you can measure true return on investment thirty days later.
+                Even top-rated marketplace freelancers work faster and cleaner when they know the client checks deliverables thoroughly. Before accepting any finished gig, verify three basics: first, confirm all edits are applied directly to your owned accounts rather than hidden inside a third-party vendor dashboard; second, test mobile speed, clickable phone links, and structured data with free browser tools so nothing broke during implementation; and third, document the baseline metrics (rankings, calls, or load time) in a simple spreadsheet so you can measure true return on investment thirty days later. Keeping clean written records of every outsourced task also makes future audits, site migrations, and AI search upgrades dramatically faster.
               </p>
             </article>
           </div>

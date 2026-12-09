@@ -32,8 +32,11 @@ export function HumanTouch() {
             </p>
             <div className="mt-10 overflow-hidden rounded-2xl border border-[#0504aa]/20 shadow-md">
               <img
-                src="/engine-visual.png"
+                src="/engine-visual.webp"
                 alt="Visualization of Lion Heart Advertising's AI optimization engine connecting to human-led Digital PR and social growth channels"
+                width={960}
+                height={960}
+                loading="lazy"
                 className="h-full w-full object-cover"
               />
             </div>

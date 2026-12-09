@@ -9,6 +9,7 @@ export function Hero() {
         <video
           src="/assets/lion-heart-video.mp4"
           poster="/assets/hero-bg.jpg"
+          preload="metadata"
           autoPlay
           muted
           loop

@@ -1,3 +1,4 @@
+import { buildPageMetadata } from '@/lib/seo'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 
@@ -34,12 +35,12 @@ const steps = [
   },
 ]
 
-export const metadata = {
-  title: 'About Lion Heart Advertising | Atlantic Highlands, NJ & Delray Beach, FL Agency',
+export const metadata = buildPageMetadata({
+  path: '/agency',
+  title: 'About Lion Heart Advertising | Atlantic Highlands NJ',
   description:
-    'Meet Lion Heart Advertising—15+ years of ROI-driven digital marketing headquartered at 66 West Washington Ave, Atlantic Highlands, NJ 07716 and Delray Beach, FL. Discover our 6-step workflow and Monmouth County roots.',
-  alternates: { canonical: 'https://lionheartadvertising.com/agency' },
-}
+    'Meet Lion Heart Advertising—15+ years of ROI-driven digital marketing in Atlantic Highlands, NJ 07716 and Delray Beach, FL. No lock-in contracts.',
+})
 
 export default function AgencyPage() {
   return (
@@ -101,7 +102,7 @@ export default function AgencyPage() {
                   </p>
                   <p>
                     When you work with our Atlantic Highlands headquarters or our Delray Beach hub, you are never handed off to an anonymous ticket portal. You get direct phone access to senior strategists at{' '}
-                    <a href="tel:7327574841">(732) 757-4841</a>, transparent reporting tied directly to Cost Per Lead and closed revenue, full ownership of your domain and Next.js codebase, and a partner deeply rooted in the 20-mile Monmouth County circumference surrounding 66 West Washington Ave. Whether your goal is claiming page-one Google Map Pack rankings, becoming the default named recommendation inside ChatGPT and Perplexity, or stopping after-hours phone leaks with our 24/7 bilingual AI Voice Receptionist, we build practical systems that pay for themselves fast.
+                    <a href="tel:7327574841">(732) 757-4841</a>, transparent reporting tied directly to Cost Per Lead and closed revenue, full ownership of your domain and Next.js codebase, and a partner deeply rooted in the 20-mile Monmouth County circumference surrounding 66 West Washington Ave. Whether your goal is claiming page-one Google Map Pack rankings, becoming the default named recommendation inside ChatGPT and Perplexity, or stopping after-hours phone leaks with our 24/7 bilingual AI Voice Receptionist, we build practical systems that pay for themselves fast—without annual contracts, vanity PDF fluff, or surprise consulting markups. Every campaign is reviewed against Google Search Essentials, Bing Webmaster Guidelines, and modern AI answer-engine standards so your digital authority compounds month after month.
                   </p>
                 </div>
               </div>
@@ -152,6 +153,8 @@ export default function AgencyPage() {
                   <img
                     src={photo.src}
                     alt={photo.alt}
+                    width={1000}
+                    height={700}
                     loading="lazy"
                     className="aspect-[16/10] w-full object-cover"
                   />

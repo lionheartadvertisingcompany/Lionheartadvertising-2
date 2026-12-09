@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Lion Heart Advertising — Atlantic Highlands, NJ 20-Mile Geo-Circumference Map</name>
+    <description>20-mile Monmouth County, NJ service circumference centered on 66 West Washington Ave, Atlantic Highlands, NJ 07716. Local SEO, AEO, GEO, Next.js Web Architecture &amp; 24/7 AI Voice Reception. (732) 757-4841 | https://lionheartadvertising.com</description>
+    <Folder>
+      <name>Concentric Geo-Circumference Rings (5 / 10 / 15 / 20 Miles)</name>
+    <Placemark>
+      <name>5-Mile Inner Circumference Ring (Atlantic Highlands / Highlands / Middletown / Rumson)</name>
+      <description>Lion Heart Advertising 5-mile local SEO, AEO, GEO &amp; 24/7 AI Voice service circumference radiating from 66 West Washington Ave, Atlantic Highlands, NJ 07716. Call (732) 757-4841.</description>
+      <Style>
+        <LineStyle><color>ff3478ec</color><width>2.5</width></LineStyle>
+        <PolyStyle><color>1a3478ec</color></PolyStyle>
+      </Style>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-74.034300,40.480265,0 -74.026008,40.479989,0 -74.017780,40.479165,0 -74.009677,40.477797,0 -74.001763,40.475896,0 -73.994097,40.473478,0 -73.986738,40.470560,0 -73.979742,40.467165,0 -73.973162,40.463319,0 -73.967048,40.459050,0 -73.961448,40.454393,0 -73.956403,40.449381,0 -73.951952,40.444053,0 -73.948129,40.438451,0 -73.944963,40.432616,0 -73.942477,40.426593,0 -73.940690,40.420428,0 -73.939617,40.414168,0 -73.939264,40.407861,0 -73.939635,40.401554,0 -73.940725,40.395296,0 -73.942528,40.389134,0 -73.945028,40.383115,0 -73.948207,40.377285,0 -73.952041,40.371688,0 -73.956499,40.366367,0 -73.961548,40.361362,0 -73.967150,40.356711,0 -73.973262,40.352449,0 -73.979838,40.348609,0 -73.986826,40.345220,0 -73.994175,40.342308,0 -74.001829,40.339895,0 -74.009728,40.337998,0 -74.017815,40.336633,0 -74.026026,40.335810,0 -74.034300,40.335535,0 -74.042574,40.335810,0 -74.050785,40.336633,0 -74.058872,40.337998,0 -74.066771,40.339895,0 -74.074425,40.342308,0 -74.081774,40.345220,0 -74.088762,40.348609,0 -74.095338,40.352449,0 -74.101450,40.356711,0 -74.107052,40.361362,0 -74.112101,40.366367,0 -74.116559,40.371688,0 -74.120393,40.377285,0 -74.123572,40.383115,0 -74.126072,40.389134,0 -74.127875,40.395296,0 -74.128965,40.401554,0 -74.129336,40.407861,0 -74.128983,40.414168,0 -74.127910,40.420428,0 -74.126123,40.426593,0 -74.123637,40.432616,0 -74.120471,40.438451,0 -74.116648,40.444053,0 -74.112197,40.449381,0 -74.107152,40.454393,0 -74.101552,40.459050,0 -74.095438,40.463319,0 -74.088858,40.467165,0 -74.081862,40.470560,0 -74.074503,40.473478,0 -74.066837,40.475896,0 -74.058923,40.477797,0 -74.050820,40.479165,0 -74.042592,40.479989,0 -74.034300,40.480265,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10-Mile Core Circumference Ring (Red Bank / Sea Bright / Holmdel / Eatontown / Long Branch)</name>
+      <description>Lion Heart Advertising 10-mile local SEO, AEO, GEO &amp; 24/7 AI Voice service circumference radiating from 66 West Washington Ave, Atlantic Highlands, NJ 07716. Call (732) 757-4841.</description>
+      <Style>
+        <LineStyle><color>ff3399dd</color><width>2.5</width></LineStyle>
+        <PolyStyle><color>1a3399dd</color></PolyStyle>
+      </Style>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-74.034300,40.552630,0 -74.017699,40.552078,0 -74.001224,40.550427,0 -73.985003,40.547688,0 -73.969160,40.543884,0 -73.953815,40.539042,0 -73.939087,40.533201,0 -73.925087,40.526405,0 -73.911922,40.518705,0 -73.899694,40.510162,0 -73.888495,40.500839,0 -73.878410,40.490809,0 -73.869516,40.480148,0 -73.861880,40.468938,0 -73.855559,40.457263,0 -73.850602,40.445214,0 -73.847046,40.432881,0 -73.844916,40.420360,0 -73.844228,40.407744,0 -73.844987,40.395132,0 -73.847186,40.382617,0 -73.850807,40.370296,0 -73.855822,40.358262,0 -73.862193,40.346607,0 -73.869870,40.335418,0 -73.878794,40.324782,0 -73.888897,40.314778,0 -73.900103,40.305483,0 -73.912325,40.296966,0 -73.925471,40.289293,0 -73.939441,40.282521,0 -73.954128,40.276702,0 -73.969423,40.271880,0 -73.985208,40.268091,0 -74.001364,40.265364,0 -74.017770,40.263719,0 -74.034300,40.263170,0 -74.050830,40.263719,0 -74.067236,40.265364,0 -74.083392,40.268091,0 -74.099177,40.271880,0 -74.114472,40.276702,0 -74.129159,40.282521,0 -74.143129,40.289293,0 -74.156275,40.296966,0 -74.168497,40.305483,0 -74.179703,40.314778,0 -74.189806,40.324782,0 -74.198730,40.335418,0 -74.206407,40.346607,0 -74.212778,40.358262,0 -74.217793,40.370296,0 -74.221414,40.382617,0 -74.223613,40.395132,0 -74.224372,40.407744,0 -74.223684,40.420360,0 -74.221554,40.432881,0 -74.217998,40.445214,0 -74.213041,40.457263,0 -74.206720,40.468938,0 -74.199084,40.480148,0 -74.190190,40.490809,0 -74.180105,40.500839,0 -74.168906,40.510162,0 -74.156678,40.518705,0 -74.143513,40.526405,0 -74.129513,40.533201,0 -74.114785,40.539042,0 -74.099440,40.543884,0 -74.083597,40.547688,0 -74.067376,40.550427,0 -74.050901,40.552078,0 -74.034300,40.552630,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15-Mile Monmouth Circumference Ring (Keyport / Colts Neck / Marlboro / Asbury Park)</name>
+      <description>Lion Heart Advertising 15-mile local SEO, AEO, GEO &amp; 24/7 AI Voice service circumference radiating from 66 West Washington Ave, Atlantic Highlands, NJ 07716. Call (732) 757-4841.</description>
+      <Style>
+        <LineStyle><color>ffaa0405</color><width>2.5</width></LineStyle>
+        <PolyStyle><color>1aaa0405</color></PolyStyle>
+      </Style>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-74.034300,40.624995,0 -74.009371,40.624166,0 -73.984634,40.621686,0 -73.960278,40.617574,0 -73.936490,40.611862,0 -73.913454,40.604592,0 -73.891346,40.595822,0 -73.870335,40.585618,0 -73.850582,40.574059,0 -73.832237,40.561234,0 -73.815441,40.547240,0 -73.800320,40.532185,0 -73.786991,40.516184,0 -73.775552,40.499360,0 -73.766091,40.481841,0 -73.758677,40.463761,0 -73.753367,40.445258,0 -73.750198,40.426473,0 -73.749193,40.407550,0 -73.750358,40.388632,0 -73.753681,40.369863,0 -73.759137,40.351385,0 -73.766682,40.333340,0 -73.776257,40.315865,0 -73.787787,40.299090,0 -73.801185,40.283145,0 -73.816346,40.268149,0 -73.833157,40.254216,0 -73.851488,40.241451,0 -73.871199,40.229951,0 -73.892143,40.219803,0 -73.914159,40.211083,0 -73.937082,40.203856,0 -73.960737,40.198179,0 -73.984948,40.194092,0 -74.009531,40.191628,0 -74.034300,40.190805,0 -74.059069,40.191628,0 -74.083652,40.194092,0 -74.107863,40.198179,0 -74.131518,40.203856,0 -74.154441,40.211083,0 -74.176457,40.219803,0 -74.197401,40.229951,0 -74.217112,40.241451,0 -74.235443,40.254216,0 -74.252254,40.268149,0 -74.267415,40.283145,0 -74.280813,40.299090,0 -74.292343,40.315865,0 -74.301918,40.333340,0 -74.309463,40.351385,0 -74.314919,40.369863,0 -74.318242,40.388632,0 -74.319407,40.407550,0 -74.318402,40.426473,0 -74.315233,40.445258,0 -74.309923,40.463761,0 -74.302509,40.481841,0 -74.293048,40.499360,0 -74.281609,40.516184,0 -74.268280,40.532185,0 -74.253159,40.547240,0 -74.236363,40.561234,0 -74.218018,40.574059,0 -74.198265,40.585618,0 -74.177254,40.595822,0 -74.155146,40.604592,0 -74.132110,40.611862,0 -74.108322,40.617574,0 -74.083966,40.621686,0 -74.059229,40.624166,0 -74.034300,40.624995,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20-Mile Full Territory Circumference (Freehold / Belmar / Wall / Bayshore &amp; Jersey Shore)</name>
+      <description>Lion Heart Advertising 20-mile local SEO, AEO, GEO &amp; 24/7 AI Voice service circumference radiating from 66 West Washington Ave, Atlantic Highlands, NJ 07716. Call (732) 757-4841.</description>
+      <Style>
+        <LineStyle><color>ff55360b</color><width>2.5</width></LineStyle>
+        <PolyStyle><color>1a55360b</color></PolyStyle>
+      </Style>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-74.034300,40.697360,0 -74.001025,40.696254,0 -73.968007,40.692944,0 -73.935500,40.687455,0 -73.903755,40.679830,0 -73.873015,40.670128,0 -73.843516,40.658424,0 -73.815487,40.644806,0 -73.789140,40.629381,0 -73.764677,40.612267,0 -73.742285,40.593595,0 -73.722135,40.573508,0 -73.704377,40.552162,0 -73.689146,40.529719,0 -73.676557,40.506350,0 -73.666702,40.482236,0 -73.659653,40.457560,0 -73.655463,40.432510,0 -73.654158,40.407278,0 -73.655747,40.382054,0 -73.660213,40.357033,0 -73.667519,40.332402,0 -73.677608,40.308350,0 -73.690399,40.285059,0 -73.705793,40.262704,0 -73.723671,40.241456,0 -73.743896,40.221475,0 -73.766312,40.202911,0 -73.790750,40.185905,0 -73.817023,40.170584,0 -73.844932,40.157065,0 -73.874267,40.145449,0 -73.904806,40.135824,0 -73.936318,40.128261,0 -73.968567,40.122819,0 -74.001309,40.119536,0 -74.034300,40.118440,0 -74.067291,40.119536,0 -74.100033,40.122819,0 -74.132282,40.128261,0 -74.163794,40.135824,0 -74.194333,40.145449,0 -74.223668,40.157065,0 -74.251577,40.170584,0 -74.277850,40.185905,0 -74.302288,40.202911,0 -74.324704,40.221475,0 -74.344929,40.241456,0 -74.362807,40.262704,0 -74.378201,40.285059,0 -74.390992,40.308350,0 -74.401081,40.332402,0 -74.408387,40.357033,0 -74.412853,40.382054,0 -74.414442,40.407278,0 -74.413137,40.432510,0 -74.408947,40.457560,0 -74.401898,40.482236,0 -74.392043,40.506350,0 -74.379454,40.529719,0 -74.364223,40.552162,0 -74.346465,40.573508,0 -74.326315,40.593595,0 -74.303923,40.612267,0 -74.279460,40.629381,0 -74.253113,40.644806,0 -74.225084,40.658424,0 -74.195585,40.670128,0 -74.164845,40.679830,0 -74.133100,40.687455,0 -74.100593,40.692944,0 -74.067575,40.696254,0 -74.034300,40.697360,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    </Folder>
+    <Folder>
+      <name>Monmouth County NJ Service Area Hubs</name>
+    <Placemark>
+      <name>Lion Heart Advertising — Atlantic Highlands, NJ (HQ) (07716)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Atlantic Highlands, NJ (HQ)</b><br/>Ring: HQ Hub (0 Miles) (0.0 mi from HQ)<br/>ZIP Codes: 07716<br/>Key Corridors: 66 West Washington Ave, First Avenue & Route 36<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/atlantic-highlands-nj]]></description>
+      <Point>
+        <coordinates>-74.034300,40.407900,45.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Highlands, NJ (07732)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Highlands, NJ</b><br/>Ring: Inner Ring (0–6 Miles) (2.5 mi from HQ)<br/>ZIP Codes: 07732<br/>Key Corridors: Bay Avenue, Route 36 & Sandy Hook Gateway<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/highlands-nj]]></description>
+      <Point>
+        <coordinates>-73.991800,40.405100,38.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Middletown, NJ (07748, 07737, 07718, 07752, 07758, 07738)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Middletown, NJ</b><br/>Ring: Inner Ring (0–6 Miles) (4.0 mi from HQ)<br/>ZIP Codes: 07748, 07737, 07718, 07752, 07758, 07738<br/>Key Corridors: Route 35, Route 36, Leonardo, Belford, Navesink & Lincroft<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/middletown-nj]]></description>
+      <Point>
+        <coordinates>-74.115700,40.396200,32.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Rumson &amp; Fair Haven, NJ (07760, 07704)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Rumson & Fair Haven, NJ</b><br/>Ring: Inner Ring (0–6 Miles) (4.5 mi from HQ)<br/>ZIP Codes: 07760, 07704<br/>Key Corridors: River Road, Ridge Road & Oceanic Bridge (Two River Peninsula)<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/rumson-fair-haven-nj]]></description>
+      <Point>
+        <coordinates>-74.000100,40.371200,9.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Sea Bright &amp; Monmouth Beach, NJ (07760, 07750)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Sea Bright & Monmouth Beach, NJ</b><br/>Ring: Inner Ring (0–6 Miles) (5.5 mi from HQ)<br/>ZIP Codes: 07760, 07750<br/>Key Corridors: Ocean Avenue (Route 36) & Shrewsbury River Corridor<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/sea-bright-monmouth-beach-nj]]></description>
+      <Point>
+        <coordinates>-73.973500,40.360900,4.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Red Bank, NJ (07701)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Red Bank, NJ</b><br/>Ring: Inner Ring (0–6 Miles) (6.0 mi from HQ)<br/>ZIP Codes: 07701<br/>Key Corridors: Broad Street, Monmouth Street & Riverview Medical Corridor<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/red-bank-nj]]></description>
+      <Point>
+        <coordinates>-74.064300,40.347100,15.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Holmdel &amp; Hazlet, NJ (07733, 07730)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Holmdel & Hazlet, NJ</b><br/>Ring: Outer Ring (6–15 Miles) (8.0 mi from HQ)<br/>ZIP Codes: 07733, 07730<br/>Key Corridors: Bell Works Metroburb, Route 35, Route 36 & GSP Exit 114/117<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/holmdel-hazlet-nj]]></description>
+      <Point>
+        <coordinates>-74.180200,40.371200,48.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Shrewsbury, Eatontown &amp; Tinton Falls, NJ (07702, 07724, 07753)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Shrewsbury, Eatontown & Tinton Falls, NJ</b><br/>Ring: Outer Ring (6–15 Miles) (9.0 mi from HQ)<br/>ZIP Codes: 07702, 07724, 07753<br/>Key Corridors: Route 35, Fort Monmouth & Netflix Studios Corridor, GSP Exit 105<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/shrewsbury-eatontown-tinton-falls-nj]]></description>
+      <Point>
+        <coordinates>-74.060400,40.305900,18.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Long Branch, NJ (07740, 07764)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Long Branch, NJ</b><br/>Ring: Outer Ring (6–15 Miles) (9.5 mi from HQ)<br/>ZIP Codes: 07740, 07764<br/>Key Corridors: Pier Village, Broadway, West End & Monmouth Medical Corridor<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/long-branch-nj]]></description>
+      <Point>
+        <coordinates>-73.992400,40.304300,8.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Keyport, Aberdeen &amp; Matawan, NJ (07735, 07747, 07734)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Keyport, Aberdeen & Matawan, NJ</b><br/>Ring: Outer Ring (6–15 Miles) (10.5 mi from HQ)<br/>ZIP Codes: 07735, 07747, 07734<br/>Key Corridors: Route 35, Route 36, Route 34 & GSP Exit 117 Bayshore Gateway<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/keyport-aberdeen-matawan-nj]]></description>
+      <Point>
+        <coordinates>-74.205400,40.432800,12.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Colts Neck &amp; Marlboro, NJ (07722, 07746, 07751)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Colts Neck & Marlboro, NJ</b><br/>Ring: Outer Ring (6–15 Miles) (12.0 mi from HQ)<br/>ZIP Codes: 07722, 07746, 07751<br/>Key Corridors: Route 34, Route 18, Route 9 & County Route 537<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/colts-neck-marlboro-nj]]></description>
+      <Point>
+        <coordinates>-74.183500,40.292300,28.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Asbury Park &amp; Ocean Township, NJ (07712, 07755, 07753)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Asbury Park & Ocean Township, NJ</b><br/>Ring: Outer Ring (6–15 Miles) (14.0 mi from HQ)<br/>ZIP Codes: 07712, 07755, 07753<br/>Key Corridors: Cookman Avenue, Boardwalk, Route 35 & Route 66 Oakhurst<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/asbury-park-ocean-township-nj]]></description>
+      <Point>
+        <coordinates>-74.012100,40.220400,7.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Leonardo &amp; Belford, NJ (07737, 07718)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Leonardo & Belford, NJ</b><br/>Ring: Inner Ring (0–6 Miles) (1.6 mi from HQ)<br/>ZIP Codes: 07737, 07718<br/>Key Corridors: Route 36 Bayshore & Belford Ferry Terminal<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/middletown-nj]]></description>
+      <Point>
+        <coordinates>-74.060100,40.415900,6.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Little Silver &amp; Oceanport, NJ (07739, 07757)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Little Silver & Oceanport, NJ</b><br/>Ring: Inner Ring (0–6 Miles) (5.2 mi from HQ)<br/>ZIP Codes: 07739, 07757<br/>Key Corridors: Branch Avenue, Markham Place & Fort Monmouth East<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/red-bank-nj]]></description>
+      <Point>
+        <coordinates>-74.039600,40.335900,7.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Freehold, NJ (07728)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Freehold, NJ</b><br/>Ring: Extended Ring (15–20 Miles) (16.5 mi from HQ)<br/>ZIP Codes: 07728<br/>Key Corridors: Main Street Freehold, Route 9 & Route 33<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations]]></description>
+      <Point>
+        <coordinates>-74.273800,40.260100,52.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Belmar &amp; Wall Township, NJ (07719, 07762)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Belmar & Wall Township, NJ</b><br/>Ring: Extended Ring (15–20 Miles) (17.0 mi from HQ)<br/>ZIP Codes: 07719, 07762<br/>Key Corridors: Main Street Belmar, Route 35, Route 138 & Wall Township<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 AI Voice Reception (from $499/mo)<br/>HQ: 66 West Washington Ave, Atlantic Highlands, NJ 07716 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations]]></description>
+      <Point>
+        <coordinates>-74.021800,40.178400,6.0</coordinates>
+      </Point>
+    </Placemark>
+    </Folder>
+  </Document>
+</kml>

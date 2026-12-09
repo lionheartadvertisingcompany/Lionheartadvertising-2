@@ -93,9 +93,17 @@ export function SiteFooter() {
           <p className="font-mono text-xs uppercase tracking-widest text-white/70">
             © {new Date().getFullYear()} Lion Heart Advertising — NJ &amp; FL • 15+ Years of Proven ROI
           </p>
-          <p className="font-mono text-xs uppercase tracking-widest text-[#dd9933]">
-            Built AI-First • 100% Guaranteed ROI
-          </p>
+          <div className="flex flex-wrap items-center gap-4 font-mono text-xs uppercase tracking-widest text-[#dd9933]">
+            <Link href="/privacy-policy" className="text-white/75 hover:text-[#dd9933]">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="text-white/75 hover:text-[#dd9933]">
+              Terms
+            </Link>
+            <a href="/llms.txt" className="text-white/75 hover:text-[#dd9933]">
+              llms.txt
+            </a>
+          </div>
         </div>
       </div>
 

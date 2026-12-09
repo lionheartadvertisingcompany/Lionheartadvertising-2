@@ -26,9 +26,9 @@ export const ringOneLocations: GeoLocationData[] = [
       'Medical, Dental & Wellness Practices',
       'Real Estate & Professional Services',
     ],
-    metaTitle: 'Atlantic Highlands NJ SEO, AEO, GEO & AI Marketing Agency (07716)',
+    metaTitle: 'Atlantic Highlands NJ SEO, AEO & AI Agency | Lion Heart',
     metaDesc:
-      'Headquartered at 66 West Washington Ave, Atlantic Highlands, NJ 07716. Lion Heart Advertising builds human-led SEO, AEO, GEO, AIO, and 24/7 AI Voice systems across Monmouth County starting at $499/mo.',
+      'Headquartered at 66 W Washington Ave, Atlantic Highlands, NJ 07716. SEO, AEO, GEO, Next.js web design & 24/7 AI Voice from $499/mo.',
     h1: 'Atlantic Highlands, NJ SEO, AEO, GEO & AI Marketing Agency',
     eyebrow: 'NEW JERSEY HEADQUARTERS // 66 WEST WASHINGTON AVE, 07716',
     heroLead:
@@ -138,9 +138,9 @@ export const ringOneLocations: GeoLocationData[] = [
       'Real Estate & Short-Term Rentals',
       'Local Retail & Wellness',
     ],
-    metaTitle: 'Highlands NJ Local SEO, AEO & 24/7 AI Voice Marketing (07732)',
+    metaTitle: 'Highlands NJ Local SEO, AEO & AI Voice | Lion Heart',
     metaDesc:
-      'Just 5 minutes down Route 36 from Highlands, NJ 07732. Dominate Google Maps, Sandy Hook tourist searches, ChatGPT recommendations, and after-hours calls with Lion Heart Advertising.',
+      '5 minutes from Highlands, NJ 07732. Win Google Maps, Sandy Hook searches, ChatGPT recommendations & 24/7 calls starting at $499/mo.',
     h1: 'Highlands, NJ Local SEO, AEO, GEO & 24/7 AI Lead Capture',
     eyebrow: 'BAYSHORE NEIGHBOR // 2.5 MILES FROM OUR ATLANTIC HIGHLANDS HQ',
     heroLead:
@@ -238,9 +238,9 @@ export const ringOneLocations: GeoLocationData[] = [
       'Legal, Accounting & Insurance Firms',
       'Home Remodeling & Landscaping',
     ],
-    metaTitle: 'Middletown NJ SEO, AEO, GEO & AI Voice Agency (07748, 07737, 07738)',
+    metaTitle: 'Middletown NJ SEO, AEO & AI Voice Agency | Lion Heart',
     metaDesc:
-      'Serving Middletown, Leonardo, Belford, Navesink, Port Monmouth, and Lincroft NJ. Beat Route 35 competitors in Google Maps, ChatGPT Search, and 24/7 phone capture starting at $499/mo.',
+      'Serving Middletown, Leonardo, Belford, Navesink & Lincroft NJ. Win Route 35 Google Maps, ChatGPT & 24/7 AI Voice from $499/mo.',
     h1: 'Middletown, NJ SEO, AEO, GEO & AI Growth Systems',
     eyebrow: 'MONMOUTH COUNTY’S LARGEST TOWNSHIP // 4 MILES FROM OUR HQ',
     heroLead:
@@ -337,9 +337,9 @@ export const ringOneLocations: GeoLocationData[] = [
       'Estate Landscaping, Pools & Outdoor Living',
       'Luxury Real Estate Teams',
     ],
-    metaTitle: 'Rumson & Fair Haven NJ Luxury Brand SEO, AEO & GEO Agency (07760 / 07704)',
+    metaTitle: 'Rumson & Fair Haven NJ SEO, AEO & GEO | Lion Heart',
     metaDesc:
-      'High-trust digital branding, SEO, AEO, GEO, and white-glove AI call capture for Rumson (07760) and Fair Haven (07704) luxury contractors, medical practices, and advisory firms.',
+      'High-trust branding, SEO, AEO, GEO & 24/7 AI call capture for Rumson (07760) and Fair Haven (07704) builders, clinics & firms.',
     h1: 'Rumson & Fair Haven, NJ SEO, AEO, GEO & High-Trust Brand Growth',
     eyebrow: 'TWO RIVER PENINSULA // 4.5 MILES ACROSS THE OCEANIC BRIDGE',
     heroLead:
@@ -437,9 +437,9 @@ export const ringOneLocations: GeoLocationData[] = [
       'B2B Agencies, Tech & Commercial Services',
       'Boutique Retail & Real Estate',
     ],
-    metaTitle: 'Red Bank NJ SEO, AEO, GEO & AI Marketing Agency (07701)',
+    metaTitle: 'Red Bank NJ SEO, AEO & AI Marketing Agency | Lion Heart',
     metaDesc:
-      'Escape $5,000–$15,000/mo Red Bank agency retainers. Lion Heart Advertising delivers SEO, AEO, GEO, Next.js web builds, and 24/7 AI Voice lead capture for 07701 businesses from $499/mo.',
+      'Skip $5,000+/mo Red Bank retainers. SEO, AEO, GEO, Next.js web builds & 24/7 AI Voice lead capture for 07701 starting at $499/mo.',
     h1: 'Red Bank, NJ SEO, AEO, GEO & AI Marketing Without the $5,000 Retainer Bloat',
     eyebrow: 'MONMOUTH’S COMMERCIAL HUB // 6 MILES FROM OUR ATLANTIC HIGHLANDS HQ',
     heroLead:
@@ -535,9 +535,9 @@ export const ringOneLocations: GeoLocationData[] = [
       'Marine, Flood-Mitigation & Coastal Trades',
       'Boutique Fitness, Wellness & Lifestyle Brands',
     ],
-    metaTitle: 'Sea Bright & Monmouth Beach NJ SEO, AEO & AI Voice Marketing (07760 / 07750)',
+    metaTitle: 'Sea Bright & Monmouth Beach NJ SEO & AI | Lion Heart',
     metaDesc:
-      'Coastal SEO, Answer Engine Optimization (AEO), GEO, and 24/7 AI Voice lead capture for Sea Bright (07760) and Monmouth Beach (07750) real estate, hospitality, and marine businesses.',
+      'Coastal SEO, AEO, GEO & 24/7 AI Voice lead capture for Sea Bright (07760) and Monmouth Beach (07750) real estate & hospitality.',
     h1: 'Sea Bright & Monmouth Beach, NJ SEO, AEO, GEO & 24/7 Lead Capture',
     eyebrow: 'OCEAN AVENUE CORRIDOR // 5.5 MILES FROM OUR ATLANTIC HIGHLANDS HQ',
     heroLead:

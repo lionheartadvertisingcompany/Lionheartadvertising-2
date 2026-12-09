@@ -1,3 +1,4 @@
+import { buildPageMetadata } from '@/lib/seo'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 
@@ -58,12 +59,12 @@ const cases = [
   },
 ]
 
-export const metadata = {
-  title: 'Client Marketing Case Studies & Proven ROI Results | NJ & FL',
+export const metadata = buildPageMetadata({
+  path: '/showcase',
+  title: 'Client Marketing Case Studies & ROI Results | Lion Heart',
   description:
-    'Read Lion Heart Advertising’s verified digital marketing case studies: 300% organic rank increases, $50+ paid CPA drops, lead funnel leak rescues, and local Google Map Pack turnarounds across NJ and FL.',
-  alternates: { canonical: 'https://lionheartadvertising.com/showcase' },
-}
+    'Verified NJ & FL case studies: 300% organic rank increases, $50+ paid CPA drops, lead funnel leak rescues, and local Google Map Pack turnarounds.',
+})
 
 export default function ShowcasePage() {
   return (
@@ -90,6 +91,14 @@ export default function ShowcasePage() {
         {/* Case Studies Grid */}
         <section className="py-20">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
+            <div className="mb-12 max-w-2xl">
+              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
+                VERIFIED CLIENT PORTFOLIO
+              </p>
+              <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#0504aa] sm:text-4xl">
+                Featured NJ &amp; FL Client Turnarounds
+              </h2>
+            </div>
             <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
               {cases.map((c) => (
                 <div
@@ -100,6 +109,8 @@ export default function ShowcasePage() {
                     <img
                       src={c.img}
                       alt={c.alt}
+                      width={960}
+                      height={600}
                       loading="lazy"
                       className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                     />
@@ -159,7 +170,7 @@ export default function ShowcasePage() {
                   <a href="/locations/middletown-nj">Middletown</a>, and{' '}
                   <a href="/locations/colts-neck-marlboro-nj">Colts Neck</a>, a hospitality venue in{' '}
                   <a href="/locations/highlands-nj">Highlands</a> or{' '}
-                  <a href="/locations/asbury-park-ocean-township-nj">Asbury Park</a>, or a growing B2B brand in Red Bank or Delray Beach, our goal is simple: turn your digital footprint into your highest-margin sales channel—owned outright by you, optimized for both human buyers and AI Answer Engines, and answering every single call twenty-four hours a day. Ready to put your business on this board? Run our{' '}
+                  <a href="/locations/asbury-park-ocean-township-nj">Asbury Park</a>, or a growing B2B brand in Red Bank or Delray Beach, our goal is simple: turn your digital footprint into your highest-margin sales channel—owned outright by you, optimized for both human buyers and AI Answer Engines, and answering every single call twenty-four hours a day. Every single win shown here grew out of relentless technical hygiene, honest messaging, and tracking real closed revenue instead of empty clicks. We bring that exact same discipline—fast Next.js builds, structured local entity graphs, and 24/7 AI call capture—to every new client across Atlantic Highlands, Monmouth County, and South Florida without trapping you in an annual contract. If you want to see how these exact strategies map onto your local competitors, zip codes, and current phone conversion rates, run our{' '}
                   <a href="/#ai-audit">Free Instant AI &amp; AEO Visibility Scanner</a> or call{' '}
                   <a href="tel:7327574841">(732) 757-4841</a>.
                 </p>

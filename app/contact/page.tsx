@@ -1,18 +1,19 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildPageMetadata, SITE_URL } from '@/lib/seo'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { ContactForm } from './contact-form'
 import { Phone, MapPin, Clock } from 'lucide-react'
 
-const siteUrl = 'https://lionheartadvertising.com'
+const siteUrl = SITE_URL
 
-export const metadata: Metadata = {
-  title: 'Contact Lion Heart Advertising | Atlantic Highlands, NJ & Delray Beach, FL',
+export const metadata: Metadata = buildPageMetadata({
+  path: '/contact',
+  title: 'Contact Lion Heart Advertising | Atlantic Highlands NJ',
   description:
-    'Contact Lion Heart Advertising at 66 West Washington Ave, Atlantic Highlands, NJ 07716 or call (732) 757-4841. Request your free local SEO, AEO, GEO, and 24/7 AI Voice audit—month-to-month with zero lock-in.',
-  alternates: { canonical: `${siteUrl}/contact` },
-}
+    'Call (732) 757-4841 or visit 66 West Washington Ave, Atlantic Highlands, NJ 07716. Request your free SEO, AEO, GEO & AI Voice audit today.',
+})
 
 export default function ContactPage() {
   const contactSchema = {
@@ -215,7 +216,7 @@ export default function ContactPage() {
               </p>
               <h3>How Fast Do Campaigns Launch After Our Call?</h3>
               <p>
-                If you decide to move forward with our $499/month AI Voice &amp; Local Map Pack Rescue plan, we typically have your 24/7 bilingual AI Voice Receptionist, under-60-second missed-call SMS text-back, and Google Business Profile fixes running within five business days—using your existing business phone number with zero downtime. For our $995/month Autonomous SEO + AEO + GEO Growth Engine, complete Next.js web foundations, Schema.org local entity graphs, and llms.txt deployments launch in one to two weeks, putting you ahead of legacy competitors who take four months just to schedule kickoff meetings.
+                If you decide to move forward with our $499/month AI Voice &amp; Local Map Pack Rescue plan, we typically have your 24/7 bilingual AI Voice Receptionist, under-60-second missed-call SMS text-back, and Google Business Profile fixes running within five business days—using your existing business phone number with zero downtime. For our $995/month Autonomous SEO + AEO + GEO Growth Engine, complete Next.js web foundations, Schema.org local entity graphs, and llms.txt deployments launch in one to two weeks, putting you ahead of legacy competitors who take four months just to schedule kickoff meetings. Every client receives direct onboarding support from our Atlantic Highlands and Delray Beach strategists, plain-English monthly call and ranking summaries, and full ownership of every digital asset we build. You can also test our live site responsiveness right now by calling (732) 757-4841 after hours or running our free AI Visibility Scanner before we speak.
               </p>
             </article>
           </div>

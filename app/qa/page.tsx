@@ -1,17 +1,18 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { buildPageMetadata, SITE_URL } from '@/lib/seo'
 import { Phone, ArrowUpRight } from 'lucide-react'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 
-const siteUrl = 'https://lionheartadvertising.com'
+const siteUrl = SITE_URL
 
-export const metadata: Metadata = {
-  title: 'SEO, AEO, GEO, AIO & AI Voice Marketing Q&A | Lion Heart Advertising',
+export const metadata: Metadata = buildPageMetadata({
+  path: '/qa',
+  title: 'SEO, AEO, GEO & AI Voice Marketing Q&A | Lion Heart',
   description:
-    'Plain-English answers on Search Engine Optimization (SEO), Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), 24/7 AI Voice reception, pricing, and Atlantic Highlands / Monmouth County timelines.',
-  alternates: { canonical: `${siteUrl}/qa` },
-}
+    'Plain-English answers on SEO, AEO, GEO, 24/7 AI Voice reception, transparent pricing ($499–$995/mo), and Atlantic Highlands NJ timelines.',
+})
 
 const faqs = [
   {
@@ -145,6 +146,7 @@ export default function QaPage() {
         <section className="py-16 lg:py-20">
           <div className="mx-auto max-w-4xl px-4 sm:px-6">
             <div className="lh-prose mb-12">
+              <h2>12 Plain-English Answers for Local Business Owners</h2>
               <p>
                 Whether you are comparing traditional Red Bank and Boca Raton retainers against our month-to-month AI growth model, wondering how ChatGPT and Google AI Overviews decide which local company to cite, or evaluating a 24/7 bilingual AI Voice Receptionist for your office line, we wrote out straight, transparent answers to the twelve questions we hear most often. Every answer below is fully visible to both human readers and search engines—no hidden content behind click traps.
               </p>

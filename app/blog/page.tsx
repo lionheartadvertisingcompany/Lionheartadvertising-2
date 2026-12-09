@@ -1,3 +1,4 @@
+import { buildPageMetadata } from '@/lib/seo'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 
@@ -132,12 +133,12 @@ const articles = [
   },
 ]
 
-export const metadata = {
-  title: 'SEO, AEO, GEO & Lead Generation Strategy Blog | Atlantic Highlands, NJ',
+export const metadata = buildPageMetadata({
+  path: '/blog',
+  title: 'SEO, AEO, GEO & Lead Gen Strategy Blog | Lion Heart',
   description:
-    'Read Lion Heart Advertising’s long-form guides on Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Monmouth County local SEO, lead generation metrics, and conversion rate optimization.',
-  alternates: { canonical: 'https://lionheartadvertising.com/blog' },
-}
+    'Long-form guides on Answer Engine Optimization (AEO), GEO, Monmouth County local SEO, lead gen metrics, and conversion rate optimization.',
+})
 
 export default function BlogPage() {
   return (
@@ -175,6 +176,8 @@ export default function BlogPage() {
                     <img
                       src={art.img}
                       alt={art.alt}
+                      width={1200}
+                      height={675}
                       loading="lazy"
                       className="aspect-[16/9] w-full object-cover"
                     />
