@@ -5,6 +5,22 @@ import Link from 'next/link'
 
 const services = [
   {
+    slug: 'ai-voice-receptionist',
+    img: '/assets/service-custom-app.jpg',
+    alt: '24/7 Bilingual AI Voice Receptionist and 60-Second Missed-Call SMS Text-Back Rescue by Lion Heart Advertising',
+    title: '24/7 AI Voice & Missed-Call Rescue',
+    description:
+      'Bilingual English/Spanish AI Voice Receptionist, under-60-second missed-call SMS text-back, Google Business Profile, and 5-star reviews from $499/mo.',
+  },
+  {
+    slug: 'aeo-geo-ai-search',
+    img: '/assets/service-seo-ranking.jpg',
+    alt: 'Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and ChatGPT Citation Engine',
+    title: 'AEO, GEO & ChatGPT Citations',
+    description:
+      'Get cited by name in ChatGPT, Perplexity, Gemini, and Google AI Overviews with validated JSON-LD, llms.txt, and Next.js engineering from $995/mo.',
+  },
+  {
     slug: 'digital-marketing',
     img: '/assets/service-digital-marketing.jpg',
     alt: 'Lion Heart Advertising Digital Marketing, SEO, AEO, and Google Search growth services',
@@ -108,7 +124,7 @@ export default function ServicesPage() {
                 Core Capabilities
               </h2>
               <p className="mt-4 text-muted-foreground">
-                Explore our 8 major specialized B2B channels built to capture search visibility and maximize conversions.
+                Explore our 10 specialized B2B and local AI growth channels built to capture search visibility, earn ChatGPT and Perplexity citations, answer inbound calls 24/7, and maximize conversions across Atlantic Highlands, Monmouth County, and Delray Beach.
               </p>
             </div>
 
@@ -193,7 +209,7 @@ export default function ServicesPage() {
                   When an agency requires a twelve-month commitment and $20,000 upfront before proving a single lead, all the risk sits on your shoulders. By automating the technical foundation (Next.js performance, semantic SEO, AEO, GEO, llms.txt, and 24/7 AI Voice call handling), we launch fast, keep monthly costs grounded at $499 to $995/month, and let real inbound phone calls and booked calendar appointments earn your renewal every thirty days.
                 </p>
                 <p>
-                  Every channel in our portfolio—from Search Engine Optimization and Next.js Web Development to Corporate Branding, Public Relations, Strategy Analytics, Custom AI Apps, Video Production, and Authority Content Creation—is built with one standard: full asset ownership for the client, transparent attribution from first search impression to closed invoice, and human-written clarity that converts neighbors across Atlantic Highlands, Monmouth County, and Delray Beach. You also get direct access to senior strategists who explain every metric in plain English, show you exact call and citation logs each month, and never hide performance behind confusing vanity dashboards. Every deliverable is verified against Google Search Essentials, Bing Webmaster Guidelines, and modern LLM crawler standards before launch, ensuring fast Core Web Vitals, clean structured data, and compounding local search equity from week one across both traditional Google rankings and modern AI answer engines like ChatGPT, Perplexity, and Gemini. Call us directly at{' '}
+                  Every channel in our portfolio—from Search Engine Optimization, <Link href="/services/ai-voice-receptionist">24/7 AI Voice Receptionists</Link>, and <Link href="/services/aeo-geo-ai-search">AEO &amp; GEO ChatGPT Citation Engineering</Link> to Next.js Web Development, Corporate Branding, Public Relations, Strategy Analytics, Custom AI Apps, Video Production, and Authority Content Creation—is built with one standard: full asset ownership for the client, transparent attribution from first search impression to closed invoice, and human-written clarity that converts neighbors across Atlantic Highlands, Monmouth County, and Delray Beach. You also get direct access to senior strategists who explain every metric in plain English, show you exact call and citation logs each month, and never hide performance behind confusing vanity dashboards. Every deliverable is verified against Google Search Essentials, Bing Webmaster Guidelines, and modern LLM crawler standards before launch, ensuring fast Core Web Vitals, clean structured data, and compounding local search equity from week one across both traditional Google rankings and modern AI answer engines like ChatGPT, Perplexity, and Gemini. Call us directly at{' '}
                   <a href="tel:7327574841">(732) 757-4841</a>, run our{' '}
                   <Link href="/#ai-audit">Free Instant AI &amp; AEO Visibility Scanner</Link>, or inspect proven results on our{' '}
                   <Link href="/showcase">Client Showcase</Link>.

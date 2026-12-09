@@ -107,12 +107,33 @@ const structuredData = {
       inLanguage: 'en-US',
     },
     {
-      '@type': 'AdvertisingAgency',
+      '@type': ['AdvertisingAgency', 'LocalBusiness'],
       '@id': `${siteUrl}/#agency`,
       name: 'Lion Heart Advertising',
       url: siteUrl,
+      foundingDate: '2009-07-18',
       logo: `${siteUrl}/assets/logo-main.png`,
+      image: {
+        '@type': 'ImageObject',
+        url: `${siteUrl}/assets/og-share.jpg`,
+        width: 1200,
+        height: 630,
+        caption:
+          'Lion Heart Advertising — Atlantic Highlands, NJ (07716) AI SEO, AEO, GEO & 24/7 Voice Agency',
+        contentLocation: {
+          '@type': 'Place',
+          name: '66 West Washington Ave, Atlantic Highlands, NJ 07716',
+          geo: { '@type': 'GeoCoordinates', latitude: 40.4079, longitude: -74.0343 },
+        },
+      },
       telephone: '+1-732-757-4841',
+      priceRange: '$$',
+      hasMap: 'https://www.google.com/maps?cid=16598263531711260387',
+      sameAs: [
+        'https://www.google.com/maps?cid=16598263531711260387',
+        'https://www.google.com/maps/place/Lion+Heart+Advertising/data=!4m2!3m1!1s0x0:0xe658e0bd9ff866e3',
+        'https://www.facebook.com/profile.php?id=61582604911477',
+      ],
       address: {
         '@type': 'PostalAddress',
         streetAddress: '66 West Washington Ave',
@@ -121,6 +142,19 @@ const structuredData = {
         postalCode: '07716',
         addressCountry: 'US',
       },
+      geo: {
+        '@type': 'GeoCoordinates',
+        latitude: 40.4079,
+        longitude: -74.0343,
+      },
+      areaServed: [
+        {
+          '@type': 'GeoCircle',
+          geoMidpoint: { '@type': 'GeoCoordinates', latitude: 40.4079, longitude: -74.0343 },
+          geoRadius: '32187',
+        },
+        { '@type': 'AdministrativeArea', name: 'Monmouth County, NJ' },
+      ],
     },
   ],
 }

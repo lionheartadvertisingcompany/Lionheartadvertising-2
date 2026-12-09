@@ -188,7 +188,7 @@ export default function AgencyPage() {
                   Serving the Northeast and metropolitan New York area with digital marketing consulting, web design, and localized SEO strategies.
                 </p>
                 <div className="mt-6 pt-6 border-t border-border/60 space-y-2 text-sm text-foreground/80">
-                  <div>📍 <strong>Address:</strong> 66 West Washington Ave, Atlantic Highlands, N.J. 07716</div>
+                  <div>📍 <strong>Address:</strong> 66 West Washington Ave, Atlantic Highlands, NJ 07716</div>
                   <div>📞 <strong>Phone:</strong> (732) 757-4841</div>
                 </div>
               </div>

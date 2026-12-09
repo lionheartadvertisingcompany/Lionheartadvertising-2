@@ -196,3 +196,27 @@
   color: #0b3655;
 }
 
+.lh-footer-link {
+  font-size: 0.875rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+.lh-footer-link:hover {
+  color: #ec7834;
+}
+.lh-nav-link {
+  padding: 0.25rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #0b3655;
+}
+.lh-nav-link:hover {
+  color: #0504aa;
+  text-decoration: underline;
+  text-decoration-color: #dd9933;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+

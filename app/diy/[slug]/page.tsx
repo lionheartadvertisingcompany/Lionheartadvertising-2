@@ -67,7 +67,7 @@ export default async function DiyDetailsPage({ params }: PageProps) {
                 {guide.tagline || 'DIY Outsourcing blueprint'}
               </span>
               <h1 className="mt-4 text-balance text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl text-white">
-                {guide.h1 || guide.metaTitle.split('|')[0].strip()}
+                {guide.h1 || guide.metaTitle.split('|')[0].trim()}
               </h1>
               <p className="mt-6 text-pretty text-lg leading-relaxed text-white/85">
                 {guide.lead}

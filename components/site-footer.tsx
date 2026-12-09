@@ -5,11 +5,11 @@ const columns = [
   {
     heading: 'AI & Growth Services',
     links: [
-      { label: 'SEO, AEO & GEO Marketing', href: '/services/digital-marketing' },
+      { label: '24/7 AI Voice Receptionist', href: '/services/ai-voice-receptionist' },
+      { label: 'AEO, GEO & ChatGPT Search', href: '/services/aeo-geo-ai-search' },
+      { label: 'SEO & Digital Marketing', href: '/services/digital-marketing' },
       { label: 'Next.js Web Development', href: '/services/web-development' },
-      { label: 'Custom AI & App Dev', href: '/services/custom-app-development' },
-      { label: 'Branding & Creative Design', href: '/services/branding-design' },
-      { label: 'Digital PR & Earned Media', href: '/services/public-relations' },
+      { label: 'Branding & Digital PR', href: '/services/branding-design' },
     ],
   },
   {
@@ -78,7 +78,7 @@ export function SiteFooter() {
                 <ul className="mt-4 space-y-2.5">
                   {col.links.map((link) => (
                     <li key={link.label}>
-                      <Link href={link.href} className="text-sm text-white/80 hover:text-[#ec7834]">
+                      <Link href={link.href} className="lh-footer-link">
                         {link.label}
                       </Link>
                     </li>

@@ -42,11 +42,7 @@ export function SiteHeader() {
 
         <nav aria-label="Primary" className="hidden items-center gap-5 md:flex">
           {navLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="py-1 font-mono text-xs font-semibold uppercase tracking-wider text-[#0b3655] hover:text-[#0504aa] hover:underline decoration-[#dd9933] decoration-2 underline-offset-4"
-            >
+            <Link key={link.href} href={link.href} className="lh-nav-link">
               {link.label}
             </Link>
           ))}
