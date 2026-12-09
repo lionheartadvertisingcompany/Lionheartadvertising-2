@@ -64,6 +64,8 @@ export async function POST(request: Request) {
     const toEmail = process.env.CONTACT_TO_EMAIL || 'lionheartadvertisingcompany@gmail.com'
     const fromEmail = process.env.RESEND_FROM_EMAIL || 'Lion Heart Leads <onboarding@resend.dev>'
 
+    let resendError: string | undefined
+
     if (resendKey) {
       const emailRes = await fetch('https://api.resend.com/emails', {
         method: 'POST',
@@ -91,10 +93,17 @@ export async function POST(request: Request) {
             leadRecord.message,
           ].join('\n'),
         }),
-      }).catch(() => null)
+      }).catch((err) => {
+        resendError = String(err)
+        return null
+      })
 
       if (emailRes && emailRes.ok) {
         deliveryChannels.push('resend-email')
+      } else if (emailRes) {
+        const errBody = await emailRes.text().catch(() => '')
+        resendError = `HTTP ${emailRes.status}: ${errBody.slice(0, 200)}`
+        console.error('[LIONHEART_RESEND_ERROR]', resendError)
       }
     }
 
@@ -115,6 +124,10 @@ export async function POST(request: Request) {
     return NextResponse.json({
       ok: true,
       delivered: deliveryChannels.length > 0 ? deliveryChannels : ['logged'],
+      resendConfigured: Boolean(resendKey),
+      resendStatus: deliveryChannels.includes('resend-email')
+        ? 'sent'
+        : resendError || (resendKey ? 'failed' : 'missing_key'),
       message:
         'Thank you — your audit and consultation request has been received. Our Atlantic Highlands / Delray Beach team will respond within one business day.',
     })
