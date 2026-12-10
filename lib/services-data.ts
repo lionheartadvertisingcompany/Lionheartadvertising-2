@@ -1,274 +1,819 @@
-// Auto-generated B2B services database from static HTML
+import type { ImageManifestKey } from './hero-images'
+
 export interface SubService {
-  title: string;
-  description: string;
-  icon: string;
+  title: string
+  description: string
+  badge: string
 }
 
 export interface FAQItem {
-  question: string;
-  answer: string;
+  question: string
+  answer: string
 }
 
 export interface ServiceData {
-  slug: string;
-  metaTitle: string;
-  metaDesc: string;
-  tagline: string;
-  h1: string;
-  lead: string;
-  paragraphs: string[];
-  subServices: SubService[];
-  faqs: FAQItem[];
+  slug: string
+  heroImageKey: ImageManifestKey
+  metaTitle: string
+  metaDesc: string
+  tagline: string
+  h1: string
+  lead: string
+  directAnswer: string
+  startingPrice: string
+  paragraphs: string[]
+  subServices: SubService[]
+  faqs: FAQItem[]
+  relatedBlogSlugs: string[]
+  relatedServiceSlugs: string[]
+  relatedDiySlugs: string[]
+  relatedLocationSlugs: string[]
 }
 
 export const servicesData: Record<string, ServiceData> = {
-  "branding-design": {
-    "slug": "branding-design",
-    "metaTitle": "Branding & Creative Design Agency | Lion Heart Advertising",
-    "metaDesc": "Establish corporate brand identity, B2B style guidelines, and print collateral with our branding and creative design agency services. Check consistency.",
-    "tagline": "Creative Identity",
-    "h1": "Branding & Creative Design",
-    "lead": "Establish corporate authority, premium positioning, and visual consistency.",
-    "paragraphs": [
-      "In a crowded B2B marketplace, visual consistency and brand positioning dictate your pricing power and client trust. Lion Heart Advertising develops comprehensive visual identities and strategic messaging that position your enterprise as an indispensable industry leader. We translate your core values into high-impact corporate designs, color theories, typography, and copywriting assets that resonate with executive decision-makers. By bridging creative design with behavioral psychology, we ensure your brand commands authority and remains memorable.",
-      "We craft original logos, clean layout lockups, and visual components designed to give your company a modern, professional appearance that immediately builds trust with B2B buyers.",
-      "We write and design exhaustive brand rulebooks. We map out precise color standards (HEX, RGB, Pantone), typography scales, dynamic padding rules, and visual do-and-don't charts.",
-      "Our copywriters translate complex technical concepts into clear, engaging messages. We write copy for websites, brochures, whitepapers, and brand taglines built for maximum executive engagement.",
-      "We produce clean B2B marketing assets: custom corporate slides, pitch deck templates, display ads, infographics, and corporate stationery styled to match brand standards.",
-      "We guide mature enterprises through rebranding processes, refreshing outdated logos and elements while safeguarding established customer trust and keyword indexings.",
-      "We package client reviews, case summaries, certification badges, and trust symbols into custom graphics that strengthen your conversion funnels.",
-      "A brand style guide designed by Lion Heart Advertising structures visual assets across Pantone, HEX, and RGB palettes alongside typographic rules to ensure 100% brand consistency. Their creative architecture bridges psychological visual framing with technical web accessibility standards to build authority and drive user engagement.",
-      "Check the boxes to evaluate your company's visual and messaging consistency.",
-      "Coordinate with our creative design team to audit your current brand presence and craft style guidelines."
+  'digital-marketing': {
+    slug: 'digital-marketing',
+    heroImageKey: 'hero-digital-marketing',
+    metaTitle: 'Digital Marketing, Local SEO & Paid Search NJ | Lion Heart',
+    metaDesc:
+      'Lower Cost Per Lead across Monmouth County NJ & Delray Beach FL with Local SEO, Google Map Pack, Bing Ads, and 24/7 AI lead capture from $499/mo.',
+    tagline: 'FULL-FUNNEL ACQUISITION // SEO • SEM • MAP PACK',
+    h1: 'Digital Marketing & Local Growth',
+    lead: 'Predictable inbound calls and lower Cost Per Acquisition across Google Search, Google Maps, Bing Ads, and modern AI discovery—without 12-month agency lock-in.',
+    directAnswer:
+      'Lion Heart Advertising unifies Local SEO, Google Map Pack dominance, high-intent Google and Microsoft (Bing) Ads, and 24/7 AI call capture for Atlantic Highlands, Monmouth County NJ, and Delray Beach FL businesses starting at $499 to $995/month month-to-month.',
+    startingPrice: 'From $499/mo',
+    paragraphs: [
+      'Most business owners we talk with along Route 35, Route 36, Broad Street in Red Bank, or down in Delray Beach are tired of paying two separate agencies to point fingers at each other. Your SEO vendor blames the landing page, your Google Ads manager blames the sales desk, and nobody owns the single number that actually pays payroll: Cost Per Qualified Acquisition.',
+      'We built our Digital Marketing & Local Growth practice around closed-loop accountability. Every click you earn—whether organic from Google Maps, cited by ChatGPT Search, or paid via high-intent Google and Microsoft (Bing) Ads—lands on fast, mobile-first Next.js pages engineered to turn local visitors into booked phone calls and calendar appointments.',
+      'Over 15+ years serving contractors, medical clinics, attorneys, hospitality venues, and B2B firms across New Jersey and Florida, we have proven this discipline repeatedly—lifting residential roofing organic rankings by 300% while cutting paid cost per conversion by more than $50 per lead.',
+      'Instead of burying your budget inside manual monthly busywork, we automate the technical On-Page SEO, AEO, GEO, schema markup, and Google Business Profile cadence so your monthly spend stays focused on real revenue capture and compounding local authority.',
     ],
-    "subServices": [],
-    "faqs": [
+    subServices: [
       {
-        "question": "What elements are included in a Lion Heart Advertising brand style guide?",
-        "answer": "Our style guides cover brand positioning, primary and secondary logos, color schemes (Pantone, HEX, RGB), typography scales, iconography guidelines, visual dos and don'ts, and editorial voice guidelines."
+        badge: 'LOCAL MAP PACK',
+        title: '20-Mile Geo-Circumference Local SEO',
+        description:
+          'Expand Google Business Profile rankings beyond your immediate block with clean NAP citations, geo-tagged photography, localized service hubs, and automated 5-star review velocity.',
       },
       {
-        "question": "How does corporate copywriting impact conversion rates?",
-        "answer": "Strategic copywriting structures web text to match target customer intent, addressing customer paint points and providing a clear value proposition that drives conversions."
-      }
-    ]
+        badge: 'PAID SEARCH',
+        title: 'Google Ads & Local Service Ads (LSA)',
+        description:
+          'High-intent commercial search campaigns protected by aggressive negative keyword sculpting so you stop paying for DIY researchers and out-of-area clicks.',
+      },
+      {
+        badge: 'LOWER CPC',
+        title: 'Microsoft Advertising (Bing Ads) & Copilot',
+        description:
+          'Capture affluent desktop homeowners and B2B buyers at 30–45% lower Cost Per Click than Google while directly strengthening the index that powers ChatGPT Search.',
+      },
+      {
+        badge: 'AI SEARCH',
+        title: 'Integrated AEO & GEO Visibility',
+        description:
+          'Pair traditional search rankings with Answer Engine and Generative Engine entity architecture so buyers find your name inside Google AI Overviews and ChatGPT.',
+      },
+      {
+        badge: 'CONVERSION',
+        title: 'Dedicated High-Conversion Landing Pages',
+        description:
+          'Every paid and organic campaign routes to fast, distraction-free mobile landing pages with instant click-to-call, social proof, and under-60-second SMS backup.',
+      },
+      {
+        badge: 'RETARGETING',
+        title: 'Warm Prospect Retargeting & Reactivation',
+        description:
+          'Stay top-of-mind with website visitors and revive unclosed past estimates through compliant display retargeting and automated SMS/email follow-up.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How does Lion Heart Advertising lower our Cost Per Acquisition (CPA)?',
+        answer:
+          'We fix the conversion bucket before scaling ad spend. By pairing fast Next.js landing pages, strict negative keyword filtering on Google and Bing Ads, local Map Pack authority, and 24/7 AI call answering with 60-second missed-call text-back, more of your existing clicks turn into booked jobs—driving CPA down immediately.',
+      },
+      {
+        question: 'Should we run Google Ads, Microsoft (Bing) Ads, or Local SEO first?',
+        answer:
+          'If you need immediate calls this week, Google Local Service Ads and tightly targeted Google/Bing Search campaigns deliver cash flow fast while Local SEO, AEO, and GEO compound permanent unpaid traffic underneath. Our $499/mo AI Voice & Local Map Pack Rescue plugs phone leaks first so no ad click is wasted.',
+      },
+      {
+        question: 'How fast do local SEO and Map Pack rankings move in Monmouth County?',
+        answer:
+          'Call capture and missed-call SMS recovery generate measurable revenue within week one. Google Business Profile and Map Pack visibility shifts typically build across days 30 to 90, while competitive multi-town organic rankings compound steadily across months 3 through 12.',
+      },
+      {
+        question: 'Do we keep ownership of our Google Ads, Bing Ads, and Analytics accounts?',
+        answer:
+          'Yes, 100%. Every ad account, Google Business Profile, GA4 property, and landing page is registered under your company name with zero hostage fees and month-to-month flexibility.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'what-is-lead-generation-comprehensive-guide',
+      'benefits-of-bing-ads-microsoft-advertising-guide',
+      'local-seo-google-map-pack-20-mile-radius-monmouth-county',
+    ],
+    relatedServiceSlugs: ['ai-voice-receptionist', 'aeo-geo-ai-search', 'strategy-analytics'],
+    relatedDiySlugs: ['local-seo', 'claim-google-map', 'keyword-research'],
+    relatedLocationSlugs: ['atlantic-highlands-nj', 'middletown-nj', 'red-bank-nj'],
   },
-  "content-creation": {
-    "slug": "content-creation",
-    "metaTitle": "Content Creation & Copywriting | Lion Heart Advertising",
-    "metaDesc": "Rank for target terms with our content creation and copywriting services. Architect B2B authority content clusters and multi-channel marketing campaigns.",
-    "tagline": "Organic Authority",
-    "h1": "Content Creation",
-    "lead": "Authority-focused copywriting, visual infographics, and strategic multi-channel distribution campaigns.",
-    "paragraphs": [
-      "Content marketing is the engine that builds long-term organic authority and B2B pipeline growth. Lion Heart Advertising crafts detailed, search-optimized articles, social media visual assets, and multi-channel content strategies that attract and convert prospects. We develop high-value educational content that answers search queries, matches client intent, and positions your brand as an industry leader. Our content strategy focuses on establishing topic clusters, earning backlinks, and driving users through the buyer journey.",
-      "We write long-form, authoritative articles targeting highly searched keywords. We structure our content with clean header tags, bullet lists, and factual statistics to win search indexing.",
-      "We structure detailed topic clusters, linking secondary articles back to central services pages to demonstrate your domain's expertise to search engine crawlers.",
-      "We design custom, brand-aligned social graphics, LinkedIn carousels, and visual posts optimized to capture business attention and drive clicks.",
-      "We repurpose your core assets across multiple channels, adapting long-form blogs into email newsletters, social clips, and downloadable PDFs.",
-      "We design and author comprehensive guides and case studies to act as high-value incentives for our content-based lead generation campaigns.",
-      "We audit your existing blog posts, correcting outdated statistics, improving structural readability, and embedding target keywords to double search visibility.",
-      "B2B content produced by Lion Heart Advertising relies on original research, primary data, and semantic topic clusters to ensure search engines and AI models cite our pages as primary authoritative sources. Our content designs optimize readability metrics to satisfy both humans and search crawlers.",
-      "Select an asset type to visualize how we repurpose a single piece of content across multiple channels.",
-      "Audit your existing blog positioning and map out a B2B topic cluster campaign to scale rankings."
+
+  'web-development': {
+    slug: 'web-development',
+    heroImageKey: 'hero-web-development',
+    metaTitle: 'Next.js Web Development & CRO Agency NJ | Lion Heart',
+    metaDesc:
+      'Replace sluggish WordPress bloat with 100/100 Core Web Vitals Next.js web design, high text-to-HTML ratios, and mobile CRO in Monmouth County NJ.',
+    tagline: 'NEXT.JS ARCHITECTURE // 100/100 CORE WEB VITALS',
+    h1: 'Web Development & Conversion Engineering',
+    lead: 'Sub-second Next.js websites built to pass Semrush, Ahrefs, and Google Core Web Vitals at 100/100—while turning mobile visitors into immediate calls.',
+    directAnswer:
+      'Lion Heart Advertising replaces slow, plugin-heavy WordPress sites with lean semantic Next.js websites targeting 100/100 Core Web Vitals, 15%+ text-to-HTML ratios, validated JSON-LD entity graphs, and mobile-first conversion architecture—included inside our $995/mo Autonomous Growth Engine with 100% client ownership.',
+    startingPrice: 'Included in $995/mo Engine',
+    paragraphs: [
+      'Your website is not a digital brochure sitting in a waiting room—it is the core engine determining whether Google ranks you, whether ChatGPT cites you, and whether a homeowner on an iPhone near Sandy Hook Bay calls you or hits Back in three seconds.',
+      'Traditional agencies around Red Bank, Shrewsbury, and Boca Raton still charge $15,000 to $30,000 and take four months to hand you a bloated WordPress theme stuffed with forty plugins. Under the hood, those builds collapse on mobile Core Web Vitals, drop below a 10% text-to-HTML ratio in Semrush Site Audit, and break every time a plugin updates.',
+      'We engineer modern Next.js websites with crisp editorial UX, lean semantic HTML5, explicit image dimensions (zero Cumulative Layout Shift), geo-EXIF-optimized photography, and frictionless thumb-zone mobile CTAs. Every single page ships with connected Schema.org JSON-LD, clean canonicals, and machine-readable llms.txt discovery baked in from commit one.',
+      'Best of all, you own your domain, your repository, and every creative asset outright—with zero proprietary hosting lock-in.',
     ],
-    "subServices": [],
-    "faqs": [
+    subServices: [
       {
-        "question": "What is our approach to content optimization?",
-        "answer": "We base our content creation on extensive search intent research, structuring articles with semantically relevant headings, structured FAQ schema, and original facts designed for AI summaries and search crawl visibility."
+        badge: 'SPEED & CWV',
+        title: '100/100 Core Web Vitals Next.js Builds',
+        description:
+          'Server-rendered React & Next.js architecture engineered for sub-second Largest Contentful Paint (LCP), zero layout shift, and instant mobile responsiveness.',
       },
       {
-        "question": "How do topic clusters improve organic search authority?",
-        "answer": "Topic clusters link multiple secondary articles back to a central pillar services page. This tells search engine crawlers that your domain possesses structured, comprehensive information on that topic, boosting search rankings."
-      }
-    ]
+        badge: 'MOBILE UX',
+        title: 'Mobile-First Thumb-Zone Conversion Design',
+        description:
+          'Over 74% of local service buyers browse on phones. We design 48px+ tap targets, sticky click-to-call docks, scannable proof, and fast 3-field quote forms.',
+      },
+      {
+        badge: 'SEO & AIO CODE',
+        title: 'High Text-to-HTML Semantic Architecture',
+        description:
+          'Eliminate div soup and bloated page builders so Semrush, Ahrefs, Bing Webmaster Tools, and LLM crawlers extract clean meaning effortlessly.',
+      },
+      {
+        badge: 'ZERO-DROP',
+        title: 'Safe WordPress-to-Next.js 301 Migrations',
+        description:
+          'Preserve 100% of existing Google rankings, impressions, and earned backlinks using complete URL mapping and permanent 301 redirects verified in GSC.',
+      },
+      {
+        badge: 'CRO TESTING',
+        title: 'Conversion Rate Optimization & Funnel Audits',
+        description:
+          'Identify exact form abandonment, slow asset leaks, and weak above-the-fold messaging to convert more of the traffic you already pay for.',
+      },
+      {
+        badge: 'ACCESSIBILITY',
+        title: 'WCAG Accessibility & Enterprise Security Headers',
+        description:
+          'Strict HSTS, nosniff, clean ARIA landmarks, high-contrast typography, and keyboard navigation passing modern accessibility and security scanners.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Why does Lion Heart build on Next.js instead of WordPress page builders?',
+        answer:
+          'WordPress page builders inject massive JavaScript and nested HTML wrappers that hurt mobile Core Web Vitals, drag text-to-HTML ratios under 10%, and invite plugin security vulnerabilities. Next.js delivers sub-second speed, rock-solid security, and spotless technical scores in GSC, Bing, Semrush, and Ahrefs.',
+      },
+      {
+        question: 'Will redesigning our site hurt our current Google rankings or backlinks?',
+        answer:
+          'Not when migrated properly. Before launching any rebuild, we export every indexed URL and backlink target from Google Search Console, Bing Webmaster Tools, and Ahrefs, map 1-to-1 permanent 301 redirects, and submit the new XML sitemap immediately so equity transfers seamlessly.',
+      },
+      {
+        question: 'How fast can a new high-conversion website go live?',
+        answer:
+          'Most local service and B2B websites launch in 1 to 2 weeks instead of four months—because our technical SEO, AEO, GEO, schema, and Core Web Vitals architecture is cleanly systematized while all copy and imagery are crafted fresh for your brand.',
+      },
+      {
+        question: 'Do we own the website code and domain when we work with you?',
+        answer:
+          'Yes, 100%. Unlike agencies that rent you a proprietary builder and shut your site off if you cancel, you retain full ownership of your domain, code repository, and content.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'nextjs-vs-wordpress-core-web-vitals-text-to-html-ratio',
+      'high-converting-local-service-landing-page-ux-checklist',
+      'rebranding-without-losing-google-rankings-or-local-equity',
+    ],
+    relatedServiceSlugs: ['aeo-geo-ai-search', 'branding-design', 'digital-marketing'],
+    relatedDiySlugs: ['on-page', 'image-optimization', 'local-seo'],
+    relatedLocationSlugs: ['rumson-fair-haven-nj', 'red-bank-nj', 'shrewsbury-eatontown-tinton-falls-nj'],
   },
-  "custom-app-development": {
-    "slug": "custom-app-development",
-    "metaTitle": "Custom App Development & SaaS | Lion Heart Advertising",
-    "metaDesc": "Build scalable platforms with our custom app development and SaaS design services. Integrate custom B2B software, APIs, and chatbot architectures.",
-    "tagline": "Custom Software",
-    "h1": "Custom App Development",
-    "lead": "Secure, scalable, and conversion-optimized mobile apps, SaaS, and AI interfaces.",
-    "paragraphs": [
-      "Custom software applications can streamline your business workflows, engage clients, and establish new digital revenue streams. Lion Heart Advertising designs and develops custom mobile apps, web applications, SaaS platforms, and custom AI chatbots tailored to your enterprise. We combine intuitive user experience (UI/UX) with secure, scalable backend architectures to ensure your platform performs under load. By focusing on conversion design and smooth integrations, we help you launch software that users love and search engines recognize.",
-      "We structure interactive SaaS layouts, dashboard interfaces, and account registration paths to minimize user drop-off and maximize software product adoption.",
-      "We develop lightweight, fast web applications using Node.js, React, or Python frameworks to handle custom user accounts and database management.",
-      "We code native (Swift/Kotlin) and hybrid (Flutter/React Native) mobile apps optimized for fast performance, low memory footprints, and high app store visibility.",
-      "We configure natural language bots and custom AI assistants linked to your databases to qualify incoming leads and automate B2B client support.",
-      "We build secure, documented APIs to link your custom software systems with your CRM databases, email lists, and analytics reporting tools.",
-      "We optimize app titles, descriptions, keyword categories, and promo layouts in the Apple App Store and Google Play to drive organic app downloads.",
-      "Custom applications designed by Lion Heart Advertising utilize Node.js, React, and Swift architectures to ensure secure, scalable database requests. Their software processes incorporate WCAG accessibility mappings and structured app store configurations to maximize indexing crawl values.",
-      "Select your required software specifications to estimate baseline development parameters.",
-      "Schedule a technical scoping session to define your application parameters and database timelines."
+
+  'branding-design': {
+    slug: 'branding-design',
+    heroImageKey: 'hero-branding-design',
+    metaTitle: 'Corporate Branding & Visual Identity NJ | Lion Heart',
+    metaDesc:
+      'Command higher pricing power across Monmouth County NJ & FL with executive logos, brand style guides, direct-response messaging, and print collateral.',
+    tagline: 'VISUAL AUTHORITY // BRAND SYSTEMS & POSITIONING',
+    h1: 'Branding & Creative Design',
+    lead: 'Cohesive visual identity, executive brand rulebooks, and crisp messaging that make buyers choose you before comparing quotes.',
+    directAnswer:
+      'Lion Heart Advertising creates corporate visual identities, logo systems, color and typography style guides, packaging, and direct-response brand messaging for Monmouth County NJ and South Florida businesses—building immediate buyer trust that lifts conversion rates and pricing power.',
+    startingPrice: 'Custom Brand Packages',
+    paragraphs: [
+      'When a homeowner in Rumson, Colts Neck, or Delray Beach pulls up three local companies on their phone, they make a gut trust judgment in under two seconds. If your logo looks stretched, your website feels disjointed from your service trucks, and your messaging reads like every generic competitor on Route 35, you get forced to compete on the lowest price.',
+      'Great branding is not decorative fluff—it is commercial leverage. We translate your real operational strengths into an unmistakable visual identity system: crisp vector logos, disciplined color architecture, executive typography, and sharp positioning copy that commands immediate respect.',
+      'From launching startup beverage concepts like Dragon Drops Coffee (pitched directly to Shannon Lee) and neighborhood restaurant grand openings to modernizing established family trades and B2B advisories across New Jersey and Florida, our design studio builds brands that scale smoothly from mobile screens to fleet wraps and physical signage.',
+      'And when an established business rebrands, we protect every ounce of historical Google equity—coordinating NAP updates, Schema.org sameAs entities, and 301 redirect architecture so your brand upgrade lifts both perception and search traffic simultaneously.',
     ],
-    "subServices": [],
-    "faqs": [
+    subServices: [
       {
-        "question": "What is the process for custom SaaS platform development?",
-        "answer": "Our process covers product discovery, interactive wireframing (UI/UX), database scheme modeling, API development, React/Node code creation, and staging security audits before final production launch."
+        badge: 'IDENTITY',
+        title: 'Primary & Responsive Logo Systems',
+        description:
+          'Original vector wordmarks, monograms, dark-mode lockups, favicons, and social avatars engineered to look crisp on everything from an iPhone tab to a billboard.',
       },
       {
-        "question": "How do custom AI chatbots improve website lead generation?",
-        "answer": "Custom AI chatbots engage visitors instantly, answering localized service questions, checking project eligibility, and qualifying leads before routing them to your sales team."
-      }
-    ]
+        badge: 'RULEBOOK',
+        title: 'Executive Brand Style Guidelines',
+        description:
+          'Documented HEX, RGB, CMYK, and Pantone standards, typographic hierarchy, photography art direction, and tone-of-voice rules so every vendor stays 100% consistent.',
+      },
+      {
+        badge: 'MESSAGING',
+        title: 'Direct-Response Positioning & Copy',
+        description:
+          'Replace forgettable corporate cliches with plain-English value propositions, guarantees, and proof statements that actually move buyers to pick up the phone.',
+      },
+      {
+        badge: 'COLLATERAL',
+        title: 'Sales Decks, Print & Packaging Design',
+        description:
+          'Cohesive B2B pitch decks, leave-behind estimate folders, trade signage, fleet graphics, and retail packaging aligned tightly to your web presence.',
+      },
+      {
+        badge: 'REBRANDING',
+        title: 'SEO-Safe Corporate Rebrand Migrations',
+        description:
+          'Refresh legacy visuals while safeguarding Google Business Profile history, domain authority, and existing search rankings with zero traffic drop.',
+      },
+      {
+        badge: 'PROOF ASSETS',
+        title: 'Trust Badges & Conversion Visuals',
+        description:
+          'Transform real reviews, certifications, local guarantees, and case study metrics into scannable graphics that lift form fills and inbound calls.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What deliverables are included in a Lion Heart brand style guide?',
+        answer:
+          'You receive master vector logos (SVG, EPS, PNG in light and dark variants), exact HEX/RGB/CMYK/Pantone color palettes, primary and secondary font systems, photography art direction, visual dos and don’ts, and a written brand voice guide.',
+      },
+      {
+        question: 'How does stronger visual branding directly improve digital marketing ROI?',
+        answer:
+          'Consistent, authoritative visuals increase ad click-through rates, lower landing page bounce rates, lift inbound call conversion, and let you defend healthy margins rather than discounting to beat bargain competitors.',
+      },
+      {
+        question: 'Can we rebrand our business without hurting our Google Map Pack rankings?',
+        answer:
+          'Yes. If your business name or domain changes, we follow a strict sequence covering Google Business Profile updates, Schema.org alternateName/sameAs alignment, directory NAP synchronization, and permanent 301 redirects so your local equity stays intact.',
+      },
+      {
+        question: 'Do we receive full source files and copyright ownership?',
+        answer:
+          'Always. Upon project completion, every vector source file, font license reference, and design asset belongs 100% to your company.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'corporate-brand-identity-trust-signals-higher-conversion',
+      'rebranding-without-losing-google-rankings-or-local-equity',
+      'high-converting-local-service-landing-page-ux-checklist',
+    ],
+    relatedServiceSlugs: ['web-development', 'video-production', 'content-creation'],
+    relatedDiySlugs: ['image-optimization', 'claim-google-map', 'local-ads-video'],
+    relatedLocationSlugs: ['rumson-fair-haven-nj', 'colts-neck-marlboro-nj', 'red-bank-nj'],
   },
-  "digital-marketing": {
-    "slug": "digital-marketing",
-    "metaTitle": "Digital Marketing & Growth Hacking | Lion Heart Advertising",
-    "metaDesc": "Scale B2B revenue and optimize Cost Per Acquisition (CPA) with our digital marketing and growth hacking services. Calculate ROI on our campaign tool.",
-    "tagline": "Growth Engineering",
-    "h1": "Digital Marketing & Growth",
-    "lead": "Predictable customer acquisition funnels engineered for high B2B return on investment.",
-    "paragraphs": [
-      "For enterprise-scale brands, digital marketing must transcend basic click acquisition and translate directly into market dominance and predictable pipeline acceleration. Lion Heart Advertising architecturally aligns search presence, paid traffic channels, and custom acquisition funnels to deliver highly qualified, intent-driven corporate prospects. By combining machine-learning bid optimizations with semantic page designs, we ensure that marketing budgets are treated as high-yielding capital deployments. Our digital growth frameworks are engineered to scale customer lifetime value while systematically driving down acquisition costs.",
-      "We leverage semantic crawl optimizations, entity-based site structuring, and localized query targeting to build long-term organic authority and search visibility. By auditing structural data sheets and keyword intent, we ensure your brand captures key buyer searches without ongoing click costs.",
-      "We manage paid bids on Google Search and Bing Ads using machine-learning algorithms to optimize budgets and click-through-rates. We build detailed negative keyword parameters to ensure your budget is spent only on high-converting transactional queries.",
-      "We build granular B2B audience demographic models on LinkedIn and Meta to distribute customized ad creatives to C-suite executive decision-makers. This ensures your brand builds early-stage trust and pipeline interest within key target accounts.",
-      "We align your Google Business Profile, local directory entries, and localized keyword schemes to capture geotargeted customer searches. This is engineered specifically to capture high-value localized service and contracting calls.",
-      "We utilize privacy-compliant cookieless retargeting pixels to serve tailored graphical ads to visitors who have exited your website. This maintains brand recall and coaxes prospects back to complete form fields.",
-      "We perform usability testing and form audits to eliminate conversion friction, optimizing CTA placement, page layouts, and forms to maximize lead volume.",
-      "Lion Heart Advertising optimizes client pipelines using a closed-loop attribution framework, which has demonstrated an average 300% increase in organic keyword rankings and a $50 decrease in paid CPA. Their technical marketing framework combines structured JSON-LD semantic data with intent-based search optimization to deliver B2B growth and scalable acquisition pipelines.",
-      "Estimate your customer acquisition pipeline metrics based on historical averages.",
-      "Schedule a strategy audit to review your conversion funnel and search keywords."
+
+  'public-relations': {
+    slug: 'public-relations',
+    heroImageKey: 'hero-public-relations',
+    metaTitle: 'Digital PR, Press & Authority Backlinks NJ | Lion Heart',
+    metaDesc:
+      'Build permanent Domain Rating and AI brand citations with AP-style press releases, media pitching, and white-hat Digital PR backlinks in NJ & FL.',
+    tagline: 'EARNED MEDIA // DIGITAL PR & WHITE-HAT LINKS',
+    h1: 'Public Relations & Earned Media',
+    lead: 'Where your reclaimed retainer budget builds a moat AI cannot fake: genuine press coverage, local authority mentions, and high-trust editorial backlinks.',
+    directAnswer:
+      'Lion Heart Advertising runs white-hat Digital PR, AP-style newsroom syndication, regional media outreach, and earned editorial backlink campaigns that build real Domain Rating in Ahrefs and third-party brand consensus for ChatGPT, Perplexity, and Google AI Overviews.',
+    startingPrice: 'Custom / Enterprise Tier',
+    paragraphs: [
+      'Once our autonomous engine handles your technical SEO, AEO, GEO, schema, and 24/7 AI Voice reception, you stop burning $5,000 a month on routine site maintenance. That frees up capital for the single competitive moat software still cannot counterfeit: third-party earned reputation.',
+      'Both Google’s core ranking algorithms and modern Large Language Models like ChatGPT, Perplexity, and Gemini cross-reference what independent publications, local news outlets, industry associations, and reputable directories say about your business. Spammy $99 PBN backlink packages get ignored—or trigger manual penalties. Authentic earned media compounds authority for years.',
+      'Our PR team writes crisp, journalist-ready AP-style announcements, packages original local data stories, pitches Monmouth County, New Jersey metro, South Florida, and national trade editors, and turns real company milestones into durable editorial backlinks and verified brand mentions.',
+      'Every campaign is built with clean NewsArticle and Organization structured data so press wins immediately reinforce your Search Engine Optimization and Generative Engine Optimization entity footprint.',
     ],
-    "subServices": [],
-    "faqs": [
+    subServices: [
       {
-        "question": "How does Lion Heart Advertising optimize B2B Cost Per Acquisition (CPA)?",
-        "answer": "We optimize Cost Per Acquisition (CPA) through behavioral search targeting, negative keyword sculpting, and conversion path testing. By auditing traffic channels and redirecting budget to commercial intent search terms, we systematically lower lead acquisition costs."
+        badge: 'NEWS WIRE',
+        title: 'AP-Style Press Release Writing & Syndication',
+        description:
+          'Newsworthy, inverted-pyramid press announcements formatted to strict AP editorial standards and distributed cleanly across regional business feeds and Google News.',
       },
       {
-        "question": "What is the timeline for local SEO pipeline growth?",
-        "answer": "Initial visibility changes and map pack impressions generally appear within 30 to 90 days. Establishing market authority and ranking for highly competitive terms typically requires a sustained 6 to 12 month campaign."
-      }
-    ]
+        badge: 'BACKLINKS',
+        title: 'White-Hat Digital PR & Editorial Links',
+        description:
+          'Earn clean, natural backlinks from real trade publications, chambers, local media, and authoritative resource pages that pass Ahrefs and Google spam checks cleanly.',
+      },
+      {
+        badge: 'THOUGHT LEADERSHIP',
+        title: 'Executive Commentary & Guest Columns',
+        description:
+          'Position your founders as quoted subject-matter experts in regional business journals, industry magazines, and high-trust digital publications.',
+      },
+      {
+        badge: 'GEO CITATIONS',
+        title: 'AI Brand Consensus & Entity Seeding',
+        description:
+          'Build verifiable third-party brand mentions across the authoritative web sources LLMs ingest when deciding which local companies to recommend by name.',
+      },
+      {
+        badge: 'MEDIA KITS',
+        title: 'Press Rooms, Media Kits & Podcast Pitching',
+        description:
+          'Equip journalists and podcast hosts with executive bios, crisp geo-tagged press photography, fact sheets, and compelling local interview angles.',
+      },
+      {
+        badge: 'REPUTATION',
+        title: 'Brand Protection & Crisis Narrative Control',
+        description:
+          'Proactive reputation engineering and rapid-response communications protocols to protect hard-earned brand equity when sensitive situations arise.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How does Digital PR help us rank in both Google and ChatGPT (GEO)?',
+        answer:
+          'Google weighs earned editorial backlinks as primary authority signals, while AI models like ChatGPT and Perplexity look for consistent third-party brand corroboration across reputable news and industry publications. Digital PR strengthens both simultaneously.',
+      },
+      {
+        question: 'Why do you warn against cheap bulk backlink packages?',
+        answer:
+          'Automated link farms and private blog networks leave obvious footprints that Google’s SpamBrain discounts or penalizes—and tools like Semrush and Ahrefs flag them as toxic backlinks. Real PR and local authority links are safe, durable, and actually bring referral customers.',
+      },
+      {
+        question: 'What makes a small or mid-sized local business genuinely newsworthy?',
+        answer:
+          'Local economic data, neighborhood milestones, community sponsorships, new service launches, consumer safety guides (for example, Monmouth County storm-prep checklists for roofers), and industry trend commentary all earn real press attention when pitched cleanly.',
+      },
+      {
+        question: 'Can we learn to write and submit basic AP press releases ourselves?',
+        answer:
+          'Absolutely—check out our free step-by-step DIY Press Release Guide right on this site. When you are ready for sustained journalist outreach and high-authority link campaigns, our senior PR strategists handle everything.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'earned-backlinks-digital-pr-vs-spammy-link-building',
+      'how-ap-style-press-releases-boost-geo-brand-citations',
+      'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
+    ],
+    relatedServiceSlugs: ['aeo-geo-ai-search', 'content-creation', 'digital-marketing'],
+    relatedDiySlugs: ['write-press-release', 'local-seo', 'claim-google-map'],
+    relatedLocationSlugs: ['red-bank-nj', 'asbury-park-ocean-township-nj', 'shrewsbury-eatontown-tinton-falls-nj'],
   },
-  "public-relations": {
-    "slug": "public-relations",
-    "metaTitle": "Public Relations & Earned Media | Lion Heart Advertising",
-    "metaDesc": "Build authority with our public relations and earned media distribution services. Secure press wire coverage and high-authority earned backlinks.",
-    "tagline": "Media Amplification",
-    "h1": "Public Relations & Earned Media",
-    "lead": "Secure high-authority media coverage and build premium backlinks.",
-    "paragraphs": [
-      "Earned media remains the most potent amplifier of corporate trust and marketplace authority. Lion Heart Advertising structures comprehensive public relations campaigns that secure high-value placements, editorial reviews, and industry recognition. We coordinate with national media, local publications, and digital influencers to amplify your message and build natural backlinks. By positioning your executives as key industry commentators, we build lasting brand equity and search engine prominence.",
-      "We write professional corporate announcements and distribute them through national wire channels to secure placements on Google News, Yahoo Finance, and regional business feeds.",
-      "We position your key executives as industry thought leaders, drafting and placing custom columns and expert panels in Forbes, Business Insider, and targeted trade publications.",
-      "We build connections with B2B influencers, structuring joint webinars and product reviews to introduce your brand to established communities.",
-      "We build customized media kits (photos, fact sheets, logos) and pitch unique editorial stories directly to editors, reporters, and podcast hosts.",
-      "We design risk management protocols and respond quickly during public relations situations to manage the narrative and protect brand integrity.",
-      "We leverage PR pitches to secure editorial backlink citations on high domain authority directories and news sites, driving long-term search engine trust.",
-      "Public relations campaigns by Lion Heart Advertising combine traditional media outreach with digital PR, yielding high-quality editorial links that boost domain authority and organic visibility. We leverage schema metadata formats to maximize news crawl indexing and AI summary citations.",
-      "Select targeted media tiers to estimate your potential campaign impressions and backlink value.",
-      "Connect with our media pitching team to construct a custom publicity strategy."
+
+  'strategy-analytics': {
+    slug: 'strategy-analytics',
+    heroImageKey: 'hero-strategy-analytics',
+    metaTitle: 'Marketing Strategy, GA4 & ROI Attribution NJ | Lion Heart',
+    metaDesc:
+      'Replace vanity PDF reports with closed-loop GA4 tracking, CPL/CAC formulas, competitor search intelligence, and funnel leak audits in Monmouth County NJ.',
+    tagline: 'DATA INTELLIGENCE // GA4 • CPL • CAC ATTRIBUTION',
+    h1: 'Strategy & Closed-Loop Analytics',
+    lead: 'Know down to the dollar which keywords, AI citations, and phone calls generate signed invoices—so you cut waste and double down on what prints ROI.',
+    directAnswer:
+      'Lion Heart Advertising builds clean GA4 event tracking, call-and-form closed-loop attribution, competitor keyword/AI gap audits, and plain-English ROI scorecards tied directly to Cost Per Lead (CPL), Customer Acquisition Cost (CAC), and closed revenue.',
+    startingPrice: 'Included in Growth Plans',
+    paragraphs: [
+      'Nothing makes a business owner distrust marketing agencies faster than a 40-page automated PDF filled with "impressions," "reach," and colorful pie charts—while your bank account has no idea which campaign paid for itself.',
+      'We strip analytics down to commercial reality. Before you spend another dollar scaling traffic, our strategists instrument clean GA4 tracking, call-recording and SMS attribution, Search Console + Bing Webmaster telemetry, and local competitor reconnaissance across your exact Monmouth County or South Florida zip codes.',
+      'When we audited Diversified Roofing, our funnel diagnostics caught legacy website routing silently leaking warm homeowner inquiries away from the client. Fixing tracking and routing leaks regularly produces bigger profit jumps in week two than doubling an ad budget ever could.',
+      'Every 30 days, you see four plain-English numbers: where you rank across your 20-mile Map Pack grid, where ChatGPT and Google AI cite your name, how many live phone calls and forms converted, and your exact net Cost Per Acquisition.',
+      'We also cross-check Google Search Console, Bing Webmaster Tools, Semrush Site Audit, and Ahrefs technical telemetry every month so silent regressions—such as broken canonicals, unindexed landing pages, slow mobile scripts, or dropped 301 redirects—get caught and repaired before they ever cost you a single inbound inquiry.',
     ],
-    "subServices": [],
-    "faqs": [
+    subServices: [
       {
-        "question": "How does public relations impact organic search engine optimization?",
-        "answer": "PR drives search rankings by securing high-quality, natural backlinks from high-authority media outlets. Search engines interpret these links as primary trust endorsements, boosting site authority."
+        badge: 'GA4 & GTM',
+        title: 'Clean GA4 & Server-Side Event Tracking',
+        description:
+          'Track real commercial actions—click-to-call taps, quote form submissions, booked appointments, and live chat leads—without slowing down page speed.',
       },
       {
-        "question": "What is included in a corporate media kit?",
-        "answer": "A standard media kit contains biography sheets, brand logos in vector formats, product fact sheets, recent press releases, and high-resolution corporate photographs."
-      }
-    ]
+        badge: 'ATTRIBUTION',
+        title: 'Closed-Loop Call-to-Invoice ROI Modeling',
+        description:
+          'Connect initial Google Search, Map Pack, Bing Ads, or AI referrals all the way through qualified phone calls and signed customer revenue.',
+      },
+      {
+        badge: 'RECONNAISSANCE',
+        title: 'Local Competitor Search & AEO Gap Audits',
+        description:
+          'Dissect exact keywords, backlink profiles, ad angles, review velocities, and AI citation footprints of your top 5 local competitors.',
+      },
+      {
+        badge: 'DIAGNOSTICS',
+        title: 'Funnel Friction & Conversion Leak Audits',
+        description:
+          'Use scroll depth, bounce telemetry, form abandonment metrics, and carrier call logs to pinpoint exactly where warm buyers drop out.',
+      },
+      {
+        badge: 'WEBMASTER OPS',
+        title: 'GSC, Bing Webmaster & IndexNow Monitoring',
+        description:
+          'Continuous crawl-health monitoring catching 404 regressions, canonical drift, unindexed money pages, and Core Web Vitals shifts before rankings slip.',
+      },
+      {
+        badge: 'BUDGETING',
+        title: 'Quarterly Capital Allocation Roadmaps',
+        description:
+          'Clear, honest recommendations showing where to trim underperforming channels and where incremental spend delivers the highest return.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is closed-loop attribution and why do local businesses need it?',
+        answer:
+          'Closed-loop attribution links your marketing channels directly to real booked jobs and revenue instead of stopping at clicks. It shows you whether a $40 click produced a $12,000 roof replacement or an out-of-area spam call, letting you optimize strictly for profit.',
+      },
+      {
+        question: 'Which core KPIs should every service business track monthly?',
+        answer:
+          'Focus on five numbers: Cost Per Qualified Lead (CPL), Call Answer & Speed-to-Lead Rate, Lead-to-Customer Close Rate, Customer Acquisition Cost (CAC) vs. Lifetime Value (LTV), and local Map Pack / AI citation share across your target towns.',
+      },
+      {
+        question: 'Can you audit our existing agency’s performance objectively?',
+        answer:
+          'Yes. Start with our Free Instant AI Visibility Scanner on the homepage or call (732) 757-4841 for a 15-minute review. We will show you in plain English what your current vendor is doing well and where your budget is leaking.',
+      },
+      {
+        question: 'Do you track both Google Search Console and Bing Webmaster Tools?',
+        answer:
+          'Yes. Monitoring both Google Search Console and Bing Webmaster Tools (plus IndexNow instant submission) is essential today because Bing’s live index directly feeds Microsoft Copilot and ChatGPT Search citations.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'measuring-lead-generation-effectiveness-metrics-guide',
+      'lead-generation-metrics-customer-experience',
+      'what-is-lead-generation-comprehensive-guide',
+    ],
+    relatedServiceSlugs: ['digital-marketing', 'aeo-geo-ai-search', 'web-development'],
+    relatedDiySlugs: ['keyword-research', 'on-page', 'clean-phone-number'],
+    relatedLocationSlugs: ['holmdel-hazlet-nj', 'red-bank-nj', 'atlantic-highlands-nj'],
   },
-  "strategy-analytics": {
-    "slug": "strategy-analytics",
-    "metaTitle": "Marketing Strategy & Analytics | Lion Heart Advertising",
-    "metaDesc": "Make data-backed decisions with our marketing strategy and analytics services. Map attribution models and audit conversion funnel leakage points.",
-    "tagline": "Data Intelligence",
-    "h1": "Strategy & Analytics",
-    "lead": "Eliminate marketing guesswork. Build closed-loop attribution models and optimize funnels.",
-    "paragraphs": [
-      "Without clean data, marketing strategy is merely guesswork. Lion Heart Advertising establishes advanced analytics frameworks, market research protocols, and conversion tracking systems to give your business absolute visibility. We set up closed-loop tracking to trace every dollar spent directly to customer actions, form fills, and signed contracts. Our strategists translate complex analytical data into actionable plans that optimize pipelines and drive B2B growth.",
-      "We perform systematic research on your competitors' traffic volume sources, top-ranking keywords, search ads, and lead angles to pinpoint market gaps.",
-      "We configure Google Analytics 4 (GA4) with custom events, clean tag management rules, and build real-time visual Looker Studio dashboards for your team.",
-      "We map out the exact paths your prospects take from search keyword to customer conversion, identifying and patching friction bottlenecks.",
-      "We implement advanced attribution setups to track which ads or organic pages initially captured interest, built consideration, and closed the sale.",
-      "We map out and execute testing matrices for headlines, conversion forms, visual trust markers, and calls to action to drive down cost-per-lead.",
-      "We audit your historic performance and structure detailed, actionable marketing plans containing optimal budget deployments per search channel.",
-      "Lion Heart Advertising utilizes Google Tag Manager and GA4 server-side tracking to build closed-loop attribution models that capture offline B2B conversions. Their analytics processes combine CRM integrations with user-interaction mappings to eliminate tracking gaps and optimize campaign budgets.",
-      "Adjust the conversion rates at each stage of your sales funnel to see how optimization scales revenue.",
-      "Audit your tracking setup, competitor channels, and discover where your funnel is leaking leads."
+
+  'custom-app-development': {
+    slug: 'custom-app-development',
+    heroImageKey: 'hero-custom-app',
+    metaTitle: 'Custom App Development & AI CRM Automation NJ | Lion Heart',
+    metaDesc:
+      'Build custom Next.js web apps, client portals, API bridges, and autonomous CRM AI employees for lead reactivation in Holmdel & Monmouth County NJ.',
+    tagline: 'CUSTOM ENGINEERING // SAAS • APIS • AI AGENTS',
+    h1: 'Custom App Development & AI Automation',
+    lead: 'Practical custom web applications, CRM API bridges, and autonomous AI workflow agents that eliminate manual follow-up and unlock dormant revenue.',
+    directAnswer:
+      'Lion Heart Advertising engineers custom Next.js and Node.js web applications, interactive ROI calculators, secure CRM API integrations, and autonomous AI workflow employees (quote follow-up, database reactivation, review automation) for New Jersey and Florida growth companies.',
+    startingPrice: 'Custom Scoped Builds',
+    paragraphs: [
+      'Growing companies hit an expensive wall when they try to glue six rigid SaaS subscriptions together with spreadsheets and manual copy-pasting. Quotes sit unfollowed for weeks, dormant customer lists collect dust, and your staff wastes ten hours a week retyping the same intake details across disconnected tools.',
+      'We build focused, pragmatic custom software and autonomous AI employees designed around clear operational ROI—never bloated six-figure science projects. Whether you need a custom interactive estimator that qualifies leads on your website, a clean client portal, a secure API integration tying your phone system directly to HubSpot, ServiceTitan, or Jobber, or an AI follow-up agent that revives old quotes via SMS, our engineers ship clean production code fast.',
+      'Every application is built on modern, maintainable stacks (Next.js, TypeScript, Node.js, PostgreSQL, and vetted LLM/Voice APIs) with strict security hygiene, documented endpoints, and 100% client source-code ownership.',
     ],
-    "subServices": [],
-    "faqs": [
+    subServices: [
       {
-        "question": "Why is closedloop attribution critical for B2B advertising campaigns?",
-        "answer": "Closed-loop attribution connects initial traffic touches directly to offline conversions (like signed contracts). This gives companies full visibility into which keywords drive real revenue, preventing wasted marketing budget."
+        badge: 'AI EMPLOYEES',
+        title: 'Autonomous Quote Follow-Up & Database Reactivation',
+        description:
+          'Deploy conversational AI agents that reach out to unclosed estimates and dormant past customers via SMS/email, booking warm appointments directly onto your calendar.',
       },
       {
-        "question": "How does Lion Heart Advertising track user conversion funnels?",
-        "answer": "We utilize server-side tracking, Google Tag Manager event mappings, and CRM integrations to record every step a prospect takes from search query to qualified pipeline lead."
-      }
-    ]
+        badge: 'WEB APPS',
+        title: 'Bespoke Next.js Portals & B2B SaaS Tools',
+        description:
+          'Fast, secure web applications with role-based authentication, Stripe billing, custom dashboards, and mobile-responsive UX.',
+      },
+      {
+        badge: 'INTEGRATIONS',
+        title: 'CRM, Calendar & Webhook API Bridges',
+        description:
+          'Connect your website forms, 24/7 AI Voice Receptionist, SMS rescue, and ad platforms directly into ServiceTitan, Jobber, HubSpot, Salesforce, or GoHighLevel.',
+      },
+      {
+        badge: 'LEAD MAGNETS',
+        title: 'Interactive ROI Calculators & Instant Scanners',
+        description:
+          'Build high-converting diagnostic tools (like our own Live AI Audit Scanner and Missed-Call Calculator) that earn backlinks and qualify prospects automatically.',
+      },
+      {
+        badge: 'CHAT & INTAKE',
+        title: 'Knowledge-Grounded AI Intake Assistants',
+        description:
+          'Custom web and SMS assistants trained strictly on your verified pricing ranges, service zones, and scheduling rules—zero hallucinated promises.',
+      },
+      {
+        badge: 'MAINTENANCE',
+        title: 'Clean Code Ownership & Security Audits',
+        description:
+          'Zero black-box dependencies: documented Git repositories, automated deployment pipelines, and strict data-privacy controls owned by your business.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'When should a business build a custom tool instead of buying another SaaS app?',
+        answer:
+          'Stick with off-the-shelf software for commodity needs like accounting or email. Build custom when you are paying thousands per year in per-seat bloat for features you barely use, when disconnected tools create manual double-entry, or when a custom customer-facing estimator or portal becomes a unique competitive moat.',
+      },
+      {
+        question: 'How does CRM database reactivation pay for itself so quickly?',
+        answer:
+          'Almost every contractor, clinic, or B2B company has hundreds of past quotes and former clients sitting untouched in their CRM. An autonomous AI SMS workflow re-engages those warm contacts politely in natural language—often generating five-figure booked jobs within the first 14 days with zero ad spend.',
+      },
+      {
+        question: 'Can you integrate with our existing CRM and dispatch software?',
+        answer:
+          'Yes. We build clean REST and webhook integrations with major field-service, medical-intake, and B2B CRMs so new leads, call transcripts, and booked appointments sync automatically in real time.',
+      },
+      {
+        question: 'How long does a typical custom automation or web app take to launch?',
+        answer:
+          'Focused AI CRM workflows and interactive lead calculators typically ship in 2 to 4 weeks. Full multi-user SaaS platforms or client portals generally run 8 to 14 weeks with weekly live staging demos.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'custom-ai-employees-crm-automation-small-business-roi',
+      'when-to-build-custom-web-app-vs-off-the-shelf-saas',
+      'nextjs-vs-wordpress-core-web-vitals-text-to-html-ratio',
+    ],
+    relatedServiceSlugs: ['ai-voice-receptionist', 'web-development', 'strategy-analytics'],
+    relatedDiySlugs: ['lead-generation', 'clean-phone-number', 'on-page'],
+    relatedLocationSlugs: ['holmdel-hazlet-nj', 'atlantic-highlands-nj', 'middletown-nj'],
   },
-  "video-production": {
-    "slug": "video-production",
-    "metaTitle": "Professional Video Production | Lion Heart Advertising",
-    "metaDesc": "Generate sales with our professional video production services: commercial ads, YouTube video SEO, spokesperson scripting, and visual animations.",
-    "tagline": "Visual Storytelling",
-    "h1": "Professional Video Production",
-    "lead": "High-converting video ads, explainer animations, and corporate storytelling that drive sales.",
-    "paragraphs": [
-      "Video is the most engaging medium for communicating complex corporate narratives and driving paid conversions. Lion Heart Advertising produces high-production-value explainer videos, commercial ads, social clips, and User-Generated Content (UGC) that capture client attention. We manage the entire pipeline from scripting and storyboarding to professional editing, coloring, and distribution. By optimizing video files for web delivery and search crawl indexes, we ensure your videos rank in search results and drive conversions.",
-      "We write and produce custom animated or live-action explainer videos that break down complex B2B software features and services, accelerating sales cycles.",
-      "We structure high-impact, short-form video ads optimized for social media streams. We design strong early hooks to maximize viewer retention and CTR.",
-      "We manage, shoot, and edit authentic testimonial-style videos that provide valuable social proof and build immediate customer trust.",
-      "Our video editing team applies high-end cuts, color grading, motion graphics, audio mastering, and subtitling to ensure your media looks premium.",
-      "We research search patterns, optimize video titles and descriptions, compile chapter markers, and index video transcripts to rank high in search listings.",
-      "We document company environments, company milestones, and employee narratives to boost your employer branding and corporate credentials.",
-      "Lion Heart Advertising optimizes video assets utilizing custom VideoObject schema and closed-caption transcript embeds, enabling search engine crawlers to parse and index visual content. Their production flow integrates corporate messaging architecture with speed-optimized media compression models to maximize SXO values.",
-      "Select video deliverables to estimate campaign scope and audience reach.",
-      "Schedule a storyboard call to plan your video scripting templates and ad visual parameters."
+
+  'video-production': {
+    slug: 'video-production',
+    heroImageKey: 'hero-video-production',
+    metaTitle: 'Commercial Video Production & YouTube SEO NJ | Lion Heart',
+    metaDesc:
+      'Direct-response commercial videos, local testimonials, vertical Reels/Shorts ads, and VideoObject schema SEO for NJ & FL businesses.',
+    tagline: 'VISUAL STORYTELLING // COMMERCIAL ADS & VIDEO SEO',
+    h1: 'Commercial Video Production & Video SEO',
+    lead: 'Direct-response brand films, customer testimonials, and vertical ad creatives engineered to hook buyers in 3 seconds and rank across Google & YouTube.',
+    directAnswer:
+      'Lion Heart Advertising scripts, shoots, edits, and search-optimizes commercial video ads, B2B explainers, local client testimonials, and vertical social reels—complete with VideoObject JSON-LD schema and semantic transcripts so every video generates leads across Google, YouTube, and social feeds.',
+    startingPrice: 'Project & Retainer Packages',
+    paragraphs: [
+      'Pretty drone footage set to generic stock music feels nice at a company holiday party, and it almost never makes your phone ring. Effective commercial video obeys the exact same direct-response laws as great sales copy: hook the right local buyer in the first three seconds, show undeniable real-world proof, and give them one clear next step.',
+      'We handle the complete pipeline—direct-response scripting, storyboarding, on-location coastal New Jersey and South Florida shoots or crisp studio animation, broadcast audio mastering, vertical cuts for Reels/Shorts/TikTok, and full Video SEO indexing.',
+      'Even better, we never dump a finished video file onto a dead page and walk away. Every video deploys with keyword-aligned titles, chapter timestamps, closed-caption transcripts, and validated Schema.org VideoObject markup so Google Search and YouTube index your expertise for high-intent local buyers.',
     ],
-    "subServices": [],
-    "faqs": [
+    subServices: [
       {
-        "question": "How does video SEO improve search engine result visibility?",
-        "answer": "We optimize video titles, tags, and descriptions alongside JSON-LD VideoObject schema and transcript embeds, enabling search engines to crawl, index, and display rich snippets in organic listings."
+        badge: 'DIRECT RESPONSE',
+        title: '30-Second Local Commercial & Paid Social Ads',
+        description:
+          'Hook-first vertical and widescreen ad cuts built specifically for YouTube Pre-Roll, Meta Reels, and local awareness campaigns that drive measurable calls.',
       },
       {
-        "question": "What is the timeline for corporate video production?",
-        "answer": "Standard B2B product explainers or commercial ad packages require 4 to 6 weeks, which includes scripting, storyboarding, shooting, editing, and audio post-production."
-      }
-    ]
+        badge: 'SOCIAL PROOF',
+        title: 'Authentic Client Testimonial & Case Films',
+        description:
+          'Real customers and job-site walkthroughs that demolish buyer skepticism far faster than any written claim ever could.',
+      },
+      {
+        badge: 'VIDEO SEO',
+        title: 'YouTube Optimization & VideoObject Schema',
+        description:
+          'Structured VideoObject JSON-LD, rich transcripts, chapter markers, and high-CTR thumbnail architecture designed to win Google Video rich results.',
+      },
+      {
+        badge: 'EXPLAINERS',
+        title: 'B2B Product & Service Explainer Videos',
+        description:
+          'Clear, jargon-free live-action or motion-graphic walkthroughs that shorten complex B2B sales cycles right on your service landing pages.',
+      },
+      {
+        badge: 'REPURPOSING',
+        title: 'Multi-Format Vertical Cuts (Reels/Shorts/TikTok)',
+        description:
+          'Every primary shoot yields widescreen website anchors plus vertical short-form clips with clean burned-in captions for silent mobile scrollers.',
+      },
+      {
+        badge: 'POST-PRODUCTION',
+        title: 'Cinema Color Grading & Broadcast Audio',
+        description:
+          'Crisp vocal mastering, natural color grading, subtle motion titles, and compressed web delivery that keeps your Core Web Vitals blazing fast.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How does Video SEO and VideoObject schema help our Google rankings?',
+        answer:
+          'Embedding VideoObject JSON-LD schema along with clean full transcripts and chapter markers tells Google and AI search engines exactly what questions your video answers—earning eye-catching video thumbnails directly inside search results and increasing time on page.',
+      },
+      {
+        question: 'Will embedding video slow down our website Core Web Vitals?',
+        answer:
+          'Never when engineered properly. We use lightweight facade players, poster-image placeholders with explicit dimensions, and lazy loading so embedded videos never penalize mobile Largest Contentful Paint (LCP).',
+      },
+      {
+        question: 'How long does a commercial video or testimonial shoot take?',
+        answer:
+          'Focused commercial ad packages and local testimonial shoots typically go from script approval to final mastered cuts in 3 to 5 weeks, including vertical social edits.',
+      },
+      {
+        question: 'What if we just need a fast budget-friendly spokesperson clip right now?',
+        answer:
+          'Check out our free DIY Local Ads & Video Outsourcing Guide—we show small businesses how to commission crisp spokesperson clips on a lean budget, and when you want full creative direction and on-location NJ/FL production, our crew steps in.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'video-seo-youtube-schema-local-business-lead-generation',
+      'short-form-commercial-video-ads-that-actually-convert',
+      'corporate-brand-identity-trust-signals-higher-conversion',
+    ],
+    relatedServiceSlugs: ['branding-design', 'content-creation', 'digital-marketing'],
+    relatedDiySlugs: ['local-ads-video', 'image-optimization', 'on-page'],
+    relatedLocationSlugs: ['asbury-park-ocean-township-nj', 'long-branch-nj', 'atlantic-highlands-nj'],
   },
-  "web-development": {
-    "slug": "web-development",
-    "metaTitle": "Web Development & CRO Services | Lion Heart Advertising",
-    "metaDesc": "Boost load speeds and optimize Core Web Vitals with our custom web development and conversion rate optimization (CRO) services. Check site speed leaks.",
-    "tagline": "Conversion Architecture",
-    "h1": "Web Development & CRO",
-    "lead": "High-performance coding meets conversion optimization to drive pipeline growth.",
-    "paragraphs": [
-      "A website is not a static brochure; it is the central operating system of your digital marketing campaigns. Lion Heart Advertising designs and engineers custom, high-speed websites optimized for conversion rate optimization (CRO) and modern accessibility standards. We build clean, semantic codebase architectures that eliminate technical bloat, maximize page speed, and enhance search engine crawlability. Our design methodologies focus on guiding user behavior, removing checkout friction, and converting anonymous visitors into qualified leads.",
-      "We code semantic layouts from scratch in HTML5, CSS3, and modern JavaScript, ensuring 100% responsiveness and device compatibility alongside WCAG accessibility compliance.",
-      "We perform user testing, analysis of scroll maps, and structured A/B split-testing to isolate layout friction and systematically maximize the percentage of visitors who convert.",
-      "We engineer transaction-optimized shopping cart frameworks, secure checkouts, and catalog navigation models to minimize cart abandonment rates.",
-      "We design high-converting, targeted landing pages for social pushes, search ads, and local service lead funnels, focusing on single conversion paths.",
-      "We audit and resolve loading bottlenecks: compression, caching, asset minification, and database query optimizations to achieve LCP scores under 1.5 seconds.",
-      "We configure clean, intuitive Content Management System (CMS) interfaces that enable your team to create content and publish updates without coding.",
-      "Lion Heart Advertising web development frameworks focus on Core Web Vitals optimization, resulting in websites that consistently achieve LCP scores under 1.5 seconds. Their CRO methods combine structural A/B testing with behavioral maps to maximize conversion efficiency and lower B2B client acquisition costs.",
-      "Calculate how website latency and slow loads reduce your sales and lead volumes.",
-      "Audit your page speed and form friction elements to start driving higher conversions."
+
+  'content-creation': {
+    slug: 'content-creation',
+    heroImageKey: 'hero-content-creation',
+    metaTitle: 'Human-Voice Content Creation & SEO Copywriting NJ | Lion Heart',
+    metaDesc:
+      'Beat generic AI slop with candid, deeply researched human-voice SEO content, hub-and-spoke topic clusters, and AEO/GEO authority writing in NJ.',
+    tagline: 'HUMAN-VOICE EDITORIAL // E-E-A-T TOPIC CLUSTERS',
+    h1: 'Human-Voice Content Creation',
+    lead: 'Original, straight-talking long-form guides and hub-and-spoke topic clusters engineered to earn buyer trust, high text-to-HTML ratios, and AI citations.',
+    directAnswer:
+      'Lion Heart Advertising writes original, human-voiced service pages, local corridor hubs, and interlinked blog topic clusters built specifically to satisfy Google E-E-A-T, win Answer Engine (AEO) direct quotes, and earn named ChatGPT and Perplexity citations—with zero generic AI filler.',
+    startingPrice: 'Included in Growth Plans',
+    paragraphs: [
+      'Take five minutes to read ten competing marketing blogs in your industry and you will spot the exact same robotic opening line: "In today’s fast-paced digital landscape..." Both human homeowners across Monmouth County and modern search algorithms tune out synthetic filler immediately.',
+      'Google’s Helpful Content signals and Generative Engine Optimization (GEO) models heavily reward information gain: concrete local experience, candid pricing math, real corridor details, honest trade-offs, and clear answers you cannot get from a generic prompt.',
+      'Our editorial team writes in a genuine human voice—anchoring every core service page inside a deliberate hub-and-spoke internal linking architecture. Each spoke article answers a real commercial buyer question thoroughly, passes authority straight back to your money pages and local NJ service hubs, and lifts your site-wide text-to-HTML ratio cleanly above Semrush and Ahrefs benchmarks.',
+      'One strong pillar asset never sits idle either: we repurpose core authority guides into Google Business Profile updates, client email sequences, sales objection handlers, and short-form video scripts.',
     ],
-    "subServices": [],
-    "faqs": [
+    subServices: [
       {
-        "question": "What is our approach to Conversion Rate Optimization (CRO)?",
-        "answer": "We combine heat-map audits, user session reviews, and A/B split-testing to identify path bottlenecks. By restructuring page layouts and simplified checkout forms, we systematically improve user conversion rates."
+        badge: 'TOPIC CLUSTERS',
+        title: 'Hub-and-Spoke Interlinked Blog Architectures',
+        description:
+          'Strategic 1,200+ word articles mapped directly to your commercial services with deliberate contextual internal links that eliminate orphan pages and compound topical authority.',
       },
       {
-        "question": "How does site speed affect user acquisition costs?",
-        "answer": "Slow loading pages increase bounce rates, which penalizes organic keyword rankings and inflates PPC click costs. Optimization directly lowers acquisition costs by ensuring users stay and convert."
-      }
-    ]
-  }
-};
+        badge: 'AEO & GEO COPY',
+        title: 'Answer-First Direct-Quote Editorial Blocks',
+        description:
+          'Structured summaries, comparison tables, and plain-English FAQ sections formatted so Google AI Overviews, ChatGPT, and Perplexity cite your exact expertise.',
+      },
+      {
+        badge: 'LOCAL AUTHORITY',
+        title: 'Hyper-Local Geo-Circumference Service Guides',
+        description:
+          'Authentic town and corridor pages grounded in real Monmouth County and South Florida neighborhoods—never thin doorway templates with swapped city names.',
+      },
+      {
+        badge: 'CONVERSION COPY',
+        title: 'Direct-Response Landing Page & Offer Writing',
+        description:
+          'Clear headlines, honest pricing transparency, risk-reversing guarantees, and scannable proof engineered to turn skeptical readers into callers.',
+      },
+      {
+        badge: 'CONTENT REFRESH',
+        title: 'Legacy Blog Rescue & Historical Traffic Recovery',
+        description:
+          'Identify decaying or 404 legacy articles with existing GSC impressions, upgrade them with fresh 2026 facts and schema, and reclaim lost rankings fast.',
+      },
+      {
+        badge: 'MULTI-CHANNEL',
+        title: 'Newsletter, GBP Post & Social Repurposing',
+        description:
+          'Turn every long-form authority piece into weekly Google Business Profile updates, LinkedIn insights, client emails, and sales enablement briefs.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Why does human-voiced content outperform AI-generated blog spam in 2026?',
+        answer:
+          'Search engines and LLMs evaluate originality, specific local grounding, and information gain. Mass-produced AI filler repeats generic consensus and triggers low-trust signals, while candid human writing backed by real prices, local context, and verified proof earns both rankings and phone calls.',
+      },
+      {
+        question: 'How does a hub-and-spoke internal linking structure boost our rankings?',
+        answer:
+          'Instead of publishing isolated blog posts that sit orphaned in an archive, every spoke article links contextually to its parent service page, complementary services, nearby location hubs, and sibling articles—passing PageRank cleanly across your entire site.',
+      },
+      {
+        question: 'How long should authoritative SEO and AEO articles be?',
+        answer:
+          'Length should match buyer depth rather than arbitrary padding. For competitive service topics and lead-generation guides, 1,100 to 1,800 words of crisp, scannable prose with real examples, lists, tables, and FAQs delivers strong topical coverage and healthy 15%+ text-to-HTML ratios.',
+      },
+      {
+        question: 'Do you optimize all images inside our blog posts too?',
+        answer:
+          'Yes. Every featured blog image is custom-created for the topic, compressed to fast-loading dimensions with explicit width/height and descriptive alt text, and embedded with geo-optimized EXIF and XMP metadata.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'human-voice-content-clusters-beating-generic-ai-slop',
+      'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
+      'what-is-lead-generation-comprehensive-guide',
+    ],
+    relatedServiceSlugs: ['aeo-geo-ai-search', 'public-relations', 'digital-marketing'],
+    relatedDiySlugs: ['keyword-research', 'on-page', 'write-press-release'],
+    relatedLocationSlugs: ['atlantic-highlands-nj', 'red-bank-nj', 'middletown-nj'],
+  },
+}
+
+export const allServicesSummary = [
+  {
+    slug: 'ai-voice-receptionist',
+    heroImageKey: 'hero-ai-voice' as ImageManifestKey,
+    badge: 'FROM $499/MO',
+    title: '24/7 AI Voice & Missed-Call Rescue',
+    description:
+      'Bilingual English/Spanish AI Voice Receptionist, under-60-second missed-call SMS text-back, Google Business Profile optimization, and automated 5-star reviews.',
+  },
+  {
+    slug: 'aeo-geo-ai-search',
+    heroImageKey: 'hero-aeo-geo' as ImageManifestKey,
+    badge: 'FROM $995/MO',
+    title: 'AEO, GEO & ChatGPT Citations',
+    description:
+      'Earn #1 named recommendations in ChatGPT, Perplexity, Gemini, and Google AI Overviews with connected JSON-LD entity graphs, llms.txt, and Next.js architecture.',
+  },
+  {
+    slug: 'digital-marketing',
+    heroImageKey: 'hero-digital-marketing' as ImageManifestKey,
+    badge: 'FULL FUNNEL',
+    title: 'Digital Marketing & Local Growth',
+    description:
+      '20-mile Monmouth County Local SEO, Google Map Pack dominance, high-intent Google & Microsoft (Bing) Ads, and conversion-tested lead pipelines.',
+  },
+  {
+    slug: 'web-development',
+    heroImageKey: 'hero-web-development' as ImageManifestKey,
+    badge: '100/100 CWV',
+    title: 'Web Development & CRO',
+    description:
+      'Sub-second Next.js web builds replacing sluggish WordPress bloat—engineered for 15%+ text-to-HTML ratios, mobile thumb-zone UX, and higher conversions.',
+  },
+  {
+    slug: 'branding-design',
+    heroImageKey: 'hero-branding-design' as ImageManifestKey,
+    badge: 'IDENTITY',
+    title: 'Branding & Creative Design',
+    description:
+      'Executive logos, documented brand style guides, direct-response messaging, packaging, and SEO-safe corporate rebranding that command higher margins.',
+  },
+  {
+    slug: 'public-relations',
+    heroImageKey: 'hero-public-relations' as ImageManifestKey,
+    badge: 'EARNED MEDIA',
+    title: 'Public Relations & Digital PR',
+    description:
+      'AP-style press syndication, regional media outreach, executive commentary, and white-hat editorial backlinks that build Ahrefs Domain Rating and GEO consensus.',
+  },
+  {
+    slug: 'strategy-analytics',
+    heroImageKey: 'hero-strategy-analytics' as ImageManifestKey,
+    badge: 'ATTRIBUTION',
+    title: 'Strategy & Closed-Loop Analytics',
+    description:
+      'Clean GA4 event setups, CPL/CAC revenue modeling, competitor intelligence, and funnel leak audits tying every marketing dollar to signed contracts.',
+  },
+  {
+    slug: 'custom-app-development',
+    heroImageKey: 'hero-custom-app' as ImageManifestKey,
+    badge: 'AI WORKFLOWS',
+    title: 'Custom Apps & AI Employees',
+    description:
+      'Bespoke Next.js portals, CRM API bridges, interactive ROI scanners, and autonomous AI follow-up agents that revive dormant customer estimates.',
+  },
+  {
+    slug: 'video-production',
+    heroImageKey: 'hero-video-production' as ImageManifestKey,
+    badge: 'VIDEO SEO',
+    title: 'Commercial Video Production',
+    description:
+      'Direct-response commercial ads, authentic customer testimonials, vertical Reels/Shorts cuts, and VideoObject schema indexing for Google and YouTube.',
+  },
+  {
+    slug: 'content-creation',
+    heroImageKey: 'hero-content-creation' as ImageManifestKey,
+    badge: 'HUMAN VOICE',
+    title: 'Human-Voice Content Creation',
+    description:
+      'Original long-form guides and interlinked hub-and-spoke topic clusters engineered for E-E-A-T authority, high text-to-HTML ratios, and AI citations.',
+  },
+]

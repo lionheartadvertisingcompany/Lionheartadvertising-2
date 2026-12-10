@@ -1,37 +1,62 @@
-import { buildPageMetadata } from '@/lib/seo'
+import Link from 'next/link'
+import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
+import { PageHero } from '@/components/page-hero'
+import { InterlinkMesh } from '@/components/interlink-mesh'
+
+const hero = getHeroImage('hero-agency')
+const pageUrl = `${SITE_URL}/agency`
 
 const steps = [
   {
-    num: '1',
-    title: 'Situation Analysis',
-    desc: 'We audit your business model, catalog your competitors, analyze historical search trends, and audit current traffic pathways to discover immediate conversion opportunities.',
+    num: '01',
+    title: 'Situation Analysis & Live Technical Audit',
+    desc: 'We benchmark your Monmouth County or South Florida competitors across Google Maps, ChatGPT, Perplexity, mobile Core Web Vitals, and carrier missed-call leaks before touching a single dollar of budget.',
   },
   {
-    num: '2',
-    title: 'Target Market Selection',
-    desc: 'We define your ideal client profiles, determine their primary intent (informational vs. commercial transactional), and segment them to maximize the efficiency of paid campaigns.',
+    num: '02',
+    title: 'Commercial Intent & Territory Mapping',
+    desc: 'We separate high-margin transactional searches from vanity clicks and map your exact 20-mile service circumference so every page captures ready-to-buy local prospects.',
   },
   {
-    num: '3',
-    title: 'Objectives and Goals',
-    desc: 'We define key performance indicators (KPIs) like CPA (Cost per Acquisition), CPL (Cost per Lead), and conversion ratios to serve as benchmarks for all optimization efforts.',
+    num: '03',
+    title: 'Hard Commercial KPIs (CPL, CAC & Call Capture)',
+    desc: 'We anchor accountability strictly on Cost Per Qualified Lead, booked phone calls, Customer Acquisition Cost, and verified AI citations—never empty vanity impressions.',
   },
   {
-    num: '4',
-    title: 'Marketing Strategy',
-    desc: 'We structure your marketing mix (the 4 Ps: Product, Price, Promotion, and Place) to fit modern search engine demands, establishing cohesive landing pages and search engine authority.',
+    num: '04',
+    title: 'Autonomous Technical & AI Architecture',
+    desc: 'We deploy lean Next.js speed, connected Schema.org entity graphs, 100%-parity llms.txt documentation, geo-EXIF photography, and 24/7 bilingual AI Voice reception.',
   },
   {
-    num: '5',
-    title: 'Tactical Implementation',
-    desc: 'We implement the strategies: launch custom lead generation pages, run localized SEO campaigns, execute paid advertising keywords, and launch social community marketing.',
+    num: '05',
+    title: 'Human-Led Brand Authority & Digital PR',
+    desc: 'With repetitive maintenance automated cleanly, senior strategists focus on earned backlinks, AP press coverage, commercial video, and conversion copy.',
   },
   {
-    num: '6',
-    title: 'Evaluation and Control',
-    desc: 'We analyze analytics data weekly. We refine keywords, adjust bidding strategies, update web copy, and perform split-tests to continually drive down acquisition costs.',
+    num: '06',
+    title: 'Closed-Loop 30-Day ROI Reviews',
+    desc: 'Every month we inspect live call logs, Map Pack geogrids, GSC/Bing indexing, and closed revenue—earning your renewal month-to-month with zero lock-in contracts.',
+  },
+]
+
+const agencyFaqs = [
+  {
+    question: 'How long has Lion Heart Advertising been in business?',
+    answer:
+      'Lion Heart Advertising was founded on July 18, 2009—bringing over 17 years of proven agency execution and 50+ years of collective senior marketing, direct-response, and engineering experience across New Jersey and Florida.',
+  },
+  {
+    question: 'Where are your physical offices located?',
+    answer:
+      'Our New Jersey headquarters is at 66 West Washington Ave, Atlantic Highlands, NJ 07716. We also operate our Florida hub at 2235 Spring Harbor Drive, Delray Beach, FL 33445 and our Newark metro office at 86 Bloomfield Ave, Newark, NJ 07104.',
+  },
+  {
+    question: 'Why did Lion Heart move away from traditional $5,000+/month retainers?',
+    answer:
+      'Legacy retainers bill business owners senior agency rates for manual on-page tweaks, WordPress plugin babysitting, and monthly PDF printouts. Automating that entire technical foundation inside Next.js and pairing it with 24/7 AI call capture lets us deliver better performance at $499 to $995/mo with zero long-term contracts.',
   },
 ]
 
@@ -39,213 +64,216 @@ export const metadata = buildPageMetadata({
   path: '/agency',
   title: 'About Lion Heart Advertising | Atlantic Highlands NJ',
   description:
-    'Meet Lion Heart Advertising—15+ years of ROI-driven digital marketing in Atlantic Highlands, NJ 07716 and Delray Beach, FL. No lock-in contracts.',
+    'Founded in 2009—meet Lion Heart Advertising in Atlantic Highlands, NJ 07716 and Delray Beach, FL. Autonomous SEO, AEO, GEO & 24/7 AI Voice with zero lock-in.',
+  image: hero.publicPath,
+  imageAlt: hero.alt,
 })
 
 export default function AgencyPage() {
+  const structuredData = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'AboutPage',
+        '@id': `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: 'About Lion Heart Advertising',
+        isPartOf: { '@id': `${SITE_URL}/#website` },
+        mainEntity: { '@id': `${SITE_URL}/#agency` },
+        primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+      },
+      buildImageObjectSchema('hero-agency', pageUrl),
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+          { '@type': 'ListItem', position: 2, name: 'About Our Agency', item: pageUrl },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: agencyFaqs.map((f) => ({
+          '@type': 'Question',
+          name: f.question,
+          acceptedAnswer: { '@type': 'Answer', text: f.answer },
+        })),
+      },
+    ],
+  }
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+      />
       <SiteHeader />
-      <main className="bg-background text-foreground min-h-screen pt-16 lg:pt-24 pb-20">
-        {/* Hero Section */}
-        <section className="relative overflow-hidden border-b border-[#8c742b]/30 bg-gradient-to-br from-[#0b132b] via-[#0b3655] to-[#0504aa] py-16 text-white lg:py-24">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="text-center max-w-3xl mx-auto">
-              <span className="font-mono text-xs uppercase tracking-widest text-[#dd9933] font-bold">
-                Who We Are
-              </span>
-              <h1 className="mt-4 text-balance text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl text-white">
-                About Our Agency
-              </h1>
-              <p className="mt-6 text-pretty text-lg leading-relaxed text-white/85">
-                A marketing and AI automation company focused on delivering guaranteed return on investment for 15+ years.
-              </p>
-            </div>
-          </div>
-        </section>
+      <main id="main-content">
+        <PageHero
+          imageKey="hero-agency"
+          breadcrumbs={[
+            { label: 'Home', href: '/' },
+            { label: 'Agency' },
+          ]}
+          eyebrow="FOUNDED 2009 // ATLANTIC HIGHLANDS, NJ & DELRAY BEACH, FL"
+          title="17+ Years of Direct-Response Discipline Meets Autonomous AI"
+          lead="We built Lion Heart Advertising across kitchen tables, job-site trailers, clinics, and boardrooms—and tore up the bloated $5,000/month retainer model for good."
+          primaryCta={{ label: 'Book a 15-Min Strategy Call ↗', href: '/contact' }}
+          secondaryCta={{ label: 'Inspect Client Case Studies', href: '/showcase' }}
+        />
 
-        {/* Story Section */}
-        <section className="py-20 border-b border-border/60">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="grid gap-12 md:grid-cols-12 items-start">
-              <div className="md:col-span-7">
-                <span className="font-mono text-xs uppercase tracking-widest text-primary font-bold">
-                  Our Mission
-                </span>
-                <h2 className="mt-2 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-                  A Proven Track Record of ROI
-                </h2>
-                <div className="lh-prose mt-6">
-                  <p>
-                    At Lion Heart Advertising, we built our reputation the hard way—sitting across kitchen tables, job-site trailers, medical offices, and corporate boardrooms across Monmouth County, New Jersey and Palm Beach County, Florida. Over the past 15+ years (and more than 50 years of collective team experience), one truth has never changed: marketing is either a measurable revenue engine or it is dead weight on your P&amp;L.
-                  </p>
-                  <p>
-                    We operate our New Jersey headquarters at <strong>66 West Washington Ave in Atlantic Highlands, NJ 07716</strong>, right off Route 36 near First Avenue and the Seastreak Ferry, alongside our southern hub at <strong>2235 Spring Harbor Drive in Delray Beach, FL</strong> and our Newark metro office. Watching how traditional agencies around Red Bank, Shrewsbury, and Boca Raton treated small and mid-sized businesses pushed us to tear up the legacy retainer model for good.
-                  </p>
-                  <p>
-                    Too many local owners were getting billed $5,000 to $15,000 a month on twelve-month contracts for repetitive technical tasks—updating page titles, babysitting sluggish WordPress plugins, and printing monthly vanity charts—while their phones rang unanswered after 5:00 PM and AI Answer Engines like ChatGPT, Perplexity, and Google AI Overviews quietly began reshaping local search.
-                  </p>
-                  <p>
-                    Today, our philosophy combines battle-tested direct-response advertising discipline with modern AI engineering. We automate 100% of the repetitive technical stack—SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AI Optimization (AIO), sub-second Next.js web builds, and 24/7 bilingual AI Voice + 60-second missed-call text-back—so you keep your margin and reinvest only where genuine human judgment, creative craftsmanship, and earned authority still win.
-                  </p>
-                  <p>
-                    Whether you operate in <a href="/locations/atlantic-highlands-nj">Atlantic Highlands</a>,{' '}
-                    <a href="/locations/highlands-nj">Highlands</a>,{' '}
-                    <a href="/locations/middletown-nj">Middletown</a>,{' '}
-                    <a href="/locations/rumson-fair-haven-nj">Rumson &amp; Fair Haven</a>,{' '}
-                    <a href="/locations/red-bank-nj">Red Bank</a>,{' '}
-                    <a href="/locations/holmdel-hazlet-nj">Holmdel &amp; Hazlet</a>, or down in South Florida, every plan we offer is strictly month-to-month starting at $499 to $995/month. You own your domain, your website, and your data—and we earn your business every single month through real calls and transparent ROI.
-                  </p>
-                  <h3>Why Local Ownership and Real Accountability Matter in 2026</h3>
-                  <p>
-                    Search has evolved dramatically—from traditional Google Map Packs to Google AI Overviews, ChatGPT Search, Perplexity, Gemini, and voice-first local discovery—but business fundamentals have not changed one bit. You still win by answering the customer’s real questions clearly, proving your work with honest local results, loading faster than every competitor on mobile, and picking up the phone on the first or second ring. That is the entire reason Lion Heart Advertising exists: real Jersey Shore and South Florida marketing veterans pairing modern AI automation with zero-fluff commercial execution.
-                  </p>
-                  <p>
-                    When you work with our Atlantic Highlands headquarters or our Delray Beach hub, you are never handed off to an anonymous ticket portal. You get direct phone access to senior strategists at{' '}
-                    <a href="tel:7327574841">(732) 757-4841</a>, transparent reporting tied directly to Cost Per Lead and closed revenue, full ownership of your domain and Next.js codebase, and a partner deeply rooted in the 20-mile Monmouth County circumference surrounding 66 West Washington Ave. Whether your goal is claiming page-one Google Map Pack rankings, becoming the default named recommendation inside ChatGPT and Perplexity, or stopping after-hours phone leaks with our 24/7 bilingual AI Voice Receptionist, we build practical systems that pay for themselves fast—without annual contracts, vanity PDF fluff, or surprise consulting markups. Every campaign is reviewed against Google Search Essentials, Bing Webmaster Guidelines, and modern AI answer-engine standards so your digital authority compounds month after month.
-                  </p>
-                </div>
-              </div>
+        <section className="lh-section">
+          <div className="lh-wrap">
+            <div className="grid items-start gap-12 lg:grid-cols-12">
+              <article className="lh-prose lg:col-span-7">
+                <p className="lh-eyebrow">OUR MISSION // REAL ACCOUNTABILITY</p>
+                <h2>Marketing Is Either a Measurable Profit Engine or Dead Weight</h2>
+                <p>
+                  We operate our New Jersey headquarters at <strong>66 West Washington Ave in Atlantic Highlands, NJ 07716</strong>, right off Route 36 near First Avenue and the Seastreak Ferry, alongside our Florida hub at <strong>2235 Spring Harbor Drive in Delray Beach, FL 33445</strong> and our Newark metro office. Over 17+ years in business and 50+ years of collective senior experience, watching traditional agencies lock local owners into $5,000 to $15,000 monthly contracts for repetitive busywork convinced us to engineer a far cleaner model.
+                </p>
+                <p>
+                  Today, we automate 100% of the repetitive technical stack—On-Page SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AI Optimization (AIO), 100/100 Core Web Vitals Next.js builds, and 24/7 bilingual AI Voice + under-60-second missed-call text-back—keeping monthly pricing transparent at $499 to $995/mo with zero lock-in contracts and 100% client ownership.
+                </p>
+                <p>
+                  Whether you serve neighbors in{' '}
+                  <Link href="/locations/atlantic-highlands-nj">Atlantic Highlands</Link>,{' '}
+                  <Link href="/locations/highlands-nj">Highlands</Link>,{' '}
+                  <Link href="/locations/middletown-nj">Middletown</Link>,{' '}
+                  <Link href="/locations/rumson-fair-haven-nj">Rumson &amp; Fair Haven</Link>,{' '}
+                  <Link href="/locations/red-bank-nj">Red Bank</Link>,{' '}
+                  <Link href="/locations/holmdel-hazlet-nj">Holmdel &amp; Hazlet</Link>, or Palm Beach County, you get direct phone access to senior strategists at{' '}
+                  <a href="tel:7327574841">(732) 757-4841</a>—never an anonymous ticket queue.
+                </p>
+                <h3>Why Human Senior Accountability Still Matters in an AI-First Era</h3>
+                <p>
+                  Automation is extraordinary at speed, consistency, structured data hygiene, 24/7 call pickup, and instant SMS rescue—and terrible at genuine local judgment, positioning courage, and real relationships. Every Lion Heart client gets both halves working in lockstep: clean Next.js and AI engineering that passes Google Search Console, Bing Webmaster Tools, Semrush, and Ahrefs cleanly, guided by experienced New Jersey and Florida marketing veterans who explain every single KPI in plain English, protect your margins, and hand you 100% ownership of every domain, codebase, and customer record we build. Ready to compare your current marketing spend against real month-to-month accountability? Call <a href="tel:7327574841">(732) 757-4841</a> or stop by our Atlantic Highlands headquarters anytime.
+                </p>
+              </article>
 
-              <div className="md:col-span-5 rounded-2xl border border-border bg-card p-8 shadow-sm">
-                <h3 className="text-xl font-semibold tracking-tight text-foreground mb-6 text-center">
-                  By the Numbers
+              <aside className="lh-card p-7 lg:col-span-5">
+                <p className="lh-eyebrow">BY THE NUMBERS</p>
+                <h3 className="mt-2 text-2xl font-extrabold text-[#071a2f]">
+                  Verified Agency Benchmarks
                 </h3>
-                <div className="space-y-4">
+                <dl className="mt-6 space-y-4">
                   {[
-                    { label: 'Years of Performance', val: '15+' },
-                    { label: 'Average Organic Keyword Increase', val: '300%' },
-                    { label: 'Key Focus Area', val: 'ROI & Profitability', highlight: true },
-                    { label: 'Primary Office Locations', val: 'NJ & FL' },
-                  ].map((stat, i) => (
+                    { label: 'Founded', val: 'July 18, 2009 (17+ Yrs)' },
+                    { label: 'Collective Team Experience', val: '50+ Years' },
+                    { label: 'Proven Organic Rank Increase', val: '+300% (AASTRO)' },
+                    { label: 'Verified Paid CPA Reduction', val: '> $50 / Conversion' },
+                    { label: 'Contract Lock-In Required', val: 'Zero (Month-to-Month)' },
+                    { label: 'Client Asset Ownership', val: '100% Domain & Code' },
+                  ].map((stat) => (
                     <div
-                      key={i}
-                      className="flex justify-between items-center border-b border-border/60 pb-4 last:border-0 last:pb-0"
+                      key={stat.label}
+                      className="flex items-center justify-between gap-4 border-b border-[#071a2f]/10 pb-3 last:border-0 last:pb-0"
                     >
-                      <span className="text-sm text-muted-foreground">{stat.label}</span>
-                      <strong className={stat.highlight ? 'text-primary text-base font-semibold' : 'text-foreground text-base font-semibold'}>
-                        {stat.val}
-                      </strong>
+                      <dt className="text-sm text-[#3f5368]">{stat.label}</dt>
+                      <dd className="text-sm font-bold text-[#0504aa]">{stat.val}</dd>
                     </div>
                   ))}
-                </div>
-              </div>
+                </dl>
+              </aside>
             </div>
-            <div className="mt-14 grid gap-6 md:grid-cols-3">
+
+            {/* Regional Offices */}
+            <div className="mt-16 grid gap-6 md:grid-cols-3">
               {[
                 {
-                  src: '/assets/agency-office-1.jpg',
-                  alt: 'Lion Heart Advertising creative workspace and digital strategy studio',
+                  badge: 'NEW JERSEY HQ',
+                  city: 'Atlantic Highlands, NJ',
+                  addr: '66 West Washington Ave, Atlantic Highlands, NJ 07716',
+                  desc: 'Flagship headquarters serving our 20-mile Monmouth County, Bayshore, Two River, and Jersey Shore circumference.',
                 },
                 {
-                  src: '/assets/agency-office-2.jpg',
-                  alt: 'Lion Heart Advertising agency collaboration and SEO engineering hub',
+                  badge: 'SOUTH FLORIDA HUB',
+                  city: 'Delray Beach, FL',
+                  addr: '2235 Spring Harbor Drive, Delray Beach, FL 33445',
+                  desc: 'Southern operations serving Palm Beach & Broward County contractors, medical clinics, hospitality, and B2B brands.',
                 },
                 {
-                  src: '/assets/agency-office-3.jpg',
-                  alt: 'Lion Heart Advertising client strategy and campaign analytics team environment',
+                  badge: 'NORTH JERSEY METRO',
+                  city: 'Newark, NJ',
+                  addr: '86 Bloomfield Ave, Newark, NJ 07104',
+                  desc: 'Metropolitan New York & Northern New Jersey enterprise consulting, Digital PR, and custom AI development.',
                 },
-              ].map((photo) => (
-                <div
-                  key={photo.src}
-                  className="overflow-hidden rounded-2xl border border-[#0504aa]/15 bg-card shadow-sm"
-                >
-                  <img
-                    src={photo.src}
-                    alt={photo.alt}
-                    width={1000}
-                    height={700}
-                    loading="lazy"
-                    className="aspect-[16/10] w-full object-cover"
-                  />
+              ].map((office) => (
+                <div key={office.city} className="lh-card-tint p-6">
+                  <span className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#8c742b]">
+                    {office.badge}
+                  </span>
+                  <h3 className="mt-2 text-xl font-bold text-[#071a2f]">{office.city}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">{office.desc}</p>
+                  <p className="mt-4 border-t border-[#071a2f]/10 pt-3 text-xs font-semibold text-[#071a2f]">
+                    {office.addr}
+                  </p>
                 </div>
               ))}
             </div>
           </div>
         </section>
 
-        {/* Locations Section */}
-        <section className="py-20 bg-muted/30 border-b border-border/60">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="mb-12 text-center max-w-2xl mx-auto">
-              <span className="font-mono text-xs uppercase tracking-widest text-primary font-bold">
-                Locations
-              </span>
-              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-                Where to Find Us
-              </h2>
-              <p className="mt-4 text-muted-foreground">
-                We serve clients nationwide from our key regional offices in New Jersey and Florida.
-              </p>
+        {/* 6-Step Process */}
+        <section className="lh-section-tint">
+          <div className="lh-wrap">
+            <div className="max-w-2xl">
+              <p className="lh-eyebrow">STRUCTURED EXECUTION</p>
+              <h2 className="lh-h2">Our 6-Step Marketing &amp; AI Engineering Methodology</h2>
             </div>
 
-            <div className="grid gap-6 md:grid-cols-2">
-              <div className="rounded-2xl border border-border bg-card p-8 shadow-sm">
-                <h3 className="text-xl font-semibold tracking-tight text-foreground">
-                  Atlantic Highlands, New Jersey
-                </h3>
-                <p className="mt-4 text-muted-foreground text-sm leading-relaxed">
-                  Serving the Northeast and metropolitan New York area with digital marketing consulting, web design, and localized SEO strategies.
-                </p>
-                <div className="mt-6 pt-6 border-t border-border/60 space-y-2 text-sm text-foreground/80">
-                  <div>📍 <strong>Address:</strong> 66 West Washington Ave, Atlantic Highlands, NJ 07716</div>
-                  <div>📞 <strong>Phone:</strong> (732) 757-4841</div>
-                </div>
-              </div>
-
-              <div className="rounded-2xl border border-border bg-card p-8 shadow-sm">
-                <h3 className="text-xl font-semibold tracking-tight text-foreground">
-                  Delray Beach, Florida
-                </h3>
-                <p className="mt-4 text-muted-foreground text-sm leading-relaxed">
-                  Our southern hub, providing paid advertising, search engine marketing, brand management, and local lead generation services.
-                </p>
-                <div className="mt-6 pt-6 border-t border-border/60 space-y-2 text-sm text-foreground/80">
-                  <div>📍 <strong>Address:</strong> 2235 Spring Harbor Drive, Delray Beach, FL 33445</div>
-                  <div>📞 <strong>Phone:</strong> (732) 757-4841</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* Process Section */}
-        <section className="py-20">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="mb-14 text-center max-w-2xl mx-auto">
-              <span className="font-mono text-xs uppercase tracking-widest text-primary font-bold">
-                Structured Execution
-              </span>
-              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-                Our 6-Step Marketing Process
-              </h2>
-              <p className="mt-4 text-muted-foreground">
-                We follow a methodical process to eliminate guesswork, focus resources, and optimize results.
-              </p>
-            </div>
-
-            <div className="max-w-3xl mx-auto space-y-8">
-              {steps.map((s, i) => (
-                <div
-                  key={i}
-                  className="flex gap-6 items-start border-b border-border/40 pb-8 last:border-0 last:pb-0"
-                >
-                  <div className="flex size-12 items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-lg flex-shrink-0 shadow-sm">
+            <ol className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {steps.map((s) => (
+                <li key={s.num} className="lh-card p-6">
+                  <span className="inline-flex size-10 items-center justify-center rounded-xl bg-[#071a2f] font-mono text-sm font-bold text-[#dd9933]">
                     {s.num}
-                  </div>
-                  <div>
-                    <h3 className="text-xl font-semibold text-foreground tracking-tight">
-                      {s.title}
-                    </h3>
-                    <p className="mt-2 text-muted-foreground text-sm leading-relaxed">
-                      {s.desc}
-                    </p>
-                  </div>
-                </div>
+                  </span>
+                  <h3 className="mt-4 text-lg font-bold text-[#071a2f]">{s.title}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">{s.desc}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        <section className="lh-section">
+          <div className="lh-wrap-narrow">
+            <p className="lh-eyebrow">AGENCY FAQ</p>
+            <h2 className="lh-h2">Common Questions About Working With Lion Heart</h2>
+            <div className="lh-faq-list mt-6">
+              {agencyFaqs.map((faq, idx) => (
+                <details key={faq.question} className="lh-faq" open={idx === 0}>
+                  <summary>{faq.question}</summary>
+                  <p>{faq.answer}</p>
+                </details>
               ))}
             </div>
           </div>
         </section>
+
+        <InterlinkMesh
+          eyebrow="EXPLORE FURTHER"
+          heading="See Our Methodology in Action"
+          links={[
+            {
+              href: '/showcase',
+              tag: 'Verified Proof',
+              title: 'Client Case Studies & Turnarounds',
+              description: 'Inspect +300% organic rank increases and $50+ paid CPA drops across NJ & FL.',
+            },
+            {
+              href: '/services',
+              tag: '10 Services',
+              title: 'Full AI & Digital Marketing Portfolio',
+              description: 'Compare our $499/mo AI Voice plan, $995/mo Growth Engine, and custom services.',
+            },
+            {
+              href: '/blog/human-voice-content-clusters-beating-generic-ai-slop',
+              tag: 'Editorial Guide',
+              title: 'Human-Voice Content vs. Generic AI Slop',
+              description: 'Why authentic local clarity wins Google E-E-A-T and ChatGPT citations.',
+            },
+          ]}
+        />
       </main>
       <SiteFooter />
     </>

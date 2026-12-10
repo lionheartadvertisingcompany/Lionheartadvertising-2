@@ -8,54 +8,48 @@ interface ChecklistProps {
 
 export function DiyChecklist({ items }: ChecklistProps) {
   const [checkedState, setCheckedState] = useState<boolean[]>(
-    new Array(items.length).fill(false)
+    () => new Array(items.length).fill(false),
   )
 
-  const handleOnChange = (position: number) => {
-    const updatedCheckedState = checkedState.map((item, index) =>
-      index === position ? !item : item
-    )
-    setCheckedState(updatedCheckedState)
+  const handleToggle = (position: number) => {
+    setCheckedState((prev) => prev.map((v, idx) => (idx === position ? !v : v)))
   }
 
   const completedCount = checkedState.filter(Boolean).length
-  const progressPercent = Math.round((completedCount / items.length) * 100)
+  const progressPercent = items.length ? Math.round((completedCount / items.length) * 100) : 0
 
   return (
-    <div className="rounded-2xl border border-border bg-card p-8 shadow-sm space-y-6">
-      {/* Progress Bar */}
+    <div className="lh-card p-6 sm:p-8">
       <div className="space-y-2">
-        <div className="flex justify-between text-xs font-mono uppercase tracking-wider text-muted-foreground">
-          <span>Vetting Checklist Progress</span>
-          <span>{completedCount} of {items.length} completed ({progressPercent}%)</span>
+        <div className="flex items-center justify-between font-mono text-xs font-bold uppercase tracking-wider text-[#3f5368]">
+          <span>QA Checklist Progress</span>
+          <span className="text-[#0504aa]">
+            {completedCount} / {items.length} ({progressPercent}%)
+          </span>
         </div>
-        <div className="h-2 w-full bg-muted rounded-full overflow-hidden">
+        <div className="h-2.5 w-full overflow-hidden rounded-full bg-[#eef2f7]">
           <div
-            className="h-full bg-primary transition-all duration-300"
+            className="h-full bg-[#ec7834] transition-all duration-300"
             style={{ width: `${progressPercent}%` }}
           />
         </div>
       </div>
 
-      {/* Checklist Items */}
-      <div className="space-y-3 pt-2">
+      <div className="mt-5 space-y-2.5">
         {items.map((item, index) => (
           <label
             key={index}
-            className={`flex items-start gap-3 cursor-pointer p-3 rounded-lg transition-colors select-none text-sm border border-transparent ${
+            className={`flex min-h-[48px] cursor-pointer items-start gap-3 rounded-xl border p-3.5 text-sm transition-colors ${
               checkedState[index]
-                ? 'bg-primary/5 border-primary/20 text-foreground'
-                : 'hover:bg-muted/30 text-muted-foreground'
+                ? 'border-[#0504aa]/30 bg-[#0504aa]/5 font-medium text-[#071a2f]'
+                : 'border-[#071a2f]/10 bg-[#f6f8fb] text-[#2b4056] hover:border-[#0504aa]/25'
             }`}
           >
             <input
               type="checkbox"
-              id={`custom-checkbox-${index}`}
-              name={item}
-              value={item}
               checked={checkedState[index]}
-              onChange={() => handleOnChange(index)}
-              className="mt-0.5 rounded border-border text-primary focus:ring-primary size-4 flex-shrink-0"
+              onChange={() => handleToggle(index)}
+              className="mt-0.5 size-4 shrink-0 accent-[#0504aa]"
             />
             <span className="leading-snug">{item}</span>
           </label>

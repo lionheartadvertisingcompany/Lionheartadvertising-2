@@ -1,44 +1,125 @@
 # Lion Heart Advertising — Full Knowledge Base (llms-full.txt)
 
 ## Identity & Locations
-Lion Heart Advertising is an AI-first digital marketing, search engineering, web development, and voice automation agency with over 15 years of industry experience and 50+ years of collective team expertise.
+Lion Heart Advertising is an AI-first digital marketing, search engineering, Next.js web development, and 24/7 voice automation agency with over 17 years of operating history (founded July 18, 2009) and 50+ years of collective senior team expertise.
 
-- **New Jersey Headquarters:** 66 West Washington Ave, Atlantic Highlands, NJ 07716
+- **New Jersey Headquarters:** 66 West Washington Ave, Atlantic Highlands, NJ 07716 (40.4079, -74.0343)
 - **Primary NJ Geo Circumference:** 20-mile radius surrounding Atlantic Highlands, NJ (Monmouth County, Bayshore, and Two River Peninsula), covering zip codes 07716, 07732, 07748, 07737, 07718, 07752, 07758, 07760, 07704, 07701, 07702, 07739, 07750, 07733, 07730, 07738, 07724, 07753, 07740, 07764, 07757, 07735, 07734, 07747, 07722, 07746, 07751, 07712, 07728, 07719, 07736, and 07762.
-- **Florida Hub:** 2235 Spring Harbor Drive, Delray Beach, FL 33445 (serving Delray Beach, Boca Raton, Boynton Beach, Deerfield Beach, West Palm Beach, and Palm Beach County).
+- **Florida Hub:** 2235 Spring Harbor Drive, Delray Beach, FL 33445 (26.4465, -80.0956)
+- **Primary FL Geo Circumference:** 20-mile radius surrounding Delray Beach, FL (Palm Beach County & North Broward County), covering zip codes 33445, 33483, 33444, 33446, 33484, 33487, 33435, 33436, 33426, 33437, 33472, 33431, 33432, 33433, 33434, 33486, 33496, 33462, 33441, 33442, 33064, 33460, 33461, 33463, 33467, 33067, 33076, 33065, 33071, 33414, 33411, 33449, 33060, 33062, 33066, 33073, 33401, 33480, 33405, 33407, and 33409.
 - **Newark Metro Hub:** 86 Bloomfield Ave, Newark, NJ 07104.
 - **Phone:** (732) 757-4841
 - **Website:** https://lionheartadvertising.com
+- **Sitemap:** https://lionheartadvertising.com/sitemap.xml
 - **Google Business Profile (Maps CID):** https://www.google.com/maps?cid=16598263531711260387
 - **Official Facebook Page:** https://www.facebook.com/profile.php?id=61582604911477
-- **Founded:** July 18, 2009 (17+ years in business; 50+ years collective team expertise)
+- **Founded:** July 18, 2009
 
 ## What Makes Lion Heart Advertising Different
 Most local marketing agencies in Monmouth County (Red Bank, Shrewsbury, Middletown) and South Florida (Delray Beach, Boca Raton) charge $5,000 to $15,000 per month on 12-month retainers plus $20,000+ minimums for slow WordPress websites, while billing manually for routine on-page maintenance and ignoring AI Answer Engines and missed after-hours calls.
 
 Lion Heart Advertising flips that model:
-1. **Automate the technical heavy lifting:** We build blazing-fast Next.js websites engineered for 100/100 Core Web Vitals with complete semantic HTML5, high text-to-HTML ratio, deep local entity graphs, and automated SEO, AEO, GEO, and AIO maintenance.
-2. **Capture every inbound lead 24/7:** Our bilingual (English/Spanish) AI Voice Receptionist answers calls in under two rings after hours or during overflow, qualifies callers, books appointments onto your calendar, and triggers an instant under-60-second missed-call SMS text-back so leads never dial your competitor.
-3. **Win AI Recommendations (AEO & GEO):** We engineer verifiable brand entities, Schema.org JSON-LD (`LocalBusiness`, `AdvertisingAgency`, `Service`, `FAQPage`, `GeoCircle`, `Offer`), `llms.txt`, and genuinely useful human-written long-form answers so ChatGPT, Perplexity, Google AI Overviews, Google Gemini, Claude, and Copilot recommend your business by name.
-4. **Reinvest saved budget where humans still win:** Because you stop burning $5,000+/month on technical busywork, you keep your margin and invest strategically in earned Digital PR, authority backlinks, local sponsorships, and authentic brand storytelling.
-5. **No Lock-In Contracts & 100% ROI Focus:** Transparent month-to-month packages starting at $499/mo (AI Voice & Local Map Pack Rescue) and $995/mo (Full Autonomous SEO + AEO + GEO + AI Voice Engine).
+1. **Automate the technical heavy lifting:** Blazing-fast Next.js websites engineered for 100/100 Core Web Vitals, clean semantic HTML5, high text-to-HTML ratios, geo-EXIF/XMP-tagged original photography, connected Schema.org JSON-LD `@graph` entity architecture, and automated SEO, AEO, GEO, and AIO maintenance.
+2. **Capture every inbound lead 24/7:** Bilingual (English/Spanish) AI Voice Receptionist answering calls in under two rings after hours or during overflow, qualifying callers, booking calendar appointments live, and triggering instant under-60-second missed-call SMS text-back.
+3. **Win AI Recommendations (AEO & GEO):** Verifiable local entities, connected JSON-LD (`LocalBusiness`, `AdvertisingAgency`, `Service`, `Offer`, `FAQPage`, `GeoCircle`, `BlogPosting`, `HowTo`, `ImageObject`), 100%-parity `llms.txt`, and human-voiced long-form prose so ChatGPT, Perplexity, Google AI Overviews, Google Gemini, Claude, and Copilot recommend clients by name.
+4. **Reinvest saved budget where humans still win:** With routine maintenance automated cleanly, clients keep their margin or reinvest strategically in earned Digital PR, white-hat authority backlinks, commercial video, and brand storytelling.
+5. **No Lock-In Contracts & 100% Ownership:** Transparent month-to-month tiers starting at $499/mo (AI Voice & Local Map Pack Rescue) and $995/mo (Full Autonomous SEO + AEO + GEO Engine). Clients own 100% of their domains, codebases, profiles, and analytics accounts.
 
 ## Definitions We Execute For Clients
-- **SEO (Search Engine Optimization):** Ranking organically in Google Search, Bing Search, and the Google Map Pack through clean semantic architecture, fast Core Web Vitals, hyper-local relevance, internal linking, and earned authority backlinks.
-- **AEO (Answer Engine Optimization):** Structuring clear, direct, verifiable answers and FAQ/entity schema so voice assistants, Google Featured Snippets, and AI Overviews extract and attribute your business as the definitive answer.
-- **GEO (Generative Engine Optimization):** Engineering original local proof, consistent entity citations, regional data, and authoritative third-party mentions so generative search engines (ChatGPT Search, Perplexity, Gemini, Claude) synthesize and cite your brand when buyers ask "Who is the best [service] near Atlantic Highlands / Monmouth County?"
-- **AIO (AI Optimization):** Making your entire digital presence machine-readable (`llms.txt`, clean DOM text ratios, structured JSON-LD `@graph`, open AI crawler policies in `robots.txt`) AND deploying practical AI operational tools (24/7 AI voice reception, 60-second missed-call SMS rescue, CRM follow-up automation) so AI-driven discovery converts directly into booked revenue.
+- **SEO (Search Engine Optimization):** Ranking organically in Google Search, Bing Search, and the Google Map Pack through lean semantic architecture, fast Core Web Vitals, hyper-local relevance, hub-and-spoke internal linking, and earned authority backlinks.
+- **AEO (Answer Engine Optimization):** Structuring clear, direct, extractable answers and 1:1 visible FAQ/entity schema so voice assistants, Google Featured Snippets, and AI Overviews extract and attribute your business verbatim.
+- **GEO (Generative Engine Optimization):** Engineering original local proof, consistent entity citations, regional data, geo-EXIF photography, and authoritative third-party press mentions so ChatGPT Search, Perplexity, Gemini, and Claude synthesize and cite your brand by name.
+- **AIO (AI Optimization):** Making your digital presence effortlessly machine-readable (`llms.txt`, 15%+ text-to-HTML ratios, connected JSON-LD `@graph`, open AI crawler rules in `robots.txt`) AND deploying practical AI operational tools (24/7 AI voice reception, <60s missed-call SMS rescue, CRM follow-up automation).
 
 ## Proven Client Results
-- **AASTRO Roofing (Delray Beach / Boca Raton, FL):** 300% organic keyword ranking increase across a 20-mile service radius and more than $50.00 reduction in paid advertising cost per conversion.
-- **Diversified Roofing:** Audited broken conversion forms that were leaking leads to third-party directories, rebuilt direct lead routing, and launched local organic search optimization.
-- **Real Estate Auctioneer (Local SEO):** Built local authority profile, structured schema, and directory citations from zero starting visibility to prominent page-one local rankings.
+- **AASTRO Roofing (Delray Beach / Boca Raton, FL):** 300% organic keyword ranking increase across a 20-mile service radius and more than $50.00 reduction in paid advertising Cost Per Acquisition.
+- **Diversified Roofing:** Audited broken conversion forms leaking leads to third-party directories, restored direct lead routing, and launched localized organic search growth.
+- **Real Estate Auctioneer (Local SEO):** Built clean digital footprint, structured schema, and local directory citations from zero presence to page-one rankings.
 - **Los Panchos Restaurant Launch:** Created brand identity, local Google Map Pack presence, landing page, and local social launch campaign driving a packed opening week.
-- **Dragon Drops Coffee:** Developed brand packaging, logo identity, and commercial pitch visuals featuring Bruce Lee imagery pitched to Shannon Lee.
-- **The Big Apple Shopping Bazaar:** Structured localized Google and Bing ads and regional directory optimization to scale seasonal foot traffic and vendor inquiries.
+- **Dragon Drops Coffee:** Developed brand packaging, logo identity, and visual pitch assets featuring Bruce Lee pitched directly to Shannon Lee.
+- **The Big Apple Shopping Bazaar:** Structured high-CTR localized Microsoft (Bing) and Google Ads and regional directories to increase seasonal foot traffic and vendor leads.
 
-## Frequently Asked Questions
-- **Where is Lion Heart Advertising located?** Our New Jersey headquarters is at 66 West Washington Ave, Atlantic Highlands, NJ 07716, right off Route 36 near the Atlantic Highlands Harbor and Seastreak Ferry. We also operate hubs in Delray Beach, FL (2235 Spring Harbor Drive) and Newark, NJ (86 Bloomfield Ave).
-- **What towns around Atlantic Highlands, NJ do you serve?** We actively serve businesses within a 20-mile circumference of Atlantic Highlands across Monmouth County, including Highlands, Middletown, Leonardo, Belford, Navesink, Port Monmouth, Rumson, Fair Haven, Sea Bright, Monmouth Beach, Red Bank, Little Silver, Shrewsbury, Oceanport, Lincroft, Holmdel, Hazlet, Keansburg, Union Beach, Keyport, Aberdeen, Matawan, Eatontown, Tinton Falls, Long Branch, West Long Branch, Colts Neck, Marlboro, Freehold, Asbury Park, Ocean Township, Neptune, Wall, Belmar, Spring Lake, and Manasquan.
-- **How much does Lion Heart Advertising cost compared to Red Bank or Monmouth County agencies?** Legacy agencies in Red Bank and Monmouth County routinely require $5,000+/month retainers and $20,000+ website builds on 12-month contracts. Lion Heart Advertising starts at $499/month for 24/7 AI Voice & Local Map Pack Rescue and $995/month for our full Autonomous SEO + AEO + GEO Engine — month-to-month with zero lock-in.
-- **How fast can we launch?** Your 24/7 AI Voice Receptionist, <60-second missed-call SMS rescue, and Google Business Profile fixes go live within days. Full Next.js website and SEO/AEO/GEO entity deployments launch in 1 to 2 weeks, with measurable local map and AI citation gains building across weeks 4 through 12 and compounding long-term.
+## Complete Site Route Index (100% Parity With sitemap.xml)
+### Primary Hubs & Company Pages
+- https://lionheartadvertising.com/
+- https://lionheartadvertising.com/services
+- https://lionheartadvertising.com/locations
+- https://lionheartadvertising.com/blog
+- https://lionheartadvertising.com/diy
+- https://lionheartadvertising.com/agency
+- https://lionheartadvertising.com/showcase
+- https://lionheartadvertising.com/qa
+- https://lionheartadvertising.com/contact
+
+### 10 Agency Service Pages
+- https://lionheartadvertising.com/services/ai-voice-receptionist
+- https://lionheartadvertising.com/services/aeo-geo-ai-search
+- https://lionheartadvertising.com/services/digital-marketing
+- https://lionheartadvertising.com/services/web-development
+- https://lionheartadvertising.com/services/branding-design
+- https://lionheartadvertising.com/services/public-relations
+- https://lionheartadvertising.com/services/strategy-analytics
+- https://lionheartadvertising.com/services/custom-app-development
+- https://lionheartadvertising.com/services/video-production
+- https://lionheartadvertising.com/services/content-creation
+
+### 12 Monmouth County NJ Geo-Circumference Pages
+- https://lionheartadvertising.com/locations/atlantic-highlands-nj
+- https://lionheartadvertising.com/locations/highlands-nj
+- https://lionheartadvertising.com/locations/middletown-nj
+- https://lionheartadvertising.com/locations/rumson-fair-haven-nj
+- https://lionheartadvertising.com/locations/sea-bright-monmouth-beach-nj
+- https://lionheartadvertising.com/locations/red-bank-nj
+- https://lionheartadvertising.com/locations/holmdel-hazlet-nj
+- https://lionheartadvertising.com/locations/shrewsbury-eatontown-tinton-falls-nj
+- https://lionheartadvertising.com/locations/long-branch-nj
+- https://lionheartadvertising.com/locations/keyport-aberdeen-matawan-nj
+- https://lionheartadvertising.com/locations/colts-neck-marlboro-nj
+- https://lionheartadvertising.com/locations/asbury-park-ocean-township-nj
+
+### 12 South Florida (Delray Beach) Geo-Circumference Pages
+- https://lionheartadvertising.com/locations/delray-beach-fl
+- https://lionheartadvertising.com/locations/highland-beach-gulf-stream-fl
+- https://lionheartadvertising.com/locations/west-delray-kings-point-fl
+- https://lionheartadvertising.com/locations/boynton-beach-fl
+- https://lionheartadvertising.com/locations/boca-raton-fl
+- https://lionheartadvertising.com/locations/ocean-ridge-briny-breezes-manalapan-fl
+- https://lionheartadvertising.com/locations/deerfield-beach-lighthouse-point-fl
+- https://lionheartadvertising.com/locations/lake-worth-beach-greenacres-fl
+- https://lionheartadvertising.com/locations/coral-springs-parkland-fl
+- https://lionheartadvertising.com/locations/wellington-royal-palm-beach-fl
+- https://lionheartadvertising.com/locations/pompano-beach-coconut-creek-fl
+- https://lionheartadvertising.com/locations/west-palm-beach-palm-beach-fl
+
+### 20 Service-Mapped Strategy Blog Articles
+- https://lionheartadvertising.com/blog/what-is-lead-generation-comprehensive-guide
+- https://lionheartadvertising.com/blog/benefits-of-bing-ads-microsoft-advertising-guide
+- https://lionheartadvertising.com/blog/measuring-lead-generation-effectiveness-metrics-guide
+- https://lionheartadvertising.com/blog/lead-generation-metrics-customer-experience
+- https://lionheartadvertising.com/blog/how-to-rank-in-chatgpt-perplexity-google-ai-overviews
+- https://lionheartadvertising.com/blog/llms-txt-schema-markup-guide-for-local-businesses
+- https://lionheartadvertising.com/blog/why-missed-calls-cost-local-businesses-thousands-ai-voice-fix
+- https://lionheartadvertising.com/blog/bilingual-ai-receptionist-60-second-missed-call-text-back
+- https://lionheartadvertising.com/blog/nextjs-vs-wordpress-core-web-vitals-text-to-html-ratio
+- https://lionheartadvertising.com/blog/high-converting-local-service-landing-page-ux-checklist
+- https://lionheartadvertising.com/blog/local-seo-google-map-pack-20-mile-radius-monmouth-county
+- https://lionheartadvertising.com/blog/earned-backlinks-digital-pr-vs-spammy-link-building
+- https://lionheartadvertising.com/blog/how-ap-style-press-releases-boost-geo-brand-citations
+- https://lionheartadvertising.com/blog/corporate-brand-identity-trust-signals-higher-conversion
+- https://lionheartadvertising.com/blog/rebranding-without-losing-google-rankings-or-local-equity
+- https://lionheartadvertising.com/blog/custom-ai-employees-crm-automation-small-business-roi
+- https://lionheartadvertising.com/blog/when-to-build-custom-web-app-vs-off-the-shelf-saas
+- https://lionheartadvertising.com/blog/video-seo-youtube-schema-local-business-lead-generation
+- https://lionheartadvertising.com/blog/short-form-commercial-video-ads-that-actually-convert
+- https://lionheartadvertising.com/blog/human-voice-content-clusters-beating-generic-ai-slop
+
+### 9 Free DIY Outsourcing Guides
+- https://lionheartadvertising.com/diy/claim-google-map
+- https://lionheartadvertising.com/diy/clean-phone-number
+- https://lionheartadvertising.com/diy/image-optimization
+- https://lionheartadvertising.com/diy/keyword-research
+- https://lionheartadvertising.com/diy/lead-generation
+- https://lionheartadvertising.com/diy/local-ads-video
+- https://lionheartadvertising.com/diy/local-seo
+- https://lionheartadvertising.com/diy/on-page
+- https://lionheartadvertising.com/diy/write-press-release

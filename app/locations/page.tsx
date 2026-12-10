@@ -1,23 +1,37 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildImageObjectSchema, getHeroImage, type ImageManifestKey } from '@/lib/hero-images'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
-import { atlanticHighlandsLocations } from '@/lib/locations-data'
+import { PageHero } from '@/components/page-hero'
+import {
+  atlanticHighlandsLocations,
+  delrayBeachLocations,
+  type GeoLocationData,
+} from '@/lib/locations-data'
+import { InterlinkMesh } from '@/components/interlink-mesh'
 
 const siteUrl = SITE_URL
+const hero = getHeroImage('hero-locations')
+const pageUrl = `${siteUrl}/locations`
 
 export const metadata: Metadata = buildPageMetadata({
   path: '/locations',
-  title: 'Atlantic Highlands & Monmouth County NJ Service Areas',
+  title: 'NJ & Delray Beach FL Geo-Circumference Service Areas',
   description:
-    'Explore our 20-mile Monmouth County SEO, AEO, GEO & AI Voice service area centered on Atlantic Highlands, NJ 07716—covering 12 core NJ hubs.',
+    'Explore Lion Heart Advertising’s dual 20-mile SEO, AEO, GEO & AI Voice service areas around Atlantic Highlands, NJ (12 hubs) and Delray Beach, FL (12 hubs).',
+  image: hero.publicPath,
+  imageAlt: hero.alt,
 })
 
-const innerRing = atlanticHighlandsLocations.filter((l) => l.ring === 'Inner Ring (0–6 Miles)')
-const outerRing = atlanticHighlandsLocations.filter((l) => l.ring === 'Outer Ring (6–15 Miles)')
+const njInnerRing = atlanticHighlandsLocations.filter((l) => l.ring === 'Inner Ring (0–6 Miles)')
+const njOuterRing = atlanticHighlandsLocations.filter((l) => l.ring !== 'Inner Ring (0–6 Miles)')
 
-const extendedTowns = [
+const flInnerRing = delrayBeachLocations.filter((l) => l.ring === 'Inner Ring (0–6 Miles)')
+const flOuterRing = delrayBeachLocations.filter((l) => l.ring !== 'Inner Ring (0–6 Miles)')
+
+const extendedNjTowns = [
   'Little Silver (07739)',
   'Oceanport (07757)',
   'Locust (07760)',
@@ -36,25 +50,118 @@ const extendedTowns = [
   'Manasquan (07736)',
 ]
 
+const extendedFlTowns = [
+  'Gulf Stream (33483)',
+  'Briny Breezes (33435)',
+  'Lantana (33462)',
+  'Hypoluxo Island (33462)',
+  'Lake Clarke Shores (33406)',
+  'Palm Springs (33461)',
+  'Hillsboro Beach (33062)',
+  'Margate (33063)',
+  'Tamarac (33321)',
+  'Loxahatchee (33470)',
+  'Palm Beach Gardens (33410)',
+  'Riviera Beach (33404)',
+  'Singer Island (33404)',
+  'West Boca Raton (33498)',
+]
+
+const locationHubFaqs = [
+  {
+    question: 'Why does Lion Heart build 20-mile geo-circumferences around both Atlantic Highlands, NJ and Delray Beach, FL?',
+    answer:
+      'Anchored at 66 West Washington Ave, Atlantic Highlands, NJ 07716 and 2235 Spring Harbor Drive, Delray Beach, FL 33445, our clients rarely serve a single zip code. Building authentic, corridor-specific authority across neighboring towns overcomes Google Maps proximity limits and earns named ChatGPT and Perplexity citations across Monmouth County, Palm Beach County, and North Broward County.',
+  },
+  {
+    question: 'Which South Florida cities are covered around your Delray Beach, FL hub?',
+    answer:
+      'Our 20-mile Delray Beach circumference spans 12 dedicated hubs: Delray Beach, Highland Beach & Gulf Stream, West Delray & Delray Marketplace, Boynton Beach, Boca Raton, Ocean Ridge / Lantana / Manalapan, Deerfield Beach & Lighthouse Point, Lake Worth Beach & Greenacres, Parkland & Coral Springs, Wellington & Royal Palm Beach, Pompano Beach & Coconut Creek, and West Palm Beach & Palm Beach Island.',
+  },
+  {
+    question: 'Does your 24/7 AI Voice Receptionist support bilingual callers across NJ and South Florida?',
+    answer:
+      'Yes. Our 24/7 AI Voice Receptionist handles fluent English and Spanish conversations naturally in under two rings, books estimates or appointments directly into your calendar, and triggers under-60-second missed-call SMS text-back across both Monmouth County and Palm Beach / Broward County.',
+  },
+  {
+    question: 'Do your local NJ or FL campaigns require long-term contracts?',
+    answer:
+      'Never. Every local plan starts month-to-month at $499/mo (AI Voice & Local Map Pack Rescue) or $995/mo (Full Next.js SEO + AEO + GEO Engine) with 100% client ownership of your domain, website, reviews, and lead records.',
+  },
+]
+
+function LocationCard({ loc, accent }: { loc: GeoLocationData; accent: 'blue' | 'orange' }) {
+  const locImg = getHeroImage(`loc-${loc.slug}` as ImageManifestKey)
+  const badgeClass =
+    accent === 'blue'
+      ? 'rounded-full bg-[#0504aa]/10 px-2.5 py-0.5 text-[#0504aa]'
+      : 'rounded-full bg-[#ec7834]/12 px-2.5 py-0.5 text-[#d4621f]'
+
+  return (
+    <article className="lh-card lh-card-hover flex flex-col justify-between overflow-hidden">
+      <div>
+        <Link href={`/locations/${loc.slug}`} className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]">
+          <img
+            src={locImg.publicPath}
+            alt={locImg.alt}
+            width={1280}
+            height={720}
+            loading="lazy"
+            decoding="async"
+            className="h-full w-full object-cover"
+          />
+        </Link>
+        <div className="p-6 pb-0">
+          <div className="flex items-center justify-between gap-2 font-mono text-[0.68rem] font-bold">
+            <span className="uppercase text-[#8c742b]">{loc.distanceFromHQ}</span>
+            <span className={badgeClass}>{loc.zipCodes.slice(0, 2).join(', ')}</span>
+          </div>
+          <h3 className="mt-3 text-xl font-bold text-[#071a2f]">
+            <Link href={`/locations/${loc.slug}`} className="hover:text-[#0504aa]">
+              {loc.name}
+            </Link>
+          </h3>
+          <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">{loc.heroLead}</p>
+        </div>
+      </div>
+      <div className="p-6 pt-5">
+        <Link href={`/locations/${loc.slug}`} className="text-sm font-bold text-[#0504aa] hover:text-[#ec7834]">
+          {`View ${loc.shortName} SEO & AI Guide\u00A0↗`}
+        </Link>
+      </div>
+    </article>
+  )
+}
+
 export default function LocationsPage() {
   const structuredData = {
     '@context': 'https://schema.org',
     '@graph': [
       {
         '@type': 'CollectionPage',
-        '@id': `${siteUrl}/locations#webpage`,
-        url: `${siteUrl}/locations`,
-        name: 'Atlantic Highlands, NJ 20-Mile Geo-Circumference Service Areas',
+        '@id': `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: 'Atlantic Highlands NJ & Delray Beach FL 20-Mile Geo-Circumference Service Areas',
         description:
-          'Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AI Optimization (AIO), and 24/7 AI Voice marketing across Atlantic Highlands and Monmouth County, NJ.',
+          'Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AI Optimization (AIO), and 24/7 bilingual AI Voice across Monmouth County NJ and Palm Beach / North Broward FL.',
         isPartOf: { '@id': `${siteUrl}/#website` },
+        primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
       },
+      buildImageObjectSchema('hero-locations', pageUrl),
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
-          { '@type': 'ListItem', position: 2, name: 'NJ Service Areas', item: `${siteUrl}/locations` },
+          { '@type': 'ListItem', position: 2, name: 'Service Areas', item: pageUrl },
         ],
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: locationHubFaqs.map((f) => ({
+          '@type': 'Question',
+          name: f.question,
+          acceptedAnswer: { '@type': 'Answer', text: f.answer },
+        })),
       },
     ],
   }
@@ -66,230 +173,229 @@ export default function LocationsPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <SiteHeader />
-      <main className="min-h-screen bg-background pt-16 text-foreground lg:pt-24">
-        {/* Hero */}
-        <section className="border-b border-[#8c742b]/30 bg-gradient-to-br from-[#0b132b] via-[#0b3655] to-[#0504aa] py-16 text-white lg:py-24">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="mx-auto max-w-4xl text-center">
-              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#dd9933]">
-                PRIMARY GEO TARGET // 20-MILE MONMOUTH COUNTY CIRCUMFERENCE
+      <main id="main-content">
+        <PageHero
+          imageKey="hero-locations"
+          breadcrumbs={[
+            { label: 'Home', href: '/' },
+            { label: 'NJ & FL Service Areas' },
+          ]}
+          eyebrow="DUAL 20-MILE GEO CIRCUMFERENCES // NEW JERSEY HQ & SOUTH FLORIDA HUB"
+          title="Atlantic Highlands, NJ & Delray Beach, FL Service Areas"
+          lead="Operating from two verified coastal hubs—66 West Washington Ave in Atlantic Highlands, NJ (07716) and 2235 Spring Harbor Drive in Delray Beach, FL (33445)—we engineer Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and 24/7 bilingual AI Voice across 24 core town hubs."
+          primaryCta={{ label: 'Delray Beach FL Hub (33445) ↗', href: '/locations/delray-beach-fl' }}
+          secondaryCta={{ label: 'Atlantic Highlands NJ HQ (07716) ↗', href: '/locations/atlantic-highlands-nj' }}
+        />
+
+        {/* Quick Dual-Hub Jump Selector */}
+        <section className="lh-section-tint">
+          <div className="lh-wrap grid gap-6 md:grid-cols-2">
+            <div className="lh-card border-l-4 border-l-[#ec7834] p-6">
+              <p className="lh-eyebrow">SOUTH FLORIDA REGIONAL HUB // 12 TOWN HUBS</p>
+              <h2 className="mt-2 text-2xl font-bold text-[#071a2f]">Delray Beach, FL 20-Mile Circumference</h2>
+              <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">
+                2235 Spring Harbor Drive, Delray Beach, FL 33445 — covering Palm Beach &amp; North Broward County from West Palm Beach &amp; Wellington down through Boca Raton, Parkland, and Pompano Beach.
               </p>
-              <h1 className="mt-4 text-balance text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
-                Atlantic Highlands, NJ &amp; Surrounding Monmouth County Service Areas
-              </h1>
-              <p className="mt-6 text-pretty text-lg leading-relaxed text-white/85">
-                Anchored at <strong>66 West Washington Ave, Atlantic Highlands, NJ 07716</strong>, we engineer local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and 24/7 AI Voice call capture radiating outward across the Bayshore, Two River Peninsula, Route 35, Route 36, and the Jersey Shore.
-              </p>
-              <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-                <Link
-                  href="/locations/atlantic-highlands-nj"
-                  className="rounded-full bg-[#ec7834] px-6 py-3 text-sm font-bold text-white shadow hover:bg-[#d4621f]"
-                >
-                  Atlantic Highlands HQ Hub (07716) ↗
-                </Link>
-                <a
-                  href="tel:7327574841"
-                  className="rounded-full border border-white/25 bg-white/10 px-6 py-3 text-sm font-semibold text-white hover:bg-white/20"
-                >
-                  (732) 757-4841
+              <div className="mt-4 flex flex-wrap gap-3">
+                <a href="#delray-beach-fl" className="lh-btn-primary">
+                  Browse 12 FL Hubs ↓
                 </a>
+                <Link href="/locations/delray-beach-fl" className="lh-btn-outline">
+                  Delray Beach Guide ↗
+                </Link>
+              </div>
+            </div>
+
+            <div className="lh-card border-l-4 border-l-[#0504aa] p-6">
+              <p className="lh-eyebrow">NEW JERSEY HEADQUARTERS // 12 TOWN HUBS</p>
+              <h2 className="mt-2 text-2xl font-bold text-[#071a2f]">Atlantic Highlands, NJ 20-Mile Circumference</h2>
+              <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">
+                66 West Washington Ave, Atlantic Highlands, NJ 07716 — covering the Bayshore, Two River Peninsula, Red Bank, Middletown, Holmdel, Long Branch, Colts Neck, and Asbury Park.
+              </p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                <a href="#atlantic-highlands-nj" className="lh-btn-primary">
+                  Browse 12 NJ Hubs ↓
+                </a>
+                <Link href="/locations/atlantic-highlands-nj" className="lh-btn-outline">
+                  Atlantic Highlands Guide ↗
+                </Link>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Inner Ring 0-6 Miles */}
-        <section className="border-b border-[#0504aa]/15 bg-white py-16 lg:py-20">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        {/* REGION 1: DELRAY BEACH, FL 20-MILE CIRCUMFERENCE */}
+        <section id="delray-beach-fl" className="lh-section">
+          <div className="lh-wrap">
             <div className="max-w-3xl">
-              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
-                RING 01 // 0 TO 6 MILES FROM 66 WEST WASHINGTON AVE
-              </p>
-              <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#0504aa] sm:text-4xl">
-                Immediate Bayshore &amp; Two River Circumference
-              </h2>
-              <p className="mt-3 text-base text-[#0b3655]/85">
-                Our closest neighbors along Route 36, First Avenue, the Navesink River, Oceanic Bridge, and Broad Street—within 12 minutes of our Atlantic Highlands headquarters.
+              <p className="lh-eyebrow">FLORIDA RING 01 // 0 TO 6 MILES FROM 2235 SPRING HARBOR DR, DELRAY BEACH</p>
+              <h2 className="lh-h2">Delray Beach, Boca Raton &amp; Boynton Inner Circumference</h2>
+              <p className="mt-3 text-base text-[#3f5368]">
+                Our immediate South Palm Beach corridors along Atlantic Avenue, Linton Boulevard, State Road A1A, West Atlantic &amp; Jog Road, Boynton Harbor, Mizner Park, Glades Road, and Manalapan.
               </p>
             </div>
-
             <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-              {innerRing.map((loc) => (
-                <article
-                  key={loc.slug}
-                  className="flex flex-col justify-between rounded-2xl border border-[#0504aa]/15 bg-[#f6f7f9] p-6 transition-all hover:border-[#0504aa]/40 hover:shadow-md"
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#8c742b]">
-                        {loc.distanceFromHQ}
-                      </span>
-                      <span className="rounded-full bg-[#0504aa]/10 px-2.5 py-0.5 font-mono text-[0.68rem] font-semibold text-[#0504aa]">
-                        {loc.zipCodes.slice(0, 2).join(', ')}
-                      </span>
-                    </div>
-                    <h3 className="mt-3 text-xl font-bold text-[#0b3655]">
-                      <Link href={`/locations/${loc.slug}`} className="hover:text-[#0504aa]">
-                        {loc.name}
-                      </Link>
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-[#0b3655]/80">
-                      {loc.heroLead}
-                    </p>
-                  </div>
-                  <div className="mt-5 border-t border-[#0504aa]/10 pt-4">
-                    <Link
-                      href={`/locations/${loc.slug}`}
-                      className="text-sm font-bold text-[#0504aa] hover:text-[#ec7834]"
-                    >
-                      View {loc.shortName} SEO &amp; AI Guide ↗
-                    </Link>
-                  </div>
-                </article>
+              {flInnerRing.map((loc) => (
+                <LocationCard key={loc.slug} loc={loc} accent="orange" />
               ))}
             </div>
           </div>
         </section>
 
-        {/* Outer Ring 6-15 Miles */}
-        <section className="border-b border-[#0504aa]/15 bg-[#f4f4f4] py-16 lg:py-20">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        <section className="lh-section-tint">
+          <div className="lh-wrap">
             <div className="max-w-3xl">
-              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
-                RING 02 // 6 TO 15 MILES ACROSS MONMOUTH COUNTY
-              </p>
-              <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#0504aa] sm:text-4xl">
-                Core Monmouth County Commercial Corridors
-              </h2>
-              <p className="mt-3 text-base text-[#0b3655]/85">
-                Expanding outward along Bell Works in Holmdel, Route 35, Fort Monmouth &amp; Exit 105, Pier Village in Long Branch, Bayshore Exit 117, Route 9/18/34, and Cookman Avenue in Asbury Park.
+              <p className="lh-eyebrow">FLORIDA RING 02 // 6 TO 18 MILES ACROSS PALM BEACH &amp; NORTH BROWARD</p>
+              <h2 className="lh-h2">West Palm Beach, Wellington, Parkland &amp; North Broward Corridors</h2>
+              <p className="mt-3 text-base text-[#3f5368]">
+                Expanding across Hillsboro Boulevard &amp; Lighthouse Point, Lake Avenue in Lake Worth Beach, Parkland &amp; Coral Springs, Wellington’s equestrian estates, Pompano Beach &amp; Coconut Creek, and Wall Street South &amp; Worth Avenue.
               </p>
             </div>
-
             <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-              {outerRing.map((loc) => (
-                <article
-                  key={loc.slug}
-                  className="flex flex-col justify-between rounded-2xl border border-[#0504aa]/15 bg-white p-6 transition-all hover:border-[#0504aa]/40 hover:shadow-md"
-                >
-                  <div>
-                    <div className="flex items-center justify-between gap-2">
-                      <span className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#8c742b]">
-                        {loc.distanceFromHQ}
-                      </span>
-                      <span className="rounded-full bg-[#ec7834]/12 px-2.5 py-0.5 font-mono text-[0.68rem] font-semibold text-[#d4621f]">
-                        {loc.zipCodes.slice(0, 2).join(', ')}
-                      </span>
-                    </div>
-                    <h3 className="mt-3 text-xl font-bold text-[#0b3655]">
-                      <Link href={`/locations/${loc.slug}`} className="hover:text-[#0504aa]">
-                        {loc.name}
-                      </Link>
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-[#0b3655]/80">
-                      {loc.heroLead}
-                    </p>
-                  </div>
-                  <div className="mt-5 border-t border-[#0504aa]/10 pt-4">
-                    <Link
-                      href={`/locations/${loc.slug}`}
-                      className="text-sm font-bold text-[#0504aa] hover:text-[#ec7834]"
-                    >
-                      View {loc.shortName} SEO &amp; AI Guide ↗
-                    </Link>
-                  </div>
-                </article>
+              {flOuterRing.map((loc) => (
+                <LocationCard key={loc.slug} loc={loc} accent="blue" />
               ))}
             </div>
 
-            {/* Extended 15-20 Mile Communities */}
-            <div className="mt-12 rounded-2xl border border-[#0504aa]/15 bg-white p-8">
-              <h3 className="text-lg font-bold text-[#0504aa]">
-                Additional Communities Inside Our 20-Mile Atlantic Highlands Circumference
+            <div className="lh-card mt-12 p-7 sm:p-8">
+              <h3 className="text-lg font-bold text-[#071a2f]">
+                Additional Communities Inside Our 20-Mile Delray Beach, FL Circumference
               </h3>
-              <p className="mt-2 text-sm text-[#0b3655]/80">
-                We also build hyper-local Google Map Pack, AEO, GEO, and 24/7 AI Voice campaigns for businesses across these neighboring Monmouth County and Jersey Shore zip codes—plus our regional Florida hub in <strong>Delray Beach, FL (33445)</strong> and metro office in <strong>Newark, NJ (07104)</strong>.
+              <p className="mt-2 text-sm text-[#3f5368]">
+                Beyond our 12 primary South Florida hubs, we execute Local SEO, Google Business Profile Map Pack expansion, ChatGPT GEO, and bilingual 24/7 AI Voice campaigns across these neighboring Palm Beach and Broward County communities:
               </p>
               <div className="mt-4 flex flex-wrap gap-2">
-                {extendedTowns.map((town) => (
-                  <span
-                    key={town}
-                    className="rounded-full border border-[#0504aa]/15 bg-[#f6f7f9] px-3 py-1 text-xs font-semibold text-[#0b3655]"
-                  >
-                    {town}
-                  </span>
+                {extendedFlTowns.map((town) => (
+                  <span key={town} className="lh-pill">{town}</span>
                 ))}
               </div>
             </div>
           </div>
         </section>
 
-        {/* Long-Form Human-Written Editorial Guide (Boosts Text/HTML Ratio & AEO/GEO Authority) */}
-        <section className="bg-white py-20">
-          <div className="mx-auto max-w-4xl px-4 sm:px-6">
-            <article className="lh-prose">
-              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
-                MONMOUTH COUNTY GEO-CIRCUMFERENCE PLAYBOOK
+        {/* REGION 2: ATLANTIC HIGHLANDS, NJ 20-MILE CIRCUMFERENCE */}
+        <section id="atlantic-highlands-nj" className="lh-section">
+          <div className="lh-wrap">
+            <div className="max-w-3xl">
+              <p className="lh-eyebrow">NEW JERSEY RING 01 // 0 TO 6 MILES FROM 66 WEST WASHINGTON AVE, 07716</p>
+              <h2 className="lh-h2">Atlantic Highlands, Bayshore &amp; Two River Circumference</h2>
+              <p className="mt-3 text-base text-[#3f5368]">
+                Our closest Monmouth County neighbors along Route 36, First Avenue, the Navesink River, Oceanic Bridge, and Broad Street—within 12 minutes of our New Jersey headquarters.
               </p>
-              <h2>How Geo-Circumference SEO, AEO, GEO, and AIO Actually Work Around Atlantic Highlands, NJ</h2>
-              <p>
-                If you run a service business, medical clinic, restaurant, or B2B firm anywhere within twenty miles of Atlantic Highlands, you already know how bizarrely local Monmouth County geography feels. Two towns separated by a three-minute bridge crossing—like Atlantic Highlands and Rumson, or Highlands and Sea Bright, or Middletown and Red Bank—have totally different customer habits, price sensitivities, and search patterns. Yet most digital marketing agencies treat the entire county like one generic spreadsheet, slapping a handful of city names into a footer and calling it &ldquo;local SEO.&rdquo;
-              </p>
-              <p>
-                That shortcut stopped working years ago on Google, and it fails even harder on modern AI Answer Engines like ChatGPT Search, Perplexity, Google AI Overviews, Gemini, and Claude. When a homeowner in Navesink, a commuter waiting at the Atlantic Highlands Seastreak Ferry, or an office director inside Bell Works asks an AI assistant who to hire nearby, the model does not reward keyword stuffing. It cross-checks verifiable geographic entities, real street and corridor context, consistent Google Business Profile data, customer review depth, fast technical architecture, and genuinely helpful long-form explanations written by real people who know the territory.
-              </p>
-              <blockquote>
-                <strong>The Honest Benchmark:</strong> Legacy agencies in Red Bank and northern Monmouth County routinely ask local businesses for $5,000 to $15,000 a month on 12-month contracts plus $20,000+ for a WordPress redesign. Lion Heart Advertising automates the technical SEO, AEO, GEO, and AIO stack inside a fast Next.js foundation—paired with a 24/7 bilingual AI Voice Receptionist—starting at $499 to $995/month with zero lock-in.
-              </blockquote>
-
-              <h3>Why We Anchor Every Campaign on Four Search &amp; Conversion Layers</h3>
-              <p>
-                Search discovery in Monmouth County no longer lives inside a single box. To dominate your service radius around Atlantic Highlands without overpaying for Google Ads clicks, all four layers have to reinforce one another:
-              </p>
-              <ul>
-                <li>
-                  <strong>Local &amp; Technical SEO:</strong> Clean semantic HTML5, high text-to-HTML ratios, sub-second mobile Core Web Vitals, accurate Google Business Profile categories, and hyper-local internal link architecture tying your core services to real Monmouth County towns and zip codes.
-                </li>
-                <li>
-                  <strong>Answer Engine Optimization (AEO):</strong> Clear, direct, zero-fluff answers to the exact pricing, timeline, licensing, and local service questions Monmouth County residents ask Google AI Overviews and voice search—backed by validated FAQPage, Service, and Offer JSON-LD schema.
-                </li>
-                <li>
-                  <strong>Generative Engine Optimization (GEO):</strong> Distinct local authority pages, original case study proof (like our 300% organic rank increase and $50+ CPA drop for roofing clients), and consistent third-party reputation signals so ChatGPT, Perplexity, and Gemini recommend your company by name instead of a national franchise.
-                </li>
-                <li>
-                  <strong>AI Optimization (AIO) &amp; 24/7 Call Capture:</strong> Open AI crawler directives in robots.txt, structured llms.txt documentation, and a live 24/7 bilingual English &amp; Spanish AI Voice Receptionist with under-60-second missed-call text-back. Because ranking #1 on Google Maps or getting recommended by ChatGPT means nothing if the customer dials your number at 6:15 PM and hits a voicemail inbox.
-                </li>
-              </ul>
-
-              <h3>Stop Paying Retainers for Maintenance—Reinvest Where Humans Still Win</h3>
-              <p>
-                Once your website architecture, geo-circumference entity graph, and 24/7 AI call capture are engineered properly, you stop bleeding thousands of dollars a month on repetitive technical busywork. You keep that margin in your business—or redirect a slice of it into the human-led channels that compound authority for years: earned Digital PR, local Monmouth County sponsorships, genuine community storytelling, and authoritative backlinks that no algorithm update can wipe out.
-              </p>
-              <p>
-                Want to see how your business currently shows up across Google Maps, ChatGPT, and after-hours call handling in Atlantic Highlands and your surrounding towns? Run our{' '}
-                <Link href="/#ai-audit">Free Instant AI &amp; AEO Visibility Scanner</Link>, browse your exact town guide above, or call our Atlantic Highlands office directly at{' '}
-                <a href="tel:7327574841">(732) 757-4841</a>.
-              </p>
-            </article>
-
-            <div className="mt-12 flex flex-col items-center justify-between gap-4 rounded-2xl bg-[#0b3655] p-8 text-white sm:flex-row">
-              <div>
-                <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#dd9933]">
-                  MONTH-TO-MONTH • ZERO LOCK-IN • 100% ROI FOCUS
-                </p>
-                <p className="mt-1 text-xl font-bold">
-                  Ready to own your 20-mile Monmouth County radius?
-                </p>
-              </div>
-              <Link
-                href="/contact"
-                className="shrink-0 rounded-full bg-[#ec7834] px-6 py-3.5 text-sm font-bold text-white shadow hover:bg-[#d4621f]"
-              >
-                Book Your Local Audit ↗
-              </Link>
+            </div>
+            <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {njInnerRing.map((loc) => (
+                <LocationCard key={loc.slug} loc={loc} accent="blue" />
+              ))}
             </div>
           </div>
         </section>
+
+        <section className="lh-section-tint">
+          <div className="lh-wrap">
+            <div className="max-w-3xl">
+              <p className="lh-eyebrow">NEW JERSEY RING 02 // 6 TO 15 MILES ACROSS MONMOUTH COUNTY</p>
+              <h2 className="lh-h2">Core Monmouth County Commercial Corridors</h2>
+              <p className="mt-3 text-base text-[#3f5368]">
+                Expanding outward along Bell Works in Holmdel, Route 35, Fort Monmouth &amp; Exit 105, Pier Village in Long Branch, Bayshore Exit 117, Route 9/18/34, and Cookman Avenue in Asbury Park.
+              </p>
+            </div>
+            <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {njOuterRing.map((loc) => (
+                <LocationCard key={loc.slug} loc={loc} accent="orange" />
+              ))}
+            </div>
+
+            <div className="lh-card mt-12 p-7 sm:p-8">
+              <h3 className="text-lg font-bold text-[#071a2f]">
+                Additional Communities Inside Our 20-Mile Atlantic Highlands, NJ Circumference
+              </h3>
+              <p className="mt-2 text-sm text-[#3f5368]">
+                We also build hyper-local Google Map Pack, AEO, GEO, and 24/7 AI Voice campaigns across these neighboring Monmouth County and Jersey Shore zip codes—plus our metro office in <strong>Newark, NJ (07104)</strong>:
+              </p>
+              <div className="mt-4 flex flex-wrap gap-2">
+                {extendedNjTowns.map((town) => (
+                  <span key={town} className="lh-pill">{town}</span>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Human-Written Dual-Coast Geo-Circumference Playbook */}
+        <section className="lh-section">
+          <div className="lh-wrap-narrow">
+            <article className="lh-prose">
+              <p className="lh-eyebrow">DUAL-COAST GEO-CIRCUMFERENCE PLAYBOOK</p>
+              <h2>How 20-Mile Geo-Circumference SEO, AEO, GEO &amp; AIO Work Across New Jersey and South Florida</h2>
+              <p>
+                Whether you run a roofing crew out of Delray Beach serving Boca Raton and Boynton Beach, a medical practice off Glades Road, a waterfront restaurant in Highlands, or a B2B studio near Bell Works in Holmdel, local search obeys the same unforgiving law: buyers search town by town, corridor by corridor, and expect immediate answers. Yet most agencies treat an entire county like a single generic keyword list—leaving profitable neighboring zip codes wide open to national franchises.
+              </p>
+              <p>
+                In South Florida, buyer behavior adds two crucial twists: massive winter seasonal population shifts across Palm Beach and North Broward counties, and relentless multilingual demand where fluent English and Spanish communication makes or breaks conversion rates. In Monmouth County, tight-knit bridge crossings separate very different markets—from Two River luxury estates in Rumson to high-velocity Route 35 commercial corridors in Middletown and Eatontown.
+              </p>
+              <p>
+                When a homeowner in Highland Beach, an executive near Flagler Drive in West Palm Beach, or a family in Red Bank asks Google Maps, Google AI Overviews, ChatGPT, or Perplexity who to hire nearby, the algorithm evaluates verified geographic entities, real corridor context, consistent Google Business Profile data, geo-EXIF/XMP photography, review depth, sub-second Next.js performance, and authentic long-form expertise written by people who genuinely know the territory.
+              </p>
+              <blockquote>
+                <strong>The Honest Benchmark:</strong> Legacy Boca Raton, West Palm Beach, and Red Bank agencies routinely demand $5,000 to $15,000/month on 12-month contracts plus $20,000+ for slow WordPress rebuilds. Lion Heart automates technical SEO, AEO, GEO, and AIO inside fast Next.js architecture—paired with a 24/7 bilingual AI Voice Receptionist—starting at $499 to $995/month with zero lock-in.
+              </blockquote>
+              <h3>Why Four Synchronized Layers Outperform Legacy Single-Channel Retainers</h3>
+              <ul>
+                <li>
+                  <strong>Local &amp; Technical SEO:</strong> Clean semantic HTML5, high text-to-HTML ratios, 100/100 mobile Core Web Vitals, verified EXIF/XMP geo-tagged photography, accurate Google Business Profile categories, and hyper-local internal link equity across every surrounding town.
+                </li>
+                <li>
+                  <strong>Answer Engine Optimization (AEO):</strong> Direct, honest answers to local pricing, coastal permitting, timeline, and credential questions backed by validated FAQPage, Service, GeoCircle, and Offer JSON-LD schema.
+                </li>
+                <li>
+                  <strong>Generative Engine Optimization (GEO):</strong> Distinct, human-voiced local authority pages, verifiable South Florida &amp; NJ case studies (such as AASTRO Roofing’s +300% organic rank lift and &gt;$50 CPA drop), and earned Digital PR so ChatGPT, Perplexity, and Gemini recommend your company by name.
+                </li>
+                <li>
+                  <strong>AI Optimization (AIO) &amp; 24/7 Bilingual Call Capture:</strong> Open AI crawler access in robots.txt, 100%-parity llms.txt documentation, and a 24/7 bilingual English/Spanish AI Voice Receptionist with under-60-second missed-call text-back so high-intent calls never go to voicemail.
+                </li>
+              </ul>
+            </article>
+
+            <div className="mt-14 border-t border-[#071a2f]/10 pt-12">
+              <p className="lh-eyebrow">TERRITORY FAQ</p>
+              <h2 className="lh-h2">Common Questions About Our NJ &amp; FL Coverage</h2>
+              <div className="lh-faq-list mt-6">
+                {locationHubFaqs.map((faq, idx) => (
+                  <details key={faq.question} className="lh-faq" open={idx === 0}>
+                    <summary>{faq.question}</summary>
+                    <p>{faq.answer}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <InterlinkMesh
+          eyebrow="LOCAL SEO & AI SEARCH PLAYBOOKS"
+          heading="Recommended Guides for NJ & South Florida Owners"
+          links={[
+            {
+              href: '/blog/bilingual-ai-receptionist-60-second-missed-call-text-back',
+              tag: 'Bilingual AI Voice',
+              title: 'Bilingual AI Voice Receptionists & 60-Second Missed-Call Text-Back',
+              description: 'Double local booking rates across Palm Beach, Broward, and Monmouth County.',
+            },
+            {
+              href: '/blog/local-seo-google-map-pack-20-mile-radius-monmouth-county',
+              tag: '20-Mile Map Pack',
+              title: 'How to Expand Your Google Map Pack Visibility Across 20 Miles',
+              description: 'Overcome proximity limits with authentic town hubs, geo-EXIF photos, and review velocity.',
+            },
+            {
+              href: '/blog/how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
+              tag: 'AEO / GEO',
+              title: 'How Local Businesses Win ChatGPT & Perplexity Recommendations',
+              description: 'Become the #1 named recommendation when NJ & South Florida buyers prompt AI.',
+            },
+          ]}
+        />
       </main>
       <SiteFooter />
     </>

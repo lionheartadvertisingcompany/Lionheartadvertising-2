@@ -2,9 +2,12 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildImageObjectSchema, getHeroImage, type ImageManifestKey } from '@/lib/hero-images'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
-import { atlanticHighlandsLocations, locationsBySlug } from '@/lib/locations-data'
+import { PageHero } from '@/components/page-hero'
+import { allLocations, locationsBySlug } from '@/lib/locations-data'
+import { getBlogPostsByLocation } from '@/lib/blog-data'
 
 const siteUrl = SITE_URL
 
@@ -13,7 +16,7 @@ interface PageProps {
 }
 
 export async function generateStaticParams() {
-  return atlanticHighlandsLocations.map((loc) => ({ slug: loc.slug }))
+  return allLocations.map((loc) => ({ slug: loc.slug }))
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
@@ -21,12 +24,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const loc = locationsBySlug[slug]
   if (!loc) return {}
 
+  const hero = getHeroImage(`loc-${loc.slug}` as ImageManifestKey)
   return buildPageMetadata({
     path: `/locations/${loc.slug}`,
     title: loc.metaTitle,
     description: loc.metaDesc,
     type: 'article',
-    imageAlt: loc.h1,
+    image: hero.publicPath,
+    imageAlt: hero.alt,
   })
 }
 
@@ -37,10 +42,10 @@ export default async function LocationDetailPage({ params }: PageProps) {
     notFound()
   }
 
-  const nearby = loc.nearbySlugs
-    .map((s) => locationsBySlug[s])
-    .filter(Boolean)
-
+  const imageKey = `loc-${loc.slug}` as ImageManifestKey
+  const isFl = loc.state === 'FL'
+  const nearby = loc.nearbySlugs.map((s) => locationsBySlug[s]).filter(Boolean)
+  const relatedBlogs = getBlogPostsByLocation(loc.slug)
   const pageUrl = `${siteUrl}/locations/${loc.slug}`
 
   const structuredData = {
@@ -56,33 +61,7 @@ export default async function LocationDetailPage({ params }: PageProps) {
         about: { '@id': `${siteUrl}/#agency` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
       },
-      {
-        '@type': 'ImageObject',
-        '@id': `${pageUrl}#primaryimage`,
-        url: `${siteUrl}/assets/og-share.jpg`,
-        contentUrl: `${siteUrl}/assets/og-share.jpg`,
-        width: 1200,
-        height: 630,
-        name: `${loc.name} Local SEO, AEO & GEO — Lion Heart Advertising`,
-        caption: `${loc.h1} serving ${loc.name} (${loc.zipCodes.join(', ')}) along ${loc.corridors.join(', ')}.`,
-        creator: { '@id': `${siteUrl}/#agency` },
-        contentLocation: {
-          '@type': 'Place',
-          name: `${loc.name} (${loc.zipCodes.join(', ')})`,
-          address: {
-            '@type': 'PostalAddress',
-            addressLocality: loc.shortName,
-            addressRegion: loc.state,
-            postalCode: loc.zipCodes[0],
-            addressCountry: 'US',
-          },
-          geo: {
-            '@type': 'GeoCoordinates',
-            latitude: loc.lat,
-            longitude: loc.lng,
-          },
-        },
-      },
+      buildImageObjectSchema(imageKey, pageUrl),
       {
         '@type': 'Service',
         '@id': `${pageUrl}#service`,
@@ -116,7 +95,7 @@ export default async function LocationDetailPage({ params }: PageProps) {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
-          { '@type': 'ListItem', position: 2, name: 'NJ Service Areas', item: `${siteUrl}/locations` },
+          { '@type': 'ListItem', position: 2, name: 'Service Areas', item: `${siteUrl}/locations` },
           { '@type': 'ListItem', position: 3, name: loc.name, item: pageUrl },
         ],
       },
@@ -125,10 +104,7 @@ export default async function LocationDetailPage({ params }: PageProps) {
         mainEntity: loc.faqs.map((faq) => ({
           '@type': 'Question',
           name: faq.question,
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: faq.answer,
-          },
+          acceptedAnswer: { '@type': 'Answer', text: faq.answer },
         })),
       },
     ],
@@ -141,68 +117,41 @@ export default async function LocationDetailPage({ params }: PageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <SiteHeader />
-      <main className="min-h-screen bg-background pt-16 text-foreground lg:pt-24">
-        {/* Hero Banner */}
-        <section className="border-b border-[#8c742b]/30 bg-gradient-to-br from-[#0b132b] via-[#0b3655] to-[#0504aa] py-16 text-white lg:py-24">
-          <div className="mx-auto max-w-5xl px-4 sm:px-6">
-            <nav aria-label="Breadcrumb" className="mb-6 flex flex-wrap items-center gap-2 font-mono text-xs text-white/75">
-              <Link href="/" className="hover:text-[#dd9933]">Home</Link>
-              <span>/</span>
-              <Link href="/locations" className="hover:text-[#dd9933]">NJ Service Areas</Link>
-              <span>/</span>
-              <span className="text-[#dd9933]">{loc.name}</span>
-            </nav>
+      <main id="main-content">
+        <PageHero
+          imageKey={imageKey}
+          breadcrumbs={[
+            { label: 'Home', href: '/' },
+            { label: isFl ? 'FL & NJ Service Areas' : 'NJ & FL Service Areas', href: '/locations' },
+            { label: loc.name },
+          ]}
+          eyebrow={loc.eyebrow}
+          title={loc.h1}
+          lead={loc.heroLead}
+          metaLine={`${loc.distanceFromHQ} • ZIP ${loc.zipCodes.join(', ')} • Coordinates: ${loc.lat.toFixed(4)}, ${loc.lng.toFixed(4)}`}
+          primaryCta={{ label: `Run Free ${loc.shortName} AI & AEO Scan ↗`, href: '/#ai-audit' }}
+          secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
+        />
 
-            <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#dd9933]">
-              {loc.eyebrow}
-            </p>
-            <h1 className="mt-4 text-balance text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
-              {loc.h1}
-            </h1>
-            <p className="mt-6 max-w-3xl text-pretty text-lg leading-relaxed text-white/85">
-              {loc.heroLead}
-            </p>
-
-            <div className="mt-8 flex flex-wrap items-center gap-3">
-              <Link
-                href="/#ai-audit"
-                className="inline-flex items-center gap-2 rounded-full bg-[#ec7834] px-6 py-3.5 text-sm font-bold text-white shadow hover:bg-[#d4621f]"
-              >
-                Run Free {loc.shortName} AI &amp; AEO Scan ↗
-              </Link>
-              <a
-                href="tel:7327574841"
-                className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white hover:bg-white/20"
-              >
-                Call (732) 757-4841
-              </a>
-            </div>
-          </div>
-        </section>
-
-        {/* Quick AEO Direct-Answer Summary & Local Entity Fact Sheet */}
-        <section className="border-b border-[#0504aa]/15 bg-[#f6f7f9] py-12">
-          <div className="mx-auto max-w-5xl px-4 sm:px-6">
-            <div className="grid gap-8 lg:grid-cols-12">
-              <div className="rounded-2xl border border-[#0504aa]/20 bg-white p-6 shadow-sm lg:col-span-7">
-                <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#0504aa]">
-                  DIRECT ANSWER SUMMARY // VERIFIED LOCAL OVERVIEW
-                </p>
-                <p className="mt-3 text-base leading-relaxed text-[#0b3655]">
+        {/* Quick AEO Direct-Answer Summary & Local Territory Snapshot */}
+        <section className="lh-section-tint">
+          <div className="lh-wrap">
+            <div className="grid gap-7 lg:grid-cols-12">
+              <div className="lh-card border-l-4 border-l-[#0504aa] p-6 sm:p-7 lg:col-span-7">
+                <p className="lh-eyebrow">DIRECT ANSWER SUMMARY // VERIFIED LOCAL OVERVIEW</p>
+                <p className="mt-3 text-base leading-relaxed text-[#071a2f]">
                   {loc.directAnswerSummary}
                 </p>
                 <p className="mt-4 font-mono text-xs font-semibold uppercase tracking-wider text-[#8c742b]">
-                  Key Corridors Covered: {loc.corridors.join(' • ')}
+                  Key Corridors: {loc.corridors.join(' • ')}
                 </p>
               </div>
 
-              <div className="rounded-2xl border border-[#8c742b]/30 bg-[#0b3655] p-6 text-white shadow-sm lg:col-span-5">
-                <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#dd9933]">
-                  LOCAL TERRITORY SNAPSHOT
-                </p>
+              <div className="rounded-2xl border border-[#dd9933]/30 bg-[#071a2f] p-6 text-white shadow-sm lg:col-span-5">
+                <p className="lh-eyebrow-gold">LOCAL TERRITORY SNAPSHOT</p>
                 <dl className="mt-4 space-y-2.5 text-sm">
                   <div className="flex justify-between gap-4 border-b border-white/10 pb-2">
-                    <dt className="text-white/75">Distance from NJ HQ</dt>
+                    <dt className="text-white/75">{isFl ? 'Distance from FL Hub' : 'Distance from NJ HQ'}</dt>
                     <dd className="font-semibold text-white">{loc.distanceFromHQ}</dd>
                   </div>
                   <div className="flex justify-between gap-4 border-b border-white/10 pb-2">
@@ -224,8 +173,8 @@ export default async function LocationDetailPage({ params }: PageProps) {
         </section>
 
         {/* Main Long-Form Human-Written Content */}
-        <section className="bg-white py-16 lg:py-20">
-          <div className="mx-auto max-w-4xl px-4 sm:px-6">
+        <section className="lh-section">
+          <div className="lh-wrap-narrow">
             <article className="lh-prose">
               {loc.sections.map((sec) => (
                 <div key={sec.heading}>
@@ -244,10 +193,9 @@ export default async function LocationDetailPage({ params }: PageProps) {
                 </div>
               ))}
 
-              {/* Real AI Prompts & 4-Surface Execution Deep-Dive */}
-              <h2>What {loc.shortName} Buyers Actually Ask Google, ChatGPT &amp; Perplexity</h2>
+              <h2>What Do {loc.shortName} Buyers Actually Ask Google, ChatGPT &amp; Perplexity?</h2>
               <p>
-                Most agencies still write websites around stiff 2012 keyword phrases like &ldquo;best contractor {loc.shortName} NJ&rdquo; repeated twenty times on a thin landing page. Real customers living and working around {loc.corridors[0]} and {loc.corridors[1] || loc.name} do not talk like robots anymore—they speak full, specific questions into their phones and AI assistants. Below are real conversational buyer prompts our AEO, GEO, and AIO engineering targets directly across {loc.zipCodes.join(', ')}:
+                Real customers living and working around {loc.corridors[0]} and {loc.corridors[1] || loc.name} do not search in robotic two-word fragments anymore—they speak full, specific buyer questions into their phones and AI assistants. Below are real conversational prompts our AEO, GEO, and AIO engineering targets across {loc.zipCodes.join(', ')}:
               </p>
               <ul>
                 {loc.aiPromptsTargeted.map((prompt) => (
@@ -256,90 +204,70 @@ export default async function LocationDetailPage({ params }: PageProps) {
                   </li>
                 ))}
               </ul>
-              <p>
-                To earn both top-three Google Map Pack placement and consistent named recommendations across ChatGPT Search, Perplexity, Google AI Overviews, and Claude, your business needs four things working in lockstep: a blazing-fast Next.js web foundation with clean text-to-HTML ratios, structured Schema.org entity proof tied to {loc.name} ({loc.zipCodes.join(', ')}), ongoing 5-star customer review momentum, and a 24/7 bilingual AI Voice Receptionist that answers every phone call in under two rings.
-              </p>
 
               <h3>Industries We Scale Across {loc.name}</h3>
-              <p>
-                From our Monmouth County headquarters at 66 West Washington Ave in Atlantic Highlands, we build high-ROI local acquisition systems across {loc.shortName}&apos;s highest-value categories:
-              </p>
               <ul>
                 {loc.keyIndustries.map((ind) => (
                   <li key={ind}>{ind}</li>
                 ))}
               </ul>
 
-              <h3>Our 30-Day Launch Roadmap for {loc.shortName} Businesses</h3>
-              <p>
-                We hate bloated four-month &ldquo;discovery phases&rdquo; where agencies collect $15,000 before a single phone call rings. Here is exactly how we roll out your local growth engine across {loc.name}:
-              </p>
+              <h3>How Fast Does Our 30-Day Launch Roadmap Deploy in {loc.shortName}?</h3>
               <ol>
                 <li>
-                  <strong>Days 1–5 — Plug Immediate Lead Leaks:</strong> We activate your 24/7 bilingual AI Voice Receptionist and under-60-second missed-call SMS text-back on your existing phone line, audit your Google Business Profile categories and NAP records across {loc.zipCodes.join(', ')}, and launch automated 5-star review capture.
+                  <strong>Days 1–5 — Plug Immediate Lead Leaks:</strong> Activate your{' '}
+                  <Link href="/services/ai-voice-receptionist">24/7 bilingual AI Voice Receptionist &amp; under-60-second missed-call SMS rescue</Link> on your existing phone line, tune your Google Business Profile across {loc.zipCodes.join(', ')}, and launch automated 5-star review velocity.
                 </li>
                 <li>
-                  <strong>Days 6–14 — Deploy Your Clean Technical &amp; AI Foundation:</strong> We build or upgrade your Next.js web architecture for 100/100 Core Web Vitals, embed validated LocalBusiness, Service, GeoCoordinates, and FAQPage JSON-LD schema, and publish machine-readable llms.txt entity files so AI crawlers index your brand accurately.
+                  <strong>Days 6–14 — Deploy Clean Technical &amp; AI Foundation:</strong> Ship lean 100/100 Core Web Vitals{' '}
+                  <Link href="/services/web-development">Next.js web architecture</Link>, connected LocalBusiness/GeoCircle/FAQPage JSON-LD schema, geo-EXIF photography, and 100%-parity <code>llms.txt</code> indexing.
                 </li>
                 <li>
-                  <strong>Days 15–30 — Expand Local Authority &amp; Compound ROI:</strong> We roll out genuine human-written service and local corridor guides, tune Google Local Service Ads or targeted search campaigns where ROI is immediate, and show you live call logs, rescued SMS conversations, and ranking gains—with zero long-term contracts holding you hostage.
+                  <strong>Days 15–30 — Compound Local Authority &amp; Track ROI:</strong> Publish authentic regional guides, align high-intent search campaigns, and review live answered calls, Map Pack grid lifts, and AI citations—strictly month-to-month.
                 </li>
               </ol>
 
               <p>
                 Explore our full suite of{' '}
-                <Link href="/services/digital-marketing">SEO, AEO &amp; Digital Marketing services</Link>,{' '}
-                <Link href="/services/web-development">100/100 Core Web Vitals Web Development</Link>, or inspect real client outcomes in our{' '}
-                <Link href="/showcase">Monmouth County &amp; Florida Case Studies</Link>.
+                <Link href="/services/digital-marketing">Local SEO &amp; Digital Marketing</Link>,{' '}
+                <Link href="/services/aeo-geo-ai-search">AEO &amp; GEO ChatGPT Citation Engineering</Link>,{' '}
+                <Link href="/services/public-relations">Digital PR &amp; Earned Backlinks</Link>, or inspect real client outcomes in our{' '}
+                <Link href="/showcase">NJ &amp; FL Client Showcase</Link>.
               </p>
             </article>
 
-            {/* Visible Semantic FAQs (Matches FAQPage JSON-LD 1:1) */}
-            <div className="mt-16 border-t border-[#0504aa]/15 pt-14">
-              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
-                FREQUENTLY ASKED QUESTIONS // {loc.shortName.toUpperCase()}
-              </p>
-              <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#0504aa]">
-                Common Questions From {loc.shortName} Business Owners
-              </h2>
-              <dl className="mt-8 space-y-6">
-                {loc.faqs.map((faq) => (
-                  <div
-                    key={faq.question}
-                    className="rounded-2xl border border-[#0504aa]/15 bg-[#f6f7f9] p-6"
-                  >
-                    <dt className="flex items-start gap-2.5 text-lg font-bold text-[#0b3655]">
-                      <span aria-hidden="true" className="text-[#ec7834]">✓</span>
-                      <span>{faq.question}</span>
-                    </dt>
-                    <dd className="mt-3 pl-6 text-sm leading-relaxed text-[#0b3655]/85">
-                      {faq.answer}
-                    </dd>
-                  </div>
+            {/* Visible Semantic FAQ Accordion */}
+            <div className="mt-14 border-t border-[#071a2f]/10 pt-12">
+              <p className="lh-eyebrow">FREQUENTLY ASKED QUESTIONS // {loc.shortName.toUpperCase()}</p>
+              <h2 className="lh-h2">Common Questions From {loc.shortName} Owners</h2>
+              <div className="lh-faq-list mt-6">
+                {loc.faqs.map((faq, idx) => (
+                  <details key={faq.question} className="lh-faq" open={idx === 0}>
+                    <summary>{faq.question}</summary>
+                    <p>{faq.answer}</p>
+                  </details>
                 ))}
-              </dl>
+              </div>
             </div>
 
-            {/* Nearby Circumference Internal Mesh Links */}
+            {/* Nearby Circumference Internal Mesh */}
             {nearby.length > 0 && (
-              <div className="mt-16 border-t border-[#0504aa]/15 pt-12">
-                <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
-                  NEARBY IN OUR ATLANTIC HIGHLANDS CIRCUMFERENCE
+              <div className="mt-14 border-t border-[#071a2f]/10 pt-12">
+                <p className="lh-eyebrow">
+                  {isFl ? 'NEARBY IN OUR 20-MILE DELRAY BEACH CIRCUMFERENCE' : 'NEARBY IN OUR 20-MILE ATLANTIC HIGHLANDS CIRCUMFERENCE'}
                 </p>
-                <h2 className="mt-2 text-2xl font-bold tracking-tight text-[#0504aa]">
-                  Neighboring Monmouth County Service Guides
+                <h2 className="lh-h2">
+                  {isFl ? 'Neighboring South Florida Area Guides' : 'Neighboring Monmouth County Area Guides'}
                 </h2>
                 <div className="mt-6 grid gap-4 sm:grid-cols-2">
                   {nearby.map((n) => (
                     <Link
                       key={n.slug}
                       href={`/locations/${n.slug}`}
-                      className="flex items-center justify-between rounded-xl border border-[#0504aa]/15 bg-[#f6f7f9] p-5 transition-all hover:border-[#0504aa] hover:bg-white"
+                      className="lh-card-tint lh-card-hover flex items-center justify-between p-5"
                     >
                       <div>
-                        <p className="text-base font-bold text-[#0b3655]">
-                          {n.name}
-                        </p>
+                        <p className="text-base font-bold text-[#071a2f]">{n.name}</p>
                         <p className="mt-1 font-mono text-xs text-[#8c742b]">
                           {n.distanceFromHQ} • ZIP {n.zipCodes.slice(0, 2).join(', ')}
                         </p>
@@ -350,32 +278,73 @@ export default async function LocationDetailPage({ params }: PageProps) {
                 </div>
               </div>
             )}
+          </div>
+        </section>
 
-            {/* Local Conversion CTA */}
-            <div className="mt-16 rounded-3xl bg-gradient-to-br from-[#0b3655] to-[#0504aa] p-8 text-white shadow-xl sm:p-10">
-              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#dd9933]">
-                66 WEST WASHINGTON AVE, ATLANTIC HIGHLANDS, NJ 07716
+        {/* Related Blog Posts for Local Interlinking */}
+        <section className="lh-section-tint">
+          <div className="lh-wrap">
+            <p className="lh-eyebrow">LOCAL GROWTH READING // STRATEGY BLOG</p>
+            <h2 className="lh-h2">Recommended Guides for {loc.shortName} Businesses</h2>
+            <div className="mt-8 grid gap-6 md:grid-cols-3">
+              {relatedBlogs.map((post) => {
+                const postImg = getHeroImage(post.imageKey)
+                return (
+                  <article key={post.slug} className="lh-card lh-card-hover overflow-hidden">
+                    <Link
+                      href={`/blog/${post.slug}`}
+                      className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]"
+                    >
+                      <img
+                        src={postImg.publicPath}
+                        alt={postImg.alt}
+                        width={1280}
+                        height={720}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-full w-full object-cover"
+                      />
+                    </Link>
+                    <div className="p-5">
+                      <span className="font-mono text-[0.68rem] font-bold uppercase text-[#8c742b]">
+                        {post.category} • {post.readingTime}
+                      </span>
+                      <h3 className="mt-2 text-base font-bold leading-snug text-[#071a2f]">
+                        <Link href={`/blog/${post.slug}`} className="hover:text-[#0504aa]">
+                          {post.title}
+                        </Link>
+                      </h3>
+                    </div>
+                  </article>
+                )
+              })}
+            </div>
+          </div>
+        </section>
+
+        {/* Local Conversion CTA */}
+        <section className="lh-section-navy">
+          <div className="lh-wrap flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
+            <div className="max-w-2xl">
+              <p className="lh-eyebrow-gold">
+                {isFl
+                  ? '2235 SPRING HARBOR DRIVE, DELRAY BEACH, FL 33445'
+                  : '66 WEST WASHINGTON AVE, ATLANTIC HIGHLANDS, NJ 07716'}
               </p>
-              <h2 className="mt-2 text-2xl font-bold sm:text-3xl">
+              <h2 className="lh-h2-light">
                 Ready to Outrank Competitors in {loc.name}?
               </h2>
-              <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white/85 sm:text-base">
+              <p className="mt-3 text-sm leading-relaxed text-white/85 sm:text-base">
                 Get a straight-talking 15-minute audit showing your exact Google Map Pack gaps, ChatGPT &amp; Google AI Overview citations, and missed-call revenue leaks across {loc.zipCodes.join(', ')}. Month-to-month starting at $499/mo.
               </p>
-              <div className="mt-6 flex flex-wrap gap-3">
-                <Link
-                  href="/contact"
-                  className="rounded-full bg-[#ec7834] px-6 py-3 text-sm font-bold text-white hover:bg-[#d4621f]"
-                >
-                  Request Your {loc.shortName} Blueprint ↗
-                </Link>
-                <a
-                  href="tel:7327574841"
-                  className="rounded-full border border-white/25 bg-white/10 px-6 py-3 text-sm font-semibold text-white hover:bg-white/20"
-                >
-                  Call (732) 757-4841
-                </a>
-              </div>
+            </div>
+            <div className="flex flex-wrap gap-3">
+              <Link href="/contact" className="lh-btn-primary">
+                Request {loc.shortName} Blueprint ↗
+              </Link>
+              <a href="tel:7327574841" className="lh-btn-outline-light">
+                Call (732) 757-4841
+              </a>
             </div>
           </div>
         </section>

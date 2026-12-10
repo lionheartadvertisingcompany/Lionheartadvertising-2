@@ -1,19 +1,38 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
+import { PageHero } from '@/components/page-hero'
 import { ContactForm } from './contact-form'
 import { Phone, MapPin, Clock } from 'lucide-react'
 
 const siteUrl = SITE_URL
+const hero = getHeroImage('hero-contact')
+const pageUrl = `${siteUrl}/contact`
 
 export const metadata: Metadata = buildPageMetadata({
   path: '/contact',
   title: 'Contact Lion Heart Advertising | Atlantic Highlands NJ',
   description:
     'Call (732) 757-4841 or visit 66 West Washington Ave, Atlantic Highlands, NJ 07716. Request your free SEO, AEO, GEO & AI Voice audit today.',
+  image: hero.publicPath,
+  imageAlt: hero.alt,
 })
+
+const contactFaqs = [
+  {
+    question: 'What happens during the free 15-minute Lion Heart strategy audit?',
+    answer:
+      'We inspect your live Google Map Pack positions, ChatGPT/Perplexity citations, mobile Core Web Vitals, text-to-HTML ratio, and after-hours phone response before we ever get on the call—so you leave with a concrete, written ROI action plan and zero high-pressure sales pitch.',
+  },
+  {
+    question: 'How fast do campaigns launch once we decide to move forward?',
+    answer:
+      'Our $499/mo AI Voice & Local Map Pack Rescue plan goes live in 5 business days on your existing phone number with zero downtime. Full $995/mo Autonomous SEO + AEO + GEO Next.js builds launch in 1 to 2 weeks.',
+  },
+]
 
 export default function ContactPage() {
   const contactSchema = {
@@ -21,18 +40,28 @@ export default function ContactPage() {
     '@graph': [
       {
         '@type': 'ContactPage',
-        '@id': `${siteUrl}/contact#webpage`,
-        url: `${siteUrl}/contact`,
+        '@id': `${pageUrl}#webpage`,
+        url: pageUrl,
         name: 'Contact Lion Heart Advertising',
         isPartOf: { '@id': `${siteUrl}/#website` },
         mainEntity: { '@id': `${siteUrl}/#agency` },
+        primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
       },
+      buildImageObjectSchema('hero-contact', pageUrl),
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
-          { '@type': 'ListItem', position: 2, name: 'Contact Us', item: `${siteUrl}/contact` },
+          { '@type': 'ListItem', position: 2, name: 'Contact Us', item: pageUrl },
         ],
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: contactFaqs.map((f) => ({
+          '@type': 'Question',
+          name: f.question,
+          acceptedAnswer: { '@type': 'Answer', text: f.answer },
+        })),
       },
     ],
   }
@@ -44,108 +73,81 @@ export default function ContactPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(contactSchema) }}
       />
       <SiteHeader />
-      <main className="min-h-screen bg-background pt-16 pb-20 text-foreground lg:pt-24">
-        {/* Hero Section */}
-        <section className="relative overflow-hidden border-b border-[#8c742b]/30 bg-gradient-to-br from-[#0b132b] via-[#0b3655] to-[#0504aa] py-16 text-white lg:py-24">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="mx-auto max-w-3xl text-center">
-              <span className="font-mono text-xs font-bold uppercase tracking-widest text-[#dd9933]">
-                100% GUARANTEED ROI • ZERO LOCK-IN CONTRACTS
-              </span>
-              <h1 className="mt-4 text-balance text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
-                Start Your Campaign
-              </h1>
-              <p className="mt-6 text-pretty text-lg leading-relaxed text-white/85">
-                Claim your custom SEO, AEO, GEO &amp; 24/7 AI Voice blueprint—or speak directly with our Atlantic Highlands, NJ and Delray Beach, FL strategists.
-              </p>
-            </div>
-          </div>
-        </section>
+      <main id="main-content">
+        <PageHero
+          imageKey="hero-contact"
+          breadcrumbs={[
+            { label: 'Home', href: '/' },
+            { label: 'Contact' },
+          ]}
+          eyebrow="100% GUARANTEED ROI FOCUS • ZERO LOCK-IN CONTRACTS"
+          title="Book Your Straight-Talking 15-Minute Strategy Audit"
+          lead="Speak directly with our Atlantic Highlands, NJ and Delray Beach, FL engineers—and leave with exact Google Map Pack, ChatGPT citation, and missed-call revenue fixes."
+          primaryCta={{ label: 'Call (732) 757-4841 Now', href: 'tel:7327574841', isTel: true }}
+          secondaryCta={{ label: 'Or Run Instant Online AI Scan', href: '/#ai-audit' }}
+        />
 
-        {/* Contact Form & Details Section */}
-        <section className="border-b border-[#0504aa]/15 py-20">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="grid items-start gap-12 lg:grid-cols-12">
-              {/* Info Column */}
-              <div className="space-y-8 lg:col-span-5">
+        <section className="lh-section-tint">
+          <div className="lh-wrap">
+            <div className="grid items-start gap-10 lg:grid-cols-12">
+              <div className="space-y-6 lg:col-span-5">
                 <div>
-                  <span className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
-                    DIRECT CHANNELS
-                  </span>
-                  <h2 className="mt-2 text-3xl font-bold tracking-tight text-[#0504aa] sm:text-4xl">
-                    How to Reach Us
-                  </h2>
-                  <p className="mt-4 leading-relaxed text-muted-foreground">
-                    Our Atlantic Highlands and Delray Beach strategists are available Monday through Friday, 9:00 AM to 5:00 PM EST—and our 24/7 AI Voice Receptionist handles inquiries live after hours and on weekends so you never wait in a voicemail queue.
+                  <p className="lh-eyebrow">DIRECT CHANNELS</p>
+                  <h2 className="lh-h2">Reach Our Team Directly</h2>
+                  <p className="mt-3 text-sm leading-relaxed text-[#3f5368]">
+                    Our Atlantic Highlands and Delray Beach strategists are available Monday through Friday, 9:00 AM to 5:00 PM EST—and our 24/7 AI Voice Receptionist handles inquiries live after hours and weekends.
                   </p>
                 </div>
 
-                <div className="space-y-6">
-                  <div className="flex gap-4">
-                    <div className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                      <Phone className="size-5" />
-                    </div>
+                <div className="lh-card space-y-5 p-6">
+                  <div className="flex gap-3.5">
+                    <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-[#0504aa]/10 text-[#0504aa]">
+                      <Phone className="size-5" aria-hidden="true" />
+                    </span>
                     <div>
-                      <h3 className="text-base font-bold text-foreground">Direct Phone Line</h3>
-                      <p className="mt-1 text-sm text-muted-foreground">
-                        Call or text:{' '}
-                        <a href="tel:7327574841" className="font-semibold text-primary hover:underline">
+                      <h3 className="text-sm font-bold text-[#071a2f]">Direct Phone &amp; SMS Line</h3>
+                      <p className="mt-0.5 text-sm text-[#3f5368]">
+                        <a href="tel:7327574841" className="font-bold text-[#0504aa] hover:underline">
                           (732) 757-4841
                         </a>
                       </p>
                     </div>
                   </div>
 
-                  <div className="flex gap-4">
-                    <div className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                      <MapPin className="size-5" />
-                    </div>
+                  <div className="flex gap-3.5">
+                    <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-[#0504aa]/10 text-[#0504aa]">
+                      <MapPin className="size-5" aria-hidden="true" />
+                    </span>
                     <div>
-                      <h3 className="text-base font-bold text-foreground">New Jersey Headquarters</h3>
-                      <p className="mt-1 text-sm text-muted-foreground">
-                        66 West Washington Ave,
-                        <br />
-                        Atlantic Highlands, NJ 07716
+                      <h3 className="text-sm font-bold text-[#071a2f]">New Jersey Headquarters</h3>
+                      <p className="mt-0.5 text-sm text-[#3f5368]">
+                        66 West Washington Ave, Atlantic Highlands, NJ 07716
                       </p>
                     </div>
                   </div>
 
-                  <div className="flex gap-4">
-                    <div className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                      <MapPin className="size-5" />
-                    </div>
+                  <div className="flex gap-3.5">
+                    <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-[#0504aa]/10 text-[#0504aa]">
+                      <MapPin className="size-5" aria-hidden="true" />
+                    </span>
                     <div>
-                      <h3 className="text-base font-bold text-foreground">Florida Hub</h3>
-                      <p className="mt-1 text-sm text-muted-foreground">
-                        2235 Spring Harbor Drive,
+                      <h3 className="text-sm font-bold text-[#071a2f]">Florida &amp; Newark Hubs</h3>
+                      <p className="mt-0.5 text-sm text-[#3f5368]">
+                        2235 Spring Harbor Drive, Delray Beach, FL 33445
                         <br />
-                        Delray Beach, FL 33445
+                        86 Bloomfield Ave, Newark, NJ 07104
                       </p>
                     </div>
                   </div>
 
-                  <div className="flex gap-4">
-                    <div className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                      <MapPin className="size-5" />
-                    </div>
+                  <div className="flex gap-3.5">
+                    <span className="flex size-10 shrink-0 items-center justify-center rounded-xl bg-[#0504aa]/10 text-[#0504aa]">
+                      <Clock className="size-5" aria-hidden="true" />
+                    </span>
                     <div>
-                      <h3 className="text-base font-bold text-foreground">Newark Metro Office</h3>
-                      <p className="mt-1 text-sm text-muted-foreground">
-                        86 Bloomfield Ave,
-                        <br />
-                        Newark, NJ 07104
-                      </p>
-                    </div>
-                  </div>
-
-                  <div className="flex gap-4">
-                    <div className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-primary/10 text-primary">
-                      <Clock className="size-5" />
-                    </div>
-                    <div>
-                      <h3 className="text-base font-bold text-foreground">Operating Hours</h3>
-                      <p className="mt-1 text-sm text-muted-foreground">
-                        Monday – Friday: 9:00 AM – 5:00 PM EST
+                      <h3 className="text-sm font-bold text-[#071a2f]">Operating Hours</h3>
+                      <p className="mt-0.5 text-sm text-[#3f5368]">
+                        Mon – Fri: 9:00 AM – 5:00 PM EST
                         <br />
                         After-Hours AI Voice &amp; SMS Rescue: 24/7
                       </p>
@@ -154,7 +156,6 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* Form Column */}
               <div className="lg:col-span-7">
                 <ContactForm />
               </div>
@@ -162,63 +163,58 @@ export default function ContactPage() {
           </div>
         </section>
 
-        {/* Human-Written Consultation Guide (Improves Conversion Trust + Text/HTML Ratio) */}
-        <section className="py-16 lg:py-20">
-          <div className="mx-auto max-w-4xl px-4 sm:px-6">
+        <section className="lh-section">
+          <div className="lh-wrap-narrow">
             <article className="lh-prose">
-              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
-                WHAT TO EXPECT // ZERO-PRESSURE STRATEGY REVIEW
-              </p>
-              <h2>What Happens During Your 15-Minute Lion Heart Strategy Audit</h2>
+              <p className="lh-eyebrow">WHAT TO EXPECT // ZERO-PRESSURE STRATEGY REVIEW</p>
+              <h2>What Happens During Your 15-Minute Lion Heart Audit?</h2>
               <p>
-                Most business owners hesitate to fill out an agency contact form because they dread getting trapped on a 60-minute hard-sell webinar with a commission-only salesperson who knows nothing about their business. We do the exact opposite. When you reach out to our Atlantic Highlands, NJ or Delray Beach, FL team, we review your real digital footprint <em>before</em> we ever get on the phone so every minute counts.
+                Most owners avoid agency contact forms because they dread sitting through a 60-minute hard-sell webinar with a commission salesperson who has never glanced at their website. We run the exact opposite play: we audit your live digital footprint <em>before</em> dialing so every minute gives you concrete numbers.
               </p>
               <ol>
                 <li>
-                  <strong>Live Google Map Pack &amp; Local Circumference Check:</strong> We show you where your business actually appears across your target towns—whether that is Atlantic Highlands, Highlands, Middletown, Rumson, Red Bank, Holmdel, Long Branch, or Delray Beach—and which exact competitors are taking calls that should be yours.
+                  <strong>Live Google Map Pack &amp; 20-Mile Territory Audit:</strong> See exactly where you rank across <Link href="/locations/atlantic-highlands-nj">Atlantic Highlands</Link>, <Link href="/locations/middletown-nj">Middletown</Link>, <Link href="/locations/red-bank-nj">Red Bank</Link>, <Link href="/locations/rumson-fair-haven-nj">Rumson</Link>, <Link href="/locations/holmdel-hazlet-nj">Holmdel</Link>, or Delray Beach—and which competitors are stealing your calls.
                 </li>
                 <li>
-                  <strong>ChatGPT, Perplexity &amp; Google AI Overview Citation Review:</strong> We run the exact conversational prompts local buyers type into AI engines and show you whether your brand is cited, ignored, or misquoted—and the exact schema, llms.txt, and content fixes needed to win those mentions.
+                  <strong>ChatGPT, Perplexity &amp; Google AI Overview Citation Check:</strong> Inspect real buyer prompt outputs plus your live <code>robots.txt</code>, <code>llms.txt</code>, and JSON-LD schema health.
                 </li>
                 <li>
-                  <strong>Speed, Text-to-HTML &amp; Missed-Call Leak Audit:</strong> We inspect your mobile Core Web Vitals, form routing, and after-hours call handling so you can see in plain dollars how much revenue is leaking through voicemail or slow pages.
+                  <strong>Speed, Text-to-HTML &amp; Missed-Call Revenue Math:</strong> Pinpoint mobile Core Web Vitals friction, form leaks, and after-hours voicemail losses in plain dollars.
                 </li>
                 <li>
-                  <strong>Straight Month-to-Month Pricing Math:</strong> You leave with a written action plan—whether you launch our $499/month AI Voice &amp; Local Map Pack Rescue plan, deploy our $995/month full Autonomous SEO + AEO + GEO Growth Engine, or even use our{' '}
-                  <Link href="/diy">free DIY Outsourcing Guides</Link> to tackle pieces on your own.
+                  <strong>Transparent Month-to-Month Plan:</strong> Leave with an honest written roadmap—whether that is our $499/mo <Link href="/services/ai-voice-receptionist">AI Voice &amp; Map Pack Rescue</Link>, our $995/mo <Link href="/services/aeo-geo-ai-search">Autonomous SEO + AEO + GEO Engine</Link>, or our free <Link href="/diy">DIY Outsourcing SOPs</Link>.
                 </li>
               </ol>
+
+              <h3>In-Person Consultations Across Monmouth County NJ &amp; South Florida</h3>
               <p>
-                Want to explore local territory benchmarks before we talk? Browse our{' '}
-                <Link href="/locations">Atlantic Highlands 20-Mile Monmouth County Service Areas</Link> or read transparent answers in our{' '}
-                <Link href="/qa">Q&amp;A Knowledgebase</Link>.
+                Because our New Jersey headquarters sits right at <strong>66 West Washington Ave in Atlantic Highlands, NJ 07716</strong>—two minutes off Route 36 near First Avenue, the Atlantic Highlands Municipal Harbor, and the Seastreak Ferry—we regularly meet local owners face-to-face across our 20-mile Monmouth County circumference. Whether your storefront or office is in <Link href="/locations/highlands-nj">Highlands</Link>, <Link href="/locations/middletown-nj">Middletown</Link>, <Link href="/locations/rumson-fair-haven-nj">Rumson and Fair Haven</Link>, <Link href="/locations/red-bank-nj">Red Bank</Link>, <Link href="/locations/holmdel-hazlet-nj">Holmdel and Hazlet</Link>, <Link href="/locations/shrewsbury-eatontown-tinton-falls-nj">Shrewsbury and Eatontown</Link>, <Link href="/locations/long-branch-nj">Long Branch</Link>, <Link href="/locations/keyport-aberdeen-matawan-nj">Keyport and Matawan</Link>, <Link href="/locations/colts-neck-marlboro-nj">Colts Neck and Marlboro</Link>, or <Link href="/locations/asbury-park-ocean-township-nj">Asbury Park and Ocean Township</Link>, you work directly with senior strategists who actually know your local roads and buyer demographics.
+              </p>
+              <p>
+                In South Florida, our Delray Beach hub at <strong>2235 Spring Harbor Drive, Delray Beach, FL 33445</strong> brings the exact same direct-response accountability to Palm Beach County and Broward County businesses—and our Newark metro hub supports greater New York metro and national multi-location teams.
               </p>
 
-              <h3>Direct Support Across Our Monmouth County Circumference &amp; South Florida</h3>
+              <h3>Three Optional Details That Sharpen Your Free 15-Minute Audit</h3>
               <p>
-                Because our New Jersey headquarters sits right at 66 West Washington Ave in Atlantic Highlands (07716), we are happy to meet local owners in person anywhere within our 20-mile Monmouth County circumference—from First Avenue and Bay Avenue in{' '}
-                <Link href="/locations/highlands-nj">Highlands</Link> to Route 35 in{' '}
-                <Link href="/locations/middletown-nj">Middletown</Link>, River Road in{' '}
-                <Link href="/locations/rumson-fair-haven-nj">Rumson and Fair Haven</Link>, Broad Street in{' '}
-                <Link href="/locations/red-bank-nj">Red Bank</Link>, Bell Works in{' '}
-                <Link href="/locations/holmdel-hazlet-nj">Holmdel</Link>, the Fort Monmouth corridor in{' '}
-                <Link href="/locations/shrewsbury-eatontown-tinton-falls-nj">Eatontown and Shrewsbury</Link>, Pier Village in{' '}
-                <Link href="/locations/long-branch-nj">Long Branch</Link>, Route 9 in{' '}
-                <Link href="/locations/colts-neck-marlboro-nj">Colts Neck and Marlboro</Link>, and Cookman Avenue in{' '}
-                <Link href="/locations/asbury-park-ocean-township-nj">Asbury Park</Link>. For our South Florida clients, our Delray Beach hub covers Palm Beach and Broward Counties with the exact same hands-on accountability.
+                You do not need a formal RFP or lengthy brief to talk with us—your live domain URL or Google Business Profile name is plenty to start. If you want exact dollar-for-dollar ROI projections on our very first call, it helps to share three quick numbers: (1) roughly what you currently pay agencies or paid search platforms each month, (2) your average revenue per new client or completed job, and (3) the three to five surrounding towns or zip codes where you want your phone ringing most. From there, we map out exact break-even math, realistic timelines, and a month-to-month launch schedule where you keep 100% ownership of your domain, Next.js codebase, ad accounts, and customer data from day one.
               </p>
               <p>
-                Not sure whether you need a complete Next.js rebuild or simply want to plug missed after-hours calls and fix your Google Business Profile first? Let us know in the form above. We will never upsell a $995 engine if our $499/month AI Voice &amp; Local Map Pack Rescue plan solves your immediate bottleneck faster.
-              </p>
-              <h3>Three Things to Have Handy Before We Talk (Optional)</h3>
-              <p>
-                You do not need a formal brief to start a conversation—just your website URL or Google Business Profile name is plenty. If you want an even sharper ROI breakdown during our fifteen-minute call, it helps to know your approximate monthly spend on current agencies or ads, your average revenue per new client or job, and the top three to five towns around Atlantic Highlands, Monmouth County, or Delray Beach where you want your phone ringing most. From there, we map out exact numbers, realistic timelines, and a month-to-month launch plan with zero hidden lock-ins.
-              </p>
-              <h3>How Fast Do Campaigns Launch After Our Call?</h3>
-              <p>
-                If you decide to move forward with our $499/month AI Voice &amp; Local Map Pack Rescue plan, we typically have your 24/7 bilingual AI Voice Receptionist, under-60-second missed-call SMS text-back, and Google Business Profile fixes running within five business days—using your existing business phone number with zero downtime. For our $995/month Autonomous SEO + AEO + GEO Growth Engine, complete Next.js web foundations, Schema.org local entity graphs, and llms.txt deployments launch in one to two weeks, putting you ahead of legacy competitors who take four months just to schedule kickoff meetings. Every client receives direct onboarding support from our Atlantic Highlands and Delray Beach strategists, plain-English monthly call and ranking summaries, and full ownership of every digital asset we build. You can also test our live site responsiveness right now by calling (732) 757-4841 after hours or running our free AI Visibility Scanner before we speak.
+                Prefer to see how our technical engine scores your site before picking up the phone? Run our <Link href="/#ai-audit">Free Instant Live AI &amp; AEO Visibility Scanner</Link> on the homepage, read through our <Link href="/qa">12 Plain-English Agency Q&amp;As</Link>, or browse our <Link href="/blog">20 Strategy Field Guides</Link>.
               </p>
             </article>
+
+            <div className="mt-14 border-t border-[#071a2f]/10 pt-12">
+              <p className="lh-eyebrow">CONSULTATION FAQ</p>
+              <h2 className="lh-h2">Quick Answers Before You Reach Out</h2>
+              <div className="lh-faq-list mt-6">
+                {contactFaqs.map((faq, idx) => (
+                  <details key={faq.question} className="lh-faq" open={idx === 0}>
+                    <summary>{faq.question}</summary>
+                    <p>{faq.answer}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
           </div>
         </section>
       </main>

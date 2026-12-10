@@ -1,67 +1,37 @@
+import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { buildPageMetadata } from '@/lib/seo'
-import { servicesData } from '@/lib/services-data'
+import type { Metadata } from 'next'
+import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
+import { servicesData, allServicesSummary } from '@/lib/services-data'
+import { blogPostsBySlug } from '@/lib/blog-data'
+import { locationsBySlug } from '@/lib/locations-data'
+import { diyData } from '@/lib/diy-data'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
+import { PageHero } from '@/components/page-hero'
 import { ServiceCalculator } from './calculator'
-import { ServiceFaq } from './faq'
 
 interface PageProps {
   params: Promise<{ slug: string }>
 }
 
-const serviceImages: Record<string, { src: string; alt: string }> = {
-  'digital-marketing': {
-    src: '/assets/service-digital-marketing.jpg',
-    alt: 'Digital marketing, SEO, AEO, and local search visibility campaigns by Lion Heart Advertising',
-  },
-  'branding-design': {
-    src: '/assets/branding-logo-design-scaled-1000x700.jpg',
-    alt: 'Corporate branding, logo design, and brand identity strategy by Lion Heart Advertising',
-  },
-  'web-development': {
-    src: '/assets/service-web-development.jpg',
-    alt: 'High-conversion web design, Core Web Vitals speed engineering, and CRO by Lion Heart Advertising',
-  },
-  'public-relations': {
-    src: '/assets/service-public-relations.jpg',
-    alt: 'Public relations newsroom, press release syndication, and earned media coverage',
-  },
-  'strategy-analytics': {
-    src: '/assets/service-strategy-analytics.jpg',
-    alt: 'Digital marketing strategy, Google Ads analytics, and ROI attribution dashboards',
-  },
-  'custom-app-development': {
-    src: '/assets/service-custom-app.jpg',
-    alt: 'Custom SaaS software engineering, AI agent workflows, and API integrations',
-  },
-  'video-production': {
-    src: '/assets/service-video-social.jpg',
-    alt: 'Commercial video production, social media visual marketing, and YouTube optimization',
-  },
-  'content-creation': {
-    src: '/assets/service-content-creation.jpg',
-    alt: 'SEO copywriting, B2B topic cluster strategy, and multi-channel content creation',
-  },
-}
-
 export async function generateStaticParams() {
-  return Object.keys(servicesData).map((slug) => ({
-    slug,
-  }))
+  return Object.keys(servicesData).map((slug) => ({ slug }))
 }
 
-export async function generateMetadata({ params }: PageProps) {
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params
   const service = servicesData[slug]
   if (!service) return {}
 
+  const hero = getHeroImage(service.heroImageKey)
   return buildPageMetadata({
     path: `/services/${slug}`,
     title: service.metaTitle,
     description: service.metaDesc,
-    image: serviceImages[slug]?.src,
-    imageAlt: serviceImages[slug]?.alt,
+    image: hero.publicPath,
+    imageAlt: hero.alt,
   })
 }
 
@@ -72,18 +42,63 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
     notFound()
   }
 
-  // Generate structured FAQ schema
+  const pageUrl = `${SITE_URL}/services/${slug}`
+  const hero = getHeroImage(service.heroImageKey)
+  const relatedBlogs = service.relatedBlogSlugs
+    .map((s) => blogPostsBySlug[s])
+    .filter(Boolean)
+  const relatedServices = service.relatedServiceSlugs
+    .map((s) => allServicesSummary.find((item) => item.slug === s))
+    .filter((item): item is NonNullable<typeof item> => Boolean(item))
+  const relatedLocations = service.relatedLocationSlugs
+    .map((s) => locationsBySlug[s])
+    .filter(Boolean)
+  const relatedDiy = service.relatedDiySlugs
+    .map((s) => diyData[s])
+    .filter(Boolean)
+
   const structuredData = {
     '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    'mainEntity': service.faqs.map((f) => ({
-      '@type': 'Question',
-      'name': f.question,
-      'acceptedAnswer': {
-        '@type': 'Answer',
-        'text': f.answer,
+    '@graph': [
+      {
+        '@type': 'Service',
+        '@id': `${pageUrl}#service`,
+        name: service.h1,
+        description: service.metaDesc,
+        url: pageUrl,
+        image: { '@id': `${pageUrl}#primaryimage` },
+        provider: { '@id': `${SITE_URL}/#agency` },
+        areaServed: [
+          { '@type': 'AdministrativeArea', name: 'Monmouth County, NJ' },
+          { '@type': 'City', name: 'Atlantic Highlands, NJ' },
+          { '@type': 'City', name: 'Delray Beach, FL' },
+        ],
+        offers: {
+          '@type': 'Offer',
+          name: `${service.h1} — Lion Heart Advertising`,
+          price: '499.00',
+          priceCurrency: 'USD',
+          url: pageUrl,
+        },
       },
-    })),
+      buildImageObjectSchema(service.heroImageKey, pageUrl),
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: `${SITE_URL}/services` },
+          { '@type': 'ListItem', position: 3, name: service.h1, item: pageUrl },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: service.faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.question,
+          acceptedAnswer: { '@type': 'Answer', text: f.answer },
+        })),
+      },
+    ],
   }
 
   return (
@@ -93,110 +108,86 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <SiteHeader />
-      <main className="bg-background text-foreground min-h-screen pt-16 lg:pt-24 pb-20">
-        {/* Hero Section */}
-        <section className="relative overflow-hidden border-b border-[#8c742b]/30 bg-gradient-to-br from-[#0b132b] via-[#0b3655] to-[#0504aa] py-16 text-white lg:py-24">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="text-center max-w-3xl mx-auto">
-              <span className="font-mono text-xs uppercase tracking-widest text-[#dd9933] font-bold">
-                {service.tagline || 'Service Offering'}
-              </span>
-              <h1 className="mt-4 text-balance text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl text-white">
-                {service.h1 || service.metaTitle.split('|')[0].trim()}
-              </h1>
-              <p className="mt-6 text-pretty text-lg leading-relaxed text-white/85">
-                {service.lead}
-              </p>
-            </div>
-          </div>
-        </section>
+      <main id="main-content">
+        <PageHero
+          imageKey={service.heroImageKey}
+          breadcrumbs={[
+            { label: 'Home', href: '/' },
+            { label: 'Services', href: '/services' },
+            { label: service.h1 },
+          ]}
+          eyebrow={`${service.tagline} • ${service.startingPrice}`}
+          title={service.h1}
+          lead={service.lead}
+          metaLine={`Geo Hub: ${hero.geo.city}, ${hero.geo.state} (${hero.geo.zip}) • Month-to-Month • 100% Asset Ownership`}
+          primaryCta={{ label: 'Book Free 15-Min Audit ↗', href: '/contact' }}
+          secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
+        />
 
-        {/* Detailed Copy Section */}
-        <section className="py-16 border-b border-border/60">
-          <div className="mx-auto max-w-4xl px-4 sm:px-6">
-            {serviceImages[slug] && (
-              <div className="mb-10 overflow-hidden rounded-2xl border border-[#0504aa]/15 bg-card shadow-md">
-                <img
-                  src={serviceImages[slug].src}
-                  alt={serviceImages[slug].alt}
-                  width={1000}
-                  height={700}
-                  className="aspect-[16/9] w-full object-cover"
-                />
-              </div>
-            )}
-            <div className="lh-prose mx-auto max-w-3xl">
-              {service.paragraphs.map((p, i) => (
-                <p key={i}>{p}</p>
+        {/* Editorial Deep-Dive & AEO Direct Answer */}
+        <section className="lh-section">
+          <div className="lh-wrap-narrow">
+            <aside
+              aria-label="Service Direct Answer Summary"
+              className="mb-10 rounded-2xl border-l-4 border-[#0504aa] bg-[#f5f7fb] p-6"
+            >
+              <p className="lh-eyebrow">DIRECT ANSWER // EXECUTIVE OVERVIEW</p>
+              <p className="mt-2 text-base font-medium leading-relaxed text-[#071a2f]">
+                {service.directAnswer}
+              </p>
+            </aside>
+
+            <article className="lh-prose">
+              <h2>How We Engineer {service.h1} for Measurable Profit</h2>
+              {service.paragraphs.map((p, idx) => (
+                <p key={idx}>{p}</p>
               ))}
 
-              <h2>How We Deploy {service.h1} Across Atlantic Highlands, Monmouth County &amp; Beyond</h2>
-              <p>
-                Every {service.h1.toLowerCase()} engagement at Lion Heart Advertising starts with real commercial accountability—never vague retainer busywork. Headquartered at 66 West Washington Ave in Atlantic Highlands, NJ 07716 (and operating our South Florida hub in Delray Beach, FL), we engineer your technical foundation so Google Search, Google Maps, ChatGPT, Perplexity, and Google AI Overviews recognize your authority immediately.
-              </p>
-              <p>
-                When local owners compare our model against legacy agencies in Red Bank, Shrewsbury, or Boca Raton, the math is hard to ignore. Traditional retainers demand $5,000 to $15,000 per month on 12-month contracts while billing manually for routine on-page maintenance. We automate On-Page SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AI Optimization (AIO), and clean Next.js performance, keeping plans transparent at $499 to $995/month with zero lock-in.
-              </p>
-              <h3>What Makes Our {service.h1} Execution Different</h3>
+              <h3>What Makes Lion Heart’s {service.h1} Different From Legacy NJ &amp; FL Agencies?</h3>
               <ul>
                 <li>
-                  <strong>Built for Both Google &amp; AI Answer Engines:</strong> Every deliverable reinforces clean semantic HTML, healthy text-to-HTML ratios, verified Schema.org structured data, and genuine human-voiced authority copy that earns citations inside ChatGPT, Perplexity, Gemini, and Google AI Overviews.
+                  <strong>Built Simultaneously for Google, Bing &amp; AI Answer Engines:</strong> Every page and campaign reinforces clean semantic HTML5, 15%+ text-to-HTML ratios, validated Schema.org entity graphs, and authentic human-voiced copy cited by ChatGPT, Perplexity, and Google AI Overviews.
                 </li>
                 <li>
-                  <strong>Connected Directly to 24/7 Lead Capture:</strong> Visibility only matters when prospects convert. We pair {service.h1.toLowerCase()} with our bilingual English &amp; Spanish 24/7 AI Voice Receptionist and under-60-second missed-call SMS text-back so high-intent leads book appointments live instead of hitting voicemail.
+                  <strong>Connected Directly to 24/7 Live Call Capture:</strong> Pair {service.h1.toLowerCase()} with our{' '}
+                  <Link href="/services/ai-voice-receptionist">24/7 Bilingual AI Voice Receptionist &amp; 60-Second SMS Rescue</Link> so high-intent local inquiries book onto your calendar instead of disappearing into voicemail.
                 </li>
                 <li>
-                  <strong>Hyper-Local Monmouth County &amp; South Florida Reach:</strong> Whether you serve{' '}
-                  <a href="/locations/atlantic-highlands-nj">Atlantic Highlands</a>,{' '}
-                  <a href="/locations/highlands-nj">Highlands</a>,{' '}
-                  <a href="/locations/middletown-nj">Middletown</a>,{' '}
-                  <a href="/locations/rumson-fair-haven-nj">Rumson &amp; Fair Haven</a>,{' '}
-                  <a href="/locations/red-bank-nj">Red Bank</a>,{' '}
-                  <a href="/locations/holmdel-hazlet-nj">Holmdel &amp; Hazlet</a>,{' '}
-                  <a href="/locations/long-branch-nj">Long Branch</a>, or Palm Beach County, we tie every campaign strictly to Cost Per Lead and net profit.
+                  <strong>Hyper-Local Monmouth County &amp; South Florida Reach:</strong> Headquartered at 66 West Washington Ave in Atlantic Highlands, NJ 07716 with our Delray Beach, FL hub, we tie every scope strictly to Cost Per Lead and closed revenue—month-to-month with zero lock-in.
                 </li>
               </ul>
+
               <blockquote>
-                <strong>Ready for Straight Answers?</strong> Call our Atlantic Highlands team directly at{' '}
-                <a href="tel:7327574841">(732) 757-4841</a> or request a custom{' '}
-                <a href="/contact">{service.h1} ROI roadmap</a> with zero lock-in contracts.
+                <strong>Ready for Straight Numbers?</strong> Call our Atlantic Highlands team directly at{' '}
+                <a href="tel:7327574841">(732) 757-4841</a>, run our{' '}
+                <Link href="/#ai-audit">Free Live Domain AI Audit Scanner</Link>, or request a custom{' '}
+                <Link href="/contact">{service.h1} ROI roadmap</Link>.
               </blockquote>
-              <h3>How We Track Performance Every 30 Days</h3>
-              <p>
-                Transparency is built into every Lion Heart Advertising engagement from day one. Each month, you see exact progress across four commercial KPIs: Google Map Pack and organic keyword positions across your target towns, named citations appearing inside ChatGPT, Perplexity, and Google AI Overviews, verified phone calls and under-60-second missed-call SMS recoveries, and your real Cost Per Acquisition. Because every plan is strictly month-to-month, we prove measurable ROI every thirty days.
-              </p>
-            </div>
+            </article>
           </div>
         </section>
 
-        {/* Sub-services Directory */}
-        <section className="py-20 bg-muted/20 border-b border-border/60">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="mb-12 max-w-2xl">
-              <span className="font-mono text-xs uppercase tracking-widest text-primary font-bold">
-                Specialized Focus
-              </span>
-              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-                Granular Sub-Services
-              </h2>
-              <p className="mt-4 text-muted-foreground">
-                Click-ready modules customized for specific marketing and optimization pipelines.
+        {/* 6 Granular Sub-Services Modules */}
+        <section className="lh-section-tint">
+          <div className="lh-wrap">
+            <div className="max-w-2xl">
+              <p className="lh-eyebrow">DELIVERABLES &amp; EXECUTION MODULES</p>
+              <h2 className="lh-h2">What Is Included in Our {service.h1} Stack</h2>
+              <p className="mt-2.5 text-base text-[#3f5368]">
+                Every module below is built cleanly under your company’s direct ownership and verified against Webmaster Tools, Semrush, and Ahrefs standards.
               </p>
             </div>
 
-            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-              {service.subServices.map((sub, i) => (
-                <div
-                  key={i}
-                  className="rounded-xl border border-border bg-card p-6 shadow-sm"
-                >
-                  <span className="text-3xl" role="img" aria-label={sub.title}>
-                    {sub.icon}
+            <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {service.subServices.map((sub) => (
+                <div key={sub.title} className="lh-card lh-card-hover p-6">
+                  <span className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#ec7834]">
+                    {sub.badge}
                   </span>
-                  <h3 className="mt-4 text-lg font-semibold tracking-tight text-foreground">
+                  <h3 className="mt-2.5 text-lg font-bold tracking-tight text-[#071a2f]">
                     {sub.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">
                     {sub.description}
                   </p>
                 </div>
@@ -205,33 +196,112 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
           </div>
         </section>
 
-        {/* Interactive Custom Calculator */}
-        <section className="py-20 border-b border-border/60">
-          <div className="mx-auto max-w-3xl px-4 sm:px-6">
-            <div className="text-center mb-12">
-              <span className="font-mono text-xs uppercase tracking-widest text-primary font-bold">
-                Diagnostics & Estimation
-              </span>
-              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-foreground">
-                Interactive ROI & Scope Tool
-              </h2>
+        {/* Interactive ROI & Scope Tool */}
+        <section className="lh-section">
+          <div className="lh-wrap-narrow">
+            <div className="mb-8 text-center">
+              <p className="lh-eyebrow">INTERACTIVE DIAGNOSTIC</p>
+              <h2 className="lh-h2">Estimate Your {service.h1} ROI</h2>
             </div>
             <ServiceCalculator slug={slug} />
+
+            {/* Native Accessible FAQ Accordion */}
+            <div className="mt-16 border-t border-[#071a2f]/10 pt-12">
+              <p className="lh-eyebrow">FREQUENTLY ASKED QUESTIONS // AEO</p>
+              <h2 className="lh-h2">Common Questions About {service.h1}</h2>
+              <div className="lh-faq-list mt-6">
+                {service.faqs.map((faq, idx) => (
+                  <details key={faq.question} className="lh-faq" open={idx === 0}>
+                    <summary>{faq.question}</summary>
+                    <p>{faq.answer}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
           </div>
         </section>
 
-        {/* FAQ Accordion Section */}
-        <section className="py-20">
-          <div className="mx-auto max-w-3xl px-4 sm:px-6">
-            <div className="text-center mb-12">
-              <span className="font-mono text-xs uppercase tracking-widest text-primary font-bold">
-                Questions & Answers
-              </span>
-              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-foreground">
-                Frequently Asked Questions
-              </h2>
+        {/* Hub-and-Spoke Interlinking: Matching Blog Posts + Complementary Services + NJ Locations + DIY */}
+        <section className="lh-section-tint">
+          <div className="lh-wrap">
+            <p className="lh-eyebrow">CONNECTED TOPIC CLUSTER // HUB &amp; SPOKE RESOURCES</p>
+            <h2 className="lh-h2">Strategy Guides &amp; Related Growth Channels</h2>
+
+            <div className="mt-8 grid gap-6 md:grid-cols-3">
+              {relatedBlogs.map((post) => {
+                const postImg = getHeroImage(post.imageKey)
+                return (
+                  <article key={post.slug} className="lh-card lh-card-hover overflow-hidden">
+                    <Link
+                      href={`/blog/${post.slug}`}
+                      className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]"
+                    >
+                      <img
+                        src={postImg.publicPath}
+                        alt={postImg.alt}
+                        width={1280}
+                        height={720}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-full w-full object-cover"
+                      />
+                    </Link>
+                    <div className="p-5">
+                      <span className="font-mono text-[0.68rem] font-bold uppercase text-[#8c742b]">
+                        Blog Guide • {post.readingTime}
+                      </span>
+                      <h3 className="mt-2 text-base font-bold leading-snug text-[#071a2f]">
+                        <Link href={`/blog/${post.slug}`} className="hover:text-[#0504aa]">
+                          {post.title}
+                        </Link>
+                      </h3>
+                    </div>
+                  </article>
+                )
+              })}
             </div>
-            <ServiceFaq faqs={service.faqs} />
+
+            <div className="mt-10 grid gap-6 md:grid-cols-2">
+              <div className="lh-card p-6">
+                <p className="lh-eyebrow">COMPLEMENTARY SERVICES</p>
+                <ul className="mt-3 space-y-2.5">
+                  {relatedServices.map((s) => (
+                    <li key={s.slug}>
+                      <Link
+                        href={`/services/${s.slug}`}
+                        className="text-sm font-bold text-[#0504aa] hover:text-[#ec7834]"
+                      >
+                        {s.title} ({s.badge}) →
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="lh-card p-6">
+                <p className="lh-eyebrow">NJ SERVICE AREAS &amp; FREE DIY BLUEPRINTS</p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  {relatedLocations.map((loc) => (
+                    <Link
+                      key={loc.slug}
+                      href={`/locations/${loc.slug}`}
+                      className="lh-pill hover:border-[#0504aa] hover:text-[#0504aa]"
+                    >
+                      {loc.name}
+                    </Link>
+                  ))}
+                  {relatedDiy.map((d) => (
+                    <Link
+                      key={d.slug}
+                      href={`/diy/${d.slug}`}
+                      className="lh-pill hover:border-[#ec7834] hover:text-[#ec7834]"
+                    >
+                      DIY: {d.h1.replace(/^How to /i, '')}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </div>
           </div>
         </section>
       </main>

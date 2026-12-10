@@ -1,12 +1,21 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
-import { Space_Grotesk, Geist_Mono } from 'next/font/google'
+import { Plus_Jakarta_Sans, Instrument_Serif, Geist_Mono } from 'next/font/google'
 import './globals.css'
 
-const spaceGrotesk = Space_Grotesk({
+const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
-  variable: '--font-space-grotesk',
+  variable: '--font-jakarta',
   display: 'swap',
+  weight: ['400', '500', '600', '700', '800'],
+})
+
+const instrumentSerif = Instrument_Serif({
+  subsets: ['latin'],
+  variable: '--font-instrument',
+  display: 'swap',
+  weight: '400',
+  style: ['normal', 'italic'],
 })
 
 const geistMono = Geist_Mono({
@@ -25,19 +34,6 @@ export const metadata: Metadata = {
   },
   description:
     'Atlantic Highlands, NJ & Delray Beach, FL agency for SEO, AEO, GEO, Next.js web design, and 24/7 AI Voice lead capture starting at $499/mo.',
-  keywords: [
-    'Lion Heart Advertising',
-    'Atlantic Highlands NJ SEO Agency',
-    'Monmouth County Digital Marketing Agency',
-    'AI Marketing Agency Atlantic Highlands NJ',
-    'Red Bank NJ SEO and AEO',
-    'Middletown NJ Local SEO',
-    'Answer Engine Optimization NJ',
-    'Generative Engine Optimization Monmouth County',
-    '24/7 AI Voice Receptionist NJ',
-    'Missed Call Text Back New Jersey',
-    'AI Marketing Agency Delray Beach FL',
-  ],
   authors: [{ name: 'Lion Heart Advertising', url: `${siteUrl}/agency` }],
   creator: 'Lion Heart Advertising',
   publisher: 'Lion Heart Advertising',
@@ -92,7 +88,9 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#ec7834',
+  themeColor: '#071a2f',
+  width: 'device-width',
+  initialScale: 1,
 }
 
 const structuredData = {
@@ -153,7 +151,14 @@ const structuredData = {
           geoMidpoint: { '@type': 'GeoCoordinates', latitude: 40.4079, longitude: -74.0343 },
           geoRadius: '32187',
         },
+        {
+          '@type': 'GeoCircle',
+          geoMidpoint: { '@type': 'GeoCoordinates', latitude: 26.4465, longitude: -80.0956 },
+          geoRadius: '32187',
+        },
         { '@type': 'AdministrativeArea', name: 'Monmouth County, NJ' },
+        { '@type': 'AdministrativeArea', name: 'Palm Beach County, FL' },
+        { '@type': 'AdministrativeArea', name: 'Broward County, FL' },
       ],
     },
   ],
@@ -167,15 +172,21 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${geistMono.variable} bg-background`}
+      className={`${jakarta.variable} ${instrumentSerif.variable} ${geistMono.variable}`}
     >
       <body className="font-sans antialiased">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-[#071a2f] focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-white"
+        >
+          Skip to main content
+        </a>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
         {children}
-        {process.env.NODE_ENV === 'production' && <Analytics />}
+        {process.env.VERCEL === '1' && <Analytics />}
       </body>
     </html>
   )

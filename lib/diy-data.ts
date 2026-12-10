@@ -1,598 +1,791 @@
-// Auto-generated B2B DIY guides database from static HTML
+import type { ImageManifestKey } from './hero-images'
+
 export interface DIYStep {
-  number: string;
-  title: string;
-  description: string;
+  number: string
+  title: string
+  description: string
 }
 
 export interface FAQItem {
-  question: string;
-  answer: string;
+  question: string
+  answer: string
 }
 
 export interface DIYGuideData {
-  slug: string;
-  metaTitle: string;
-  metaDesc: string;
-  tagline: string;
-  h1: string;
-  lead: string;
-  burnTitle: string;
-  burnParagraphs: string[];
-  steps: DIYStep[];
-  legiitTitle: string;
-  legiitDesc: string;
-  legiitLink: string;
-  checklist: string[];
-  faqs: FAQItem[];
+  slug: string
+  heroImageKey: ImageManifestKey
+  metaTitle: string
+  metaDesc: string
+  tagline: string
+  h1: string
+  lead: string
+  directAnswer: string
+  burnTitle: string
+  burnParagraphs: string[]
+  steps: DIYStep[]
+  legiitTitle: string
+  legiitDesc: string
+  legiitLink: string
+  checklist: string[]
+  faqs: FAQItem[]
+  relatedServiceSlug: string
+  relatedBlogSlugs: string[]
+  relatedDiySlugs: string[]
 }
 
 export const diyData: Record<string, DIYGuideData> = {
-  "claim-google-map": {
-    "slug": "claim-google-map",
-    "metaTitle": "How to Claim Google Business Profile Manually | Lion Heart",
-    "metaDesc": "Step-by-step instructions: learn how to claim Google Business Profile manually, format NAP records, trigger video verification, and rank in local map packs.",
-    "tagline": "Step-by-Step Google Maps Guide",
-    "h1": "How to Claim Your Google Map Listing",
-    "lead": "A hyper-granular, technical blueprint to claim, verify, and optimize your business profile on Google Maps.",
-    "burnTitle": "1. The Burn Statement (The Hook)",
-    "burnParagraphs": [
-      "Claiming and optimizing a Google Business Profile involves verifying physical address alignment with official IRS filings, submitting video or postcard verification, and establishing a single primary category. Completing these actions directly bypasses agency retainer markups, securing a local presence for zero software costs.",
-      "Have you been quoted a $1,500 monthly retainer to \"manage and optimize your Google Business Profile\"? This is one of the most common markups in digital marketing. Agencies call it \"ongoing map rank maintenance,\" but once your listing is verified and structured, it takes less than an hour a month to keep it optimized. They are charging you thousands to do what you can set up in one afternoon for free. Let's claim your listing and lock down your local map rankings yourself.",
-      "Follow these absolute, literal instructions to configure your profile. Do not skip any punctuation or formatting checks:",
-      "Go to Google Maps (google.com/maps) on your computer. Type your exact business name and city in the search bar. If your business appears, look at the sidebar and click the link that says \"Claim this business\" or \"Own this business?\". If the business does not appear, open a new browser tab, go to google.com/business, click \"Manage now\", and log in with your primary business Google account. Click the blue \"Add business\" button in the top right.",
-      "Input your legal business name. Do not add keyword descriptors like \"Trenton Plumbing Services Group\" unless that is your registered corporation name.Mismatches will trigger automated suspensions. Input your address and phone number exactly as they appear on your utility bills or business tax registration. If your tax paper writes \"Suite 100\", type \"Suite 100\" in the street line. Do not write \"Ste 100\", \"Ste. 100\", or \"#100\" as slight variations will fail local directory checks.",
-      "Google will ask you to verify. If a physical postcard is requested, confirm the mailing address and click \"Mail Postcard.\" Note the date; the postcard takes 5 to 14 days to arrive. Do not edit your listing information while waiting, or the code will be invalidated. If Google requests video verification, record a continuous, unedited 1-minute video using your phone: (1) start outside to show the street name sign, (2) show your business signage on the building, and (3) show access to the space (unlocking the door with keys and opening office equipment or tools).",
-      "Once verified, click the \"Edit profile\" card. Set your **Primary Category** (e.g. \"Plumber\" or \"Roofing Contractor\"). Choose only 2-3 specific secondary categories that match your services. Setting too many categories dilutes your primary search relevance. Enter your exact business hours, input your website URL, and upload 3 high-resolution photos: one exterior showing the doorway, one interior showing the front office, and one showing your work trucks or team.",
-      "Skip the tedious verification process and manual geotagging details. Vetted local SEO specialists are ready to handle the entire maps setup on your behalf.",
-      "If you choose to outsource this setup, use the checklist below to verify the freelancer's credentials and use our pre-written brief to place the order.",
-      "This page is technically structured to capture explicit, long-tail search queries. It targets searchers looking for immediate solutions to Google Maps verification errors:",
-      "Google Business Profiles are suspended due to guidelines violations. Common triggers include using a P.O. Box/UPS address instead of a physical office, stuffed keywords in the business name, or mismatched NAP data between Google and utility bills.",
-      "The verification postcard typically arrives at your registered business address within 5 business days, though it may take up to 14 days depending on mail volumes."
+  'claim-google-map': {
+    slug: 'claim-google-map',
+    heroImageKey: 'diy-claim-google-map',
+    metaTitle: 'How to Claim Google Business Profile Manually | Lion Heart',
+    metaDesc:
+      'Step-by-step DIY SOP to claim and verify your Google Business Profile, align exact NAP records, pass video verification, and avoid $1,500 retainers.',
+    tagline: 'DIY GOOGLE MAPS SOP // ZERO AGENCY MARKUP',
+    h1: 'How to Claim & Verify Your Google Business Profile',
+    lead: 'A plain-English, zero-fluff blueprint to claim, verify, and lock down your Google Map listing yourself—without paying a $1,500 monthly agency markup.',
+    directAnswer:
+      'Claiming a Google Business Profile manually takes under an afternoon and costs $0 in software fees: locate or create your listing at google.com/business, match your exact legal Name, Address, and Phone (NAP) to IRS/utility records, complete Google video or postcard verification without editing fields mid-review, and choose one exact primary category plus 2–3 tight secondary categories.',
+    burnTitle: 'Why Agencies Charge $1,500/Month for a One-Afternoon Setup',
+    burnParagraphs: [
+      'One of the easiest markups in local marketing is quoting business owners $1,000 to $1,500 a month just to "claim and babysit" a Google Business Profile. Agencies dress it up as proprietary map engineering, when the truth is straightforward: claiming, verifying, and structuring your profile cleanly takes one focused afternoon and zero recurring license fees.',
+      'Whether you operate a storefront on First Avenue in Atlantic Highlands, run service trucks off Route 35 in Middletown, or manage an office in Delray Beach, you should always own your Google Business Profile directly inside your own Google Workspace account—never under an agency login that holds your listing hostage.',
     ],
-    "steps": [
+    steps: [
       {
-        "number": "",
-        "title": "",
-        "description": "Step 1: Check for Existing Listings\nGo to Google Maps (google.com/maps) on your computer. Type your exact business name and city in the search bar. If your business appears, look at the sidebar and click the link that says \"Claim this business\" or \"Own this business?\". If the business does not appear, open a new browser tab, go to google.com/business, click \"Manage now\", and log in with your primary business Google account. Click the blue \"Add business\" button in the top right."
+        number: '01',
+        title: 'Check Google Maps for an Existing Unclaimed Listing',
+        description:
+          'Open Google Maps on desktop and search your exact business name plus city. If a profile already exists, click "Claim this business" or "Own this business?" in the left panel. If nothing exists yet, visit google.com/business signed into your primary business Google account and click "Manage now" to create a clean record.',
       },
       {
-        "number": "",
-        "title": "",
-        "description": "Step 2: Input Mapped NAP Business Information\nInput your legal business name. Do not add keyword descriptors like \"Trenton Plumbing Services Group\" unless that is your registered corporation name.Mismatches will trigger automated suspensions. Input your address and phone number exactly as they appear on your utility bills or business tax registration. If your tax paper writes \"Suite 100\", type \"Suite 100\" in the street line. Do not write \"Ste 100\", \"Ste. 100\", or \"#100\" as slight variations will fail local directory checks."
+        number: '02',
+        title: 'Enter Exact Legal NAP Matching Tax & Utility Records',
+        description:
+          'Type your exact registered legal business name—never stuff extra city or service keywords into the title unless they appear on your state registration, or Google’s automated filter will suspend the listing. Match punctuation verbatim (for example, keep "Suite 100" identical everywhere rather than mixing "Ste 100" and "#100").',
       },
       {
-        "number": "",
-        "title": "",
-        "description": "Step 3: Trigger Postcard or Video Verification\nGoogle will ask you to verify. If a physical postcard is requested, confirm the mailing address and click \"Mail Postcard.\" Note the date; the postcard takes 5 to 14 days to arrive. Do not edit your listing information while waiting, or the code will be invalidated. If Google requests video verification, record a continuous, unedited 1-minute video using your phone: (1) start outside to show the street name sign, (2) show your business signage on the building, and (3) show access to the space (unlocking the door with keys and opening office equipment or tools)."
+        number: '03',
+        title: 'Pass Google Video or Postcard Verification Cleanly',
+        description:
+          'Most new verifications now require a continuous, unedited 60-to-90-second smartphone video. Plan your walk before pressing record: (1) pan across the street sign and building exterior, (2) show permanent business signage or branded work vehicle, and (3) unlock the office door and show tools, workstation, or business paperwork. Never edit your business name, category, or address while verification is pending.',
       },
       {
-        "number": "",
-        "title": "",
-        "description": "Step 4: Configure Primary Categories & Hours\nOnce verified, click the \"Edit profile\" card. Set your **Primary Category** (e.g. \"Plumber\" or \"Roofing Contractor\"). Choose only 2-3 specific secondary categories that match your services. Setting too many categories dilutes your primary search relevance. Enter your exact business hours, input your website URL, and upload 3 high-resolution photos: one exterior showing the doorway, one interior showing the front office, and one showing your work trucks or team."
-      }
+        number: '04',
+        title: 'Lock In One Precision Primary Category & Geo-Tagged Media',
+        description:
+          'Once verified, select the single most commercial Primary Category (for example, "Roofing Contractor" or "Advertising Agency") plus at most 2–3 closely aligned secondary categories. Set exact operating hours, link directly to your clean HTTPS homepage, and upload real exterior, interior, team, and project photos with clean geo-EXIF location data.',
+      },
     ],
-    "legiitTitle": "If you don't have 4 hours to manually grind through the steps above, you can hire a vetted professional to do this entire phase for under $50. Here is exactly who to hire on Legiit:",
-    "legiitDesc": "Skip the tedious verification process and manual geotagging details. Vetted local SEO specialists are ready to handle the entire maps setup on your behalf.",
-    "legiitLink": "https://www.legiit.com/services/seo",
-    "checklist": [],
-    "faqs": [
+    legiitTitle: 'Prefer to Delegate Setup for Under $50 Instead of Doing It Yourself?',
+    legiitDesc:
+      'If you would rather skip manual directory cross-checks and initial GBP hygiene, you can hire a vetted local SEO freelancer directly on Legiit for a flat one-time project fee—while keeping 100% owner access in your own Google account.',
+    legiitLink: 'https://www.legiit.com/services/seo',
+    checklist: [
+      'Listing is owned by your company Google account (Primary Owner role—never an agency email).',
+      'Business name matches official state registration and storefront signage with zero keyword stuffing.',
+      'Street address, suite formatting, and local phone number match your website footer character-for-character.',
+      'Primary category matches your highest-margin core service; secondary categories limited to 2–3 relevant entries.',
+      'At least 5 crisp real-world photos uploaded (exterior signage, workspace, team, and work-in-progress).',
+      'Website URL resolves cleanly via HTTPS with HTTP 200 and zero broken redirects.',
+    ],
+    faqs: [
       {
-        "question": "Why does my Google Business Profile show as suspended?",
-        "answer": "Google Business Profiles are suspended due to guidelines violations. Common triggers include using a P.O. Box/UPS address instead of a physical office, stuffed keywords in the business name, or mismatched NAP data between Google and utility bills."
+        question: 'Why do Google Business Profiles get suspended right after creation?',
+        answer:
+          'Most immediate suspensions come from using a P.O. Box or virtual mailbox as a storefront address, stuffing extra keywords into the business name, or editing core fields (name, address, category) while verification is still pending.',
       },
       {
-        "question": "How long does it take for Google Business Profile postcard verification?",
-        "answer": "The verification postcard typically arrives at your registered business address within 5 business days, though it may take up to 14 days depending on mail volumes."
-      }
-    ]
+        question: 'How long does Google video verification take to approve?',
+        answer:
+          'Most clear, continuous video verifications that clearly show exterior street context, permanent signage, and physical access approve within 2 to 5 business days.',
+      },
+      {
+        question: 'Should home-based service contractors hide their street address on Google Maps?',
+        answer:
+          'Yes. If customers do not visit your home office, toggle your listing to a Service Area Business (SAB), hide the residential street address publicly, and list your real surrounding service towns and zip codes.',
+      },
+      {
+        question: 'When should we move from DIY Google Maps setup to Lion Heart’s $499/mo plan?',
+        answer:
+          'Once your listing is verified, if you want automated weekly GBP updates, geo-EXIF photography, 5-star review velocity, and a 24/7 bilingual AI Voice Receptionist answering every Google Maps call in under two rings, our $499/mo Rescue Plan takes over month-to-month.',
+      },
+    ],
+    relatedServiceSlug: 'digital-marketing',
+    relatedBlogSlugs: [
+      'local-seo-google-map-pack-20-mile-radius-monmouth-county',
+      'what-is-lead-generation-comprehensive-guide',
+    ],
+    relatedDiySlugs: ['local-seo', 'image-optimization', 'clean-phone-number'],
   },
-  "clean-phone-number": {
-    "slug": "clean-phone-number",
-    "metaTitle": "How to Fix Spam Likely Phone Number T-Mobile | Lion Heart",
-    "metaDesc": "Stop sending calls to voicemail. Learn how to remove 'Spam Likely' flags from your business phone number and set up custom Twilio inbound call tracking.",
-    "tagline": "Step-by-Step Phone Setup Guide",
-    "h1": "How to Clean Your Business Phone Number",
-    "lead": "A hyper-granular, technical playbook to whitelist blacklisted outbound numbers and configure Twilio tracking flows.",
-    "burnTitle": "1. The Burn Statement (The Hook)",
-    "burnParagraphs": [
-      "Resolving 'Spam Likely' caller ID states requires registering outbound numbers directly with carrier databases like FreeCallerRegistry. Coupling this with Twilio virtual numbers and whisper call-forwarding flows sets up clean call tracking pipelines for under $5, bypassing agency configuration markups.",
-      "Have you noticed that your cold calls are going unanswered? It is highly likely your phone number has been flagged. Predatory cold calling networks and robocall spammers buy raw numbers, spoof them, and run automated dialers. This ruins the caller reputation, forcing carriers like Verizon and T-Mobile to label your number as \"Spam Likely\" or \"Potential Spam.\" Let's register your business, clean your phone number's reputation, and configure a secure tracking setup yourself.",
-      "Follow these absolute, literal instructions to clear flags and establish call routing parameters:",
-      "Visit FreeCallerRegistry.com on your web browser. This dashboard is run by the major phone database processors (First Orion, Hiya, and TNS) which filter calls for T-Mobile, AT&T, and Verizon. Type in your business phone number and click search. If your caller ID is flagged as spam or has high complaint ratios, note which carrier networks are showing active flags.",
-      "On the registration form at FreeCallerRegistry.com, enter your legal corporate name, official physical business address, business email, and federal employer identification number (EIN). In the call description box, write the exact text: \"Legitimate B2B customer support calls, follow-ups, and inbound service inquiries. Zero robocalls or automated marketing broadcasts.\" Submit the form. This registers your data directly with carrier IP routers, whitelisting your caller ID within 48 to 72 hours.",
-      "Go to Twilio.com, sign up for a new account, and input billing details. Go to the console and click \"Buy a Number.\" Select your local area code and purchase a clean number for $1.15/month. Navigate to the Twilio Studio tab and click \"Create Flow\". Drag a \"Connect Call To\" widget onto the canvas. Set the destination parameter to forward to your real cell or office phone number.",
-      "Inside the Twilio Studio canvas, drag a \"Say/Play\" widget and connect it between the incoming trigger and the forwarding widget. Configure the text-to-speech parameter to read: \"Incoming lead from Google Maps.\" This whisper notification plays only to you, notifying you of the traffic channel before connecting the caller, allowing you to answer professionally.",
-      "Bypass the developer dashboards and database registry forms. Professional VoIP technicians will set up your clean inbound tracking pipeline in minutes.",
-      "If you outsource the setup, verify the freelancer's profile matching this checklist and provide them with our brief template:",
-      "This page is structured using semantic elements to answer technical outbound call and deliverability problems:",
-      "Carriers label numbers as Spam Likely when they receive spam complaints from recipients, when the outbound call volume exceeds normal human thresholds, or when the number is not registered with carrier whitelists.",
-      "A whisper prompt is a short audio message played only to the receiver of the call immediately before connecting to the caller (e.g. saying 'Incoming Google Maps Lead'). This allows you to track lead sources instantly."
+
+  'clean-phone-number': {
+    slug: 'clean-phone-number',
+    heroImageKey: 'diy-clean-phone-number',
+    metaTitle: 'How to Fix Spam Likely Phone Number & Call Tracking | Lion Heart',
+    metaDesc:
+      'Remove T-Mobile, Verizon & AT&T Spam Likely flags via FreeCallerRegistry and configure clean Twilio inbound call tracking with whisper prompts.',
+    tagline: 'DIY PHONE REPUTATION // CALLER ID & TRACKING SOP',
+    h1: 'How to Clean a "Spam Likely" Phone Number & Setup Call Tracking',
+    lead: 'Stop watching warm prospects ignore your callbacks. Whitelist your business line directly with major U.S. carriers and build $2/month inbound call tracking yourself.',
+    directAnswer:
+      'To remove a "Spam Likely" or "Potential Spam" caller ID flag across T-Mobile, AT&T, and Verizon, register your exact legal business name, EIN, physical address, and phone number for free at FreeCallerRegistry.com (covering First Orion, Hiya, and TNS), then use a clean local Twilio number ($1.15/mo) with whisper prompts to track marketing channels cleanly.',
+    burnTitle: 'Why Legitimate Local Businesses Get Labeled "Spam Likely"',
+    burnParagraphs: [
+      'If your estimates and callback attempts suddenly go unanswered, dial your own mobile phone from your office line right now. Predatory robocall networks routinely spoof local area codes—poisoning carrier reputation databases like Hiya, First Orion, and TNS until Verizon, AT&T, and T-Mobile slap "Spam Likely" across innocent local contractors and clinics.',
+      'Software vendors try to sell $300/month "reputation protection suites" to fix a problem you can register directly with the three authoritative carrier registries yourself in fifteen minutes for zero dollars.',
     ],
-    "steps": [
+    steps: [
       {
-        "number": "",
-        "title": "",
-        "description": "Step 1: Check Number Status\nVisit FreeCallerRegistry.com on your web browser. This dashboard is run by the major phone database processors (First Orion, Hiya, and TNS) which filter calls for T-Mobile, AT&T, and Verizon. Type in your business phone number and click search. If your caller ID is flagged as spam or has high complaint ratios, note which carrier networks are showing active flags."
+        number: '01',
+        title: 'Diagnose Active Carrier Flags Across Networks',
+        description:
+          'Test outbound calls from your primary office line to three mobile handsets—one on Verizon, one on AT&T, and one on T-Mobile—and note the exact caller ID string displayed. Document every phone number your team dials from so nothing is missed.',
       },
       {
-        "number": "",
-        "title": "",
-        "description": "Step 2: Register Caller Profile\nOn the registration form at FreeCallerRegistry.com, enter your legal corporate name, official physical business address, business email, and federal employer identification number (EIN). In the call description box, write the exact text: \"Legitimate B2B customer support calls, follow-ups, and inbound service inquiries. Zero robocalls or automated marketing broadcasts.\" Submit the form. This registers your data directly with carrier IP routers, whitelisting your caller ID within 48 to 72 hours."
+        number: '02',
+        title: 'Register Your Business Line on FreeCallerRegistry.com',
+        description:
+          'Go directly to FreeCallerRegistry.com, which feeds First Orion (T-Mobile), Hiya (AT&T), and TNS (Verizon) simultaneously. Enter your exact legal corporate name, physical street address, business email domain, EIN, and phone numbers. Describe call intent accurately (e.g., "Inbound customer callbacks, appointment confirmations, and service estimates; zero robocalls"). Approval typically propagates in 48 to 72 hours.',
       },
       {
-        "number": "",
-        "title": "",
-        "description": "Step 3: Setup Twilio Tracking\nGo to Twilio.com, sign up for a new account, and input billing details. Go to the console and click \"Buy a Number.\" Select your local area code and purchase a clean number for $1.15/month. Navigate to the Twilio Studio tab and click \"Create Flow\". Drag a \"Connect Call To\" widget onto the canvas. Set the destination parameter to forward to your real cell or office phone number."
+        number: '03',
+        title: 'Configure Clean Inbound Call Tracking on Twilio',
+        description:
+          'Never buy overpriced agency tracking numbers that disappear if you switch vendors. Open your own Twilio account, purchase a dedicated local area-code number (~$1.15/month), and build a simple Twilio Studio Flow using the "Connect Call To" widget forwarding directly to your office or mobile line.',
       },
       {
-        "number": "",
-        "title": "",
-        "description": "Step 4: Enable Whisper Prompts\nInside the Twilio Studio canvas, drag a \"Say/Play\" widget and connect it between the incoming trigger and the forwarding widget. Configure the text-to-speech parameter to read: \"Incoming lead from Google Maps.\" This whisper notification plays only to you, notifying you of the traffic channel before connecting the caller, allowing you to answer professionally."
-      }
+        number: '04',
+        title: 'Add a 2-Second Whisper Prompt to Prove Marketing ROI',
+        description:
+          'Inside Twilio Studio, insert a "Say/Play" whisper widget directly before the call connects to your phone reading "Incoming lead from Google Maps" or "Website inquiry." Only your staff hears the whisper—giving instant attribution before saying hello.',
+      },
     ],
-    "legiitTitle": "If you don't have 4 hours to manually grind through the steps above, you can hire a vetted professional to do this entire phase for under $50. Here is exactly who to hire on Legiit:",
-    "legiitDesc": "Bypass the developer dashboards and database registry forms. Professional VoIP technicians will set up your clean inbound tracking pipeline in minutes.",
-    "legiitLink": "https://www.legiit.com/services/programming-tech",
-    "checklist": [],
-    "faqs": [
+    legiitTitle: 'Rather Have a VoIP Technician Configure Twilio Flows for Under $50?',
+    legiitDesc:
+      'Hire a vetted VoIP/Twilio freelancer directly on Legiit to wire up your call forwarding, whisper alerts, and missed-call logging inside an account you own 100%.',
+    legiitLink: 'https://www.legiit.com/services/programming-tech',
+    checklist: [
+      'All primary outbound company numbers registered and confirmed on FreeCallerRegistry.com.',
+      'CNAM (Caller ID Name) verified with your primary telecom carrier to display your real brand name.',
+      'Test calls placed to Verizon, AT&T, and T-Mobile devices confirm zero "Spam Likely" badges.',
+      'Dedicated marketing tracking numbers purchased inside a Twilio account owned by your company.',
+      'Whisper prompt tested live to confirm clear 2-second channel attribution before greeting.',
+      'After-hours forwarding or 24/7 AI Voice / missed-call SMS fallback verified so zero calls hit dead air.',
+    ],
+    faqs: [
       {
-        "question": "Why does my business phone number show as Spam Likely?",
-        "answer": "Carriers label numbers as Spam Likely when they receive spam complaints from recipients, when the outbound call volume exceeds normal human thresholds, or when the number is not registered with carrier whitelists."
+        question: 'Why does a legitimate local phone number suddenly show "Spam Likely"?',
+        answer:
+          'Numbers get flagged when automated spammers spoof your digits, when your business line was recycled from a previous heavy dialer, or when you have never registered your corporate identity with carrier analytics providers (Hiya, First Orion, TNS).',
       },
       {
-        "question": "What is a whisper prompt in call tracking?",
-        "answer": "A whisper prompt is a short audio message played only to the receiver of the call immediately before connecting to the caller (e.g. saying 'Incoming Google Maps Lead'). This allows you to track lead sources instantly."
-      }
-    ]
+        question: 'How long does FreeCallerRegistry take to clear a Spam Likely warning?',
+        answer:
+          'Most verified small business submissions clear across T-Mobile, AT&T, and Verizon networks within 2 to 5 business days after verification.',
+      },
+      {
+        question: 'Does using a tracking number on Google Business Profile hurt Local SEO?',
+        answer:
+          'Not if configured correctly: place your tracking number as the Primary phone on Google Business Profile and list your permanent local main line as the Additional phone number so NAP consistency remains 100% intact.',
+      },
+      {
+        question: 'What happens when a clean phone number rings after 5:00 PM?',
+        answer:
+          'Fixing caller ID gets customers to answer—but 62% of local inquiries still ring while you are busy or closed. Lion Heart’s $499/mo 24/7 Bilingual AI Voice Receptionist and 60-second missed-call text-back catches every single one automatically.',
+      },
+    ],
+    relatedServiceSlug: 'ai-voice-receptionist',
+    relatedBlogSlugs: [
+      'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
+      'bilingual-ai-receptionist-60-second-missed-call-text-back',
+    ],
+    relatedDiySlugs: ['claim-google-map', 'lead-generation', 'local-seo'],
   },
-  "image-optimization": {
-    "slug": "image-optimization",
-    "metaTitle": "Outsource Image Speed Optimization Gigs | Lion Heart DIY",
-    "metaDesc": "Dramatically accelerate loading speeds. Learn how to outsource image speed optimization, convert assets to WebP on Legiit, and fix CLS errors.",
-    "tagline": "DIY Site Speed",
-    "h1": "How To Outsource Image Optimization",
-    "lead": "A simple playbook to audit site load times, convert images to next-gen formats, and hire speed optimization gigs on Legiit.",
-    "burnTitle": "The Hidden Cause of Website Slowdowns",
-    "burnParagraphs": [
-      "Optimizing site loading speed requires converting raw images into WebP/AVIF formats, adding height/width tags to prevent Cumulative Layout Shifts (CLS), and enabling lazy loading. Outsourcing image compression in bulk on Legiit saves business owners hundreds of dollars on web design fees, wrapping up speeds upgrades for under $50.",
-      "Many local business websites are plagued by slow loading speeds, taking 5 to 10 seconds to render on mobile devices. When you hire an agency to fix this, they will quote you a \"speed optimization project\" costing $500 to $1,500. Yet, the main cause of site speed issues is simple: raw, uncompressed high-resolution images (often 3MB+ PNG files from stock libraries) uploaded directly to the server. By downloading your site's assets, hiring an image specialist on Legiit to compress them into next-gen formats, and updating your HTML tags, you can achieve a massive speed increase for under $50. This guide shows you the exact process.",
-      "Run page speed audits to find oversized assets and calculate speed metrics.",
-      "Locate bulk image optimizer sellers and format editors on Legiit.",
-      "Format directory folders and write compression instructions using our brief templates.",
-      "Confirm WebP format conversions, check height/width attributes, and re-test speed.",
-      "Page load speed is a critical SEO ranking factor (Core Web Vitals). When a mobile user opens your site, large images delay the \"Largest Contentful Paint\" (LCP). If your page takes longer than 3 seconds to load, over 50% of visitors will bounce back to search results.",
-      "Run your site through Google PageSpeed Insights. Locate the section titled \"Properly size images\" or \"Serve images in next-gen formats.\" Download the oversized image files from your website folder on your computer. Note down the dimensions (width and height in pixels) they are displayed at in your layout.",
-      "Search for these specialized image optimization gigs on the Legiit platform:",
-      "Zip up your website's raw images into a folder. When ordering the Legiit gig, copy the briefing template below and paste it into the order requirements.",
-      "Once you receive the optimized images, update your HTML code and verify the results using this QA checklist:",
-      "WebP is a modern next-generation image format that provides superior lossless and lossy compression. WebP images are on average 26% smaller than PNGs and 25-34% smaller than JPEGs, dramatically reducing page load times and server bandwidth.",
-      "By specifying width and height dimensions directly on your HTML image tags, you tell the browser how much space to reserve for the asset before it finishes downloading. This prevents Cumulative Layout Shift (CLS), keeping text from jumping and improving user page stability.",
-      "Ready to accelerate your page load times? Hire experienced image optimization freelancers directly on Legiit today."
+
+  'image-optimization': {
+    slug: 'image-optimization',
+    heroImageKey: 'diy-image-optimization',
+    metaTitle: 'DIY Image Speed, EXIF & Core Web Vitals Guide | Lion Heart',
+    metaDesc:
+      'Speed up mobile LCP by compressing oversized website photos, adding explicit width/height attributes, descriptive alt tags, and local geo-EXIF data.',
+    tagline: 'DIY SITE SPEED // CORE WEB VITALS & GEO EXIF',
+    h1: 'How to Outsource Image Speed & Geo-EXIF Optimization',
+    lead: 'Fix the #1 cause of slow mobile load times and failed Core Web Vitals—compressing heavy assets, preventing layout shift, and tagging local photos cleanly for under $50.',
+    directAnswer:
+      'Fixing slow website images requires four concrete steps: resize photos to exact rendered pixel dimensions (typically 1280×720 for heroes), compress files below 150 KB in optimized JPEG or WebP format, declare explicit width and height HTML attributes plus descriptive alt text on every image element, and embed local EXIF GPS/keyword metadata on original local photography.',
+    burnTitle: 'Why Agencies Quote $1,200 to Fix Uncompressed 4 MB Photos',
+    burnParagraphs: [
+      'Open Google PageSpeed Insights on almost any struggling local service website and the exact same red warning screams at the top: Largest Contentful Paint (LCP) over 5 seconds caused by raw 3 MB to 6 MB stock PNGs and iPhone camera uploads shoved straight onto the homepage.',
+      'Agencies love packaging a 45-minute compression cleanup as a "$1,200 Performance Optimization Project." You can audit every oversized asset yourself in five minutes, compress the batch cleanly (or hire a vetted image specialist for under $50), and cut mobile load times in half.',
     ],
-    "steps": [
+    steps: [
       {
-        "number": "",
-        "title": "The Strategy",
-        "description": "Run page speed audits to find oversized assets and calculate speed metrics."
+        number: '01',
+        title: 'Run Google PageSpeed Insights & Export Oversized Assets',
+        description:
+          'Test your homepage and top service pages in Google PageSpeed Insights (Mobile view). Open the "Properly size images" and "Efficiently encode images" diagnostics to list every image exceeding 150 KB or serving dimensions larger than its rendered container.',
       },
       {
-        "number": "",
-        "title": "Hire on Legiit",
-        "description": "Locate bulk image optimizer sellers and format editors on Legiit."
+        number: '02',
+        title: 'Resize to Exact Display Ratios & Compress Under 150 KB',
+        description:
+          'Batch-resize hero banners to 1280×720 (16:9) and feature cards to 800×500 (16:10). Export crisp sRGB JPEGs (quality 82–85) or WebP so hero visuals stay under 160 KB and body thumbnails stay under 70 KB with zero visible blur.',
       },
       {
-        "number": "",
-        "title": "The Briefing",
-        "description": "Format directory folders and write compression instructions using our brief templates."
+        number: '03',
+        title: 'Embed Keyword-Specific Local EXIF & XMP Geo-Metadata',
+        description:
+          'For local business and Google Business Profile JPEG photos, embed verified WGS-84 GPS coordinates for your real service area alongside clean EXIF title, description, copyright, and keyword tags matching the exact page topic.',
       },
       {
-        "number": "",
-        "title": "Audit & QA",
-        "description": "Confirm WebP format conversions, check height/width attributes, and re-test speed."
-      }
+        number: '04',
+        title: 'Update HTML Width, Height, Alt Text & Fetch Priority',
+        description:
+          'Ensure every HTML image element includes explicit width and height attributes (eliminating Cumulative Layout Shift) and a clear, human-readable alt attribute describing the scene and service. Set fetchpriority="high" and loading="eager" on your single above-the-fold hero image, and loading="lazy" on all images below the fold.',
+      },
     ],
-    "legiitTitle": "Legiit Freelance Vetting",
-    "legiitDesc": "Ready to accelerate your page load times? Hire experienced image optimization freelancers directly on Legiit today.",
-    "legiitLink": "https://www.legiit.com/services/video-creation",
-    "checklist": [
-      "\u2713\nVerify File Sizes: Check the properties of the optimized `.webp` files. Confirm that all assets are under 100KB (hero backgrounds can be up to 200KB).",
-      "\u2713\nUpdate HTML Attributes: When replacing the image links in your HTML, verify that you specify explicit `width` and `height` attributes (e.g., <img src=\"assets/hero-bg.jpg\" width=\"1200\" height=\"600\" alt=\"Hero\">) and add `loading=\"lazy\"` to all images below the fold.",
-      "\u2713\nRe-run PageSpeed Insights: Upload the new images and test your site speed again. Confirm your LCP score has improved and that \"Serve images in next-gen formats\" warning is resolved."
+    legiitTitle: 'Need a Specialist to Batch-Compress & Geo-Tag Your Entire Library?',
+    legiitDesc:
+      'Hire a vetted speed and image optimization technician on Legiit with our exact size/dimension checklist so you get crisp, web-ready files back in 24 hours.',
+    legiitLink: 'https://www.legiit.com/services/seo',
+    checklist: [
+      'Every hero image is sized cleanly (e.g. 1280×720) and compressed under 180 KB.',
+      'Every card and blog thumbnail is compressed under 100 KB with crisp edge clarity.',
+      '100% of image tags contain meaningful, non-stuffed descriptive alt attributes (zero Bing/Semrush missing-alt flags).',
+      'Explicit width and height attributes declared on every image to achieve 0.00 Cumulative Layout Shift (CLS).',
+      'Above-the-fold hero uses loading="eager" + fetchpriority="high"; below-the-fold assets use loading="lazy".',
+      'Local JPEG images carry verified EXIF GPS coordinates and page-specific keyword/XMP metadata.',
     ],
-    "faqs": [
+    faqs: [
       {
-        "question": "Why is WebP better than PNG or JPEG for website speed?",
-        "answer": "WebP is a modern next-generation image format that provides superior lossless and lossy compression. WebP images are on average 26% smaller than PNGs and 25-34% smaller than JPEGs, dramatically reducing page load times and server bandwidth."
+        question: 'Should local businesses use JPEG or WebP for geo-EXIF SEO photos?',
+        answer:
+          'Optimized JPEGs (quality 82–86) preserve universal EXIF 2.32, Windows XP tags, GPSInfo, and Adobe XMP/IPTC metadata cleanly across Google Business Profile and crawlers while still loading fast (~80–160 KB). WebP works great for UI graphics where EXIF isn’t required.',
       },
       {
-        "question": "How does setting width and height attributes improve page experience?",
-        "answer": "By specifying width and height dimensions directly on your HTML image tags, you tell the browser how much space to reserve for the asset before it finishes downloading. This prevents Cumulative Layout Shift (CLS), keeping text from jumping and improving user page stability."
-      }
-    ]
+        question: 'Why do explicit width and height HTML attributes matter for Google?',
+        answer:
+          'Declaring exact pixel dimensions lets browsers reserve the exact aspect-ratio box before the image downloads—preventing layout jumps that trigger Cumulative Layout Shift (CLS) penalties in Google Search Console.',
+      },
+      {
+        question: 'Does adding missing alt attributes fix Bing Webmaster and Semrush warnings?',
+        answer:
+          'Yes. Both Bing Webmaster Tools and Semrush Site Audit specifically flag images missing alt text as accessibility and image-SEO defects. Writing accurate, natural alt text clears those warnings immediately.',
+      },
+      {
+        question: 'Can bloated WordPress themes still fail Core Web Vitals after optimizing images?',
+        answer:
+          'Yes—if heavy page-builder JavaScript and render-blocking CSS are the real bottleneck. Upgrading to clean Next.js architecture (included in our $995/mo Growth Engine) solves both image and script speed permanently.',
+      },
+    ],
+    relatedServiceSlug: 'web-development',
+    relatedBlogSlugs: [
+      'nextjs-vs-wordpress-core-web-vitals-text-to-html-ratio',
+      'local-seo-google-map-pack-20-mile-radius-monmouth-county',
+    ],
+    relatedDiySlugs: ['on-page', 'local-seo', 'claim-google-map'],
   },
-  "keyword-research": {
-    "slug": "keyword-research",
-    "metaTitle": "Outsource High Intent Keyword Research | Lion Heart DIY",
-    "metaDesc": "Find search terms that convert. Learn how to outsource high intent keyword research on Legiit and extract transactional queries using Semrush.",
-    "tagline": "DIY Keyword Research",
-    "h1": "How To Outsource Keyword Research",
-    "lead": "A systematic playbook to define search goals, filter transactional queries, and hire keyword experts on Legiit.",
-    "burnTitle": "Why Agencies Charge $500 for \"Keyword Analysis\"",
-    "burnParagraphs": [
-      "Outsourcing keyword research on Legiit allows business owners to target transactional queries (high commercial intent) without paying for expensive SEO tool subscriptions like Semrush. Vetted providers generate high-yield competitor keyword maps for under $40, laying a data-backed foundation for organic growth.",
-      "If you request an SEO setup from a marketing agency, they will routinely charge a flat $500 to $1,000 for \"competitor research and keyword analysis.\" In reality, they log into a software tool like Semrush or Ahrefs, type in your industry, run an export of your competitors' top ranking keywords, format it into a PDF slide, and deliver it. The actual software search takes 15 minutes. By bypassing the agency markup and hiring an independent keyword researcher on Legiit, you pay only for the raw export data sheets and intent maps, saving 90% of the cost. This guide outlines how to execute it.",
-      "Compile a list of 5-10 seed phrases representing your core business services.",
-      "Locate research freelancers using Semrush, Ahrefs, or KWFinder tools.",
-      "Define geographic targets and competitor URLs using our brief templates.",
-      "Filter outputs for transactional intent, search volumes, and difficulty scores.",
-      "Every keyword campaign begins with **Seed Keywords**. These are basic terms describing your business services (e.g., \"plumbing repair\", \"clogged drain repair\", \"emergency plumber\"). Do not worry about search volumes or competitor rankings yet. Simply document the exact services you make the highest profit margin on.",
-      "Next, list your top 3 local competitors in your city. Copy their website URLs into a notepad. This competitor list is vital for the freelancer, as they will run a reverse-domain search to see exactly which keywords generate the most organic traffic for your competitors.",
-      "Search for these specialized keyword analysis gigs on the Legiit platform:",
-      "When ordering your keyword gig on Legiit, submit the briefing blueprint below to guide the freelancer's software query parameters.",
-      "Inspect the delivered report before finalizing your Legiit order. Execute these QA checks:",
-      "Transactional search intent refers to queries where the user is looking to make an immediate purchase or hire a service provider (e.g., 'hire plumbing company near me' or 'pricing for seo packages'). Targeting these terms yields far higher conversion rates than informational terms like 'how does seo work'.",
-      "Confirm that the seller delivers search metrics from professional databases (like Ahrefs, Semrush, or KWFinder) and categorizes keywords by search intent (Informational, Navigational, Commercial, Transactional).",
-      "Ready to find your most profitable search queries? Hire experienced keyword research freelancers directly on Legiit today."
+
+  'keyword-research': {
+    slug: 'keyword-research',
+    heroImageKey: 'diy-keyword-research',
+    metaTitle: 'How to Outsource High-Intent Keyword Research | Lion Heart DIY',
+    metaDesc:
+      'Extract high-converting commercial keywords and AI buyer questions using Semrush/Ahrefs exports without paying $1,000 agency research markups.',
+    tagline: 'DIY KEYWORD & AEO RESEARCH // COMMERCIAL INTENT',
+    h1: 'How to Outsource Commercial Keyword & AI Prompt Research',
+    lead: 'Target the exact searches and ChatGPT buyer prompts that generate phone calls—without paying $1,000 agency "discovery fees" for a 15-minute export.',
+    directAnswer:
+      'Effective DIY keyword research focuses on buyer intent rather than vanity search volume: list your 5–10 highest-margin core services, identify your top 3 local ranking competitors, export their commercial and question-based keywords from Semrush or Ahrefs (or hire a vetted $40 Legiit researcher to pull the raw CSV), and map each keyword cluster to one dedicated page with zero cannibalization.',
+    burnTitle: 'Why Paying $1,000 for a "Keyword Discovery Deck" Is Nonsense',
+    burnParagraphs: [
+      'When you ask a traditional agency to start SEO, they frequently charge $750 to $1,500 upfront for "Comprehensive Keyword Analysis." In reality, an analyst opens Semrush or Ahrefs, pastes three competitor domains, hits Export CSV, drops the top 50 rows into a branded slide deck, and bills you a grand.',
+      'Even worse, agency decks routinely obsess over broad informational keywords with massive volume and zero local buying intent—sending you traffic from three states away that never turns into a single estimate.',
     ],
-    "steps": [
+    steps: [
       {
-        "number": "",
-        "title": "The Strategy",
-        "description": "Compile a list of 5-10 seed phrases representing your core business services."
+        number: '01',
+        title: 'List Your 5–10 Highest-Margin Services & Top 3 Local Competitors',
+        description:
+          'Write down the exact services that generate your best profit margins (e.g., "standing seam metal roof installation" rather than just "roofing") alongside the exact URLs of the top 3 businesses currently beating you in Google Search and Maps.',
       },
       {
-        "number": "",
-        "title": "Hire on Legiit",
-        "description": "Locate research freelancers using Semrush, Ahrefs, or KWFinder tools."
+        number: '02',
+        title: 'Pull Competitor Gaps & Question Queries (Semrush / Ahrefs)',
+        description:
+          'Run a Keyword Gap export comparing your domain against those 3 competitors, filtering specifically for Commercial and Transactional intent plus real "How much / Who is / Best near me" question queries that power Google AI Overviews and ChatGPT Search.',
       },
       {
-        "number": "",
-        "title": "The Briefing",
-        "description": "Define geographic targets and competitor URLs using our brief templates."
+        number: '03',
+        title: 'Filter Out Vanity Traffic & Prioritize Low-KD Local Wins',
+        description:
+          'Remove out-of-area cities and DIY hobby searches. Highlight commercial keywords with Keyword Difficulty (KD) under 35 and strong local modifiers (town names, county names, zip codes, "near me", "cost", "agency", "contractor").',
       },
       {
-        "number": "",
-        "title": "Audit & QA",
-        "description": "Filter outputs for transactional intent, search volumes, and difficulty scores."
-      }
+        number: '04',
+        title: 'Assign One Primary Topic Cluster Per URL (Zero Cannibalization)',
+        description:
+          'Map each distinct service intent to exactly one pillar service page and assign supporting "how / cost / comparison" questions to interlinked blog posts—ensuring two pages never fight each other for the same keyword.',
+      },
     ],
-    "legiitTitle": "Legiit Freelance Vetting",
-    "legiitDesc": "Ready to find your most profitable search queries? Hire experienced keyword research freelancers directly on Legiit today.",
-    "legiitLink": "https://www.legiit.com/services/seo",
-    "checklist": [
-      "\u2713\nVerify Data Sources: Ensure the delivered spreadsheet contains active Semrush or Ahrefs metrics, rather than generic, free scraper outputs that lack accurate search volume data.",
-      "\u2713\nFilter for Transactional Focus: Check the \"Intent\" column. Confirm that the list prioritizes transactional queries (e.g. \"services\", \"pricing\", \"hire\") over informational terms (e.g. \"what is\", \"how to\").",
-      "\u2713\nIdentify Low-Difficulty Wins: Look for keywords with a Keyword Difficulty (KD) score under 30 and search volumes above 100 per month. These represent your fastest organic growth opportunities."
+    legiitTitle: 'Get Raw Semrush & Ahrefs Competitor Exports for Under $40',
+    legiitDesc:
+      'Skip paying $139+/month for enterprise SEO subscriptions—commission a vetted keyword researcher on Legiit to deliver clean, intent-tagged spreadsheets.',
+    legiitLink: 'https://www.legiit.com/services/seo',
+    checklist: [
+      'Deliverable comes directly from Ahrefs, Semrush, or Google Keyword Planner (never empty random word scrapers).',
+      'Every keyword is labeled by intent: Transactional, Commercial, Local, or Informational.',
+      'Includes conversational question queries ("how much...", "best... near me") for AEO and ChatGPT visibility.',
+      'Keywords are grouped into clean page-level clusters so no two URLs cannibalize the same primary term.',
+      'Local modifiers cover your real 15-to-20-mile service territory and adjacent high-value zip codes.',
     ],
-    "faqs": [
+    faqs: [
       {
-        "question": "What is transactional search intent?",
-        "answer": "Transactional search intent refers to queries where the user is looking to make an immediate purchase or hire a service provider (e.g., 'hire plumbing company near me' or 'pricing for seo packages'). Targeting these terms yields far higher conversion rates than informational terms like 'how does seo work'."
+        question: 'What is the difference between commercial intent and informational keywords?',
+        answer:
+          'Commercial/transactional keywords signal a buyer ready to hire right now ("roof repair Middletown NJ", "24/7 AI receptionist pricing"). Informational keywords ("how long do asphalt shingles last") educate early-stage researchers and work best as interlinked blog articles supporting your money pages.',
       },
       {
-        "question": "How do I verify a keyword research gig on Legiit?",
-        "answer": "Confirm that the seller delivers search metrics from professional databases (like Ahrefs, Semrush, or KWFinder) and categorizes keywords by search intent (Informational, Navigational, Commercial, Transactional)."
-      }
-    ]
+        question: 'Do keywords still matter in the age of ChatGPT and Google AI Overviews?',
+        answer:
+          'Yes, though phrasing has expanded from two-word fragments into full natural questions. Mapping real buyer questions lets you capture traditional Google rankings and earn direct AI quotes simultaneously.',
+      },
+      {
+        question: 'What is keyword cannibalization and why does Semrush warn about it?',
+        answer:
+          'Cannibalization happens when multiple thin pages on your site target the exact same keyword—splitting backlinks and confusing Google about which page should rank. Clean one-topic-per-URL mapping eliminates it completely.',
+      },
+      {
+        question: 'Can Lion Heart handle keyword mapping, content, and AEO engineering for us?',
+        answer:
+          'Yes. Our $995/mo Autonomous SEO + AEO + GEO Engine includes complete local keyword/prompt architecture, human-voiced pillar copy, connected schema markup, and ongoing Search Console optimization.',
+      },
+    ],
+    relatedServiceSlug: 'content-creation',
+    relatedBlogSlugs: [
+      'human-voice-content-clusters-beating-generic-ai-slop',
+      'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
+    ],
+    relatedDiySlugs: ['on-page', 'local-seo', 'lead-generation'],
   },
-  "lead-generation": {
-    "slug": "lead-generation",
-    "metaTitle": "Outsource B2B Appointment Setting Legiit | Lion Heart DIY",
-    "metaDesc": "Setup high-ROI email cold outreach. Learn how to outsource B2B appointment setting Legiit, warm secondary domains, and scrape corporate leads.",
-    "tagline": "DIY Lead Generation",
-    "h1": "How To Outsource Appointment Setting",
-    "lead": "A comprehensive playbook to bypass automated spammers and construct your own outbound lead engine on Legiit.",
-    "burnTitle": "Why Predatory Lead Gen Retainers Fail",
-    "burnParagraphs": [
-      "Orchestrating B2B outbound campaigns without expensive agency markups requires setting up a secondary domain (warming for 14 days), buying verified prospect databases from vetted Legiit lead list scrapers, and employing direct-response copy sequences. This model secures sales appointments for under $150 in setup capital.",
-      "Many business owners have hired lead generation agencies charging $2,000 to $4,000 monthly retainers. These agencies frequently use low-quality, scraped lists containing thousands of outdated and generic corporate emails, loading them into automated platforms without warming up inboxes. The result? Your brand gets flagged for spam, your main business domain gets blacklisted by major email servers (such as Microsoft Exchange and Google Workspace), and your reputation is severely damaged. This tutorial shows you how to outsource these tasks directly to independent technicians on Legiit, paying only for the raw outputs while maintaining control of your technical systems.",
-      "Purchase secondary domains and configure delivery records to protect your brand.",
-      "Search and secure list scrapers and technical setup specialists using our vet checks.",
-      "Copy and customize our pre-written copy sequence briefs to instruct the freelancers.",
-      "Run diagnostic audits on inbox health and verification metrics to prevent bounces.",
-      "Before sending a single cold outreach message, you must isolate your primary business domain. If you send marketing emails from company.html, spam complaints will block regular sales communication and client support. Purchase a separate, similar domain (e.g., if your website is plumbingservices.com, buy plumbingserviceslocal.com).",
-      "Register the secondary domain and purchase a single inbox license. Do not send emails immediately. The domain must be warmed up using an automated warming tool for at least 14 days to build sender reputation with IP filters. The budget for this phase is about $12 for domain registration and $6 for a professional email inbox license.",
-      "To execute the setup and data scraping, search for these specific gigs on the Legiit platform:",
-      "Once you have configured the domain and acquired the lead database, you need B2B email copywriting. Hire a copywriter on Legiit (search: cold email copy sequence) and provide them with the brief below.",
-      "Before launching your outbound script, you must run an audit to ensure your setup is technically correct. Complete the following QA checks:",
-      "An auxiliary domain protects your primary business domain from spam flags and blacklist penalties. If outreach volume triggers recipient filters, only the secondary domain is affected, preserving your primary corporate communication line.",
-      "Before accepting a scraper order, run the delivered list through a verification tool like ZeroBounce or NeverBounce. Ensure the bounce rate is under 3% and that the scraper has filtered out catch-all and generic address types.",
-      "Ready to launch your campaign? Hire top-vetted technical lead generation experts directly on Legiit today."
+
+  'lead-generation': {
+    slug: 'lead-generation',
+    heroImageKey: 'diy-lead-generation',
+    metaTitle: 'How to Outsource B2B Lead Generation Safely | Lion Heart DIY',
+    metaDesc:
+      'Protect your primary domain with secondary warmup inboxes, SPF/DKIM/DMARC hygiene, verified B2B prospect lists, and direct appointment setting.',
+    tagline: 'DIY B2B OUTBOUND // DOMAIN HYGIENE & VERIFIED LISTS',
+    h1: 'How to Outsource B2B Lead Generation & Appointment Setting',
+    lead: 'Protect your main business email from spam blacklists while building a verified, high-deliverability B2B outreach pipeline—without $3,500/month agency retainers.',
+    directAnswer:
+      'To outsource B2B cold outreach safely, never email from your primary company domain: purchase a lookalike secondary domain, verify green SPF/DKIM/DMARC DNS records on MXToolbox, warm the inbox for 14 full days, verify every scraped contact list below a 2% bounce rate with ZeroBounce or NeverBounce, and send short, plain-text value messages.',
+    burnTitle: 'Why Cheap "Lead Blast" Agencies Burn Your Company Domain',
+    burnParagraphs: [
+      'Countless B2B owners sign $2,500 to $4,000 monthly contracts with outbound lead agencies—only to discover two months later that even invoices to existing clients are landing in Gmail and Outlook spam folders. Why? Sloppy vendors blast unverified, recycled contact lists straight from your primary domain with zero warmup.',
+      'When you control your own secondary outreach domain, verify every email before a single message sends, and keep copy crisp and human, your deliverability stays pristine and your acquisition cost drops by 70%.',
     ],
-    "steps": [
+    steps: [
       {
-        "number": "",
-        "title": "The Strategy",
-        "description": "Purchase secondary domains and configure delivery records to protect your brand."
+        number: '01',
+        title: 'Isolate Your Primary Brand With a Secondary Outreach Domain',
+        description:
+          'Register a clean lookalike domain (for example, if your main site is acmeroofing.com, buy acmeroofingnj.com for ~$12/year) and forward it cleanly to your main site. Never risk your primary operational email reputation on cold outreach.',
       },
       {
-        "number": "",
-        "title": "Hire on Legiit",
-        "description": "Search and secure list scrapers and technical setup specialists using our vet checks."
+        number: '02',
+        title: 'Lock Down SPF, DKIM, DMARC & Run a 14-Day Inbox Warmup',
+        description:
+          'Configure SPF, DKIM, and DMARC DNS records and verify all three show green checks on MXToolbox.com. Run automated peer-to-peer inbox warmup for at least 14 days before sending your first live prospect email, capping initial volume under 30 emails/day per inbox.',
       },
       {
-        "number": "",
-        "title": "The Briefing",
-        "description": "Copy and customize our pre-written copy sequence briefs to instruct the freelancers."
+        number: '03',
+        title: 'Source Targeted B2B Decision-Makers & Verify Under 2% Bounce',
+        description:
+          'Hire a vetted B2B researcher to filter contacts strictly by industry, company size, title, and geography (e.g., Monmouth County NJ or Palm Beach County FL). Run 100% of the CSV through ZeroBounce or NeverBounce and delete invalid or catch-all addresses.',
       },
       {
-        "number": "",
-        "title": "Audit & QA",
-        "description": "Run diagnostic audits on inbox health and verification metrics to prevent bounces."
-      }
+        number: '04',
+        title: 'Send Short, Plain-English Value Emails (Zero HTML Brochures)',
+        description:
+          'Skip heavy newsletter graphics and pushy calendar dumps. Write 4-sentence plain-text notes referencing a concrete observation about the prospect’s business and asking a low-friction question—then pair responses with fast phone or SMS follow-up.',
+      },
     ],
-    "legiitTitle": "Legiit Freelance Vetting",
-    "legiitDesc": "Ready to launch your campaign? Hire top-vetted technical lead generation experts directly on Legiit today.",
-    "legiitLink": "https://www.legiit.com/services/leads",
-    "checklist": [
-      "\u2713\nVerify DNS Records: Input your secondary domain into MXToolbox.com. Check that SPF, DKIM, and DMARC display green checkmarks with zero configuration errors.",
-      "\u2713\nVerify Lead Deliverability: Take a random sample of 50 emails from the scraped list and run them through a free email verifier. If more than 2 emails bounce, return the list to the Legiit seller for revision.",
-      "\u2713\nValidate Open Rates: Send a small batch of 100 emails. If your open rate is below 40%, it indicates your subject lines are ineffective or your emails are landing in the spam folder. Stop sending immediately and review record setup."
+    legiitTitle: 'Hire Vetted DNS Techs & Verified B2B List Researchers Directly',
+    legiitDesc:
+      'Skip middleman markups by commissioning exact technical DNS setup and targeted B2B prospect research directly from high-rated specialists on Legiit.',
+    legiitLink: 'https://www.legiit.com/services/leads',
+    checklist: [
+      'Secondary lookalike outreach domain purchased so primary business email is 100% insulated.',
+      'SPF, DKIM, and DMARC DNS records pass green on MXToolbox with zero syntax errors.',
+      'Inbox warmed steadily for 14+ days prior to launching prospect campaigns.',
+      '100% of scraped B2B emails verified via ZeroBounce/NeverBounce with predicted bounce rate under 2%.',
+      'Plain-text copy under 90 words with clear physical mailing address and simple opt-out line.',
+      'Replies monitored daily with under-15-minute response protocol or automated CRM routing.',
     ],
-    "faqs": [
+    faqs: [
       {
-        "question": "Why should I use an auxiliary domain for cold email outreach?",
-        "answer": "An auxiliary domain protects your primary business domain from spam flags and blacklist penalties. If outreach volume triggers recipient filters, only the secondary domain is affected, preserving your primary corporate communication line."
+        question: 'Why must I use a secondary domain for B2B cold outreach?',
+        answer:
+          'Using a dedicated secondary domain insulates your primary corporate domain from recipient spam complaints or filtering—ensuring your client proposals, support emails, and invoices always land in the primary inbox.',
       },
       {
-        "question": "How do I verify a lead list scraping gig on Legiit?",
-        "answer": "Before accepting a scraper order, run the delivered list through a verification tool like ZeroBounce or NeverBounce. Ensure the bounce rate is under 3% and that the scraper has filtered out catch-all and generic address types."
-      }
-    ]
+        question: 'How do I verify a freelance B2B lead list before accepting the order?',
+        answer:
+          'Spot-check 25 contacts against LinkedIn to confirm titles and territories match your brief, and run the full list through an email verifier. Bounce rates above 3% or generic info@ addresses mean the seller cut corners.',
+      },
+      {
+        question: 'Is inbound SEO/AEO lead generation better than cold outreach?',
+        answer:
+          'Inbound search and AI recommendations convert at far higher close rates because the buyer is actively looking to hire you today. Smart B2B teams combine clean outbound for quick pipeline wins while building compounding SEO, AEO, and GEO equity.',
+      },
+      {
+        question: 'Can Lion Heart automate follow-up on leads and past estimates for us?',
+        answer:
+          'Yes. Our Custom AI Employees and 24/7 AI Voice & SMS systems automatically follow up with incoming inquiries and revive dormant CRM quotes around the clock.',
+      },
+    ],
+    relatedServiceSlug: 'custom-app-development',
+    relatedBlogSlugs: [
+      'what-is-lead-generation-comprehensive-guide',
+      'custom-ai-employees-crm-automation-small-business-roi',
+    ],
+    relatedDiySlugs: ['clean-phone-number', 'keyword-research', 'local-ads-video'],
   },
-  "local-ads-video": {
-    "slug": "local-ads-video",
-    "metaTitle": "Outsource Google Local Service Ads Setup | Lion Heart DIY",
-    "metaDesc": "Launch high-converting lead campaigns. Learn how to outsource Google Local Service Ads setup and hire vetted spokesperson video editors on Legiit.",
-    "tagline": "DIY Ads & Video",
-    "h1": "How To Outsource LSA Setup & Video Production",
-    "lead": "A systematic playbook to pass Google LSA verifications, hire spokespersons, and order edited video ads on Legiit.",
-    "burnTitle": "The Lead Arbitrage & High Studio Markup Scam",
-    "burnParagraphs": [
-      "Setting up Google Local Service Ads (LSA) and video advertising bypasses bloated agency management markups. Business owners can complete license checks independently, hire spokespersons, and order high-impact edits on Legiit, launching video campaigns for under $150.",
-      "Many marketing agencies charge $2,000 to $5,000 to shoot a single 30-second local commercial. They hire a local camera operator for $300, record standard footage, add background music, and deliver it. Meanwhile, \"lead gen agencies\" charge business owners up to $100 per lead by running basic Google Local Service Ads (LSAs) and pocketing the difference. In reality, Google LSAs are designed to be run directly by business owners, paying only for qualified customer calls. By managing LSA verification yourself and outsourcing video spokesperson and editing gigs on Legiit, you can launch a professional video campaign for a fraction of the cost. This guide shows you how.",
-      "Register for Google LSA, compile license records, and script a video ad.",
-      "Contract spokesperson actors and professional editors using our vet criteria.",
-      "Provide scripts, dimension briefs, and logo assets using our brief templates.",
-      "Verify sound clarity, check video margins, and monitor ad dispute lists.",
-      "Google Local Service Ads (LSAs) sit at the absolute top of local search results. Unlike standard Google Ads, LSAs operate on a **Pay-Per-Lead** model. To register, go to the Google LSA portal, submit your business insurance documents, upload your professional licenses, and complete the required background checks (which Google performs for free via third-party systems).",
-      "While Google processes your application, write a 30-second video script. The structure is simple: (1) Call out the target audience's problem, (2) Present your business solution, (3) Build trust with reviews or licensing, and (4) State a clear call to action (e.g., \"Call us today to schedule\").",
-      "Search for these specialized video production gigs on the Legiit platform:",
-      "Provide your script to the spokesperson, then hand the raw footage to the editor along with the brief below.",
-      "Before launching your video ad on YouTube, social channels, or your LSA profile, complete these QA checks:",
-      "Unlike standard pay-per-click (PPC) ads where you pay for website visits, Google Local Service Ads operate on a pay-per-lead basis. You only pay when a qualified customer calls or messages your business directly through the ad, and you can dispute non-lead calls.",
-      "Review the seller's portfolio to check their lighting, sound recording quality, and backdrop options. Specify the exact delivery format (e.g. 1080p MP4) and raw file requirements in the project brief.",
-      "Ready to launch your video and ad campaign? Hire vetted presenters and editors directly on Legiit today."
+
+  'local-ads-video': {
+    slug: 'local-ads-video',
+    heroImageKey: 'diy-local-ads-video',
+    metaTitle: 'DIY Google Local Service Ads (LSA) & Video Guide | Lion Heart',
+    metaDesc:
+      'Set up Google Guaranteed Local Service Ads (pay-per-lead) directly and commission crisp commercial spokesperson videos without $5,000 markups.',
+    tagline: 'DIY PAID LEADS & VIDEO // GOOGLE GUARANTEED LSA',
+    h1: 'How to Setup Google Local Service Ads & Video Ads Yourself',
+    lead: 'Stop paying lead brokers $100 per shared lead. Claim the Google Guaranteed top slot yourself and produce crisp commercial video cuts for a fraction of studio prices.',
+    directAnswer:
+      'Google Local Service Ads (LSAs) sit above regular Google Ads and operate on a pay-per-lead basis rather than pay-per-click. Local owners can enroll directly at ads.google.com/local-services-ads using existing liability insurance, state licenses, and Google’s free background check—then pair LSA traffic with fast 24/7 phone response and crisp 30-second vertical/widescreen video ads.',
+    burnTitle: 'End Lead-Broker Arbitrage and $5,000 Studio Markups',
+    burnParagraphs: [
+      'Two silent budget traps drain local trades and professional firms every year: "lead aggregators" selling the exact same homeowner inquiry to five competing companies at once, and agencies charging $4,000 to shoot a basic 30-second spokesperson clip.',
+      'Google Local Service Ads put the green "Google Guaranteed" or "Google Screened" trust badge directly at the top of search results, charge only for real exclusive calls, and let you dispute non-lead spam calls for instant billing credits.',
     ],
-    "steps": [
+    steps: [
       {
-        "number": "",
-        "title": "The Strategy",
-        "description": "Register for Google LSA, compile license records, and script a video ad."
+        number: '01',
+        title: 'Enroll Directly in Google Local Service Ads & Upload Credentials',
+        description:
+          'Visit Google’s Local Services Ads portal under your own business Google account. Select your verified trade/service category, exact service zip codes, upload current proof of general liability insurance and NJ/FL state licenses, and complete the free third-party background check.',
       },
       {
-        "number": "",
-        "title": "Hire on Legiit",
-        "description": "Contract spokesperson actors and professional editors using our vet criteria."
+        number: '02',
+        title: 'Link Your Google Business Profile Reviews & Enable Call Recording',
+        description:
+          'Connect your existing Google Business Profile so your 5-star review count displays immediately inside your LSA badge. Google’s LSA ranking algorithm heavily rewards rapid call answer rates—meaning missed calls push your ad down immediately.',
       },
       {
-        "number": "",
-        "title": "The Briefing",
-        "description": "Provide scripts, dimension briefs, and logo assets using our brief templates."
+        number: '03',
+        title: 'Script a Tight 30-Second Direct-Response Commercial Video',
+        description:
+          'Write a crisp 75-word script following four beats: (1) call out your local town & customer problem in the first 3 seconds, (2) show your clear solution, (3) drop one verifiable trust fact (years licensed, reviews, guarantee), and (4) give one direct call-to-action.',
       },
       {
-        "number": "",
-        "title": "Audit & QA",
-        "description": "Verify sound clarity, check video margins, and monitor ad dispute lists."
-      }
+        number: '04',
+        title: 'Commission Clean Presenter & Vertical/Widescreen Edits',
+        description:
+          'Hire a vetted video presenter and editor with clean lighting, crisp lapel audio, safe mobile text margins, and burned-in captions so your clip works seamlessly across YouTube, Meta Reels, and your website.',
+      },
     ],
-    "legiitTitle": "Legiit Freelance Vetting",
-    "legiitDesc": "Ready to launch your video and ad campaign? Hire vetted presenters and editors directly on Legiit today.",
-    "legiitLink": "https://www.legiit.com/services/video-creation",
-    "checklist": [
-      "\u2713\nVerify Audio Balance: Play the edited video on a mobile device. Ensure the background music is quiet enough that it does not compete with the spokesperson's voice.",
-      "\u2713\nCheck Mobile Margins: Confirm that the text overlays and phone numbers sit within safety margins (not too close to the edges) so they are not cut off on mobile screens.",
-      "\u2713\nManage LSA Disputes: Once your campaign is active, check the Google LSA inbox weekly. If you receive robocalls or out-of-service spam calls, click the \"Dispute\" button in Google to request a credit refund."
+    legiitTitle: 'Commission Vetted Video Presenters & Commercial Editors Directly',
+    legiitDesc:
+      'Browse verified video spokespersons and editors on Legiit to produce crisp 1080p horizontal and vertical ad cuts without agency production markups.',
+    legiitLink: 'https://www.legiit.com/services/video-creation',
+    checklist: [
+      'Google LSA account owned directly by your company with active insurance & license verification.',
+      'Service areas tightly restricted to profitable zip codes (zero wasted out-of-radius calls).',
+      'Weekly LSA inbox review scheduled to dispute robocalls or wrong-service inquiries for credit.',
+      'Video ad hooks the local buyer inside the first 3 seconds with clean, legible burned-in captions.',
+      'Audio mix tested on a smartphone speaker so music never drowns out speech.',
+      '24/7 live call answering enabled so Google LSA’s responsiveness algorithm rewards you with top placement.',
     ],
-    "faqs": [
+    faqs: [
       {
-        "question": "How do Google Local Service Ads (LSA) differ from Google PPC Ads?",
-        "answer": "Unlike standard pay-per-click (PPC) ads where you pay for website visits, Google Local Service Ads operate on a pay-per-lead basis. You only pay when a qualified customer calls or messages your business directly through the ad, and you can dispute non-lead calls."
+        question: 'How are Google Local Service Ads different from standard Google Ads (PPC)?',
+        answer:
+          'Standard Google Ads charge every time someone clicks your link—even competitors or researchers. Local Service Ads display the Google Guaranteed badge at the very top of results and charge only when a customer calls or messages directly.',
       },
       {
-        "question": "How do I verify the quality of a video spokesperson gig on Legiit?",
-        "answer": "Review the seller's portfolio to check their lighting, sound recording quality, and backdrop options. Specify the exact delivery format (e.g. 1080p MP4) and raw file requirements in the project brief."
-      }
-    ]
+        question: 'Why does missing phone calls ruin Google Local Service Ads performance?',
+        answer:
+          'Google actively tracks your LSA call answer rate and responsiveness. Businesses that let LSA calls roll to voicemail get throttled in impressions fast—which is why pairing LSA with a 24/7 AI Voice Receptionist pays immediate dividends.',
+      },
+      {
+        question: 'What specs should I demand from a freelance commercial video editor?',
+        answer:
+          'Request 1080p MP4 masters in both 16:9 widescreen (for YouTube and landing pages) and 9:16 vertical (for Reels/Shorts/TikTok), clean caption files (.SRT), safe mobile margins, and royalty-free music licensing.',
+      },
+      {
+        question: 'Does Lion Heart produce on-location NJ/FL commercial videos and Video SEO?',
+        answer:
+          'Yes. When you are ready to step beyond DIY spokesperson clips into on-location customer testimonials, brand films, and full VideoObject schema SEO, our Video Production team handles everything end-to-end.',
+      },
+    ],
+    relatedServiceSlug: 'video-production',
+    relatedBlogSlugs: [
+      'short-form-commercial-video-ads-that-actually-convert',
+      'video-seo-youtube-schema-local-business-lead-generation',
+    ],
+    relatedDiySlugs: ['claim-google-map', 'clean-phone-number', 'local-seo'],
   },
-  "local-seo": {
-    "slug": "local-seo",
-    "metaTitle": "Outsource Local Map Pack SEO Gigs | Lion Heart DIY Guides",
-    "metaDesc": "Rank at the top of local maps. Learn how to outsource local map pack SEO on Legiit, clean directory citations, and order geotagged map grids.",
-    "tagline": "DIY Local SEO",
-    "h1": "How To Outsource Local Map Pack Ranking",
-    "lead": "A step-by-step blueprint to audit, clean, and expand local directory signals using Legiit SEO Gigs.",
-    "burnTitle": "The Opaque Agency Local SEO Scam",
-    "burnParagraphs": [
-      "Local map pack authority is driven by NAP (Name, Address, Phone) consistency across local business directories. By outsourcing citation auditing and cleanup on Legiit, business owners bypass typical $1,500 local SEO agency markups, cleaning up duplicates and indexing 50+ local citations for under $100.",
-      "Many local businesses pay local SEO agencies monthly retainers of $1,000 to $2,000. These agencies claim they are performing ongoing \"optimization,\" but in reality, they set up a few business listings, buy a citation package from a bulk seller once, and collect the retainer for the remaining months. Local SEO is highly structural: once your listings are set up correctly and consistently, they require very little monthly maintenance other than acquiring reviews and posting updates. By managing this directly on Legiit, you only pay when directories are built, saving thousands in contractual retainers.",
-      "Isolate your exact business NAP data and audit current online listings.",
-      "Locate citation cleaners and expansion sellers using star filters and reviews.",
-      "Submit precise business details using our copy brief templates to prevent typos.",
-      "Request live listing URLs, log credentials, and verify indexing status.",
-      "Local SEO is governed by a simple rule: **NAP Consistency**. Name, Address, and Phone number must match exactly on every website. If your street name is written as \"West Washington Avenue\" on your website but \"W. Washington Ave\" on Yelp, Google's algorithms will struggle to verify your physical business location, dropping your maps rankings.",
-      "Document your business name, address, and phone number exactly as they appear on your utility bills or official business licenses. Search your business phone number on Google to locate incorrect addresses and duplicate profiles on third-party directories.",
-      "Search for these specialized local SEO gigs on the Legiit platform:",
-      "When placing citation orders on Legiit, use the briefing template below to ensure the freelancer has all information to prevent errors.",
-      "Verify the delivered citation work before closing out your Legiit order. Execute these QA checks:",
-      "NAP consistency refers to matching your business Name, Address, and Phone number exactly across all web directories, search engines, and social media platforms. Inconsistencies confuse search engine crawlers and degrade ranking authority.",
-      "Ask the Legiit seller for a spreadsheet containing the exact URLs of all published citations along with login credentials (usernames and passwords) for each directory account, so you maintain ownership of the listings.",
-      "Ready to rank on local map grids? Hire experienced local SEO freelancers directly on Legiit today."
+
+  'local-seo': {
+    slug: 'local-seo',
+    heroImageKey: 'diy-local-seo',
+    metaTitle: 'DIY Local SEO Citations & Map Pack Blueprint | Lion Heart',
+    metaDesc:
+      'Clean duplicate directories, lock in exact NAP consistency across 50+ citations, and climb the Google Local 3-Pack without $1,500/mo retainers.',
+    tagline: 'DIY LOCAL SEO // NAP HYGIENE & CITATION SIGNALS',
+    h1: 'How to Outsource Local SEO Citations & Map Pack Cleanup',
+    lead: 'Audit duplicate listings, lock down exact Name-Address-Phone consistency across top directories, and expand your Google Map Pack reach cleanly.',
+    directAnswer:
+      'Local Map Pack rankings rely heavily on verifiable NAP (Name, Address, Phone) consistency, zero duplicate directory records, steady 5-star Google review velocity, and localized website signals. Cleaning duplicates and building 50 authoritative local citations is a one-time structural project you can execute or outsource cleanly for under $100 instead of paying $1,500/month retainers.',
+    burnTitle: 'Why "Ongoing Monthly Citation Retainers" Drain Small Businesses',
+    burnParagraphs: [
+      'Walk through the invoice of almost any $1,200/month "Local SEO package" and look closely at month four through month twelve. Many legacy vendors run one bulk citation submission in month one, never touch your website architecture or schema again, and auto-bill your credit card for the rest of the year.',
+      'Local citation hygiene is foundational infrastructure: audit it once, suppress conflicting old addresses and duplicate Yelp or YellowPages records, build clean top-tier directories you own permanently, and then put your ongoing energy into real customer reviews and localized authority pages.',
     ],
-    "steps": [
+    steps: [
       {
-        "number": "",
-        "title": "The Strategy",
-        "description": "Isolate your exact business NAP data and audit current online listings."
+        number: '01',
+        title: 'Create Your Single Master NAP & Entity Sheet',
+        description:
+          'Write down your exact canonical Business Name, Street Address, Suite format, Local Phone Number, Website URL, Hours, Primary Category, and 150-word description. Every single directory submission must copy-paste from this master sheet verbatim.',
       },
       {
-        "number": "",
-        "title": "Hire on Legiit",
-        "description": "Locate citation cleaners and expansion sellers using star filters and reviews."
+        number: '02',
+        title: 'Hunt Down Conflicting Old Addresses & Duplicate Profiles',
+        description:
+          'Search Google for your phone number and previous street addresses in quotes. List every conflicting or duplicate record across Apple Business Connect, Bing Places, Yelp, BBB, Facebook, MapQuest, and industry directories so they can be merged or corrected.',
       },
       {
-        "number": "",
-        "title": "The Briefing",
-        "description": "Submit precise business details using our copy brief templates to prevent typos."
+        number: '03',
+        title: 'Claim Core Data Aggregators & Top 40 Niche Directories',
+        description:
+          'Ensure you control Apple Business Connect, Bing Places (crucial for ChatGPT Search & Copilot), Yelp, Nextdoor, and top trade-specific directories (such as Angi, Houzz, Avvo, or Healthgrades) before building 30–50 clean secondary citations.',
       },
       {
-        "number": "",
-        "title": "Audit & QA",
-        "description": "Request live listing URLs, log credentials, and verify indexing status."
-      }
+        number: '04',
+        title: 'Verify Live URLs, Account Ownership & Review Velocity',
+        description:
+          'Require a complete spreadsheet containing every live citation URL plus your direct login credentials. Then establish a simple post-job text message asking satisfied local customers for honest Google reviews mentioning the town and service completed.',
+      },
     ],
-    "legiitTitle": "Legiit Freelance Vetting",
-    "legiitDesc": "Ready to rank on local map grids? Hire experienced local SEO freelancers directly on Legiit today.",
-    "legiitLink": "https://www.legiit.com/services/seo",
-    "checklist": [
-      "\u2713\nVerify Live URLs: Open a random selection of 10 citation links from the seller's delivered report. Verify that the listings are live and that the NAP details match your brief exactly.",
-      "\u2713\nVerify Account Ownership: Attempt to log in to 3 of the citation directory accounts using the credentials provided. Make sure you can edit the profiles, proving you maintain long-term ownership of the listings.",
-      "\u2713\nCheck Citation Indexing: Copy the URLs of the new citations and paste them into Google. If they don't appear in search results after 30 days, submit them to an indexing service."
+    legiitTitle: 'Outsource Citation Cleanup & 50-Directory Submissions Safely',
+    legiitDesc:
+      'Commission a top-rated local citation specialist on Legiit using your master NAP brief—demanding full live URL reports and account login ownership.',
+    legiitLink: 'https://www.legiit.com/services/seo',
+    checklist: [
+      'Master NAP sheet matches Google Business Profile, website footer, and JSON-LD schema character-for-character.',
+      'Apple Business Connect and Bing Places for Business claimed and synced directly.',
+      'Duplicate or old-address directory listings audited, suppressed, or corrected.',
+      'Spot-checked at least 10 delivered citation URLs live in browser with exact NAP accuracy.',
+      'Received full login credentials spreadsheet so your business retains 100% directory control.',
+      'Automated 5-star Google review request workflow active after every completed client job.',
     ],
-    "faqs": [
+    faqs: [
       {
-        "question": "What is NAP consistency in local SEO?",
-        "answer": "NAP consistency refers to matching your business Name, Address, and Phone number exactly across all web directories, search engines, and social media platforms. Inconsistencies confuse search engine crawlers and degrade ranking authority."
+        question: 'What does NAP consistency mean and why does Google care so much?',
+        answer:
+          'NAP stands for Name, Address, and Phone number. Google and AI answer engines cross-reference dozens of independent web sources to confirm a local business is real—conflicting suite numbers or old disconnected phone lines erode trust and depress Map Pack rankings.',
       },
       {
-        "question": "How do I audit local citations built by a freelancer?",
-        "answer": "Ask the Legiit seller for a spreadsheet containing the exact URLs of all published citations along with login credentials (usernames and passwords) for each directory account, so you maintain ownership of the listings."
-      }
-    ]
+        question: 'Why is Bing Places suddenly essential for local businesses in 2026?',
+        answer:
+          'Bing Places feeds Microsoft Bing Maps, Microsoft Copilot, and ChatGPT Search local business retrieval. Syncing your verified Google Business Profile straight into Bing Places takes five minutes and unlocks immediate AI discovery upside.',
+      },
+      {
+        question: 'How many directory citations does a local business actually need?',
+        answer:
+          'Quality beats spam every time. Fifty clean, accurate, indexed listings across major platforms, local chambers, and your specific industry directories outperform 500 junk auto-generated profiles.',
+      },
+      {
+        question: 'How do we expand Map Pack rankings across an entire 20-mile Monmouth County radius?',
+        answer:
+          'Combine spotless citations with real town-specific authority pages, geo-EXIF photography, consistent reviews, and fast Next.js architecture—all automated inside Lion Heart’s $499–$995/mo growth tiers.',
+      },
+    ],
+    relatedServiceSlug: 'digital-marketing',
+    relatedBlogSlugs: [
+      'local-seo-google-map-pack-20-mile-radius-monmouth-county',
+      'llms-txt-schema-markup-guide-for-local-businesses',
+    ],
+    relatedDiySlugs: ['claim-google-map', 'on-page', 'image-optimization'],
   },
-  "on-page": {
-    "slug": "on-page",
-    "metaTitle": "Outsource On Page SEO Copywriting | Lion Heart DIY Guides",
-    "metaDesc": "Maximize search relevancy. Learn how to outsource on page SEO copywriting on Legiit, build heading structures, and brief Surfer SEO writers.",
-    "tagline": "DIY On-Page SEO",
-    "h1": "How To Outsource On-Page SEO",
-    "lead": "A systematic playbook to outline pages, audit headings, and hire Surfer SEO writers on Legiit.",
-    "burnTitle": "How Retainer Agencies Mark Up Content",
-    "burnParagraphs": [
-      "On-page SEO optimization relies on correct HTML header structures (H1, H2, H3), meta tags, and semantic entity keyword densities. Outsourcing copy generation to vetted SurferSEO freelancers on Legiit enables owners to achieve optimized pages for under $75, eliminating expensive marketing retainer layers.",
-      "If you pay a digital marketing agency to build out new pages for your website, they will charge you anywhere from $300 to $800 per page. What they do not tell you is that they draft a basic outline and hire freelance copywriters on platform networks like Legiit for $30 to $50, copy the delivered text into your site editor, and markup the service by 800%. Worse yet, many write \"by feel\" without checking search engine entity criteria. This guide outlines how to audit your site's current setup, buy optimization copy directly, and verify keyword entities yourself using online tool metrics.",
-      "Run audits to determine heading errors and keywords target volumes.",
-      "Search and contract Surfer SEO or PageOptimizer Pro copywriters on Legiit.",
-      "Structure heading directives and word targets using our briefing copy blocks.",
-      "Verify entity count, check plagiarism, and review layouts before accepting.",
-      "On-page SEO dictates how Google's crawling spiders read your page. The page must have a single `` tag (the primary title) containing your core keyword. Subheadings must follow a logical nesting outline (`` for major topics, `` for sub-arguments). Your meta title and meta description must be optimized with the primary keyword to maximize organic click-through rates.",
-      "Review your target page: check that your page length matches the average length of competitor sites currently ranking on Google Page 1. If competitors average 1,500 words and you have only 300 words, you will not rank, regardless of your site authority. Identify your target keyword and compile these metrics.",
-      "Search for these specific gigs on the Legiit platform to procure optimized copy:",
-      "When ordering an on-page copywriting gig, submit the detailed blueprint instructions below to guide the freelancer's work.",
-      "Ensure the delivered text meets your technical optimization requirements. Run the following checks:",
-      "Semantic entity optimization involves using related concepts, terms, and context clues that search engines associate with your primary keyword, rather than repeating the same keyword (keyword stuffing). Tools like SurferSEO analyze top competitors to define which entities must be included.",
-      "Paste the delivered text into a content optimizer (like SurferSEO or PageOptimizer Pro) or check it against a plagiarism tool. Verify that all requested header structure instructions (H1, H2, H3) and keywords are used naturally.",
-      "Ready to upgrade your website content? Hire top-vetted Surfer SEO copywriters directly on Legiit today."
+
+  'on-page': {
+    slug: 'on-page',
+    heroImageKey: 'diy-on-page',
+    metaTitle: 'DIY On-Page SEO, Headings & Schema Checklist | Lion Heart',
+    metaDesc:
+      'Audit and fix every on-page SEO signal Semrush, Ahrefs & Google inspect: unique titles, single H1, high text-to-HTML ratio, internal links & JSON-LD.',
+    tagline: 'DIY ON-PAGE SEO // TECHNICAL & CONTENT CHECKLIST',
+    h1: 'How to Outsource & Audit On-Page SEO Optimization',
+    lead: 'Master the exact on-page signals that make Google Search Console, Bing Webmaster Tools, Semrush, and Ahrefs turn 100% green—without paying $800/page agency markups.',
+    directAnswer:
+      'Spotless on-page SEO requires a unique 45–60 character title tag, a 130–155 character meta description, exactly one H1 heading, logical H2/H3 nesting, a clean self-referencing canonical tag, >=15% text-to-HTML ratio with genuine human-written depth, contextual internal links, explicit image dimensions + alt attributes, and validated Schema.org JSON-LD markup.',
+    burnTitle: 'How Legacy Agencies Mark Up $50 On-Page Edits by 1,000%',
+    burnParagraphs: [
+      'Many agencies bill $400 to $800 per page to "optimize your on-page SEO"—then spend fifteen minutes tweaking a Yoast title field while leaving broken heading hierarchies, duplicate meta descriptions, zero structured data, and sluggish 8% text-to-HTML page-builder bloat untouched.',
+      'Follow the exact four-stage technical and editorial checklist below to audit your own money pages—or brief an independent specialist with crystal-clear pass/fail standards before paying a single invoice.',
     ],
-    "steps": [
+    steps: [
       {
-        "number": "",
-        "title": "The Strategy",
-        "description": "Run audits to determine heading errors and keywords target volumes."
+        number: '01',
+        title: 'Lock Down Title Tag, Meta Description & Canonical Parity',
+        description:
+          'Every indexable URL must have a unique <title> tag between 40 and 60 characters featuring your core service + geography, a persuasive meta description between 125 and 155 characters, and an exact self-referencing HTTPS canonical tag.',
       },
       {
-        "number": "",
-        "title": "Hire on Legiit",
-        "description": "Search and contract Surfer SEO or PageOptimizer Pro copywriters on Legiit."
+        number: '02',
+        title: 'Enforce Clean H1 → H2 → H3 Semantic Heading Hierarchy',
+        description:
+          'Use strictly one <h1> tag per page declaring the primary topic. Organize major sections under clear <h2> tags—including question-phrased headings that directly answer buyer questions for Answer Engine Optimization (AEO)—and nest sub-points cleanly under <h3> tags.',
       },
       {
-        "number": "",
-        "title": "The Briefing",
-        "description": "Structure heading directives and word targets using our briefing copy blocks."
+        number: '03',
+        title: 'Write Deep Human Prose & Keep Text-to-HTML Ratio High',
+        description:
+          'Thin 250-word pages wrapped in heavy page-builder divs trigger low text-to-HTML warnings in Semrush. Aim for 900–1,800+ words of authentic, scannable human expertise with clean semantic HTML5 lists, comparison tables, and direct-answer summaries.',
       },
       {
-        "number": "",
-        "title": "Audit & QA",
-        "description": "Verify entity count, check plagiarism, and review layouts before accepting."
-      }
+        number: '04',
+        title: 'Wire Contextual Internal Links & Validated JSON-LD Schema',
+        description:
+          'Link every core page naturally to related services, location hubs, and supporting blog guides so zero pages sit orphaned. Embed valid Schema.org JSON-LD (LocalBusiness, Service, BreadcrumbList, FAQPage, ImageObject) and validate cleanly in Google’s Rich Results Test.',
+      },
     ],
-    "legiitTitle": "Legiit Freelance Vetting",
-    "legiitDesc": "Ready to upgrade your website content? Hire top-vetted Surfer SEO copywriters directly on Legiit today.",
-    "legiitLink": "https://www.legiit.com/services/seo/on-page",
-    "checklist": [
-      "\u2713\nVerify Tool Score: Request the SurferSEO shared link or a screenshot showing the final content score. Confirm it meets your score target of 80+.",
-      "\u2713\nScan for AI & Plagiarism: Copy the text and paste it into a plagiarism checker. Make sure the content is 100% unique and does not contain raw copied snippets from ranking competitors.",
-      "\u2713\nCheck Heading Nesting: Confirm that the text uses only a single H1 header tag and that all other topics are organized under H2 and H3 tags."
+    legiitTitle: 'Commission Vetted On-Page SEO & Copy Specialists With This Brief',
+    legiitDesc:
+      'Hire vetted on-page optimizers directly on Legiit and verify every single item against our 6-point QA checklist before approving delivery.',
+    legiitLink: 'https://www.legiit.com/services/seo/on-page',
+    checklist: [
+      'Unique <title> (40–60 chars) and meta description (125–155 chars) with zero site-wide duplicates.',
+      'Strictly one <h1> tag per page and logical <h2> / <h3> heading outline including AEO buyer questions.',
+      'Self-referencing HTTPS canonical tag matches live URL with zero redirect chains or 404 internal links.',
+      'Visible copy exceeds 800 words of authentic human prose with raw text-to-HTML ratio comfortably above 12%.',
+      'At least 3 contextual internal links connecting to parent service hubs, local pages, and supporting guides.',
+      'JSON-LD structured data passes Google Rich Results Test and Schema.org Validator with zero errors.',
     ],
-    "faqs": [
+    faqs: [
       {
-        "question": "What is semantic entity optimization in onpage SEO?",
-        "answer": "Semantic entity optimization involves using related concepts, terms, and context clues that search engines associate with your primary keyword, rather than repeating the same keyword (keyword stuffing). Tools like SurferSEO analyze top competitors to define which entities must be included."
+        question: 'Why does Semrush flag a low text-to-HTML ratio below 10%?',
+        answer:
+          'A low text-to-HTML ratio tells crawlers your page is mostly bloated code, nested wrappers, or inline scripts with thin visible substance. Stripping code bloat and publishing clear, helpful long-form prose improves crawl efficiency, Core Web Vitals, and AI extraction.',
       },
       {
-        "question": "How do I check the quality of an onpage SEO writing order?",
-        "answer": "Paste the delivered text into a content optimizer (like SurferSEO or PageOptimizer Pro) or check it against a plagiarism tool. Verify that all requested header structure instructions (H1, H2, H3) and keywords are used naturally."
-      }
-    ]
+        question: 'What is semantic entity optimization vs. old-school keyword stuffing?',
+        answer:
+          'Keyword stuffing repeats one exact phrase robotically—hurting readability and triggering spam filters. Semantic entity optimization covers the complete web of real concepts, pricing details, local landmarks, and buyer questions naturally expected on an authoritative page.',
+      },
+      {
+        question: 'How many internal links should a service or blog page include?',
+        answer:
+          'Focus on genuine usefulness rather than rigid quotas—typically 4 to 10 contextual internal links pointing naturally to parent services, neighboring location hubs, related blog posts, and your main conversion path.',
+      },
+      {
+        question: 'Can Lion Heart rebuild our site to pass Semrush, Ahrefs & Webmaster Tools at 100%?',
+        answer:
+          'Yes. Every Next.js build inside our $995/mo Autonomous SEO + AEO + GEO Engine is engineered and audited across every route to pass Google Search Console, Bing Webmaster Tools, Semrush, and Ahrefs with flying colors.',
+      },
+    ],
+    relatedServiceSlug: 'aeo-geo-ai-search',
+    relatedBlogSlugs: [
+      'nextjs-vs-wordpress-core-web-vitals-text-to-html-ratio',
+      'llms-txt-schema-markup-guide-for-local-businesses',
+    ],
+    relatedDiySlugs: ['keyword-research', 'image-optimization', 'local-seo'],
   },
-  "write-press-release": {
-    "slug": "write-press-release",
-    "metaTitle": "Format a Press Release AP Style Template | Lion Heart DIY",
-    "metaDesc": "Learn how to format a press release AP style template. Guide to datelines, lead paragraph rules, boilerplate details, and media wire distribution.",
-    "tagline": "Step-by-Step Press Guide",
-    "h1": "How to Format a Press Release",
-    "lead": "A hyper-granular, technical blueprint to structure AP-style news updates that pass wire editorial checks.",
-    "burnTitle": "1. The Burn Statement (The Hook)",
-    "burnParagraphs": [
-      "Drafting a press release that passes wire editorial review requires structuring an active headline under 80 characters, formatting the AP Dateline prefix, answering the 5 Ws in the lead paragraph, and centering a triple-hash (###) mark. Running this yourself eliminates $3,000 PR firm retainer markups.",
-      "Predatory PR agencies want you to believe that media distribution is a secret club. They charge $3,000 retainers to write a basic 500-word release and click \"submit\" on a wire service. In truth, journalists search wire channels by keyword, and wire distribution networks have strict formatting guidelines. Let's write, format, and structure a press release that passes editorial reviews without PR agency markups.",
-      "Follow these absolute, literal instructions to write and format your news release:",
-      "Draft a headline under 80 characters. The headline must use title capitalization rules and contain a subject, an active verb, and a newsworthy angle (e.g., \"Plumbing Company Launches Eco-Friendly Pipeline Replacements in Trenton\"). Never use promotional adjectives or sales pitches like \"Best\", \"Top-Rated\", or \"Incredible\" as wire editors will reject the release immediately for advertising tone.",
-      "The first line of your body copy must start with the dateline prefix. Format the city in all capital letters, followed by the standard state abbreviation, a dash, the distribution date, and another dash. For example: ATLANTIC HIGHLANDS, N.J. \u2013 June 18, 2026 \u2013. Mismatches in the dateline structure will result in automatic rejection by distribution desks.",
-      "The first sentence immediately after the dateline dash must answer the 5 Ws: Who (your business), What (the news event), Where (your local city), When (the date of event), and Why (the benefit or context). Keep this opening paragraph under 50 words and write in third-person perspective (e.g., use \"the company\" or \"he/she/they,\" never \"we\" or \"I\").",
-      "Write the second paragraph as a quote from your business spokesperson (this is the only place first-person pronouns like \"we\" are allowed). Provide a third paragraph adding context. Place three centered hash marks (###) at the end of the text. Below the hashes, insert the header \"About [Company Name]\" followed by a 60-word boilerplate describing your business location, years of operation, and specialties.",
-      "If you don't have 4 hours to manually grind through the steps above, you can hire a vetted professional to do this entire phase for under $50. Here is exactly who to hire on Legiit:",
-      "If you outsource the PR distribution, verify the seller matching this checklist and provide them with our brief template:",
-      "This page is structured using semantic elements to capture explicit, long-tail search queries:",
-      "A press release headline must be written in AP Style, contain less than 80 characters, use an active verb, and avoid promotional or sales pitch phrases.",
-      "The Dateline block must state the city in all capital letters, followed by the state abbreviation, a dash, the date, and another dash (e.g. CITY, State \u2013 Month Day, Year \u2013)."
+
+  'write-press-release': {
+    slug: 'write-press-release',
+    heroImageKey: 'diy-write-press-release',
+    metaTitle: 'How to Format an AP-Style Press Release | Lion Heart DIY',
+    metaDesc:
+      'Write AP-style press releases that pass editorial wire checks—headline rules, datelines, 5 Ws inverted pyramid, boilerplate, and direct distribution.',
+    tagline: 'DIY DIGITAL PR // AP STYLE & WIRE SYNDICATION SOP',
+    h1: 'How to Write & Format an AP-Style Press Release',
+    lead: 'Draft clean, journalist-ready press announcements that pass strict wire editorial reviews and build brand citations—without paying $3,000 PR agency markups.',
+    directAnswer:
+      'An AP-style press release that passes editorial wire review follows five non-negotiable rules: an active, non-promotional headline under 80 characters, an exact uppercase AP dateline (e.g., "ATLANTIC HIGHLANDS, N.J., Dec. 9, 2026 —"), a first paragraph answering Who/What/When/Where/Why, one attributed executive quote, and a factual boilerplate ending with a centered "###".',
+    burnTitle: 'Skip the $3,000 PR Retainer for a 500-Word News Release',
+    burnParagraphs: [
+      'Traditional PR firms love treating press release distribution like an exclusive members-only club—charging $2,500 to $4,000 to draft a 500-word announcement and paste it into a wire distribution dashboard that costs a fraction of that fee.',
+      'Wire editors and regional business journalists are not impressed by hype or exclamation marks; they look for clean Associated Press (AP) structure, verifiable local facts, and zero promotional fluff. Use this exact blueprint to write press-ready announcements that build real third-party citations for Google News and Generative Engine Optimization (GEO).',
     ],
-    "steps": [
+    steps: [
       {
-        "number": "",
-        "title": "",
-        "description": "Step 1: Write an AP-Style Headline\nDraft a headline under 80 characters. The headline must use title capitalization rules and contain a subject, an active verb, and a newsworthy angle (e.g., \"Plumbing Company Launches Eco-Friendly Pipeline Replacements in Trenton\"). Never use promotional adjectives or sales pitches like \"Best\", \"Top-Rated\", or \"Incredible\" as wire editors will reject the release immediately for advertising tone."
+        number: '01',
+        title: 'Write a Factual, Active Headline Under 80 Characters',
+        description:
+          'Lead with your company name, an active verb, and concrete news (e.g., "Atlantic Highlands Contractor Launches Storm-Ready Roof Inspections Across Monmouth County"). Strip all superlatives like "Best," "Amazing," or "World-Class"—editorial desks reject ad copy immediately.',
       },
       {
-        "number": "",
-        "title": "",
-        "description": "Step 2: Create the Dateline Block\nThe first line of your body copy must start with the dateline prefix. Format the city in all capital letters, followed by the standard state abbreviation, a dash, the distribution date, and another dash. For example: ATLANTIC HIGHLANDS, N.J. \u2013 June 18, 2026 \u2013. Mismatches in the dateline structure will result in automatic rejection by distribution desks."
+        number: '02',
+        title: 'Format the Exact AP Dateline & Inverted-Pyramid Lead',
+        description:
+          'Begin paragraph one with the uppercase city, AP state abbreviation, date, and em-dash: "ATLANTIC HIGHLANDS, N.J., Dec. 9, 2026 —". Your very first sentence must answer Who, What, Where, When, and Why in plain English so an editor can grasp the entire story in five seconds.',
       },
       {
-        "number": "",
-        "title": "",
-        "description": "Step 3: Structure the 5 Ws Lead Paragraph\nThe first sentence immediately after the dateline dash must answer the 5 Ws: Who (your business), What (the news event), Where (your local city), When (the date of event), and Why (the benefit or context). Keep this opening paragraph under 50 words and write in third-person perspective (e.g., use \"the company\" or \"he/she/they,\" never \"we\" or \"I\")."
+        number: '03',
+        title: 'Add Supporting Facts, Local Context & One Grounded Quote',
+        description:
+          'Use paragraphs two and three for concrete proof (launch dates, local towns served, measurable metrics) followed by one natural executive quote explaining why the milestone matters to customers—not stiff corporate buzzwords. Include 1–2 clean, relevant links back to your canonical site.',
       },
       {
-        "number": "",
-        "title": "",
-        "description": "Step 4: Embed Quotes & Boilerplate Details\nWrite the second paragraph as a quote from your business spokesperson (this is the only place first-person pronouns like \"we\" are allowed). Provide a third paragraph adding context. Place three centered hash marks (###) at the end of the text. Below the hashes, insert the header \"About [Company Name]\" followed by a 60-word boilerplate describing your business location, years of operation, and specialties."
-      }
+        number: '04',
+        title: 'Close With a Clean Boilerplate, Media Contact & "###"',
+        description:
+          'Finish with a 3-sentence "About [Company Name]" boilerplate containing your exact NAP (street address, phone, website URL), list a real media contact name/email/phone, and center the classic triple-hash mark ("###") at the bottom.',
+      },
     ],
-    "legiitTitle": "Need a professional writer and distributor?",
-    "legiitDesc": "If you don't have 4 hours to manually grind through the steps above, you can hire a vetted professional to do this entire phase for under $50. Here is exactly who to hire on Legiit:",
-    "legiitLink": "https://www.legiit.com/services/writing",
-    "checklist": [],
-    "faqs": [
+    legiitTitle: 'Outsource Direct Press Writing & Google News Wire Distribution',
+    legiitDesc:
+      'Hire vetted AP-style PR writers and direct syndication services on Legiit for transparent one-time fees instead of bloated PR retainers.',
+    legiitLink: 'https://www.legiit.com/services/writing',
+    checklist: [
+      'Headline is strictly under 80 characters, active voice, with zero promotional hype or exclamation points.',
+      'Correct AP-style dateline formatted cleanly at the opening of paragraph one.',
+      'Lead paragraph answers Who, What, When, Where, and Why clearly in third-person objective tone.',
+      'Includes one natural, attributed quote from a real company leader with accurate title.',
+      'Boilerplate matches exact Google Business Profile NAP (Name, Address, Phone, Website URL).',
+      'Ends cleanly with real media contact details and centered "###" end-of-release marker.',
+    ],
+    faqs: [
       {
-        "question": "What is the standard format for a press release headline?",
-        "answer": "A press release headline must be written in AP Style, contain less than 80 characters, use an active verb, and avoid promotional or sales pitch phrases."
+        question: 'Why do wire services reject small business press releases?',
+        answer:
+          'The top rejection triggers are first-person sales language ("We are excited to offer..."), hype words ("#1 Best"), missing AP datelines, broken links, or writing a discount coupon instead of a genuine company milestone.',
       },
       {
-        "question": "What is the standard Dateline block format in AP Style?",
-        "answer": "The Dateline block must state the city in all capital letters, followed by the state abbreviation, a dash, the date, and another dash (e.g. CITY, State \u2013 Month Day, Year \u2013)."
-      }
-    ]
-  }
-};
+        question: 'Do press releases still help SEO and AI citations (GEO) in 2026?',
+        answer:
+          'Yes—when used properly. While syndicated wire links are usually nofollow, consistent factual brand mentions across reputable regional business feeds strengthen brand entity consensus inside Google Knowledge Panels, ChatGPT, and Perplexity.',
+      },
+      {
+        question: 'How long should a business press release be?',
+        answer:
+          'Aim for 400 to 650 crisp words. That gives journalists and wire aggregators every necessary fact without burying the lead in fluff.',
+      },
+      {
+        question: 'When should we upgrade to Lion Heart’s full Digital PR & Earned Media service?',
+        answer:
+          'Use DIY releases for routine milestones. When you want custom journalist pitching, local magazine features, podcast placements, and high-authority followed editorial backlinks that lift Ahrefs Domain Rating permanently, partner with our Digital PR team.',
+      },
+    ],
+    relatedServiceSlug: 'public-relations',
+    relatedBlogSlugs: [
+      'how-ap-style-press-releases-boost-geo-brand-citations',
+      'earned-backlinks-digital-pr-vs-spammy-link-building',
+    ],
+    relatedDiySlugs: ['local-seo', 'on-page', 'claim-google-map'],
+  },
+}

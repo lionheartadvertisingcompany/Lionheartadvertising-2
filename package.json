@@ -6,7 +6,20 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "ops:check": "node search-ops/workflows/check-setup.mjs",
+    "ops:audit": "node search-ops/optimizers/audit-seo-aio-aeo-geo.mjs",
+    "ops:llms": "node search-ops/optimizers/sync-llms.mjs --write-appendix",
+    "ops:cwv": "node search-ops/optimizers/pagespeed.mjs",
+    "ops:gsc": "node search-ops/webmasters/gsc.mjs report",
+    "ops:gsc:sitemap": "node search-ops/webmasters/gsc.mjs submit-sitemap",
+    "ops:gsc:inspect": "node search-ops/webmasters/gsc.mjs inspect --all",
+    "ops:bing": "node search-ops/webmasters/bing.mjs report",
+    "ops:indexnow": "node search-ops/webmasters/bing.mjs indexnow",
+    "ops:sync": "node search-ops/webmasters/sync-index.mjs",
+    "ops:daily": "node search-ops/workflows/daily-pulse.mjs",
+    "ops:weekly": "node search-ops/workflows/weekly-deep-audit.mjs",
+    "ops:all": "node search-ops/workflows/weekly-deep-audit.mjs --with-cwv --submit"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",

@@ -60,6 +60,17 @@ HQ_ELEVATION_M = 45.0
 COPYRIGHT_NOTICE = (
     f"Copyright 2026 {BRAND_NAME} | {HQ_STREET}, {HQ_CITY}, {HQ_STATE} {HQ_ZIP} | {HQ_PHONE}"
 )
+# Verified South Florida Regional Hub (Delray Beach, FL)
+FL_STREET = "2235 Spring Harbor Drive"
+FL_CITY = "Delray Beach"
+FL_STATE = "FL"
+FL_STATE_FULL = "Florida"
+FL_ZIP = "33445"
+FL_LAT = 26.4465
+FL_LNG = -80.0956
+FL_COPYRIGHT_NOTICE = (
+    f"Copyright 2026 {BRAND_NAME} | {FL_STREET}, {FL_CITY}, {FL_STATE} {FL_ZIP} | {HQ_PHONE}"
+)
 SOFTWARE_TAG = "Lion Heart Advertising GEO EXIF Optimizer"
 TIMESTAMP_EXIF = datetime.datetime.now().strftime("%Y:%m:%d %H:%M:%S")
 TIMESTAMP_ISO = datetime.datetime.now().strftime("%Y-%m-%dT%H:%M:%S-05:00")
@@ -459,6 +470,274 @@ GEO_HUBS: Dict[str, GeoHub] = {
             "Monmouth County Google Business Profile",
         ),
     ),
+    # -----------------------------------------------------------------------
+    # South Florida 20-Mile Delray Beach Circumference Hubs (Verified FL Land)
+    # -----------------------------------------------------------------------
+    "delray-beach-fl": GeoHub(
+        slug="delray-beach-fl",
+        name="Delray Beach, FL (Regional Hub)",
+        city="Delray Beach",
+        county="Palm Beach County",
+        state="FL",
+        zip_codes=("33445", "33483", "33444", "33446", "33484"),
+        ring="FL Hub (0 Miles)",
+        distance_miles=0.0,
+        lat=26.4465,
+        lng=-80.0956,
+        elevation_m=5.0,
+        corridor="2235 Spring Harbor Drive, Atlantic Avenue, Linton Blvd & Pineapple Grove",
+        page_url=f"{HQ_WEBSITE}/locations/delray-beach-fl",
+        keywords=(
+            "Delray Beach FL SEO Agency",
+            "Lion Heart Advertising Delray Beach",
+            "2235 Spring Harbor Drive Delray Beach 33445",
+            "Palm Beach County GEO AEO Agency",
+            "Atlantic Avenue Delray Beach Digital Marketing",
+            "Bilingual AI Voice Receptionist Delray Beach FL",
+        ),
+    ),
+    "highland-beach-gulf-stream-fl": GeoHub(
+        slug="highland-beach-gulf-stream-fl",
+        name="Highland Beach & Gulf Stream, FL",
+        city="Highland Beach",
+        county="Palm Beach County",
+        state="FL",
+        zip_codes=("33487", "33483"),
+        ring="Inner Ring (0–6 Miles)",
+        distance_miles=3.5,
+        lat=26.3998,
+        lng=-80.0664,
+        elevation_m=4.0,
+        corridor="South Ocean Blvd (A1A), Gulf Stream & Intracoastal Barrier Island",
+        page_url=f"{HQ_WEBSITE}/locations/highland-beach-gulf-stream-fl",
+        keywords=(
+            "Highland Beach FL SEO Agency",
+            "Gulf Stream FL Digital Marketing",
+            "A1A Barrier Island Luxury Contractor SEO",
+            "33487 Real Estate & Marine GEO AEO",
+            "AI Voice Concierge Highland Beach FL",
+        ),
+    ),
+    "west-delray-kings-point-fl": GeoHub(
+        slug="west-delray-kings-point-fl",
+        name="West Delray Beach & Delray Marketplace, FL",
+        city="Delray Beach",
+        county="Palm Beach County",
+        state="FL",
+        zip_codes=("33446", "33484"),
+        ring="Inner Ring (0–6 Miles)",
+        distance_miles=4.0,
+        lat=26.4618,
+        lng=-80.1619,
+        elevation_m=6.0,
+        corridor="West Atlantic Avenue, Jog Road, Lyons Road, Delray Marketplace & Turnpike Exit 81",
+        page_url=f"{HQ_WEBSITE}/locations/west-delray-kings-point-fl",
+        keywords=(
+            "West Delray Beach FL SEO Agency",
+            "33446 Delray Marketplace Local SEO",
+            "Kings Point & Jog Road Digital Marketing",
+            "West Atlantic Ave Medical & Home Services GEO",
+            "24/7 AI Voice Receptionist West Delray FL",
+        ),
+    ),
+    "boynton-beach-fl": GeoHub(
+        slug="boynton-beach-fl",
+        name="Boynton Beach, FL",
+        city="Boynton Beach",
+        county="Palm Beach County",
+        state="FL",
+        zip_codes=("33435", "33436", "33426", "33437", "33472"),
+        ring="Inner Ring (0–6 Miles)",
+        distance_miles=4.5,
+        lat=26.5254,
+        lng=-80.0664,
+        elevation_m=6.0,
+        corridor="Boynton Beach Blvd, Federal Highway (US-1), Congress Ave, Boynton Harbor & I-95 Exit 57",
+        page_url=f"{HQ_WEBSITE}/locations/boynton-beach-fl",
+        keywords=(
+            "Boynton Beach FL SEO Agency",
+            "33435 Boynton Harbor Local SEO",
+            "Congress Ave & Federal Hwy Google Maps SEO",
+            "Boynton Beach Roofing & HVAC Lead Generation",
+            "Bilingual AI Voice Receptionist Boynton Beach FL",
+        ),
+    ),
+    "boca-raton-fl": GeoHub(
+        slug="boca-raton-fl",
+        name="Boca Raton, FL",
+        city="Boca Raton",
+        county="Palm Beach County",
+        state="FL",
+        zip_codes=("33431", "33432", "33433", "33434", "33486", "33487", "33496"),
+        ring="Inner Ring (0–6 Miles)",
+        distance_miles=5.5,
+        lat=26.3683,
+        lng=-80.1289,
+        elevation_m=5.0,
+        corridor="Mizner Park, Glades Road, Palmetto Park Road, Town Center, BRiC & Federal Highway",
+        page_url=f"{HQ_WEBSITE}/locations/boca-raton-fl",
+        keywords=(
+            "Boca Raton FL SEO Agency",
+            "Mizner Park & Glades Rd AEO GEO Agency",
+            "33432 B2B Medical & Legal SEO Boca Raton",
+            "Next.js Web Development Boca Raton FL",
+            "AI Voice Receptionist Boca Raton FL",
+        ),
+    ),
+    "ocean-ridge-briny-breezes-manalapan-fl": GeoHub(
+        slug="ocean-ridge-briny-breezes-manalapan-fl",
+        name="Ocean Ridge, Lantana & Manalapan, FL",
+        city="Ocean Ridge",
+        county="Palm Beach County",
+        state="FL",
+        zip_codes=("33435", "33462"),
+        ring="Inner Ring (0–6 Miles)",
+        distance_miles=6.0,
+        lat=26.5867,
+        lng=-80.0520,
+        elevation_m=4.0,
+        corridor="Ocean Avenue (A1A), Lantana Road, Plaza del Mar & Intracoastal Corridor",
+        page_url=f"{HQ_WEBSITE}/locations/ocean-ridge-briny-breezes-manalapan-fl",
+        keywords=(
+            "Ocean Ridge FL Local SEO Agency",
+            "Manalapan & Lantana 33462 Digital Marketing",
+            "Plaza del Mar Luxury Estate & Marine SEO",
+            "Briny Breezes Coastal Hospitality GEO AEO",
+            "24/7 AI Concierge Ocean Ridge FL",
+        ),
+    ),
+    "deerfield-beach-lighthouse-point-fl": GeoHub(
+        slug="deerfield-beach-lighthouse-point-fl",
+        name="Deerfield Beach & Lighthouse Point, FL",
+        city="Deerfield Beach",
+        county="Broward County",
+        state="FL",
+        zip_codes=("33441", "33442", "33064"),
+        ring="Outer Ring (6–18 Miles)",
+        distance_miles=11.0,
+        lat=26.3184,
+        lng=-80.0998,
+        elevation_m=4.0,
+        corridor="Hillsboro Blvd, Federal Highway (US-1), I-95 Exit 42 & Deerfield Pier Corridor",
+        page_url=f"{HQ_WEBSITE}/locations/deerfield-beach-lighthouse-point-fl",
+        keywords=(
+            "Deerfield Beach FL SEO Agency",
+            "Lighthouse Point 33064 Digital Marketing",
+            "Hillsboro Blvd & US-1 Google Map Pack SEO",
+            "North Broward Marine & Home Service GEO",
+            "Bilingual AI Voice Receptionist Deerfield Beach FL",
+        ),
+    ),
+    "lake-worth-beach-greenacres-fl": GeoHub(
+        slug="lake-worth-beach-greenacres-fl",
+        name="Lake Worth Beach & Greenacres, FL",
+        city="Lake Worth Beach",
+        county="Palm Beach County",
+        state="FL",
+        zip_codes=("33460", "33461", "33463", "33467"),
+        ring="Outer Ring (6–18 Miles)",
+        distance_miles=11.5,
+        lat=26.6168,
+        lng=-80.0570,
+        elevation_m=5.0,
+        corridor="Lake Avenue, Lucerne Avenue, Dixie Highway, Jog Road & Lake Worth Pier",
+        page_url=f"{HQ_WEBSITE}/locations/lake-worth-beach-greenacres-fl",
+        keywords=(
+            "Lake Worth Beach FL SEO Agency",
+            "Greenacres 33463 Local SEO & Google Maps",
+            "Lake Avenue Downtown Hospitality GEO AEO",
+            "Bilingual English Spanish AI Voice Lake Worth FL",
+            "Palm Beach County Small Business Marketing",
+        ),
+    ),
+    "coral-springs-parkland-fl": GeoHub(
+        slug="coral-springs-parkland-fl",
+        name="Parkland & Coral Springs, FL",
+        city="Coral Springs",
+        county="Broward County",
+        state="FL",
+        zip_codes=("33067", "33076", "33065", "33071"),
+        ring="Outer Ring (6–18 Miles)",
+        distance_miles=14.0,
+        lat=26.3101,
+        lng=-80.2373,
+        elevation_m=4.0,
+        corridor="University Drive, Sample Road, Sawgrass Expressway & Holmberg Road",
+        page_url=f"{HQ_WEBSITE}/locations/coral-springs-parkland-fl",
+        keywords=(
+            "Parkland FL SEO Agency",
+            "Coral Springs 33076 Digital Marketing",
+            "University Drive & Sample Rd Local SEO GEO",
+            "Parkland Luxury Remodeling & Roofing SEO",
+            "AI Voice Receptionist Coral Springs FL",
+        ),
+    ),
+    "wellington-royal-palm-beach-fl": GeoHub(
+        slug="wellington-royal-palm-beach-fl",
+        name="Wellington & Royal Palm Beach, FL",
+        city="Wellington",
+        county="Palm Beach County",
+        state="FL",
+        zip_codes=("33414", "33411", "33449"),
+        ring="Outer Ring (6–18 Miles)",
+        distance_miles=15.0,
+        lat=26.6618,
+        lng=-80.2414,
+        elevation_m=6.0,
+        corridor="Forest Hill Blvd, Southern Blvd, State Road 7 (US-441) & Equestrian Corridor",
+        page_url=f"{HQ_WEBSITE}/locations/wellington-royal-palm-beach-fl",
+        keywords=(
+            "Wellington FL SEO Agency",
+            "Royal Palm Beach 33414 Digital Marketing",
+            "Winter Equestrian Festival Luxury Brand SEO",
+            "Forest Hill Blvd & US-441 Local Map Pack",
+            "24/7 AI Concierge Wellington FL",
+        ),
+    ),
+    "pompano-beach-coconut-creek-fl": GeoHub(
+        slug="pompano-beach-coconut-creek-fl",
+        name="Pompano Beach & Coconut Creek, FL",
+        city="Pompano Beach",
+        county="Broward County",
+        state="FL",
+        zip_codes=("33060", "33062", "33066", "33073"),
+        ring="Outer Ring (6–18 Miles)",
+        distance_miles=15.5,
+        lat=26.2379,
+        lng=-80.1248,
+        elevation_m=4.0,
+        corridor="Atlantic Blvd, Promenade at Coconut Creek, Lyons Road, Fishing Village & I-95",
+        page_url=f"{HQ_WEBSITE}/locations/pompano-beach-coconut-creek-fl",
+        keywords=(
+            "Pompano Beach FL SEO Agency",
+            "Coconut Creek 33073 Digital Marketing",
+            "Atlantic Blvd & I-95 Commercial Trades SEO",
+            "Pompano Beach Fishing Village Hospitality GEO",
+            "Bilingual AI Voice Receptionist Pompano Beach FL",
+        ),
+    ),
+    "west-palm-beach-palm-beach-fl": GeoHub(
+        slug="west-palm-beach-palm-beach-fl",
+        name="West Palm Beach & Palm Beach, FL",
+        city="West Palm Beach",
+        county="Palm Beach County",
+        state="FL",
+        zip_codes=("33401", "33480", "33405", "33407", "33409"),
+        ring="Outer Ring (6–18 Miles)",
+        distance_miles=18.0,
+        lat=26.7153,
+        lng=-80.0534,
+        elevation_m=6.0,
+        corridor="Clematis Street, CityPlace, Worth Avenue, Okeechobee Blvd & Wall Street South",
+        page_url=f"{HQ_WEBSITE}/locations/west-palm-beach-palm-beach-fl",
+        keywords=(
+            "West Palm Beach FL SEO Agency",
+            "Palm Beach 33480 Worth Ave Digital Marketing",
+            "Wall Street South B2B Financial & Legal GEO",
+            "Clematis St & CityPlace AEO Agency",
+            "Enterprise AI Voice Receptionist West Palm Beach FL",
+        ),
+    ),
 }
 
 
@@ -496,6 +775,27 @@ def decimal_to_dms_str(decimal_deg: float, is_lat: bool) -> str:
     return f"{deg}°{minute}'{sec:.2f}\"{ref}"
 
 
+def _hub_office_meta(hub: GeoHub) -> Tuple[str, str, str, str, str, str]:
+    """Return (state_full, office_street, office_city, office_state, office_zip, copyright_notice)."""
+    if hub.state.upper() == "FL":
+        return (
+            FL_STATE_FULL,
+            FL_STREET,
+            FL_CITY,
+            FL_STATE,
+            FL_ZIP,
+            FL_COPYRIGHT_NOTICE,
+        )
+    return (
+        HQ_STATE_FULL,
+        HQ_STREET,
+        HQ_CITY,
+        HQ_STATE,
+        HQ_ZIP,
+        COPYRIGHT_NOTICE,
+    )
+
+
 def build_exif_bytes(
     hub: GeoHub,
     title: str,
@@ -504,16 +804,17 @@ def build_exif_bytes(
     keywords: List[str],
 ) -> bytes:
     exif = Image.Exif()
+    _, _, office_city, office_state, _, copyright_notice = _hub_office_meta(hub)
     # Clean ASCII for standard EXIF 2.32 IFD0 strings
     ascii_desc = description.encode("ascii", "ignore").decode("ascii")
     ascii_title = title.encode("ascii", "ignore").decode("ascii")
     exif[Base.ImageDescription] = ascii_desc
     exif[Base.Make] = BRAND_NAME
-    exif[Base.Model] = f"{BRAND_NAME} GEO Studio ({HQ_CITY}, {HQ_STATE})"
+    exif[Base.Model] = f"{BRAND_NAME} GEO Studio ({office_city}, {office_state})"
     exif[Base.Software] = SOFTWARE_TAG
     exif[Base.DateTime] = TIMESTAMP_EXIF
     exif[Base.Artist] = BRAND_NAME
-    exif[Base.Copyright] = COPYRIGHT_NOTICE
+    exif[Base.Copyright] = copyright_notice
     # 5-Star Rating (Windows / Adobe standard tags)
     exif[0x4746] = 5   # Rating
     exif[0x4749] = 99  # RatingPercent
@@ -554,6 +855,7 @@ def build_xmp_packet(
     keywords: List[str],
     target_url: str,
 ) -> bytes:
+    state_full, office_street, office_city, office_state, office_zip, copyright_notice = _hub_office_meta(hub)
     kw_items = "\n".join(f"          <rdf:li>{xml_escape(k)}</rdf:li>" for k in keywords)
     xmp_lat = decimal_to_xmp_gps(hub.lat, is_lat=True)
     xmp_lng = decimal_to_xmp_gps(hub.lng, is_lat=False)
@@ -573,7 +875,7 @@ def build_xmp_packet(
         xmp:Rating="5"
         photoshop:Headline="{xml_escape(title)}"
         photoshop:City="{xml_escape(hub.city)}"
-        photoshop:State="{xml_escape(HQ_STATE_FULL)}"
+        photoshop:State="{xml_escape(state_full)}"
         photoshop:Country="{xml_escape(HQ_COUNTRY)}"
         photoshop:Credit="{xml_escape(BRAND_NAME)}"
         photoshop:Source="{xml_escape(target_url)}"
@@ -594,7 +896,7 @@ def build_xmp_packet(
       </dc:description>
       <dc:rights>
         <rdf:Alt>
-          <rdf:li xml:lang="x-default">{xml_escape(COPYRIGHT_NOTICE)}</rdf:li>
+          <rdf:li xml:lang="x-default">{xml_escape(copyright_notice)}</rdf:li>
         </rdf:Alt>
       </dc:rights>
       <dc:creator>
@@ -608,10 +910,10 @@ def build_xmp_packet(
         </rdf:Bag>
       </dc:subject>
       <Iptc4xmpCore:CreatorContactInfo
-          Iptc4xmpCore:CiAdrExtadr="{xml_escape(HQ_STREET)}"
-          Iptc4xmpCore:CiAdrCity="{xml_escape(HQ_CITY)}"
-          Iptc4xmpCore:CiAdrRegion="{xml_escape(HQ_STATE)}"
-          Iptc4xmpCore:CiAdrPcode="{xml_escape(HQ_ZIP)}"
+          Iptc4xmpCore:CiAdrExtadr="{xml_escape(office_street)}"
+          Iptc4xmpCore:CiAdrCity="{xml_escape(office_city)}"
+          Iptc4xmpCore:CiAdrRegion="{xml_escape(office_state)}"
+          Iptc4xmpCore:CiAdrPcode="{xml_escape(office_zip)}"
           Iptc4xmpCore:CiAdrCtry="{xml_escape(HQ_COUNTRY)}"
           Iptc4xmpCore:CiTelWork="{xml_escape(HQ_PHONE)}"
           Iptc4xmpCore:CiUrlWork="{xml_escape(target_url)}"/>
@@ -620,7 +922,7 @@ def build_xmp_packet(
           <rdf:li rdf:parseType="Resource">
             <Iptc4xmpExt:Sublocation>{xml_escape(hub.corridor)}</Iptc4xmpExt:Sublocation>
             <Iptc4xmpExt:City>{xml_escape(hub.city)}</Iptc4xmpExt:City>
-            <Iptc4xmpExt:ProvinceState>{xml_escape(HQ_STATE_FULL)}</Iptc4xmpExt:ProvinceState>
+            <Iptc4xmpExt:ProvinceState>{xml_escape(state_full)}</Iptc4xmpExt:ProvinceState>
             <Iptc4xmpExt:CountryName>{xml_escape(HQ_COUNTRY)}</Iptc4xmpExt:CountryName>
             <Iptc4xmpExt:CountryCode>{HQ_COUNTRY_CODE}</Iptc4xmpExt:CountryCode>
           </rdf:li>
@@ -629,9 +931,9 @@ def build_xmp_packet(
       <Iptc4xmpExt:LocationCreated>
         <rdf:Bag>
           <rdf:li rdf:parseType="Resource">
-            <Iptc4xmpExt:Sublocation>{xml_escape(HQ_STREET)}</Iptc4xmpExt:Sublocation>
-            <Iptc4xmpExt:City>{xml_escape(HQ_CITY)}</Iptc4xmpExt:City>
-            <Iptc4xmpExt:ProvinceState>{xml_escape(HQ_STATE_FULL)}</Iptc4xmpExt:ProvinceState>
+            <Iptc4xmpExt:Sublocation>{xml_escape(office_street)}</Iptc4xmpExt:Sublocation>
+            <Iptc4xmpExt:City>{xml_escape(office_city)}</Iptc4xmpExt:City>
+            <Iptc4xmpExt:ProvinceState>{xml_escape(state_full)}</Iptc4xmpExt:ProvinceState>
             <Iptc4xmpExt:CountryName>{xml_escape(HQ_COUNTRY)}</Iptc4xmpExt:CountryName>
             <Iptc4xmpExt:CountryCode>{HQ_COUNTRY_CODE}</Iptc4xmpExt:CountryCode>
           </rdf:li>

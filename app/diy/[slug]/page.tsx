@@ -1,9 +1,14 @@
+import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { buildPageMetadata } from '@/lib/seo'
+import type { Metadata } from 'next'
+import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { diyData } from '@/lib/diy-data'
+import { blogPostsBySlug } from '@/lib/blog-data'
+import { allServicesSummary } from '@/lib/services-data'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
-import { ServiceFaq } from '@/app/services/[slug]/faq'
+import { PageHero } from '@/components/page-hero'
 import { DiyChecklist } from './checklist'
 import { ArrowUpRight } from 'lucide-react'
 
@@ -12,21 +17,22 @@ interface PageProps {
 }
 
 export async function generateStaticParams() {
-  return Object.keys(diyData).map((slug) => ({
-    slug,
-  }))
+  return Object.keys(diyData).map((slug) => ({ slug }))
 }
 
-export async function generateMetadata({ params }: PageProps) {
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params
   const guide = diyData[slug]
   if (!guide) return {}
 
+  const hero = getHeroImage(guide.heroImageKey)
   return buildPageMetadata({
     path: `/diy/${slug}`,
     title: guide.metaTitle,
     description: guide.metaDesc,
     type: 'article',
+    image: hero.publicPath,
+    imageAlt: hero.alt,
   })
 }
 
@@ -37,18 +43,50 @@ export default async function DiyDetailsPage({ params }: PageProps) {
     notFound()
   }
 
-  // Generate structured FAQ schema
+  const pageUrl = `${SITE_URL}/diy/${slug}`
+  const hero = getHeroImage(guide.heroImageKey)
+  const relatedService = allServicesSummary.find((s) => s.slug === guide.relatedServiceSlug)
+  const relatedBlogs = guide.relatedBlogSlugs
+    .map((s) => blogPostsBySlug[s])
+    .filter(Boolean)
+  const relatedDiy = guide.relatedDiySlugs
+    .map((s) => diyData[s])
+    .filter(Boolean)
+
   const structuredData = {
     '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    'mainEntity': guide.faqs.map((f) => ({
-      '@type': 'Question',
-      'name': f.question,
-      'acceptedAnswer': {
-        '@type': 'Answer',
-        'text': f.answer,
+    '@graph': [
+      {
+        '@type': 'HowTo',
+        '@id': `${pageUrl}#howto`,
+        name: guide.h1,
+        description: guide.metaDesc,
+        image: { '@id': `${pageUrl}#primaryimage` },
+        step: guide.steps.map((s, idx) => ({
+          '@type': 'HowToStep',
+          position: idx + 1,
+          name: s.title,
+          text: s.description,
+        })),
       },
-    })),
+      buildImageObjectSchema(guide.heroImageKey, pageUrl),
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+          { '@type': 'ListItem', position: 2, name: 'DIY Guides', item: `${SITE_URL}/diy` },
+          { '@type': 'ListItem', position: 3, name: guide.h1, item: pageUrl },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: guide.faqs.map((f) => ({
+          '@type': 'Question',
+          name: f.question,
+          acceptedAnswer: { '@type': 'Answer', text: f.answer },
+        })),
+      },
+    ],
   }
 
   return (
@@ -58,142 +96,188 @@ export default async function DiyDetailsPage({ params }: PageProps) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <SiteHeader />
-      <main className="bg-background text-foreground min-h-screen pt-16 lg:pt-24 pb-20">
-        {/* Hero Section */}
-        <section className="relative overflow-hidden border-b border-[#8c742b]/30 bg-gradient-to-br from-[#0b132b] via-[#0b3655] to-[#0504aa] py-16 text-white lg:py-24">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="text-center max-w-3xl mx-auto">
-              <span className="font-mono text-xs uppercase tracking-widest text-[#dd9933] font-bold">
-                {guide.tagline || 'DIY Outsourcing blueprint'}
-              </span>
-              <h1 className="mt-4 text-balance text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl text-white">
-                {guide.h1 || guide.metaTitle.split('|')[0].trim()}
-              </h1>
-              <p className="mt-6 text-pretty text-lg leading-relaxed text-white/85">
-                {guide.lead}
-              </p>
-            </div>
-          </div>
-        </section>
+      <main id="main-content">
+        <PageHero
+          imageKey={guide.heroImageKey}
+          breadcrumbs={[
+            { label: 'Home', href: '/' },
+            { label: 'DIY Guides', href: '/diy' },
+            { label: guide.h1 },
+          ]}
+          eyebrow={guide.tagline}
+          title={guide.h1}
+          lead={guide.lead}
+          metaLine={`Geo-Optimized Blueprint • ${hero.geo.city}, ${hero.geo.state} (${hero.geo.zip}) • Updated Dec 2026`}
+          primaryCta={{ label: 'Jump to Step-by-Step SOP ↓', href: '#sop-steps' }}
+          secondaryCta={{ label: 'Or Have Us Automate It ($499/mo)', href: '/contact' }}
+        />
 
-        {/* The Hook / Burn Statement */}
-        <section className="py-16 border-b border-border/60">
-          <div className="mx-auto max-w-3xl px-4 sm:px-6">
+        <section className="lh-section">
+          <div className="lh-wrap-narrow">
+            <aside
+              aria-label="Direct Answer Blueprint Summary"
+              className="mb-10 rounded-2xl border-l-4 border-[#0504aa] bg-[#f5f7fb] p-6"
+            >
+              <p className="lh-eyebrow">DIRECT ANSWER // QUICK SUMMARY</p>
+              <p className="mt-2 text-base font-medium leading-relaxed text-[#071a2f]">
+                {guide.directAnswer}
+              </p>
+            </aside>
+
             <article className="lh-prose">
-              <h2>{guide.burnTitle || 'The Agency Middleman Mark-up'}</h2>
-              {guide.burnParagraphs.map((p, i) => (
-                <p key={i}>{p}</p>
+              <h2>{guide.burnTitle}</h2>
+              {guide.burnParagraphs.map((p, idx) => (
+                <p key={idx}>{p}</p>
               ))}
               <p>
-                Whether you are running a business in{' '}
-                <a href="/locations/atlantic-highlands-nj">Atlantic Highlands</a>,{' '}
-                <a href="/locations/middletown-nj">Middletown</a>,{' '}
-                <a href="/locations/red-bank-nj">Red Bank</a>,{' '}
-                <a href="/locations/holmdel-hazlet-nj">Holmdel</a>, or Delray Beach, following the exact brief and verification steps below saves you thousands in unnecessary agency markups. And whenever you want Lion Heart Advertising to automate your entire SEO, AEO, GEO, and 24/7 AI Voice stack on a simple month-to-month plan ($499–$995/mo), call{' '}
-                <a href="tel:7327574841">(732) 757-4841</a>.
-              </p>
-              <h3>Three Quality-Control Rules Before Approving Any Freelance Order</h3>
-              <p>
-                Even top-rated marketplace freelancers work faster and cleaner when they know the client checks deliverables thoroughly. Before accepting any finished gig, verify three basics: first, confirm all edits are applied directly to your owned accounts rather than hidden inside a third-party vendor dashboard; second, test mobile speed, clickable phone links, and structured data with free browser tools so nothing broke during implementation; and third, document the baseline metrics (rankings, calls, or load time) in a simple spreadsheet so you can measure true return on investment thirty days later. Keeping clean written records of every outsourced task also makes future audits, site migrations, and AI search upgrades dramatically faster.
+                Whether you run a growing business in{' '}
+                <Link href="/locations/atlantic-highlands-nj">Atlantic Highlands</Link>,{' '}
+                <Link href="/locations/middletown-nj">Middletown</Link>,{' '}
+                <Link href="/locations/red-bank-nj">Red Bank</Link>,{' '}
+                <Link href="/locations/holmdel-hazlet-nj">Holmdel</Link>, or Delray Beach, following the exact workflow and QA verification rules below keeps 100% of account ownership in your hands and eliminates bloated agency markups.
               </p>
             </article>
           </div>
         </section>
 
-        {/* Step-by-Step Instructions */}
-        <section className="py-20 border-b border-border/60">
-          <div className="mx-auto max-w-3xl px-4 sm:px-6">
-            <div className="mb-14">
-              <span className="font-mono text-xs uppercase tracking-widest text-primary font-bold">
-                Workflow execution
-              </span>
-              <h2 className="mt-2 text-3xl font-semibold tracking-tight text-foreground">
-                Step-by-Step Instructions
-              </h2>
-            </div>
+        {/* Step-by-Step SOP */}
+        <section id="sop-steps" className="lh-section-tint">
+          <div className="lh-wrap-narrow">
+            <p className="lh-eyebrow">STEP-BY-STEP EXECUTION</p>
+            <h2 className="lh-h2">Exact Implementation Workflow</h2>
 
-            <div className="space-y-8">
+            <ol className="mt-8 space-y-5">
               {guide.steps.map((step, idx) => (
-                <div key={idx} className="flex gap-6 items-start border-b border-border/40 pb-8 last:border-0 last:pb-0">
-                  <div className="flex size-10 items-center justify-center rounded-full bg-primary text-primary-foreground font-bold text-sm flex-shrink-0 shadow-sm">
-                    {step.number || (idx + 1)}
-                  </div>
+                <li key={step.title} className="lh-card flex gap-5 p-6">
+                  <span className="flex size-11 shrink-0 items-center justify-center rounded-xl bg-[#071a2f] font-mono text-sm font-bold text-[#dd9933]">
+                    {step.number || `0${idx + 1}`}
+                  </span>
                   <div>
-                    {step.title && (
-                      <h3 className="text-xl font-semibold text-foreground tracking-tight mb-2">
-                        {step.title}
-                      </h3>
-                    )}
-                    <p className="text-muted-foreground text-sm leading-relaxed whitespace-pre-line">
+                    <h3 className="text-lg font-bold text-[#071a2f]">{step.title}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">
                       {step.description}
                     </p>
                   </div>
-                </div>
+                </li>
               ))}
-            </div>
-          </div>
-        </section>
+            </ol>
 
-        {/* Legiit Affiliate Bridge */}
-        {guide.legiitLink && (
-          <section className="py-16 border-b border-border/60 bg-muted/20">
-            <div className="mx-auto max-w-3xl px-4 sm:px-6">
-              <div className="rounded-2xl border border-primary/30 bg-card p-8 shadow-sm space-y-6">
-                <h3 className="text-2xl font-semibold tracking-tight text-foreground">
-                  {guide.legiitTitle || 'Outsource this step directly on Legiit'}
+            {guide.legiitLink && (
+              <div className="mt-10 rounded-2xl border-2 border-[#0504aa]/25 bg-white p-7 shadow-sm">
+                <p className="lh-eyebrow">OPTIONAL DIRECT DELEGATION</p>
+                <h3 className="mt-2 text-xl font-bold text-[#071a2f]">
+                  {guide.legiitTitle}
                 </h3>
-                <p className="text-muted-foreground text-sm leading-relaxed whitespace-pre-line">
-                  {guide.legiitDesc || 'Buy vetted services directly from freelancers on Legiit without monthly retainers.'}
+                <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">
+                  {guide.legiitDesc}
                 </p>
-                <div className="pt-2">
+                <div className="mt-5 flex flex-wrap gap-3">
                   <a
                     href={guide.legiitLink}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-1.5 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground transition-opacity hover:opacity-90 w-full sm:w-auto"
+                    className="lh-btn-navy"
                   >
-                    Find Vetted Freelancers on Legiit
-                    <ArrowUpRight className="size-4" />
+                    Browse Vetted Freelancers on Legiit
+                    <ArrowUpRight className="size-4" aria-hidden="true" />
                   </a>
+                  <Link href="/contact" className="lh-btn-outline">
+                    Or Let Lion Heart Handle Everything
+                  </Link>
                 </div>
               </div>
-            </div>
-          </section>
-        )}
+            )}
+          </div>
+        </section>
 
-        {/* Vetting Checklist */}
-        {guide.checklist && guide.checklist.length > 0 && (
-          <section className="py-20 border-b border-border/60">
-            <div className="mx-auto max-w-3xl px-4 sm:px-6">
-              <div className="mb-10">
-                <span className="font-mono text-xs uppercase tracking-widest text-primary font-bold">
-                  Quality Assurance
-                </span>
-                <h2 className="mt-2 text-3xl font-semibold tracking-tight text-foreground">
-                  Freelancer Vetting & QA Checklist
-                </h2>
-              </div>
+        {/* Interactive QA Checklist */}
+        <section className="lh-section">
+          <div className="lh-wrap-narrow">
+            <p className="lh-eyebrow">QUALITY ASSURANCE // BEFORE YOU APPROVE</p>
+            <h2 className="lh-h2">Interactive Vetting &amp; QA Checklist</h2>
+            <p className="mt-2.5 text-sm text-[#3f5368]">
+              Check off every item below before marking any freelance gig or internal setup complete.
+            </p>
+            <div className="mt-6">
               <DiyChecklist items={guide.checklist} />
             </div>
-          </section>
-        )}
 
-        {/* FAQ Accordion Section */}
-        {guide.faqs && guide.faqs.length > 0 && (
-          <section className="py-20">
-            <div className="mx-auto max-w-3xl px-4 sm:px-6">
-              <div className="text-center mb-12">
-                <span className="font-mono text-xs uppercase tracking-widest text-primary font-bold">
-                  FAQ & AEO
-                </span>
-                <h2 className="mt-2 text-3xl font-semibold tracking-tight text-foreground">
-                  Frequently Asked Questions
-                </h2>
+            {/* Visible Semantic FAQ Accordion */}
+            <div className="mt-16 border-t border-[#071a2f]/10 pt-12">
+              <p className="lh-eyebrow">FREQUENTLY ASKED QUESTIONS // AEO</p>
+              <h2 className="lh-h2">Common Questions About This Blueprint</h2>
+              <div className="lh-faq-list mt-6">
+                {guide.faqs.map((faq, idx) => (
+                  <details key={faq.question} className="lh-faq" open={idx === 0}>
+                    <summary>{faq.question}</summary>
+                    <p>{faq.answer}</p>
+                  </details>
+                ))}
               </div>
-              <ServiceFaq faqs={guide.faqs} />
             </div>
-          </section>
-        )}
+          </div>
+        </section>
+
+        {/* Hub-and-Spoke Interlinking Mesh */}
+        <section className="lh-section-tint">
+          <div className="lh-wrap">
+            <p className="lh-eyebrow">NEXT STEPS // CONNECTED RESOURCES</p>
+            <h2 className="lh-h2">Related Services, Strategy Articles &amp; DIY Guides</h2>
+            <div className="mt-8 grid gap-5 md:grid-cols-3">
+              {relatedService && (
+                <Link
+                  href={`/services/${relatedService.slug}`}
+                  className="lh-card lh-card-hover flex flex-col justify-between border-[#0504aa]/25 p-6"
+                >
+                  <div>
+                    <span className="font-mono text-[0.68rem] font-bold uppercase text-[#ec7834]">
+                      Done-For-You Service
+                    </span>
+                    <h3 className="mt-2 text-lg font-bold text-[#071a2f]">
+                      {relatedService.title}
+                    </h3>
+                    <p className="mt-2 text-sm text-[#3f5368]">{relatedService.description}</p>
+                  </div>
+                  <span className="mt-4 text-sm font-bold text-[#0504aa]">Explore Service ↗</span>
+                </Link>
+              )}
+
+              {relatedBlogs.slice(0, 2).map((post) => (
+                <Link
+                  key={post.slug}
+                  href={`/blog/${post.slug}`}
+                  className="lh-card lh-card-hover flex flex-col justify-between p-6"
+                >
+                  <div>
+                    <span className="font-mono text-[0.68rem] font-bold uppercase text-[#8c742b]">
+                      Strategy Blog • {post.readingTime}
+                    </span>
+                    <h3 className="mt-2 text-lg font-bold text-[#071a2f]">{post.title}</h3>
+                    <p className="mt-2 text-sm text-[#3f5368]">{post.excerpt}</p>
+                  </div>
+                  <span className="mt-4 text-sm font-bold text-[#0504aa]">Read Article ↗</span>
+                </Link>
+              ))}
+            </div>
+
+            {relatedDiy.length > 0 && (
+              <div className="mt-8 flex flex-wrap items-center gap-2.5">
+                <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#3f5368]">
+                  More DIY Blueprints:
+                </span>
+                {relatedDiy.map((d) => (
+                  <Link
+                    key={d.slug}
+                    href={`/diy/${d.slug}`}
+                    className="lh-pill hover:border-[#0504aa] hover:text-[#0504aa]"
+                  >
+                    {d.h1} →
+                  </Link>
+                ))}
+              </div>
+            )}
+          </div>
+        </section>
       </main>
       <SiteFooter />
     </>

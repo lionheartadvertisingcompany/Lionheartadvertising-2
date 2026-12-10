@@ -1,0 +1,77 @@
+# Optional Cloud Automation Template
+# Copy this file to: .github/workflows/search-ops.yml
+# Required GitHub Repository Secrets:
+#   - GSC_SERVICE_ACCOUNT_JSON  (raw JSON or base64-encoded JSON of your Google Service Account)
+#   - BING_WEBMASTER_API_KEY    (from Bing Webmaster Tools -> Settings -> API Access)
+# Optional Secrets:
+#   - GSC_SITE_URL              (e.g. sc-domain:lionheartadvertising.com or https://lionheartadvertising.com/)
+#   - BING_SITE_URL             (e.g. https://lionheartadvertising.com/)
+#   - PSI_API_KEY               (Google PageSpeed Insights API key)
+#   - SEARCH_OPS_WEBHOOK_URL    (Slack / Discord / Zapier webhook URL for alerts)
+
+name: Lion Heart Search Ops (SEO • AIO • AEO • GEO + Webmasters)
+
+on:
+  schedule:
+    # Daily pulse at 12:00 UTC (7:00 AM EST / 8:00 AM EDT)
+    - cron: '0 12 * * *'
+    # Weekly deep audit every Monday at 13:00 UTC (8:00 AM EST / 9:00 AM EDT)
+    - cron: '0 13 * * 1'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Workflow mode to run'
+        required: true
+        default: 'weekly'
+        type: choice
+        options:
+          - daily
+          - weekly
+          - sync-all
+
+jobs:
+  search-ops:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Run Search Ops workflow
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          GSC_SITE_URL: ${{ secrets.GSC_SITE_URL }}
+          BING_WEBMASTER_API_KEY: ${{ secrets.BING_WEBMASTER_API_KEY }}
+          BING_SITE_URL: ${{ secrets.BING_SITE_URL }}
+          INDEXNOW_KEY: 7c8f4a9e2b1d4c6fa8e3b9d01f5e7a2c
+          PSI_API_KEY: ${{ secrets.PSI_API_KEY }}
+          SEARCH_OPS_WEBHOOK_URL: ${{ secrets.SEARCH_OPS_WEBHOOK_URL }}
+        run: |
+          MODE="${{ github.event.inputs.mode }}"
+          if [ -z "$MODE" ]; then
+            if [ "${{ github.event.schedule }}" = "0 13 * * 1" ]; then
+              MODE="weekly"
+            else
+              MODE="daily"
+            fi
+          fi
+
+          if [ "$MODE" = "weekly" ]; then
+            node search-ops/workflows/weekly-deep-audit.mjs --with-cwv --submit
+          elif [ "$MODE" = "sync-all" ]; then
+            node search-ops/webmasters/sync-index.mjs --all --inspect
+          else
+            node search-ops/workflows/daily-pulse.mjs
+          fi
+
+      - name: Upload Search Ops Reports
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: search-ops-reports-${{ github.run_id }}
+          path: search-ops/reports/
+          retention-days: 30

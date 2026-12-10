@@ -1,24 +1,24 @@
 import Link from 'next/link'
-import { atlanticHighlandsLocations } from '@/lib/locations-data'
+import { atlanticHighlandsLocations, delrayBeachLocations } from '@/lib/locations-data'
 
 const homeFaqs = [
   {
-    question: 'What is the difference between SEO, AEO, GEO, and AIO for a local New Jersey business?',
+    question: 'What is the difference between SEO, AEO, GEO, and AIO for a local New Jersey or Florida business?',
     answer:
-      'SEO gets your website and Google Business Profile ranked in traditional Google and Bing search results. AEO (Answer Engine Optimization) structures direct, factual answers so Google AI Overviews and voice assistants quote your company immediately. GEO (Generative Engine Optimization) builds local entity proof, reviews, and original regional authority so ChatGPT, Perplexity, and Gemini recommend your business by name. AIO (AI Optimization) makes your codebase machine-readable through clean text-to-HTML ratios, JSON-LD schema, and llms.txt while deploying 24/7 AI Voice and 60-second missed-call text-back so leads actually book.',
+      'SEO gets your website and Google Business Profile ranked in traditional Google and Bing search results. AEO (Answer Engine Optimization) structures direct, factual answers so Google AI Overviews and voice assistants quote your company immediately. GEO (Generative Engine Optimization) builds local entity proof, reviews, and original regional authority so ChatGPT, Perplexity, and Gemini recommend your business by name. AIO (AI Optimization) makes your codebase machine-readable through clean text-to-HTML ratios, connected JSON-LD schema, and llms.txt while deploying 24/7 bilingual AI Voice and 60-second missed-call text-back so leads actually book.',
   },
   {
-    question: 'Where is Lion Heart Advertising headquartered, and which NJ towns do you serve?',
+    question: 'Where is Lion Heart Advertising located, and which NJ and FL towns do you serve?',
     answer:
-      'Our New Jersey headquarters is at 66 West Washington Ave, Atlantic Highlands, NJ 07716. We serve businesses across a 20-mile Monmouth County circumference—including Highlands, Middletown, Leonardo, Belford, Navesink, Rumson, Fair Haven, Sea Bright, Monmouth Beach, Red Bank, Little Silver, Shrewsbury, Holmdel, Hazlet, Keyport, Aberdeen, Matawan, Eatontown, Tinton Falls, Long Branch, Colts Neck, Marlboro, and Asbury Park—alongside our Florida hub in Delray Beach, FL.',
+      'We operate two verified 20-mile geo-circumference hubs: our New Jersey headquarters at 66 West Washington Ave, Atlantic Highlands, NJ 07716 (serving 12 Monmouth County hubs from Highlands and Middletown to Red Bank, Rumson, Holmdel, Long Branch, and Asbury Park) and our South Florida hub at 2235 Spring Harbor Drive, Delray Beach, FL 33445 (serving 12 Palm Beach & North Broward hubs from West Palm Beach and Wellington to Boynton Beach, Boca Raton, Parkland, and Pompano Beach).',
   },
   {
     question: 'Why does Lion Heart Advertising start at $499/month when Red Bank and Monmouth County agencies charge $5,000+?',
     answer:
-      'Legacy agencies carry big overhead and bill manual hours for repetitive on-page SEO, reporting, and template maintenance. We automate that entire technical foundation inside fast Next.js architecture and pair it with our 24/7 AI Voice Receptionist, keeping pricing transparent at $499/month or $995/month with zero lock-in contracts.',
+      'Legacy agencies carry big overhead and bill manual hours for repetitive on-page SEO, reporting, and WordPress plugin maintenance. We automate that entire technical foundation inside fast Next.js architecture and pair it with our 24/7 AI Voice Receptionist, keeping pricing transparent at $499/month or $995/month with zero lock-in contracts.',
   },
   {
-    question: 'Will a 24/7 AI Voice Receptionist actually sound natural to local Monmouth County callers?',
+    question: 'Will a 24/7 AI Voice Receptionist sound natural to local Monmouth County callers?',
     answer:
       'Yes. We tune your AI receptionist’s voice, pacing, and intake flow specifically to your business—fluent in both English and Spanish. It answers in under two rings when your line is busy or after 5:00 PM, gathers job or appointment details, books straight into your calendar, and triggers an under-60-second missed-call SMS text-back.',
   },
@@ -36,25 +36,19 @@ export function MonmouthEditorial() {
     mainEntity: homeFaqs.map((f) => ({
       '@type': 'Question',
       name: f.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: f.answer,
-      },
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
     })),
   }
 
   return (
-    <section
-      id="monmouth-guide"
-      className="border-b border-[#0504aa]/15 bg-white py-20 lg:py-24"
-    >
+    <section id="monmouth-guide" className="lh-section">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
-      <div className="mx-auto max-w-4xl px-4 sm:px-6">
+      <div className="lh-wrap-narrow">
         <article className="lh-prose">
-          <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
+          <p className="lh-eyebrow">
             FIELD GUIDE // ATLANTIC HIGHLANDS, NJ &amp; MONMOUTH COUNTY GROWTH PLAYBOOK
           </p>
           <h2>
@@ -62,70 +56,48 @@ export function MonmouthEditorial() {
           </h2>
           <p>
             If you own a business anywhere within twenty miles of our headquarters at{' '}
-            <strong>66 West Washington Ave in Atlantic Highlands, NJ 07716</strong>, you have probably noticed something unsettling over the past eighteen months. Even companies that spent years paying a Red Bank or Middletown agency $4,000 a month for &ldquo;traditional SEO&rdquo; are watching clicks flatten out—while a handful of faster, sharper local competitors seem to show up everywhere at once: top of the Google Map Pack, quoted directly inside Google AI Overviews, recommended by name when a homeowner prompts ChatGPT or Perplexity, and answering the phone on the second ring at 8:00 PM on a Thursday.
+            <strong>66 West Washington Ave in Atlantic Highlands, NJ 07716</strong>, you have likely noticed a major shift over the past eighteen months. Even companies that paid a Red Bank or Middletown agency $4,000 a month for &ldquo;traditional SEO&rdquo; are watching clicks flatten—while sharper local competitors show up everywhere at once: top of the Google Map Pack, quoted directly inside Google AI Overviews, recommended by name inside ChatGPT and Perplexity, and answering the phone on ring two at 8:00 PM.
           </p>
           <p>
-            That shift is not a passing marketing fad. It is a structural rewrite of how real buyers across the Bayshore, the Two River Peninsula, Route 35, Route 36, and the Jersey Shore find and hire local businesses. A homeowner in Navesink or Rumson does not want to open twelve browser tabs and play phone tag with four voicemail boxes anymore. A commuter walking off the Seastreak Ferry in Atlantic Highlands or heading down the Garden State Parkway past Exit 114 or Exit 105 pulls out a phone, asks Google or ChatGPT a direct question, checks two or three verified reviews, and calls the first credible business that actually answers.
-          </p>
-          <p>
-            After more than fifteen years running real advertising, search optimization, and conversion campaigns across New Jersey and Florida, we rebuilt Lion Heart Advertising around one brutally practical premise: <strong>stop charging business owners manual retainers for technical work that AI can automate cleanly, and engineer every touchpoint from search discovery to live phone capture as one cohesive machine.</strong>
+            After more than fifteen years running direct-response advertising, search engineering, and conversion campaigns across New Jersey and Florida, we rebuilt Lion Heart Advertising around one brutally practical premise: <strong>stop billing business owners manual retainers for technical work software handles cleanly, and unify discovery plus 24/7 phone capture in one fast Next.js machine.</strong>
           </p>
 
           <blockquote>
-            <strong>Direct Answer for Busy Owners:</strong> You do not need four separate vendors—one for WordPress hosting, one for SEO, one for a $1,500 &ldquo;AEO audit,&rdquo; and another for an answering service. Lion Heart unifies fast Next.js web architecture, automated SEO/AEO/GEO/AIO, and a 24/7 bilingual AI Voice Receptionist starting at $499 to $995/month—month-to-month, with zero lock-in contracts.
+            <strong>Direct Answer for Busy Owners:</strong> Skip juggling four separate vendors for WordPress maintenance, SEO, a $1,500 AEO audit, and an answering service. Lion Heart unifies fast Next.js architecture, automated SEO/AEO/GEO/AIO, and a 24/7 bilingual AI Voice Receptionist starting at $499 to $995/month—month-to-month, zero lock-in.
           </blockquote>
 
-          <h3>Breaking Down the Four Search Disciplines Without Agency Jargon</h3>
-          <p>
-            Every week, someone calls our Atlantic Highlands office after sitting through a confusing pitch packed with acronyms designed to make them feel behind. Here is what SEO, AEO, GEO, and AIO actually mean for your bottom line in plain English:
-          </p>
+          <h3>How Do the Four Search Layers Work Without Agency Jargon?</h3>
           <ul>
             <li>
-              <strong>SEO (Search Engine Optimization)</strong> makes sure Google and Bing can crawl, trust, and rank your site for high-intent local searches. In practical terms, that means clean semantic HTML5, lightning-fast mobile Core Web Vitals, strong text-to-HTML ratios, properly structured internal links, and a rock-solid Google Business Profile tied to your real Monmouth County service radius.
+              <strong>SEO (Search Engine Optimization):</strong> Lean semantic HTML5, sub-second mobile Core Web Vitals, 15%+ text-to-HTML ratios, clean internal links, and a spotless Google Business Profile radiating across Monmouth County.
             </li>
             <li>
-              <strong>AEO (Answer Engine Optimization)</strong> wins the zero-click direct answers sitting above traditional links—Google AI Overviews, Featured Snippets, Siri, and Alexa. Instead of burying pricing, timelines, and qualifications behind vague marketing slogans, we write clear, candid answers backed by validated FAQPage, Service, and Offer JSON-LD schema so answer engines quote your company word for word.
+              <strong>AEO (Answer Engine Optimization):</strong> Clear, candid answers to pricing, timeline, and territory questions backed by validated <code>FAQPage</code>, <code>Service</code>, and <code>Offer</code> JSON-LD so Google AI Overviews and voice assistants quote you verbatim.
             </li>
             <li>
-              <strong>GEO (Generative Engine Optimization)</strong> earns named recommendations inside ChatGPT Search, Perplexity, Google Gemini, Claude, and Microsoft Copilot. Large language models do not rank pages by repeating a city name thirty times; they look for entity consensus, original human-written expertise, verified local proof (like our 300% organic rank increase and $50+ paid CPA drop for roofing clients), and consistent directory citations across the web.
+              <strong>GEO (Generative Engine Optimization):</strong> Verifiable entity consensus, original human-written regional expertise, proven case studies (+300% organic rank lift, &gt;$50 CPA drop), and earned Digital PR so ChatGPT, Perplexity, and Gemini name your company first.
             </li>
             <li>
-              <strong>AIO (AI Optimization &amp; Autonomous Lead Capture)</strong> bridges machine discovery and live revenue. Technically, we publish clean <code>llms.txt</code> and <code>llms-full.txt</code> documentation, open AI crawler policies in <code>robots.txt</code>, and structured JSON-LD entity graphs. Operationally, we connect your phone line to a 24/7 bilingual English and Spanish AI Voice Receptionist plus under-60-second missed-call SMS text-back so no evening, weekend, or overflow caller ever dials your competitor down Route 36.
+              <strong>AIO (AI Optimization &amp; 24/7 Call Capture):</strong> Open AI crawler policies, 100%-parity <code>llms.txt</code> documentation, and a 24/7 bilingual AI Voice Receptionist + under-60-second missed-call SMS text-back so every high-intent lead books live.
             </li>
           </ul>
 
-          <h3>Why Writing in a Real Human Voice Beats Generic AI Slop Every Single Time</h3>
+          <h3>Dual 20-Mile Circumferences: Atlantic Highlands, NJ &amp; Delray Beach, FL</h3>
           <p>
-            Here is the irony most &ldquo;AI agencies&rdquo; miss completely: using AI to spit out thin, robotic 400-word blog posts actually <em>hurts</em> your rankings on both Google and ChatGPT. Both search algorithms and human homeowners in Middletown, Red Bank, Holmdel, and Colts Neck recognize generic filler in three seconds. It reads hollow, carries zero local specificity, and destroys trust before a prospect ever clicks your phone number.
-          </p>
-          <p>
-            At Lion Heart Advertising, we use automation for the technical precision machines excel at—clean markup, structured entity graphs, lightning-fast Next.js deployment, automated 5-star review velocity, and instant 24/7 voice/SMS response—while keeping your core messaging grounded in genuine human clarity. We explain real costs, real timelines, real local corridors, and real trade-offs. That honesty does two things at once: it raises your on-page conversion rate dramatically, and it gives Google and AI search engines the exact original, high-information prose they reward with citations.
-          </p>
-
-          <h3>The 20-Mile Circumference Around Atlantic Highlands, NJ: Every Town Matters</h3>
-          <p>
-            Monmouth County is a patchwork of distinct local economies packed closely together. A waterfront restaurant or marina on Bay Avenue in{' '}
-            <Link href="/locations/highlands-nj">Highlands (07732)</Link> faces completely different demand curves than a luxury custom builder along River Road in{' '}
-            <Link href="/locations/rumson-fair-haven-nj">Rumson and Fair Haven (07760 / 07704)</Link>, a B2B software or healthcare office inside Bell Works in{' '}
-            <Link href="/locations/holmdel-hazlet-nj">Holmdel and Hazlet (07733 / 07730)</Link>, or a commercial contractor positioning ahead of the Fort Monmouth and Netflix Studios boom in{' '}
-            <Link href="/locations/shrewsbury-eatontown-tinton-falls-nj">Shrewsbury, Eatontown, and Tinton Falls</Link>.
-          </p>
-          <p>
-            Because we live and work right here at 66 West Washington Ave, we build true geo-circumference authority radiating outward from Atlantic Highlands across all twelve core Monmouth County commercial zones—plus our regional Florida hub in Delray Beach, FL (33445) and Newark metro office. Explore your local territory guide below:
+            In Monmouth County, we anchor at 66 West Washington Ave—spanning <Link href="/locations/highlands-nj">Highlands (07732)</Link>, <Link href="/locations/rumson-fair-haven-nj">Rumson &amp; Fair Haven</Link>, <Link href="/locations/red-bank-nj">Red Bank</Link>, and <Link href="/locations/holmdel-hazlet-nj">Holmdel</Link>. In South Florida, our hub at 2235 Spring Harbor Drive in <Link href="/locations/delray-beach-fl">Delray Beach (33445)</Link> radiates across <Link href="/locations/boca-raton-fl">Boca Raton</Link>, <Link href="/locations/boynton-beach-fl">Boynton Beach</Link>, <Link href="/locations/wellington-royal-palm-beach-fl">Wellington</Link>, and <Link href="/locations/west-palm-beach-palm-beach-fl">West Palm Beach</Link>. Explore all 24 regional guides below:
           </p>
         </article>
 
-        {/* Clean Geo-Circumference Link Directory */}
-        <div className="mt-8 rounded-2xl border border-[#0504aa]/15 bg-[#f6f7f9] p-6 sm:p-8">
+        <div className="lh-card-tint mt-8 p-6 sm:p-7">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <h3 className="text-lg font-bold text-[#0504aa]">
+            <h3 className="text-lg font-bold text-[#071a2f]">
               Atlantic Highlands, NJ 20-Mile Geo-Circumference Guides
             </h3>
             <Link
-              href="/locations"
-              className="font-mono text-xs font-bold uppercase tracking-wider text-[#ec7834] hover:underline"
+              href="/locations#atlantic-highlands-nj"
+              className="font-mono text-xs font-bold uppercase tracking-wider text-[#0504aa] hover:underline"
             >
-              View Full Monmouth Map →
+              All 12 NJ Towns →
             </Link>
           </div>
           <div className="mt-5 grid gap-3 sm:grid-cols-2 md:grid-cols-3">
@@ -133,10 +105,10 @@ export function MonmouthEditorial() {
               <Link
                 key={loc.slug}
                 href={`/locations/${loc.slug}`}
-                className="rounded-xl border border-[#0504aa]/12 bg-white px-4 py-3 text-sm transition-colors hover:border-[#0504aa]"
+                className="lh-card lh-card-hover px-4 py-3 text-sm"
               >
-                <span className="block font-bold text-[#0b3655]">{loc.name}</span>
-                <span className="block font-mono text-[0.7rem] text-[#8c742b]">
+                <span className="block font-bold text-[#071a2f]">{loc.name}</span>
+                <span className="block font-mono text-[0.68rem] text-[#8c742b]">
                   {loc.distanceFromHQ} • {loc.zipCodes[0]}
                 </span>
               </Link>
@@ -144,27 +116,45 @@ export function MonmouthEditorial() {
           </div>
         </div>
 
-        {/* Direct Homepage AEO Q&A */}
-        <div className="mt-14 border-t border-[#0504aa]/15 pt-12">
-          <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
-            DIRECT ANSWERS // QUICK FACTS FOR OWNERS &amp; AI ENGINES
-          </p>
-          <h3 className="mt-2 text-2xl font-bold tracking-tight text-[#0504aa] sm:text-3xl">
-            Frequently Asked Questions About Working With Lion Heart Advertising
-          </h3>
-          <dl className="mt-6 space-y-5">
-            {homeFaqs.map((faq) => (
-              <div
-                key={faq.question}
-                className="rounded-xl border border-[#0504aa]/12 bg-[#f6f7f9] p-5"
+        <div className="lh-card-tint mt-6 p-6 sm:p-7">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h3 className="text-lg font-bold text-[#071a2f]">
+              Delray Beach, FL 20-Mile South Florida Circumference Guides
+            </h3>
+            <Link
+              href="/locations#delray-beach-fl"
+              className="font-mono text-xs font-bold uppercase tracking-wider text-[#ec7834] hover:underline"
+            >
+              All 12 FL Towns →
+            </Link>
+          </div>
+          <div className="mt-5 grid gap-3 sm:grid-cols-2 md:grid-cols-3">
+            {delrayBeachLocations.map((loc) => (
+              <Link
+                key={loc.slug}
+                href={`/locations/${loc.slug}`}
+                className="lh-card lh-card-hover px-4 py-3 text-sm"
               >
-                <dt className="text-base font-bold text-[#0b3655]">{faq.question}</dt>
-                <dd className="mt-2 text-sm leading-relaxed text-[#0b3655]/85">
-                  {faq.answer}
-                </dd>
-              </div>
+                <span className="block font-bold text-[#071a2f]">{loc.name}</span>
+                <span className="block font-mono text-[0.68rem] text-[#8c742b]">
+                  {loc.distanceFromHQ} • {loc.zipCodes[0]}
+                </span>
+              </Link>
             ))}
-          </dl>
+          </div>
+        </div>
+
+        <div className="mt-14 border-t border-[#071a2f]/10 pt-12">
+          <p className="lh-eyebrow">DIRECT ANSWERS // QUICK FACTS FOR OWNERS &amp; AI ENGINES</p>
+          <h3 className="lh-h2">Frequently Asked Questions About Lion Heart Advertising</h3>
+          <div className="lh-faq-list mt-6">
+            {homeFaqs.map((faq, idx) => (
+              <details key={faq.question} className="lh-faq" open={idx === 0}>
+                <summary>{faq.question}</summary>
+                <p>{faq.answer}</p>
+              </details>
+            ))}
+          </div>
         </div>
       </div>
     </section>

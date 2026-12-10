@@ -6,10 +6,21 @@ __v0_jsx-dev-runtime.ts
 .v0-trash/
 .vercel/
 
-# Environment variables
-.env*.local
+# Environment variables & Search Ops secrets
+.env
+.env.*
+!.env.example
+!search-ops/.env.example
+search-ops/credentials/*
+!search-ops/credentials/.gitkeep
+search-ops/reports/*.json
+search-ops/reports/*.md
+search-ops/state/*.json
 
 # Common ignores
 node_modules
 .next/
 .DS_Store
+__pycache__/
+*.pyc
+

@@ -1,17 +1,23 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { buildPageMetadata, SITE_URL } from '@/lib/seo'
-import { Phone, ArrowUpRight } from 'lucide-react'
+import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
+import { PageHero } from '@/components/page-hero'
+import { InterlinkMesh } from '@/components/interlink-mesh'
 
 const siteUrl = SITE_URL
+const hero = getHeroImage('hero-qa')
+const pageUrl = `${siteUrl}/qa`
 
 export const metadata: Metadata = buildPageMetadata({
   path: '/qa',
   title: 'SEO, AEO, GEO & AI Voice Marketing Q&A | Lion Heart',
   description:
     'Plain-English answers on SEO, AEO, GEO, 24/7 AI Voice reception, transparent pricing ($499–$995/mo), and Atlantic Highlands NJ timelines.',
+  image: hero.publicPath,
+  imageAlt: hero.alt,
 })
 
 const faqs = [
@@ -19,25 +25,25 @@ const faqs = [
     category: 'AI Search (AEO / GEO / AIO)',
     question: 'What is the real difference between SEO, AEO, GEO, and AIO?',
     answer:
-      'SEO (Search Engine Optimization) focuses on ranking your website and Google Business Profile in traditional Google and Bing search results. AEO (Answer Engine Optimization) structures direct, factual answers and FAQ/Service schema so Google AI Overviews, Featured Snippets, Siri, and Alexa quote your business immediately. GEO (Generative Engine Optimization) builds verifiable brand entities, local corridor authority, and original proof so ChatGPT Search, Perplexity, Gemini, and Claude recommend your company by name. AIO (AI Optimization) pairs machine-readable files like llms.txt and clean text-to-HTML ratios with operational AI like our 24/7 bilingual AI Voice Receptionist and under-60-second missed-call text-back.',
+      'SEO (Search Engine Optimization) ranks your website and Google Business Profile in traditional Google and Bing search results. AEO (Answer Engine Optimization) structures direct, factual answers and FAQ/Service schema so Google AI Overviews, Featured Snippets, Siri, and Alexa quote your business verbatim. GEO (Generative Engine Optimization) builds verifiable brand entities, local corridor authority, and original proof so ChatGPT Search, Perplexity, Gemini, and Claude recommend your company by name. AIO (AI Optimization) pairs machine-readable files like llms.txt and high text-to-HTML ratios with operational AI like our 24/7 bilingual AI Voice Receptionist and under-60-second missed-call text-back.',
   },
   {
     category: 'AI Search (AEO / GEO / AIO)',
     question: 'How do I get my Atlantic Highlands or Monmouth County business recommended by ChatGPT and Perplexity?',
     answer:
-      'AI models do not recommend businesses based on thin keyword stuffing. They look for clear entity consensus: consistent Name, Address, and Phone (NAP) records across Google Business Profile and authoritative directories, validated JSON-LD LocalBusiness and GeoCircle schema, clean llms.txt documentation, genuine 5-star review velocity, and substantive human-written pages answering real customer questions about pricing, timelines, and local service areas across towns like Atlantic Highlands, Red Bank, Middletown, Rumson, and Holmdel.',
+      'AI models reward unambiguous entity consensus: consistent Name, Address, and Phone (NAP) records across Google Business Profile, Bing Places, and authoritative directories, validated JSON-LD LocalBusiness and GeoCircle schema, 100%-parity llms.txt documentation, genuine 5-star review velocity, and substantive human-written pages answering real customer questions across towns like Atlantic Highlands, Red Bank, Middletown, Rumson, and Holmdel.',
   },
   {
     category: 'AI Voice & Lead Capture',
     question: 'How does the 24/7 AI Voice Receptionist and 60-second missed-call text-back work?',
     answer:
-      'We connect seamlessly to your existing business phone number using overflow and after-hours routing. Whenever your team is on another line, on a job site, with a patient, or closed after 5:00 PM, our natural-sounding bilingual (English and Spanish) AI Receptionist answers within two rings, greets the caller in your brand voice, answers common questions, qualifies the job, and books appointments directly into your calendar. If a caller hangs up before finishing, an automated SMS reaches out in under 60 seconds so they never call the next competitor on Google Maps.',
+      'We connect cleanly to your existing business phone number using overflow and after-hours routing. Whenever your team is on another line, on a job site, with a patient, or closed after 5:00 PM, our natural-sounding bilingual (English and Spanish) AI Receptionist answers within two rings, qualifies the job, and books appointments straight into your calendar. If a caller hangs up mid-ring, an automated SMS reaches out in under 60 seconds so they never call the next competitor on Google Maps.',
   },
   {
     category: 'Pricing & Contracts',
     question: 'Why are your plans $499 to $995/month when other Red Bank and NJ agencies charge $5,000+?',
     answer:
-      'Legacy creative and marketing agencies carry expensive account-management overhead and bill manually for repetitive technical chores like updating meta tags, nursing slow WordPress plugins, and assembling monthly PDF reports. We automate 100% of that technical foundation inside clean Next.js code and autonomous SEO/AEO/GEO workflows, passing the savings straight to you on transparent month-to-month terms starting at $499/month (AI Voice & Local Map Pack Rescue) and $995/month (Full Autonomous SEO + AEO + GEO Engine).',
+      'Legacy agencies carry heavy account-management overhead and bill manually for repetitive chores like updating meta tags, nursing slow WordPress plugins, and printing monthly vanity PDFs. We automate 100% of that technical foundation inside clean Next.js code and autonomous SEO/AEO/GEO workflows, passing the savings straight to you on month-to-month terms starting at $499/mo (AI Voice & Map Pack Rescue) and $995/mo (Full Autonomous SEO + AEO + GEO Engine).',
   },
   {
     category: 'Pricing & Contracts',
@@ -49,7 +55,7 @@ const faqs = [
     category: 'Local SEO & Timelines',
     question: 'How long does it take to see real results from SEO, AEO, and local optimization?',
     answer:
-      'Our 24/7 AI Voice Receptionist, under-60-second missed-call text-back, and Google Business Profile fixes start capturing recovered revenue within the very first week. Measurable Google Map Pack movement and early AI Overview/ChatGPT citations typically build across weeks 4 through 12, while competitive organic authority and compounding inbound volume scale steadily across months 3 through 12.',
+      'Our 24/7 AI Voice Receptionist, under-60-second missed-call text-back, and Google Business Profile fixes capture recovered revenue within week one. Measurable Google Map Pack movement and early AI Overview/ChatGPT citations typically build across weeks 4 through 12, while competitive organic authority compounds steadily across months 3 through 12.',
   },
   {
     category: 'Local SEO & Timelines',
@@ -59,33 +65,33 @@ const faqs = [
   },
   {
     category: 'Technical SEO',
-    question: 'Why does text-to-HTML ratio and Next.js page speed matter for SEO and AIO?',
+    question: 'Why does text-to-HTML ratio and Next.js page speed matter for Semrush, Ahrefs & AIO?',
     answer:
-      'Bloated drag-and-drop website builders wrap tiny snippets of copy inside massive piles of nested divs, scripts, and heavy plugins. That slows mobile load times and drops your text-to-HTML ratio below 10%, forcing search crawlers and LLM scrapers to wade through noise. Clean Next.js architecture with lightweight semantic markup delivers near-instant mobile speed (100/100 Core Web Vitals target) and clear, high-density text that search engines and AI models parse effortlessly.',
+      'Bloated drag-and-drop website builders wrap thin snippets of copy inside massive piles of nested divs, scripts, and heavy plugins—dropping text-to-HTML ratios below 10% and triggering Semrush and Core Web Vitals warnings. Lean Next.js architecture with semantic HTML5 delivers sub-second mobile speed and 15%–35%+ text-to-HTML density that search engines and LLMs parse effortlessly.',
   },
   {
     category: 'Paid vs. Organic',
     question: 'What is the difference between SEO and SEM (Google Ads / Bing Ads)?',
     answer:
-      'SEO earns unpaid organic visibility across Google Search, Google Maps, and AI Answer Engines—building long-term digital equity that continues generating leads without paying per click. SEM (Search Engine Marketing) bids on commercial keywords and Local Service Ads for immediate top-of-page placement. The smartest local operators use fast, conversion-optimized landing pages so SEM generates immediate cash flow while SEO, AEO, and GEO compound permanently underneath.',
+      'SEO earns unpaid organic visibility across Google Search, Google Maps, and AI Answer Engines—building long-term digital equity without paying per click. SEM bids on commercial keywords and Local Service Ads for immediate top placement. Pairing fast landing pages with targeted Google/Bing Ads delivers immediate cash flow while SEO, AEO, and GEO compound permanently underneath.',
   },
   {
     category: 'Lead Generation',
     question: 'What is "Content-Based Lead Generation" and why does it work better than cold pitches?',
     answer:
-      'Instead of chasing cold prospects with intrusive robocalls or generic banners, we publish genuinely helpful human-written guides, local calculators, transparent pricing breakdowns, and interactive diagnostics (like our Free Instant AI Visibility Scanner). Buyers self-educate, see your authority immediately, and reach out already trusting your team—resulting in higher close rates and dramatically lower Cost Per Acquisition.',
+      'Instead of chasing cold prospects with intrusive robocalls, we publish genuinely useful human-written guides, ROI calculators, transparent pricing tiers, and live diagnostics like our Free AI Visibility Scanner. Buyers self-educate, verify your expertise immediately, and call already trusting your team.',
   },
   {
     category: 'Tracking & Transparency',
     question: 'How do you track ROI so I know my marketing is actually making money?',
     answer:
-      'We hate vanity metrics. Every campaign tracks tangible business outcomes: answered and rescued inbound phone calls, booked calendar appointments, Cost Per Lead (CPL), Customer Acquisition Cost (CAC), local Google Map Pack grid positions across your target zip codes, and verified AI search citations.',
+      'Every campaign tracks four tangible commercial KPIs: answered and rescued inbound phone calls, booked calendar appointments, Cost Per Lead (CPL) & Customer Acquisition Cost (CAC), and local Google Map Pack + AI search citation share.',
   },
   {
     category: 'DIY Option',
     question: 'Why does an advertising agency publish free DIY Outsourcing Guides?',
     answer:
-      'Because we despise agency middleman markups. Too many small businesses get overcharged for simple tasks like claiming a Google Map listing, cleaning a flagged phone number, or running an on-page audit. If you want to handle smaller tasks directly using vetted freelancers, our free DIY guides show you exactly how—and when you are ready for an enterprise AI-first growth engine, you already know we shoot straight.',
+      'Because we hate middleman arbitrage. Too many small businesses get overcharged for straightforward tasks like claiming a Google Map listing, clearing a Spam Likely phone flag, or auditing on-page headings. Our free DIY SOPs show you exactly how to tackle one-off tasks cleanly—and when you want an automated full-stack growth engine, you already know we shoot straight.',
   },
 ]
 
@@ -95,23 +101,22 @@ export default function QaPage() {
     '@graph': [
       {
         '@type': 'FAQPage',
-        '@id': `${siteUrl}/qa#faqpage`,
-        url: `${siteUrl}/qa`,
+        '@id': `${pageUrl}#faqpage`,
+        url: pageUrl,
         name: 'Lion Heart Advertising Frequently Asked Questions',
+        primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
         mainEntity: faqs.map((f) => ({
           '@type': 'Question',
           name: f.question,
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: f.answer,
-          },
+          acceptedAnswer: { '@type': 'Answer', text: f.answer },
         })),
       },
+      buildImageObjectSchema('hero-qa', pageUrl),
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
-          { '@type': 'ListItem', position: 2, name: 'Q&A Help Center', item: `${siteUrl}/qa` },
+          { '@type': 'ListItem', position: 2, name: 'Q&A Help Center', item: pageUrl },
         ],
       },
     ],
@@ -124,81 +129,71 @@ export default function QaPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <SiteHeader />
-      <main className="min-h-screen bg-background pt-16 pb-20 text-foreground lg:pt-24">
-        {/* Hero Section */}
-        <section className="relative overflow-hidden border-b border-[#8c742b]/30 bg-gradient-to-br from-[#0b132b] via-[#0b3655] to-[#0504aa] py-16 text-white lg:py-24">
-          <div className="mx-auto max-w-6xl px-4 sm:px-6">
-            <div className="mx-auto max-w-3xl text-center">
-              <span className="font-mono text-xs font-bold uppercase tracking-widest text-[#dd9933]">
-                FAQ &amp; AI SEARCH KNOWLEDGEBASE
-              </span>
-              <h1 className="mt-4 text-balance text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
-                Straight Answers on SEO, AEO, GEO, AIO &amp; Pricing
-              </h1>
-              <p className="mt-6 text-pretty text-lg leading-relaxed text-white/85">
-                No agency jargon, no hidden retainer fine print. Everything Atlantic Highlands, Monmouth County, and South Florida business owners ask before launching with Lion Heart Advertising.
-              </p>
-            </div>
-          </div>
-        </section>
+      <main id="main-content">
+        <PageHero
+          imageKey="hero-qa"
+          breadcrumbs={[
+            { label: 'Home', href: '/' },
+            { label: 'Q&A Help Center' },
+          ]}
+          eyebrow="FAQ & AI SEARCH KNOWLEDGEBASE // 12 DIRECT ANSWERS"
+          title="Straight Answers on SEO, AEO, GEO, AIO & Pricing"
+          lead="Zero agency jargon, zero hidden retainer fine print. Everything Atlantic Highlands, Monmouth County, and South Florida owners ask before launching with Lion Heart Advertising."
+          primaryCta={{ label: 'Run Free Live AI Audit ↗', href: '/#ai-audit' }}
+          secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
+        />
 
-        {/* Full Indexable Semantic FAQ Directory */}
-        <section className="py-16 lg:py-20">
-          <div className="mx-auto max-w-4xl px-4 sm:px-6">
-            <div className="lh-prose mb-12">
-              <h2>12 Plain-English Answers for Local Business Owners</h2>
+        <section className="lh-section">
+          <div className="lh-wrap-narrow">
+            <div className="lh-prose mb-10">
+              <h2>12 Plain-English Answers for Local &amp; B2B Business Owners</h2>
               <p>
-                Whether you are comparing traditional Red Bank and Boca Raton retainers against our month-to-month AI growth model, wondering how ChatGPT and Google AI Overviews decide which local company to cite, or evaluating a 24/7 bilingual AI Voice Receptionist for your office line, we wrote out straight, transparent answers to the twelve questions we hear most often. Every answer below is fully visible to both human readers and search engines—no hidden content behind click traps.
+                Every question below is fully visible in clean semantic HTML—backed 1:1 by <code>FAQPage</code> structured data for Google Rich Results and AI answer extraction.
               </p>
             </div>
 
-            <dl className="space-y-6">
-              {faqs.map((faq) => (
-                <div
-                  key={faq.question}
-                  className="rounded-2xl border border-[#0504aa]/15 bg-[#f6f7f9] p-6 sm:p-7"
-                >
-                  <p className="font-mono text-[0.68rem] font-bold uppercase tracking-widest text-[#8c742b]">
-                    {faq.category}
-                  </p>
-                  <dt className="mt-2 text-xl font-bold leading-snug text-[#0504aa]">
-                    {faq.question}
-                  </dt>
-                  <dd className="mt-3 text-base leading-relaxed text-[#0b3655]/90">
-                    {faq.answer}
-                  </dd>
-                </div>
+            <div className="lh-faq-list">
+              {faqs.map((faq, idx) => (
+                <details key={faq.question} className="lh-faq" open={idx < 3}>
+                  <summary>
+                    <span>
+                      <span className="mb-1 block font-mono text-[0.65rem] font-bold uppercase tracking-wider text-[#8c742b]">
+                        {faq.category}
+                      </span>
+                      {faq.question}
+                    </span>
+                  </summary>
+                  <p>{faq.answer}</p>
+                </details>
               ))}
-            </dl>
-
-            <div className="mt-14 flex flex-col items-center justify-between gap-4 rounded-2xl bg-[#0b3655] p-8 text-white sm:flex-row">
-              <div>
-                <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#dd9933]">
-                  STILL HAVE A SPECIFIC QUESTION?
-                </p>
-                <p className="mt-1 text-xl font-bold">
-                  Talk directly with our Atlantic Highlands, NJ team.
-                </p>
-              </div>
-              <div className="flex flex-wrap gap-3">
-                <a
-                  href="tel:7327574841"
-                  className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-5 py-3 text-sm font-semibold text-white hover:bg-white/20"
-                >
-                  <Phone className="size-4 text-[#dd9933]" />
-                  (732) 757-4841
-                </a>
-                <Link
-                  href="/contact"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#ec7834] px-6 py-3 text-sm font-bold text-white hover:bg-[#d4621f]"
-                >
-                  Book a Strategy Call
-                  <ArrowUpRight className="size-4" />
-                </Link>
-              </div>
             </div>
           </div>
         </section>
+
+        <InterlinkMesh
+          eyebrow="CONTINUE EXPLORING"
+          heading="Jump Straight Into Our Deep-Dive Guides"
+          links={[
+            {
+              href: '/services/aeo-geo-ai-search',
+              tag: 'From $995/mo',
+              title: 'AEO, GEO & ChatGPT Citation Engine',
+              description: 'Full Next.js + Schema + llms.txt + 24/7 AI Voice growth infrastructure.',
+            },
+            {
+              href: '/blog',
+              tag: '20 Field Guides',
+              title: 'SEO, AEO, GEO & Lead Generation Blog',
+              description: 'Read 20 long-form human-written playbooks mapped across all 10 services.',
+            },
+            {
+              href: '/contact',
+              tag: 'Direct Access',
+              title: 'Book a Free 15-Minute Strategy Audit',
+              description: 'Speak directly with our Atlantic Highlands NJ & Delray Beach FL strategists.',
+            },
+          ]}
+        />
       </main>
       <SiteFooter />
     </>
