@@ -1210,5 +1210,213 @@
       "Enterprise Next.js Web Design West Palm Beach",
       "24/7 AI Voice Receptionist West Palm Beach FL"
     ]
+  },
+  "hero-industries": {
+    "publicPath": "/images/heroes/ai-driven-service-industries-seo-aeo-geo-hero.jpg",
+    "pagePath": "/industries",
+    "geoHub": "atlantic-highlands-nj",
+    "title": "AI-Driven Marketing, SEO, AEO, GEO & 24/7 Voice for Service Industries",
+    "subject": "Autonomous Backend AI Automation for 12 High-LTV Local Service Niches in NJ & FL",
+    "alt": "Elevated golden-hour architectural view of a vibrant coastal service town corridor with modern homes, clean white service fleets, sunlit storefronts, and a deep navy twilight sky",
+    "description": "Autonomous SEO, AEO, GEO, 100/100 Next.js websites, and 24/7 bilingual AI Voice built specifically for 12 high-LTV service-company niches across NJ, South Florida, and nationwide.",
+    "keywords": [
+      "AI Marketing for Service Companies",
+      "Service Business AI Automation Backend",
+      "Contractor Medical Legal AI Voice Receptionist",
+      "Niche Local SEO AEO GEO Agency NJ FL",
+      "Automated Lead Capture for Home Services"
+    ]
+  },
+  "ind-roofing-storm-restoration": {
+    "publicPath": "/images/heroes/industry-roofing-storm-restoration-seo-ai-hero.jpg",
+    "pagePath": "/industries/roofing-storm-restoration",
+    "geoHub": "delray-beach-fl",
+    "title": "Roofing & Storm Restoration SEO, GEO & 24/7 AI Voice Dispatch",
+    "subject": "Autonomous Roofing Lead Generation, 20-Mile Map Pack & Storm Call Capture",
+    "alt": "Golden-hour architectural view of a pristine luxury coastal home with freshly installed dark standing-seam metal and Spanish barrel-tile roofing gleaming under a deep navy sunset sky",
+    "description": "Scale exclusive roofing inspections without $90 shared leads—backed by verified +300% organic rank lift, >$50 CPA drop, and 24/7 bilingual AI Voice storm dispatch.",
+    "keywords": [
+      "Roofing Contractor SEO Agency FL NJ",
+      "Storm Restoration AI Voice Receptionist",
+      "Roofing Google Map Pack Optimization",
+      "ChatGPT GEO for Roofing Companies",
+      "Exclusive Roofing Lead Generation"
+    ]
+  },
+  "ind-hvac-air-conditioning": {
+    "publicPath": "/images/heroes/industry-hvac-air-conditioning-seo-ai-hero.jpg",
+    "pagePath": "/industries/hvac-air-conditioning",
+    "geoHub": "boynton-beach-fl",
+    "title": "HVAC & Air Conditioning SEO, AEO, GEO & 24/7 Emergency AI Dispatch",
+    "subject": "24/7 Bilingual AC Breakdown Dispatch, Shoulder-Season Reactivation & HVAC Map Pack",
+    "alt": "Warm editorial interior of a sunlit contemporary coastal residence with crisp climate louvers, breezy linen living spaces, golden sunbeams, and deep coastal navy twilight shadows",
+    "description": "Capture summer AC breakdowns and winter furnace emergencies live on ring two with autonomous HVAC SEO, ChatGPT GEO, and 24/7 bilingual AI Voice dispatch.",
+    "keywords": [
+      "HVAC SEO & Google Map Pack Agency",
+      "24/7 AI Voice Dispatch for AC Companies",
+      "Air Conditioning Lead Generation FL NJ",
+      "HVAC Missed Call Text Back Automation",
+      "Beat Private Equity HVAC Franchises SEO"
+    ]
+  },
+  "ind-plumbing-drain-septic": {
+    "publicPath": "/images/heroes/industry-plumbing-drain-septic-seo-ai-hero.jpg",
+    "pagePath": "/industries/plumbing-drain-septic",
+    "geoHub": "middletown-nj",
+    "title": "Plumbing, Drain & Septic Local SEO, Map Pack & 24/7 AI Voice",
+    "subject": "Emergency Burst-Pipe, Water-Heater & Sewer Line Call Capture + Local SEO",
+    "alt": "High-craft architectural interior of a custom coastal bath and kitchen brass-and-marble fixture showcase bathed in golden-hour window light with deep navy tile accents",
+    "description": "Win high-margin tankless water heater, sewer line, and emergency leak calls in under two rings with 20-mile plumbing SEO, AEO/GEO, and 60-second SMS rescue.",
+    "keywords": [
+      "Plumbing Local SEO & Map Pack Agency",
+      "24/7 AI Receptionist for Plumbers",
+      "Emergency Drain & Sewer Lead Generation",
+      "Water Heater & Septic SEO NJ FL",
+      "Plumber Missed Call Text Back System"
+    ]
+  },
+  "ind-electrical-generators-solar": {
+    "publicPath": "/images/heroes/industry-electrical-generators-solar-seo-ai-hero.jpg",
+    "pagePath": "/industries/electrical-generators-solar",
+    "geoHub": "pompano-beach-coconut-creek-fl",
+    "title": "Electrical, Whole-Home Generators & Solar SEO, GEO & 24/7 AI Intake",
+    "subject": "High-Ticket 200A Panel, Standby Generator, EV Charger & Solar Lead Automation",
+    "alt": "Golden-hour architectural exterior of a sleek modern coastal home with dark monocrystalline rooftop solar panels, warm architectural uplighting, and deep navy twilight sky",
+    "description": "Book high-ticket panel upgrades, standby generators, EV chargers, and solar storage across NJ & FL with Next.js SEO, ChatGPT GEO citations, and 24/7 AI pre-qualification.",
+    "keywords": [
+      "Electrician & Generator Installer SEO",
+      "Solar & Battery Storage GEO AEO Agency",
+      "24/7 AI Voice Intake for Electricians",
+      "Standby Generator Lead Generation FL NJ",
+      "EV Charger & Panel Upgrade Digital Marketing"
+    ]
+  },
+  "ind-water-fire-mold-restoration": {
+    "publicPath": "/images/heroes/industry-water-fire-mold-restoration-seo-ai-hero.jpg",
+    "pagePath": "/industries/water-fire-mold-restoration",
+    "geoHub": "boca-raton-fl",
+    "title": "Water, Fire & Mold Restoration Emergency SEO & 24/7 AI Dispatch",
+    "subject": "2 AM Flood Mitigation Ring-Two Pickup, Direct Homeowner SEO & Mold Authority",
+    "alt": "Dramatic late-dusk architectural interior of a freshly restored coastal home with gleaming hardwood floors, crisp white millwork, warm ceiling lighting, and dark navy twilight ocean view",
+    "description": "Answer 2 AM water extraction, flood, fire, and mold mitigation emergencies on ring two while escaping $150 PPC clicks through organic Map Pack SEO and ChatGPT GEO.",
+    "keywords": [
+      "Water Damage Restoration SEO Agency",
+      "24/7 Emergency AI Dispatch Restoration",
+      "Mold Remediation Local SEO & GEO",
+      "Fire Damage Direct Lead Generation FL NJ",
+      "Escape Restoration TPA Referral Splits"
+    ]
+  },
+  "ind-remodeling-impact-windows-pools": {
+    "publicPath": "/images/heroes/industry-remodeling-impact-windows-pools-seo-hero.jpg",
+    "pagePath": "/industries/remodeling-impact-windows-pools",
+    "geoHub": "rumson-fair-haven-nj",
+    "title": "Luxury Remodeling, Impact Windows & Custom Pool Builder SEO & GEO",
+    "subject": "Editorial Next.js Portfolios, ChatGPT GEO & High-Ticket AI Concierge Follow-Up",
+    "alt": "Golden-hour luxury architectural backyard featuring floor-to-ceiling hurricane impact glass sliders, glowing turquoise travertine infinity pool, palms, and warm amber lighting under a navy sky",
+    "description": "Win $25K–$250K kitchen, bath, hurricane impact-window, and custom pool builds across coastal NJ & South FL with editorial Next.js design and 24/7 AI concierge.",
+    "keywords": [
+      "Luxury Home Remodeling SEO Agency",
+      "Hurricane Impact Window Marketing FL",
+      "Custom Pool Builder Web Design & GEO",
+      "High Ticket Contractor AI Concierge",
+      "Kitchen & Bath Remodeler Lead Generation"
+    ]
+  },
+  "ind-dental-orthodontics": {
+    "publicPath": "/images/heroes/industry-dental-orthodontics-seo-ai-hero.jpg",
+    "pagePath": "/industries/dental-orthodontics",
+    "geoHub": "west-delray-kings-point-fl",
+    "title": "Dental Practices, Implants & Orthodontics SEO, AEO & 24/7 AI Booking",
+    "subject": "Zero Hold-Queue Bilingual Patient Scheduling, Implant SEO & ChatGPT GEO",
+    "alt": "Warm editorial architectural interior of an ultra-modern boutique dental and orthodontic reception with fluted oak paneling, travertine desk, brass pendant lighting, and deep navy seating",
+    "description": "Eliminate front-desk hold queues and fill implant, veneer, Invisalign, and family dental chairs with Map Pack SEO, ChatGPT GEO, and 24/7 bilingual AI Voice.",
+    "keywords": [
+      "Dental Implant & Orthodontic SEO Agency",
+      "24/7 Bilingual AI Receptionist for Dentists",
+      "Invisalign & Cosmetic Dentistry GEO AEO",
+      "Stop Missing Dental Front Desk Calls",
+      "Dental Practice Next.js Web Design FL NJ"
+    ]
+  },
+  "ind-med-spa-aesthetics-dermatology": {
+    "publicPath": "/images/heroes/industry-med-spa-aesthetics-dermatology-seo-hero.jpg",
+    "pagePath": "/industries/med-spa-aesthetics-dermatology",
+    "geoHub": "red-bank-nj",
+    "title": "Med-Spas, Aesthetics & Dermatology SEO, GEO & 24/7 AI Concierge",
+    "subject": "After-Hours Botox, Filler & Laser Consultation Booking + Luxury Next.js UX",
+    "alt": "Serene luxury editorial view of a contemporary coastal medical spa lounge with warm limestone arches, sunlit botanicals, minimalist glass vessels, and deep navy velvet accents",
+    "description": "Convert high-margin Botox, filler, laser, and dermatology consultations after hours with luxury 100/100 Next.js design, ChatGPT citations, and 24/7 AI concierge.",
+    "keywords": [
+      "Med Spa SEO & ChatGPT GEO Agency",
+      "24/7 AI Concierge for Aesthetic Clinics",
+      "Botox Filler Laser Marketing NJ FL",
+      "Luxury Med Spa Next.js Web Design",
+      "Dermatology Patient Rebooking AI"
+    ]
+  },
+  "ind-medical-chiropractic-wellness": {
+    "publicPath": "/images/heroes/industry-medical-chiropractic-wellness-seo-hero.jpg",
+    "pagePath": "/industries/medical-chiropractic-wellness",
+    "geoHub": "holmdel-hazlet-nj",
+    "title": "Medical, Chiropractic, Physical Therapy & Vet Clinic SEO & AI Intake",
+    "subject": "High-E-E-A-T Healthcare SEO/AEO/GEO & Zero-Hold Bilingual Patient Intake",
+    "alt": "Bright golden-hour architectural interior of a refined modern multidisciplinary medical and wellness clinic atrium with warm timber louvers, sunlit greenery, and deep coastal navy framing",
+    "description": "Grow multi-provider medical, chiropractic, physical therapy, urgent care, and veterinary clinics with high-E-E-A-T AEO/GEO and 24/7 bilingual AI patient intake.",
+    "keywords": [
+      "Medical & Chiropractic SEO Agency NJ FL",
+      "Physical Therapy & Vet Clinic AI Voice",
+      "Healthcare E-E-A-T AEO GEO Optimization",
+      "Bilingual Medical Front Desk AI Receptionist",
+      "Replace Clinic Phone Trees With AI"
+    ]
+  },
+  "ind-law-firms-legal-intake": {
+    "publicPath": "/images/heroes/industry-law-firms-legal-intake-seo-ai-hero.jpg",
+    "pagePath": "/industries/law-firms-legal-intake",
+    "geoHub": "west-palm-beach-palm-beach-fl",
+    "title": "Law Firm SEO, ChatGPT GEO, Digital PR & 24/7 Bilingual Legal Intake",
+    "subject": "Slash $120+ Legal PPC CPCs Across PI, Family, Estate & Defense Practices",
+    "alt": "Prestigious golden-hour architectural interior of a waterfront executive law office library with floor-to-ceiling walnut bookshelves, warm brass desk lamps, leather chairs, and twilight skyline",
+    "description": "Slash $100+ legal Google Ads CPCs across personal injury, family, estate, and criminal defense practices with authoritative AEO/GEO, Digital PR, and 24/7 AI legal intake.",
+    "keywords": [
+      "Law Firm SEO & ChatGPT GEO Agency",
+      "24/7 Bilingual AI Legal Intake Receptionist",
+      "Personal Injury & Family Law AEO FL NJ",
+      "Estate Planning Attorney Digital Marketing",
+      "Digital PR Backlinks for Law Firms"
+    ]
+  },
+  "ind-marine-yacht-auto-services": {
+    "publicPath": "/images/heroes/industry-marine-yacht-auto-services-seo-ai-hero.jpg",
+    "pagePath": "/industries/marine-yacht-auto-services",
+    "geoHub": "atlantic-highlands-nj",
+    "title": "Marine, Yacht, Seawall & Automotive Service Shop SEO & 24/7 AI Voice",
+    "subject": "Waterfront Marine Mechanics, Dock/Seawall Pros & Luxury Auto Shop Automation",
+    "alt": "Dramatic golden-hour coastal scene with a sleek sport cruiser docked along a sunlit timber marina beside a polished luxury grand touring car on a brick waterfront promenade under a navy sky",
+    "description": "Dominate marine repair, seawall and dock building, yacht services, and independent European/luxury auto shops across Sandy Hook Bay NJ & South FL starting at $499/mo.",
+    "keywords": [
+      "Marine Mechanic & Yacht Service SEO",
+      "Seawall & Dock Contractor Marketing FL NJ",
+      "Independent Auto Repair Shop AI Voice",
+      "Ceramic Coating & Collision Center SEO",
+      "24/7 AI Service Advisor for Shops"
+    ]
+  },
+  "ind-real-estate-commercial-hospitality": {
+    "publicPath": "/images/heroes/industry-real-estate-commercial-hospitality-hero.jpg",
+    "pagePath": "/industries/real-estate-commercial-hospitality",
+    "geoHub": "wellington-royal-palm-beach-fl",
+    "title": "Real Estate, Commercial Trades, Equestrian & Hospitality AI SEO",
+    "subject": "Omnichannel B2B RFQs, Luxury Property Inquiries & Peak-Hour Hospitality AI",
+    "alt": "Elevated golden-hour architectural view of a waterfront luxury estate, glowing boutique coastal restaurant terrace with warm lanterns, and palm-framed Intracoastal marina under a deep navy sky",
+    "description": "Scale luxury real estate teams, commercial cleaning and facility trades, equestrian estates, and waterfront hospitality venues with autonomous SEO/GEO and 24/7 AI concierge.",
+    "keywords": [
+      "Luxury Real Estate Team SEO & GEO",
+      "Commercial Cleaning & B2B Trade Marketing",
+      "Restaurant & Private Event AI Receptionist",
+      "Wellington Equestrian & Estate SEO FL",
+      "Property Management 24/7 AI Concierge"
+    ]
   }
 }

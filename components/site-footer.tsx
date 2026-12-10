@@ -7,7 +7,7 @@ const columns = [
     links: [
       { label: '24/7 AI Voice Receptionist', href: '/services/ai-voice-receptionist' },
       { label: 'AEO, GEO & ChatGPT Search', href: '/services/aeo-geo-ai-search' },
-      { label: 'Digital Marketing & SEO', href: '/services/digital-marketing' },
+      { label: '12 AI Service Industries', href: '/industries' },
       { label: 'Next.js Web Development', href: '/services/web-development' },
       { label: 'All 10 Agency Services', href: '/services' },
     ],

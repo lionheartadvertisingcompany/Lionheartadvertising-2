@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 import { servicesData } from '@/lib/services-data'
 import { diyData } from '@/lib/diy-data'
 import { allLocations } from '@/lib/locations-data'
+import { allIndustries } from '@/lib/industries-data'
 import { allBlogPosts } from '@/lib/blog-data'
 
 const baseUrl = 'https://lionheartadvertising.com'
@@ -11,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: baseUrl, lastModified: now, changeFrequency: 'weekly', priority: 1.0 },
+    { url: `${baseUrl}/industries`, lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     { url: `${baseUrl}/locations`, lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     { url: `${baseUrl}/services`, lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
     { url: `${baseUrl}/services/ai-voice-receptionist`, lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
@@ -24,6 +26,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/privacy-policy`, lastModified: now, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${baseUrl}/terms`, lastModified: now, changeFrequency: 'yearly', priority: 0.3 },
   ]
+
+  const industryRoutes: MetadataRoute.Sitemap = allIndustries.map((ind) => ({
+    url: `${baseUrl}/industries/${ind.slug}`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.9,
+  }))
 
   const locationRoutes: MetadataRoute.Sitemap = allLocations.map((loc) => ({
     url: `${baseUrl}/locations/${loc.slug}`,
@@ -54,5 +63,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.78,
   }))
 
-  return [...staticRoutes, ...serviceRoutes, ...locationRoutes, ...blogRoutes, ...diyRoutes]
+  return [
+    ...staticRoutes,
+    ...industryRoutes,
+    ...serviceRoutes,
+    ...locationRoutes,
+    ...blogRoutes,
+    ...diyRoutes,
+  ]
 }

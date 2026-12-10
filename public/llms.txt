@@ -21,6 +21,7 @@
 ## Core Pages & Hubs
 - [Home](https://lionheartadvertising.com/): Overview of AI-First SEO, AEO, GEO, AIO, Free Live Domain AI Visibility Scanner, and NJ/FL agency pricing comparison.
 - [All Services Directory](https://lionheartadvertising.com/services): Complete portfolio of 10 unified AI & digital marketing channels.
+- [AI-Driven Service Industries Hub](https://lionheartadvertising.com/industries): 12 dedicated service-company verticals optimized for autonomous backend AI automation.
 - [NJ & FL Service Areas Directory](https://lionheartadvertising.com/locations): Dual 20-mile geo-circumferences radiating from Atlantic Highlands, NJ (12 NJ hubs) and Delray Beach, FL (12 FL hubs).
 - [Strategy Blog (20 Guides)](https://lionheartadvertising.com/blog): 20 long-form human-voiced guides mapped across all 10 services.
 - [DIY Outsourcing Guides](https://lionheartadvertising.com/diy): 9 free step-by-step SOPs, vetting checklists, and briefs eliminating agency markups.
@@ -40,6 +41,20 @@
 - [Custom App Development & AI Workflows](https://lionheartadvertising.com/services/custom-app-development): Next.js client portals, CRM API bridges, and autonomous AI database reactivation agents.
 - [Commercial Video Production & Video SEO](https://lionheartadvertising.com/services/video-production): Direct-response commercials, vertical social ads, customer testimonials, and VideoObject schema.
 - [Human-Voice Content Creation](https://lionheartadvertising.com/services/content-creation): Original E-E-A-T authority guides, hub-and-spoke topic clusters, and anti-AI-slop SEO copywriting.
+
+## All 12 AI-Driven Service Industry Blueprints
+- [Roofing & Storm Restoration AI SEO & Dispatch](https://lionheartadvertising.com/industries/roofing-storm-restoration): +300% organic rank lift proof, 20-mile Map Pack & 24/7 storm call capture.
+- [HVAC & Air Conditioning SEO & 24/7 AI Dispatch](https://lionheartadvertising.com/industries/hvac-air-conditioning): Summer/winter emergency triage, shoulder-season CRM reactivation & Map Pack dominance.
+- [Plumbing, Drain & Septic SEO & AI Voice](https://lionheartadvertising.com/industries/plumbing-drain-septic): Ring-two burst-pipe & water-heater capture with <60s missed-call SMS rescue.
+- [Electrical, Generators & Solar SEO & AI Intake](https://lionheartadvertising.com/industries/electrical-generators-solar): High-ticket 200A panel, standby generator, EV charger & solar qualification.
+- [Water, Fire & Mold Restoration 24/7 AI Dispatch](https://lionheartadvertising.com/industries/water-fire-mold-restoration): 2 AM emergency warm-transfer intake escaping $150 PPC clicks & TPA splits.
+- [Luxury Remodeling, Impact Windows & Pool Builders](https://lionheartadvertising.com/industries/remodeling-impact-windows-pools): Editorial Next.js portfolios, ChatGPT GEO & multi-month AI proposal follow-up.
+- [Dental Practices, Implants & Orthodontics](https://lionheartadvertising.com/industries/dental-orthodontics): Zero hold-queue bilingual AI scheduling for implants, veneers & Invisalign.
+- [Med-Spas, Aesthetics & Dermatology Clinics](https://lionheartadvertising.com/industries/med-spa-aesthetics-dermatology): After-hours Botox, filler & laser concierge booking plus automated 90-day rebooking.
+- [Medical, Chiropractic, Physical Therapy & Vet Clinics](https://lionheartadvertising.com/industries/medical-chiropractic-wellness): High-E-E-A-T healthcare AEO/GEO & zero-phone-tree bilingual intake.
+- [Law Firms & 24/7 Bilingual Legal Intake](https://lionheartadvertising.com/industries/law-firms-legal-intake): Slash $120+ PI, family, estate & defense PPC CPCs with GEO, Digital PR & AI intake.
+- [Marine, Yacht, Seawall & Automotive Service Shops](https://lionheartadvertising.com/industries/marine-yacht-auto-services): Waterfront NJ Bayshore & FL Intracoastal marine repair, seawalls & luxury auto AI advisor.
+- [Real Estate, Commercial Trades, Equestrian & Hospitality](https://lionheartadvertising.com/industries/real-estate-commercial-hospitality): Luxury real estate, commercial RFQs, Wellington/Colts Neck equestrian & venue AI concierge.
 
 ## All 12 Monmouth County NJ Geo-Circumference Hubs (20-Mile Radius Around 07716)
 - [Atlantic Highlands, NJ 07716 (HQ)](https://lionheartadvertising.com/locations/atlantic-highlands-nj): 66 West Washington Ave, First Avenue, Route 36, Municipal Harbor & Seastreak Ferry.
