@@ -117,6 +117,9 @@ export function SiteFooter() {
             <a href="/llms.txt" className="lh-footer-link min-w-11 whitespace-nowrap">
               llms.txt
             </a>
+            <a href="/rss.xml" className="lh-footer-link min-w-11 whitespace-nowrap">
+              rss.xml
+            </a>
             <a href="/sitemap.xml" className="lh-footer-link min-w-11 whitespace-nowrap">
               sitemap.xml
             </a>

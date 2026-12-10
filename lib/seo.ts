@@ -35,7 +35,14 @@ export function buildPageMetadata({
   return {
     title: { absolute: title },
     description,
-    alternates: { canonical: canonicalUrl },
+    alternates: {
+      canonical: canonicalUrl,
+      types: {
+        'application/rss+xml': [
+          { url: `${SITE_URL}/rss.xml`, title: 'Lion Heart Advertising Strategy Blog RSS Feed' },
+        ],
+      },
+    },
     openGraph: {
       type,
       locale: 'en_US',
