@@ -1061,6 +1061,182 @@ export const servicesData: Record<string, ServiceData> = {
     relatedDiySlugs: ['claim-google-map', 'local-seo', 'write-press-release'],
     relatedLocationSlugs: ['atlantic-highlands-nj', 'keyport-aberdeen-matawan-nj', 'middletown-nj'],
   },
+
+  'google-lsa-management': {
+    slug: 'google-lsa-management',
+    heroImageKey: 'hero-lsa-management',
+    metaTitle: 'Google Local Services Ads (LSA) Management NJ & FL | Lion Heart',
+    metaDesc:
+      'Win the Google Guaranteed badge above paid search & Maps. Pay-per-lead LSA verification, dispute recovery & 2-ring AI voice dispatch across NJ & FL.',
+    tagline: 'PAY-PER-LEAD // GOOGLE GUARANTEED & LSA AUTOMATION',
+    h1: 'Google Local Services Ads (LSA) & Google Guaranteed Management',
+    lead: 'Show up at the very top of Google above traditional PPC and the Map Pack, pay only for valid local phone leads, and protect your LSA ranking score with sub-2-ring 24/7 AI Voice answering.',
+    directAnswer:
+      'Lion Heart Advertising manages end-to-end Google Local Services Ads (LSA) for home trades, law firms, medical practices, and local service providers across Monmouth County NJ and Palm Beach / Broward FL. We handle license and insurance verification, weekly zip-code and job-type bidding, bad-lead credit disputes, and 24/7 AI Voice response so your responsiveness score stays near 100%.',
+    startingPrice: 'From $499/mo (Paired With 24/7 AI Voice)',
+    paragraphs: [
+      'When a homeowner in Middletown, Red Bank, or Delray Beach searches for an emergency plumber, roofer, garage door repair tech, or HVAC company, the very first thing on their phone screen is no longer a standard Google Ad. It is the green Google Guaranteed Local Services Ads carousel sitting right at position zero.',
+      'Unlike standard pay-per-click Google Ads where competitors and DIY browsers drain $35 to $95 per click without calling, Google Local Services Ads charge strictly per qualified phone lead or message. Even better, the verified green checkmark carries immediate buyer trust before a prospect ever taps your business name.',
+      'Most contractors lose money on LSA for two completely preventable operational mistakes. First, they miss incoming LSA calls while on a roof or inside a crawlspace. Google measures call answer speed directly and quietly demotes companies that send LSA callers to voicemail. Second, nobody logs in weekly to rate leads, close booked jobs, and flag wrong-number or out-of-area inquiries for credit.',
+      'We solve both gaps automatically. Our team shepherds your background checks, license renewals, and insurance uploads through Google verification without stalls. Then we pair your LSA profile directly with our 24/7 Bilingual AI Voice Receptionist so every paid LSA call answers on ring two, books onto your calendar, and feeds fresh 5-star LSA-verified reviews right back into Google ranking signals.',
+    ],
+    subServices: [
+      {
+        badge: 'BADGE SETUP',
+        title: 'Google Guaranteed & Google Screened Verification',
+        description:
+          'Hands-on handling of license uploads, general liability certificates, owner background checks, and GBP linkage so approvals finish fast.',
+      },
+      {
+        badge: 'ANSWER SPEED',
+        title: 'Sub-2-Ring 24/7 AI Voice LSA Call Protection',
+        description:
+          'Google rewards fast call answer rates with lower lead costs and higher ad rank. Our AI receptionist picks up 100% of LSA calls live day or night.',
+      },
+      {
+        badge: 'CREDIT RECOVERY',
+        title: 'Weekly Lead Dispositioning & Spam Credit Audits',
+        description:
+          'Systematic marking of booked jobs plus documentation of solicitors, wrong services, and out-of-radius calls to recover wasted budget.',
+      },
+      {
+        badge: 'BID CONTROL',
+        title: 'Zip-Code, Job-Type & Seasonal Bid Tuning',
+        description:
+          'Prioritize high-margin replacements, installations, and affluent NJ/FL coastal zip codes while shutting off unprofitable low-ticket calls.',
+      },
+      {
+        badge: 'REVIEW SYNC',
+        title: 'Verified LSA & Google Business Review Velocity',
+        description:
+          'Post-job SMS triggers collect verified customer reviews tied to exact service towns, keeping your LSA card pinned in the top three slots.',
+      },
+      {
+        badge: 'FULL ATTRIBUTION',
+        title: 'Call Recording Audits & True Cost-Per-Booked-Job',
+        description:
+          'Monthly transparent dashboards showing raw LSA calls, answer rate, booking percentage, recovered credits, and net Cost Per Acquisition.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Why does missed-call rate hurt my Google Local Services Ads ranking so fast?',
+        answer:
+          'Google ranks LSA profiles heavily on responsiveness alongside proximity and review count. If your office sends LSA phone calls to voicemail during lunch or after 5:00 PM, Google drops your impression share within days. Connecting our 24/7 AI Voice Receptionist keeps your answer rate near 100% and lowers cost per booked job.',
+      },
+      {
+        question: 'Which service businesses qualify for Google Guaranteed or Google Screened LSA badges?',
+        answer:
+          'Home trades (roofing, HVAC, plumbing, electrical, garage doors, pest control, tree care, water damage, junk removal, moving, remodeling) qualify for Google Guaranteed. Attorneys, CPAs, financial planners, real estate agents, and select healthcare clinics qualify for Google Screened.',
+      },
+      {
+        question: 'Can I pause LSA leads when our crews are fully booked for the week?',
+        answer:
+          'Yes. You control your weekly budget cap and live ad schedule anytime. We can shift spend smoothly into higher-margin replacement categories or pause intake during peak crew capacity without hurting your organic Map Pack visibility.',
+      },
+      {
+        question: 'Do we keep direct ownership of our Google LSA billing and profile?',
+        answer:
+          'Yes, 100%. Your LSA account stays linked strictly to your company billing method and Google Business Profile with zero lock-in retainers.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'what-is-lead-generation-comprehensive-guide',
+      'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
+      'local-seo-google-map-pack-20-mile-radius-monmouth-county',
+    ],
+    relatedServiceSlugs: ['ai-voice-receptionist', 'digital-marketing', 'reputation-review-management'],
+    relatedDiySlugs: ['claim-google-map', 'local-seo', 'lead-generation'],
+    relatedLocationSlugs: ['atlantic-highlands-nj', 'middletown-nj', 'delray-beach-fl'],
+  },
+
+  'ai-omnichannel-inbox': {
+    slug: 'ai-omnichannel-inbox',
+    heroImageKey: 'hero-omnichannel-inbox',
+    metaTitle: 'AI Omnichannel Speed-to-Lead Inbox NJ & FL | Lion Heart',
+    metaDesc:
+      'Respond to SMS, Web Chat, Instagram/FB DMs, Google Business Messages & missed calls in under 30 seconds 24/7 from one unified AI inbox.',
+    tagline: 'UNDER-30-SECOND RESPONSE // SMS • CHAT • SOCIAL DMS • GBP',
+    h1: 'Unified AI Omnichannel Speed-to-Lead Inbox',
+    lead: 'Modern buyers do not just call. They tap Google Business chat, send Instagram DMs at 9:30 PM, fill out web forms, and text back. Our unified AI inbox answers every single channel in under 30 seconds and books jobs straight to your calendar.',
+    directAnswer:
+      'Lion Heart Advertising deploys a single AI-powered omnichannel inbox connecting website SMS chat, missed-call text-back, Instagram and Facebook Direct Messages, Google Business Profile messages, and paid lead forms. Trained on your services, pricing guardrails, and territory rules across NJ and FL, it qualifies leads in English or Spanish in under 30 seconds and books live appointments 24/7.',
+    startingPrice: 'Included in $995/mo Engine • Add-On to $499/mo Plan',
+    paragraphs: [
+      'Walk into almost any busy service office in Red Bank, Freehold, or Boca Raton and ask where incoming customer messages live. Website forms sit buried in Gmail. Instagram DMs wait on the owner’s personal phone for four days. Facebook ad leads pile up untouched inside Meta Lead Center. Meanwhile, missed callers wait for someone to listen to voicemail tomorrow morning.',
+      'Industry speed-to-lead research is blunt: responding within 60 seconds converts up to 391% more local inquiries than waiting even thirty minutes. When a homeowner messages three tree services, med-spas, or remodeling contractors on Tuesday night, the business that answers clearly in twenty seconds wins the appointment almost every time.',
+      'Our Unified AI Omnichannel Inbox collapses every scattered messaging channel into one clean dashboard backed by a trained conversational AI assistant. Whether a buyer replies to a Meta Reel, starts a website chat widget, texts your office line, or requests a quote through Google, your AI responds instantly in plain human language—English or Spanish—asks the exact two or three qualifying questions your team needs, and drops a confirmed booking onto your calendar.',
+      'Your human staff never loses control. Any team member can read the live thread in one mobile app, jump in with one tap for VIP quotes, and see full CRM history tied directly to call recordings, estimate follow-ups, and closed revenue.',
+    ],
+    subServices: [
+      {
+        badge: 'ALL CHANNELS',
+        title: 'One Unified Thread for SMS, Web Chat, IG/FB & GBP',
+        description:
+          'Stop hopping between five apps. Every inbound text, chat widget inquiry, social DM, and form submission streams into one organized team inbox.',
+      },
+      {
+        badge: '<30S SPEED',
+        title: 'Instant Conversational AI Lead Qualification',
+        description:
+          'Answers pricing ranges, service-area checks, and scheduling availability in under 30 seconds so warm leads never cool off overnight.',
+      },
+      {
+        badge: 'CALENDAR SYNC',
+        title: 'Direct Calendar Booking & Reminder Automation',
+        description:
+          'Books inspections, consultations, and estimates directly into Google Calendar, Calendly, ServiceTitan, Jobber, or GoHighLevel with zero double-booking.',
+      },
+      {
+        badge: 'SOCIAL ADS',
+        title: 'Meta & TikTok Instant Lead-Form Text-Back',
+        description:
+          'Triggers a personal two-way SMS conversation seconds after someone submits a Facebook or Instagram ad form, doubling show rates.',
+      },
+      {
+        badge: 'BILINGUAL',
+        title: 'Native English & Spanish Chat Detection',
+        description:
+          'Detects Spanish automatically across SMS and social DMs, books the appointment fluently, and posts a clean English brief for your dispatchers.',
+      },
+      {
+        badge: 'HUMAN HANDOFF',
+        title: 'Instant Live Takeover & Escalation Rules',
+        description:
+          'Alerts your manager immediately on high-ticket commercial bids, emergencies, or sensitive questions so humans step in at the exact right moment.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the AI Omnichannel Inbox sound robotic or spammy to customers?',
+        answer:
+          'No. We train the assistant strictly on your company’s real FAQs, service radius, tone, and common objections. Messages stay concise, conversational, and helpful like a sharp local office coordinator—never rigid menu trees.',
+      },
+      {
+        question: 'Can my team take over any SMS or Instagram conversation manually?',
+        answer:
+          'Yes. The moment a staff member replies inside the mobile or desktop inbox, AI pauses automatically on that thread so you never talk over each other.',
+      },
+      {
+        question: 'Does this connect to our existing ServiceTitan, Jobber, HubSpot, or GoHighLevel CRM?',
+        answer:
+          'Yes. We wire clean API and webhook bridges so new leads, transcripts, opt-outs, and confirmed calendar slots stay synced in real time without manual data entry.',
+      },
+      {
+        question: 'How fast can we launch the Unified AI Inbox across our phone and website?',
+        answer:
+          'Most service businesses go live within 5 to 7 business days including A2P 10DLC SMS compliance registration, web chat widget deployment, and Meta/Google messaging connections.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'bilingual-ai-receptionist-60-second-missed-call-text-back',
+      'custom-ai-employees-crm-automation-small-business-roi',
+      'lead-generation-metrics-customer-experience',
+    ],
+    relatedServiceSlugs: ['ai-voice-receptionist', 'email-sms-retention', 'social-media-marketing'],
+    relatedDiySlugs: ['clean-phone-number', 'lead-generation', 'local-seo'],
+    relatedLocationSlugs: ['red-bank-nj', 'delray-beach-fl', 'boca-raton-fl'],
+  },
 }
 
 export const allServicesSummary = [
@@ -1175,5 +1351,21 @@ export const allServicesSummary = [
     title: 'Reputation & 5-Star Review Engine',
     description:
       'Automated post-job Google review velocity, town-tagged owner replies, citation hygiene, and brand sentiment protection for Map Pack & ChatGPT trust.',
+  },
+  {
+    slug: 'google-lsa-management',
+    heroImageKey: 'hero-lsa-management' as ImageManifestKey,
+    badge: 'PAY-PER-LEAD',
+    title: 'Google Local Services Ads (LSA)',
+    description:
+      'Google Guaranteed & Screened verification, weekly spam-lead credit recovery, zip-code bid control, and sub-2-ring 24/7 AI voice call protection.',
+  },
+  {
+    slug: 'ai-omnichannel-inbox',
+    heroImageKey: 'hero-omnichannel-inbox' as ImageManifestKey,
+    badge: '<30S SPEED-TO-LEAD',
+    title: 'Unified AI Omnichannel Inbox',
+    description:
+      'Respond to SMS, Web Chat, Instagram/FB DMs, Google Business messages, and missed calls in under 30 seconds 24/7 from one AI booking inbox.',
   },
 ]

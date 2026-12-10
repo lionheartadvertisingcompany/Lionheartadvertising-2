@@ -1,13 +1,13 @@
 import Link from 'next/link'
 import { allBlogPosts } from '@/lib/blog-data'
-import { GeoPicture } from '@/components/geo-picture'
+import { getBlogDiyMeta, getDiyTrack } from '@/lib/blog-diy-meta'
 
 const featuredSlugs = [
-  'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
-  'what-is-lead-generation-comprehensive-guide',
-  'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
-  'nextjs-vs-wordpress-core-web-vitals-text-to-html-ratio',
   'local-seo-google-map-pack-20-mile-radius-monmouth-county',
+  'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
+  'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
+  'high-converting-local-service-landing-page-ux-checklist',
+  'measuring-lead-generation-effectiveness-metrics-guide',
   'earned-backlinks-digital-pr-vs-spammy-link-building',
 ]
 
@@ -17,67 +17,63 @@ export function HomeBlogStrip() {
     .filter((p): p is NonNullable<typeof p> => Boolean(p))
 
   return (
-    <section id="insights" className="lh-section-tint">
+    <section id="insights" className="lh-section">
       <div className="lh-wrap">
-        <div className="flex flex-wrap items-end justify-between gap-4">
+        <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
-            <p className="lh-eyebrow">06 — FIELD MANUALS // 20 HUMAN-VOICED STRATEGY GUIDES</p>
-            <h2 className="lh-h2">Straight-Talking Playbooks Built for 2026 Search &amp; AI</h2>
-            <p className="mt-3 text-base text-[#3f5368]">
-              Zero generic AI filler. Real CPL/CAC formulas, Next.js Core Web Vitals breakdowns, AEO/GEO checklists, and 20-mile Monmouth County Map Pack tactics.
+            <p className="lh-eyebrow">07 — FREE DIY LEARNING LIBRARY · 20 GUIDES + 9 SOPS</p>
+            <h2 className="lh-h2">
+              Want to Fix It Yourself First? Start With Our Plain-English Guides.
+            </h2>
+            <p className="mt-3 text-base leading-relaxed text-[#263b50]">
+              Organized by practical DIY tracks so any owner can improve Google Maps, site speed, AI citations, and missed-call recovery before hiring anyone.
             </p>
           </div>
-          <Link href="/blog" className="lh-btn-outline">
-            Browse All 20 Guides →
+          <Link href="/blog" className="lh-text-link shrink-0">
+            Open Full DIY Learning Library (20 Guides) →
           </Link>
         </div>
 
-        <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {featured.map((post) => (
-            <article
-              key={post.slug}
-              className="lh-card lh-card-hover flex flex-col justify-between overflow-hidden"
-            >
-              <div>
+        <ol className="mt-10 border-t border-[#071a2f]/18">
+          {featured.map((post, idx) => {
+            const meta = getBlogDiyMeta(post.slug)
+            const track = getDiyTrack(meta.trackId)
+            return (
+              <li
+                key={post.slug}
+                className="border-b border-[#071a2f]/14"
+              >
                 <Link
                   href={`/blog/${post.slug}`}
-                  className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]"
+                  className="group grid min-h-12 grid-cols-1 gap-2 py-5 transition-colors hover:bg-[#faf8f4] sm:px-3 lg:grid-cols-12 lg:items-baseline lg:gap-6"
                 >
-                  <GeoPicture
-                    imageKey={post.imageKey}
-                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 380px"
-                    className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"
-                  />
-                </Link>
-                <div className="p-6 pb-0">
-                  <span className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#8c742b]">
-                    {post.category} • {post.readingTime}
-                  </span>
-                  <h3 className="mt-2 text-lg font-bold leading-snug text-[#071a2f]">
-                    <Link href={`/blog/${post.slug}`} className="hover:text-[#0504aa]">
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs lg:col-span-3">
+                    <span className="font-bold text-[#ec7834]">
+                      {String(idx + 1).padStart(2, '0')}
+                    </span>
+                    <span className="font-bold uppercase tracking-wider text-[#7a631f]">
+                      {track.shortLabel}
+                    </span>
+                    <span className="text-[#4a6075]">· {meta.diyTime}</span>
+                  </div>
+
+                  <div className="lg:col-span-7">
+                    <h3 className="text-lg font-extrabold leading-snug text-[#071a2f] group-hover:text-[#0504aa]">
                       {post.title}
-                    </Link>
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">{post.excerpt}</p>
-                </div>
-              </div>
-              <div className="flex items-center justify-between p-6 pt-5 text-xs">
-                <Link
-                  href={`/services/${post.serviceSlug}`}
-                  className="font-semibold text-[#0504aa] hover:underline"
-                >
-                  {post.serviceLabel}
+                    </h3>
+                    <p className="mt-1 text-sm leading-relaxed text-[#33485c]">
+                      <strong className="text-[#071a2f]">DIY outcome:</strong> {meta.diyOutcome}
+                    </p>
+                  </div>
+
+                  <div className="pt-1 font-mono text-xs font-bold uppercase tracking-wider text-[#0504aa] group-hover:text-[#ec7834] lg:col-span-2 lg:pt-0 lg:text-right">
+                    Read Guide →
+                  </div>
                 </Link>
-                <Link
-                  href={`/blog/${post.slug}`}
-                  className="font-bold text-[#ec7834] hover:underline"
-                >
-                  Read →
-                </Link>
-              </div>
-            </article>
-          ))}
-        </div>
+              </li>
+            )
+          })}
+        </ol>
       </div>
     </section>
   )

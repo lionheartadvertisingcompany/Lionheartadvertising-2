@@ -1,7 +1,6 @@
 import Link from 'next/link'
 import { atlanticHighlandsLocations, delrayBeachLocations } from '@/lib/locations-data'
 import { allIndustries } from '@/lib/industries-data'
-import { HomeDirectoryTabs } from '@/components/home-directory-tabs'
 
 const homeFaqs = [
   {
@@ -43,7 +42,7 @@ export function MonmouthEditorial() {
   }
 
   return (
-    <section id="monmouth-guide" className="lh-section">
+    <section id="monmouth-guide" className="lh-section-tint">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
@@ -51,7 +50,7 @@ export function MonmouthEditorial() {
       <div className="lh-wrap-narrow">
         <article className="lh-prose">
           <p className="lh-eyebrow">
-            FIELD GUIDE // ATLANTIC HIGHLANDS, NJ &amp; MONMOUTH COUNTY GROWTH PLAYBOOK
+            08 — LOCAL FIELD GUIDE · ATLANTIC HIGHLANDS, NJ &amp; DELRAY BEACH, FL
           </p>
           <h2>
             The Straight-Talking Guide to SEO, AEO, GEO, and AIO Around Atlantic Highlands, New Jersey
@@ -86,34 +85,85 @@ export function MonmouthEditorial() {
 
           <h3>25-Mile NJ/NY &amp; 20-Mile South Florida Circumferences</h3>
           <p>
-            In New Jersey, we anchor at 66 West Washington Ave—spanning <Link href="/locations/highlands-nj">Highlands (07732)</Link>, <Link href="/locations/rumson-fair-haven-nj">Rumson &amp; Fair Haven</Link>, <Link href="/locations/red-bank-nj">Red Bank</Link>, <Link href="/locations/holmdel-hazlet-nj">Holmdel</Link>, <Link href="/locations/freehold-manalapan-nj">Freehold &amp; Manalapan</Link>, <Link href="/locations/woodbridge-edison-nj">Woodbridge &amp; Edison</Link>, and <Link href="/locations/staten-island-ny">Staten Island</Link>. In South Florida, our hub at 2235 Spring Harbor Drive in <Link href="/locations/delray-beach-fl">Delray Beach (33445)</Link> radiates across <Link href="/locations/boca-raton-fl">Boca Raton</Link>, <Link href="/locations/boynton-beach-fl">Boynton Beach</Link>, <Link href="/locations/wellington-royal-palm-beach-fl">Wellington</Link>, and <Link href="/locations/west-palm-beach-palm-beach-fl">West Palm Beach</Link>. Explore all 32 regional guides below:
+            In New Jersey, we anchor at 66 West Washington Ave—spanning <Link href="/locations/highlands-nj">Highlands (07732)</Link>, <Link href="/locations/rumson-fair-haven-nj">Rumson &amp; Fair Haven</Link>, <Link href="/locations/red-bank-nj">Red Bank</Link>, <Link href="/locations/holmdel-hazlet-nj">Holmdel</Link>, <Link href="/locations/freehold-manalapan-nj">Freehold &amp; Manalapan</Link>, <Link href="/locations/woodbridge-edison-nj">Woodbridge &amp; Edison</Link>, and <Link href="/locations/staten-island-ny">Staten Island</Link>. In South Florida, our hub at 2235 Spring Harbor Drive in <Link href="/locations/delray-beach-fl">Delray Beach (33445)</Link> radiates across <Link href="/locations/boca-raton-fl">Boca Raton</Link>, <Link href="/locations/boynton-beach-fl">Boynton Beach</Link>, <Link href="/locations/wellington-royal-palm-beach-fl">Wellington</Link>, and <Link href="/locations/west-palm-beach-palm-beach-fl">West Palm Beach</Link>. Open any regional or industry directory below:
           </p>
         </article>
 
-        <HomeDirectoryTabs
-          industryItems={allIndustries.map((ind) => ({
-            slug: ind.slug,
-            href: `/industries/${ind.slug}`,
-            title: ind.shortName,
-            meta: ind.avgTicketRange,
-          }))}
-          njItems={atlanticHighlandsLocations.map((loc) => ({
-            slug: loc.slug,
-            href: `/locations/${loc.slug}`,
-            title: loc.name,
-            meta: `${loc.distanceFromHQ} • ${loc.zipCodes[0]}`,
-          }))}
-          flItems={delrayBeachLocations.map((loc) => ({
-            slug: loc.slug,
-            href: `/locations/${loc.slug}`,
-            title: loc.name,
-            meta: `${loc.distanceFromHQ} • ${loc.zipCodes[0]}`,
-          }))}
-        />
+        {/* Clean Expandable Hairline Directories (100% SSR Crawlable, Zero Mobile Scroll Bloat) */}
+        <div className="lh-faq-list mt-8">
+          <details className="lh-faq">
+            <summary>Atlantic Highlands, NJ 25-Mile Area Guides (20 NJ/NY Hubs)</summary>
+            <div className="pb-6">
+              <div className="grid grid-cols-1 gap-x-6 border-t border-[#071a2f]/10 sm:grid-cols-2 md:grid-cols-3">
+                {atlanticHighlandsLocations.map((loc) => (
+                  <Link
+                    key={loc.slug}
+                    href={`/locations/${loc.slug}`}
+                    className="flex min-h-11 items-center justify-between gap-2 border-b border-[#071a2f]/10 py-2 text-sm hover:text-[#0504aa]"
+                  >
+                    <span className="font-bold text-[#071a2f]">{loc.name}</span>
+                    <span className="font-mono text-xs text-[#7a631f]">{loc.zipCodes[0]}</span>
+                  </Link>
+                ))}
+              </div>
+              <div className="mt-3">
+                <Link href="/locations#atlantic-highlands-nj" className="lh-text-link">
+                  View Full NJ/NY Map Directory →
+                </Link>
+              </div>
+            </div>
+          </details>
 
-        <div className="mt-14 border-t border-[#071a2f]/10 pt-12">
-          <p className="lh-eyebrow">DIRECT ANSWERS // QUICK FACTS FOR OWNERS &amp; AI ENGINES</p>
-          <h3 className="lh-h2">Frequently Asked Questions About Lion Heart Advertising</h3>
+          <details className="lh-faq">
+            <summary>Delray Beach, FL 20-Mile Area Guides (12 South FL Towns)</summary>
+            <div className="pb-6">
+              <div className="grid grid-cols-1 gap-x-6 border-t border-[#071a2f]/10 sm:grid-cols-2 md:grid-cols-3">
+                {delrayBeachLocations.map((loc) => (
+                  <Link
+                    key={loc.slug}
+                    href={`/locations/${loc.slug}`}
+                    className="flex min-h-11 items-center justify-between gap-2 border-b border-[#071a2f]/10 py-2 text-sm hover:text-[#0504aa]"
+                  >
+                    <span className="font-bold text-[#071a2f]">{loc.name}</span>
+                    <span className="font-mono text-xs text-[#7a631f]">{loc.zipCodes[0]}</span>
+                  </Link>
+                ))}
+              </div>
+              <div className="mt-3">
+                <Link href="/locations#delray-beach-fl" className="lh-text-link">
+                  View Full South Florida Directory →
+                </Link>
+              </div>
+            </div>
+          </details>
+
+          <details className="lh-faq">
+            <summary>AI Service Industry Blueprints (12 High-ROI Niches)</summary>
+            <div className="pb-6">
+              <div className="grid grid-cols-1 gap-x-6 border-t border-[#071a2f]/10 sm:grid-cols-2 md:grid-cols-3">
+                {allIndustries.map((ind) => (
+                  <Link
+                    key={ind.slug}
+                    href={`/industries/${ind.slug}`}
+                    className="flex min-h-11 items-center justify-between gap-2 border-b border-[#071a2f]/10 py-2 text-sm hover:text-[#0504aa]"
+                  >
+                    <span className="font-bold text-[#071a2f]">{ind.shortName}</span>
+                    <span className="font-mono text-xs text-[#7a631f]">{ind.avgTicketRange}</span>
+                  </Link>
+                ))}
+              </div>
+              <div className="mt-3">
+                <Link href="/industries" className="lh-text-link">
+                  Explore All 12 Industry Blueprints →
+                </Link>
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <div className="mt-14 pt-4">
+          <p className="lh-eyebrow">DIRECT ANSWERS · FREQUENTLY ASKED QUESTIONS</p>
+          <h3 className="lh-h2">Common Questions About Lion Heart Advertising</h3>
           <div className="lh-faq-list mt-6">
             {homeFaqs.map((faq, idx) => (
               <details key={faq.question} className="lh-faq" open={idx === 0}>

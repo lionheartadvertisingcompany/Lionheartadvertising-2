@@ -15,7 +15,7 @@ export const metadata = buildPageMetadata({
   path: '/services',
   title: 'SEO, AEO, Web Design & AI Voice Services | Lion Heart',
   description:
-    'Explore 14 ROI-driven marketing services in Atlantic Highlands NJ & Delray Beach FL: SEO, AEO, GEO, Next.js, Social, Bilingual, PR & 24/7 AI Voice.',
+    'Explore 16 ROI-driven marketing services in Atlantic Highlands NJ & Delray Beach FL: SEO, AEO, GEO, Next.js, Google LSA, AI Inbox & 24/7 AI Voice.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
@@ -84,18 +84,18 @@ export default function ServicesPage() {
             { label: 'Home', href: '/' },
             { label: 'Services' },
           ]}
-          eyebrow="14 UNIFIED GROWTH CHANNELS // ZERO LOCK-IN"
+          eyebrow="16 UNIFIED GROWTH CHANNELS // ZERO LOCK-IN"
           title="AI-First Marketing, Search & Conversion Services"
-          lead="Stop paying four fragmented vendors to work against each other. Every service below plugs into one ROI-accountable ecosystem built in Atlantic Highlands, NJ and Delray Beach, FL—starting at $499 to $995/month."
+          lead="Stop paying four fragmented vendors to work against each other. Every service below plugs into one ROI-accountable ecosystem built in Atlantic Highlands, NJ and Delray Beach, FL, starting at $499 to $995/month."
           primaryCta={{ label: 'Run Free Live AI Audit ↗', href: '/#ai-audit' }}
-          secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
+          secondaryCta={{ label: 'Test Live AI Voice Demos', href: '/demos/ai-voice' }}
         />
 
         <section className="lh-section-tint">
           <div className="lh-wrap">
             <div className="max-w-3xl">
               <p className="lh-eyebrow">CAPABILITIES PORTFOLIO</p>
-              <h2 className="lh-h2">Fourteen Specialized Channels. One Revenue Engine.</h2>
+              <h2 className="lh-h2">Sixteen Specialized Channels. One Revenue Engine.</h2>
               <p className="mt-3 text-base text-[#3f5368]">
                 Click any capability below to inspect deliverables, interactive ROI calculators, transparent pricing tiers, and supporting field guides.
               </p>

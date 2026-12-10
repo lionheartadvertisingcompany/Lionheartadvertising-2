@@ -6,6 +6,7 @@ import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { allBlogPosts, blogPostsBySlug } from '@/lib/blog-data'
 import { locationsBySlug } from '@/lib/locations-data'
 import { diyData } from '@/lib/diy-data'
+import { buildArticleAuthorSchema, PRIMARY_EDITORIAL_AUTHOR } from '@/lib/authors'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
@@ -66,12 +67,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         dateModified: '2026-12-09',
         inLanguage: 'en-US',
         image: { '@id': `${pageUrl}#primaryimage` },
-        author: {
-          '@type': 'Organization',
-          '@id': `${SITE_URL}/#agency`,
-          name: 'Lion Heart Advertising',
-          url: `${SITE_URL}/agency`,
-        },
+        author: buildArticleAuthorSchema(),
         publisher: { '@id': `${SITE_URL}/#agency` },
         about: {
           '@type': 'Service',
@@ -179,6 +175,35 @@ export default async function BlogPostPage({ params }: PageProps) {
                 </div>
               ))}
             </article>
+
+            {/* E-E-A-T Editorial Attribution & Verification Card */}
+            <aside
+              aria-label="Editorial Authorship and Technical Review"
+              className="mt-12 rounded-2xl border border-[#071a2f]/12 bg-white p-6 shadow-sm"
+            >
+              <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+                <div>
+                  <p className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#8c742b]">
+                    E-E-A-T EDITORIAL VERIFICATION // UPDATED DEC 2026
+                  </p>
+                  <p className="mt-1 text-lg font-extrabold text-[#071a2f]">
+                    {PRIMARY_EDITORIAL_AUTHOR.name}
+                  </p>
+                  <p className="text-xs font-semibold text-[#0504aa]">
+                    {PRIMARY_EDITORIAL_AUTHOR.role} · {PRIMARY_EDITORIAL_AUTHOR.credentials}
+                  </p>
+                </div>
+                <Link
+                  href="/agency"
+                  className="inline-flex min-h-[40px] shrink-0 items-center rounded-full border border-[#071a2f]/15 px-4 py-1.5 text-xs font-bold text-[#071a2f] hover:border-[#0504aa] hover:text-[#0504aa]"
+                >
+                  About Our Team →
+                </Link>
+              </div>
+              <p className="mt-3 text-sm leading-relaxed text-[#3f5368]">
+                {PRIMARY_EDITORIAL_AUTHOR.bio}
+              </p>
+            </aside>
 
             {/* Hub-and-Spoke Contextual Service & Territory Bridge */}
             <div className="mt-14 rounded-2xl border border-[#0504aa]/20 bg-[#f5f7fb] p-6 sm:p-8">

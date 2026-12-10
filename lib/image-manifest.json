@@ -1462,31 +1462,35 @@
     ]
   },
   "hero-email-sms": {
-    "publicPath": "/images/heroes/custom-app-development-ai-workflows-saas-nj.jpg",
+    "publicPath": "/images/heroes/ai-database-reactivation-email-sms-nj-fl.jpg",
     "pagePath": "/services/email-sms-retention",
-    "geoHub": "holmdel-hazlet-nj",
-    "title": "Email Marketing, SMS Lifecycle & Database Lead Reactivation NJ & FL",
-    "subject": "Automated Quote Follow-Up, Klaviyo/CRM Lifecycle Flows & Dormant Lead Revival",
-    "alt": "Automated email marketing, compliant SMS lifecycle flows, and CRM database reactivation for NJ and FL service companies",
-    "description": "Convert unclosed estimates and past buyers into recurring revenue with automated email newsletters, A2P-compliant SMS follow-ups, and CRM database reactivation.",
+    "geoHub": "atlantic-highlands-nj",
+    "title": "Email, A2P SMS Lifecycle & AI Database Lead Reactivation NJ & FL",
+    "subject": "Automated CRM Database Reactivation and Open-Estimate SMS Follow-Up",
+    "alt": "Bright modern executive office desk with warm morning sunlight over clean workspace representing CRM database reactivation and email SMS lifecycle revenue",
+    "description": "Automated email lifecycle flows, A2P 10DLC SMS follow-up, and conversational AI CRM database reactivation turning unclosed quotes into booked revenue across NJ & FL.",
     "keywords": [
-      "email SMS marketing agency NJ",
-      "database reactivation Monmouth County",
-      "CRM lifecycle automation"
+      "AI database reactivation NJ",
+      "CRM unclosed estimate SMS follow-up",
+      "A2P 10DLC compliant SMS marketing",
+      "email lifecycle retention agency",
+      "Delray Beach FL CRM automation"
     ]
   },
   "hero-reputation-mgmt": {
-    "publicPath": "/images/heroes/location-atlantic-highlands-nj-07716-seo-hero.jpg",
+    "publicPath": "/images/heroes/ai-reputation-5-star-review-engine-nj-fl.jpg",
     "pagePath": "/services/reputation-review-management",
-    "geoHub": "atlantic-highlands-nj",
-    "title": "Online Reputation Management & Automated 5-Star Google Review Engine",
-    "subject": "Google Review Velocity, Town-Tagged Review Replies & Local Brand Trust Signals",
-    "alt": "Automated 5-star Google review velocity and online reputation management for Atlantic Highlands and Monmouth County NJ businesses",
-    "description": "Build an unbeatable 5-star Google Map Pack moat with automated post-job SMS/email review requests, keyword-natural replies, and multi-directory sentiment monitoring.",
+    "geoHub": "delray-beach-fl",
+    "title": "Automated 5-Star Google Review Engine & Reputation Management NJ & FL",
+    "subject": "Google Map Pack Review Velocity and Online Reputation Management",
+    "alt": "Happy homeowner greeting a courteous uniformed service professional on a sunny coastal front porch representing 5-star Google review velocity",
+    "description": "Automated post-job 5-star Google review velocity, town-natural owner replies, and multi-directory citation hygiene for Monmouth County NJ and South Florida businesses.",
     "keywords": [
-      "reputation management NJ",
-      "Google review automation Monmouth County",
-      "5-star review velocity"
+      "5-star Google review automation NJ",
+      "reputation management Delray Beach FL",
+      "Map Pack review velocity engine",
+      "local SEO review generation",
+      "Lion Heart Advertising ORM"
     ]
   },
   "loc-freehold-manalapan-nj": {
@@ -1599,6 +1603,246 @@
       "SEO agency Staten Island NY",
       "web design Staten Island",
       "AI marketing Staten Island"
+    ]
+  },
+  "case-aastro": {
+    "publicPath": "/images/heroes/case-aastro-roofing-fl.jpg",
+    "pagePath": "/showcase",
+    "geoHub": "delray-beach-fl",
+    "title": "AASTRO Roofing Delray Beach SEO and SEM Turnaround Visual",
+    "subject": "South Florida Residential Roofing SEO and Paid Search Case Study",
+    "alt": "Aerial view of a clean South Florida terracotta barrel-tile residential roof at golden hour representing the AASTRO Roofing SEO and SEM turnaround",
+    "description": "Verified roofing SEO and paid search case study for AASTRO Roofing in Palm Beach County FL (+300% organic rank expansion and >$50 CPA drop) by Lion Heart Advertising.",
+    "keywords": [
+      "AASTRO Roofing case study",
+      "roofing SEO Delray Beach FL",
+      "roofing paid search CPA reduction",
+      "Lion Heart Advertising case studies",
+      "South Florida roofing marketing"
+    ]
+  },
+  "case-diversified": {
+    "publicPath": "/images/heroes/case-diversified-roofing-fl.jpg",
+    "pagePath": "/showcase",
+    "geoHub": "delray-beach-fl",
+    "title": "Diversified Roofing Lead Funnel Recovery and Local SEO Visual",
+    "subject": "Coastal Residential Roofing Funnel Audit and Direct Lead Recovery",
+    "alt": "Clean coastal standing-seam metal roof installation on a sunlit Florida home representing the Diversified Roofing direct lead recovery turnaround",
+    "description": "Lead capture audit and local organic SEO turnaround for Diversified Roofing reclaiming 100% direct homeowner inquiries by Lion Heart Advertising.",
+    "keywords": [
+      "Diversified Roofing case study",
+      "roofing lead funnel audit",
+      "local roofing SEO Florida",
+      "direct homeowner lead recovery",
+      "Lion Heart Advertising showcase"
+    ]
+  },
+  "case-bigapple": {
+    "publicPath": "/images/heroes/case-big-apple-bazaar-fl.jpg",
+    "pagePath": "/showcase",
+    "geoHub": "delray-beach-fl",
+    "title": "The Big Apple Shopping Bazaar Bing Ads and Google SEM Case Study",
+    "subject": "South Florida Regional Retail & Jewelry Exchange Paid Search Campaign",
+    "alt": "Sunlit upscale indoor jewelry exchange and boutique market arcade in South Florida representing the Big Apple Shopping Bazaar Bing and Google SEM campaign",
+    "description": "Dual-engine Microsoft Advertising (Bing Ads) and Google Search local campaign for The Big Apple Shopping Bazaar in Delray Beach FL by Lion Heart Advertising.",
+    "keywords": [
+      "Big Apple Shopping Bazaar case study",
+      "Bing Ads local retail Delray Beach",
+      "Microsoft Advertising lower CPC",
+      "South Florida retail SEM",
+      "Lion Heart Advertising results"
+    ]
+  },
+  "case-dragon": {
+    "publicPath": "/images/heroes/case-dragon-drops-coffee-nj.jpg",
+    "pagePath": "/showcase",
+    "geoHub": "red-bank-nj",
+    "title": "Dragon Drops Coffee Brand Identity and Packaging Architecture Visual",
+    "subject": "Specialty Beverage Packaging Design and Executive Brand Identity",
+    "alt": "Minimalist matte-black and brushed gold specialty coffee packaging studio showcase representing the Dragon Drops Coffee brand architecture engagement",
+    "description": "Complete brand positioning and tactile packaging design created for Dragon Drops Coffee by Lion Heart Advertising.",
+    "keywords": [
+      "Dragon Drops Coffee branding",
+      "specialty beverage packaging design NJ",
+      "corporate brand identity Red Bank NJ",
+      "executive pitch packaging",
+      "Lion Heart Advertising branding"
+    ]
+  },
+  "case-panchos": {
+    "publicPath": "/images/heroes/case-los-panchos-restaurant-fl.jpg",
+    "pagePath": "/showcase",
+    "geoHub": "delray-beach-fl",
+    "title": "Los Panchos Restaurant Grand Opening Local SEO and Maps Launch",
+    "subject": "Neighborhood Restaurant Grand Opening Branding and Map Pack Dominance",
+    "alt": "Warm inviting neighborhood coastal restaurant dining patio at dusk representing the Los Panchos grand opening local SEO and Map Pack launch",
+    "description": "Grand opening brand identity, Google Maps verification, and local launch campaign for Los Panchos Restaurant by Lion Heart Advertising.",
+    "keywords": [
+      "restaurant grand opening SEO",
+      "Google Maps restaurant marketing",
+      "Los Panchos case study",
+      "hospitality local SEO Florida",
+      "Lion Heart Advertising portfolio"
+    ]
+  },
+  "case-fred": {
+    "publicPath": "/images/heroes/case-real-estate-auctioneer-nj.jpg",
+    "pagePath": "/showcase",
+    "geoHub": "atlantic-highlands-nj",
+    "title": "Real Estate Auctioneer Zero-to-One Local SEO Case Study Visual",
+    "subject": "Coastal New Jersey Real Estate Auctioneer Organic Search Visibility",
+    "alt": "Luxury coastal New Jersey residential estate exterior at twilight representing the real estate auctioneer zero-to-one page-one local SEO turnaround",
+    "description": "Zero-to-one technical SEO, Schema.org entity architecture, and local citation growth for an independent real estate auctioneer by Lion Heart Advertising.",
+    "keywords": [
+      "real estate auctioneer SEO",
+      "zero to one local SEO NJ",
+      "Monmouth County real estate marketing",
+      "Schema entity optimization",
+      "Lion Heart Advertising case study"
+    ]
+  },
+  "hero-lsa-management": {
+    "publicPath": "/images/heroes/google-lsa-management-google-guaranteed-nj-fl.jpg",
+    "pagePath": "/services/google-lsa-management",
+    "geoHub": "atlantic-highlands-nj",
+    "title": "Google Local Services Ads (LSA) and Google Guaranteed Management NJ & FL",
+    "subject": "Pay-Per-Lead Google Guaranteed Local Services Ads Management",
+    "alt": "Clean service technician truck parked outside a coastal New Jersey home with clear morning sunlight representing Google Local Services Ads management",
+    "description": "Google Local Services Ads (LSA) verification, automated bad-lead dispute recovery, and sub-2-ring AI voice call answering across Monmouth County NJ and Delray Beach FL.",
+    "keywords": [
+      "Google Local Services Ads management",
+      "Google Guaranteed agency NJ",
+      "LSA lead dispute automation",
+      "pay per lead contractor marketing",
+      "Atlantic Highlands NJ LSA agency"
+    ]
+  },
+  "hero-omnichannel-inbox": {
+    "publicPath": "/images/heroes/ai-omnichannel-speed-to-lead-inbox-nj-fl.jpg",
+    "pagePath": "/services/ai-omnichannel-inbox",
+    "geoHub": "delray-beach-fl",
+    "title": "Unified AI Omnichannel Speed-to-Lead Inbox NJ & South FL",
+    "subject": "AI Omnichannel SMS, Web Chat, Social DM & Missed-Call Inbox Automation",
+    "alt": "Modern service business operations command desk with sleek clean screens in warm twilight lighting representing unified AI omnichannel lead response",
+    "description": "Unified AI omnichannel speed-to-lead inbox answering SMS, Web Chat, Instagram/Facebook DMs, Google Business Messages, and missed calls in under 30 seconds across NJ & FL.",
+    "keywords": [
+      "AI omnichannel inbox service business",
+      "speed to lead automation NJ FL",
+      "Instagram DM AI booking assistant",
+      "Google Business chat automation",
+      "Lion Heart Advertising AI inbox"
+    ]
+  },
+  "hero-ai-voice-demos": {
+    "publicPath": "/images/heroes/interactive-ai-voice-receptionist-demo-hub-nj.jpg",
+    "pagePath": "/demos/ai-voice",
+    "geoHub": "atlantic-highlands-nj",
+    "title": "Interactive 24/7 Bilingual AI Voice Receptionist Live Demo Hub",
+    "subject": "Live Interactive AI Voice Receptionist Audio & Transcript Simulator",
+    "alt": "Warm broadcast-grade studio microphone and clean acoustic workspace in navy and gold lighting representing the Lion Heart interactive AI Voice live demo hub",
+    "description": "Test 6 realistic English and Spanish 24/7 AI Voice Receptionist service scenarios live with real-time audio, booking transcripts, and response speed metrics.",
+    "keywords": [
+      "AI voice receptionist demo",
+      "bilingual AI answering service demo",
+      "24/7 contractor AI phone simulator",
+      "live AI voice call test",
+      "Lion Heart Advertising AI demos"
+    ]
+  },
+  "ind-home-care-senior-living": {
+    "publicPath": "/images/heroes/industry-home-care-senior-living-ai-seo-nj-fl.jpg",
+    "pagePath": "/industries/home-care-senior-living",
+    "geoHub": "boca-raton-fl",
+    "title": "Home Care & Senior Living AI SEO, GEO & 24/7 Family Intake NJ & FL",
+    "subject": "Private-Pay In-Home Care and Assisted Living AI Marketing Blueprint",
+    "alt": "Compassionate caregiver walking alongside a smiling senior in a sunlit coastal garden patio representing private-pay home care and senior living marketing",
+    "description": "AI-driven SEO, AEO, ChatGPT GEO citations, and compassionate 24/7 bilingual family intake for private-pay home care and senior living operators in Palm Beach FL & Monmouth County NJ.",
+    "keywords": [
+      "home care agency SEO Florida NJ",
+      "senior living marketing Delray Beach Boca Raton",
+      "24/7 AI family intake senior care",
+      "private pay home care lead generation",
+      "assisted living GEO ChatGPT SEO"
+    ]
+  },
+  "ind-pest-control-wildlife": {
+    "publicPath": "/images/heroes/industry-pest-control-wildlife-ai-voice-fl-nj.jpg",
+    "pagePath": "/industries/pest-control-wildlife",
+    "geoHub": "delray-beach-fl",
+    "title": "Pest Control, Termite & Wildlife Removal AI SEO & 24/7 Voice Dispatch",
+    "subject": "Recurring Route Pest Control and Wildlife Removal AI Growth System",
+    "alt": "Uniformed pest control specialist inspecting a clean landscaped coastal home perimeter in bright Florida daylight",
+    "description": "Scale recurring quarterly pest plans and emergency wildlife dispatches with 20-mile Map Pack SEO, GEO citations, and 24/7 bilingual AI Voice booking across FL & NJ.",
+    "keywords": [
+      "pest control SEO Delray Beach FL",
+      "wildlife removal marketing NJ FL",
+      "recurring pest route lead generation",
+      "24/7 AI answering for pest control",
+      "termite inspection Google Maps SEO"
+    ]
+  },
+  "ind-tree-service-estate-landscaping": {
+    "publicPath": "/images/heroes/industry-tree-service-estate-landscaping-nj-fl.jpg",
+    "pagePath": "/industries/tree-service-estate-landscaping",
+    "geoHub": "rumson-fair-haven-nj",
+    "title": "Tree Service, Arborists & Estate Landscaping AI Marketing NJ & FL",
+    "subject": "High-Ticket Tree Removal, Hardscaping & Estate Landscaping AI Growth",
+    "alt": "Manicured coastal estate driveway with mature oak trees and stone hardscaping in golden hour light representing tree service and estate landscaping SEO",
+    "description": "Capture storm-clearance calls and $35K+ hardscaping contracts across Rumson, Colts Neck, Boca Raton & Wellington with GEO SEO and 24/7 AI Voice quote intake.",
+    "keywords": [
+      "tree service SEO Monmouth County NJ",
+      "estate landscaping marketing Rumson Colts Neck",
+      "hardscaping outdoor living lead generation",
+      "emergency tree removal AI phone answering",
+      "certified arborist Google Maps SEO"
+    ]
+  },
+  "ind-garage-doors-gate-automation": {
+    "publicPath": "/images/heroes/industry-garage-doors-gate-automation-ai-nj-fl.jpg",
+    "pagePath": "/industries/garage-doors-gate-automation",
+    "geoHub": "middletown-nj",
+    "title": "Garage Door Repair, Impact Doors & Gate Automation AI Voice & SEO",
+    "subject": "Emergency Broken Spring Repair & Hurricane Impact Garage Door Marketing",
+    "alt": "Luxury coastal residential home featuring custom architectural architectural garage doors and paved driveway at sunset",
+    "description": "Win urgent broken-spring repairs, hurricane impact doors, and automated estate gates with sub-2-ring 24/7 AI Voice dispatch and Google LSA + Map Pack SEO.",
+    "keywords": [
+      "garage door repair SEO NJ FL",
+      "hurricane impact garage door marketing",
+      "automated gate installation lead generation",
+      "24/7 garage door AI voice dispatcher",
+      "Middletown NJ garage door marketing"
+    ]
+  },
+  "ind-moving-junk-removal-dumpsters": {
+    "publicPath": "/images/heroes/industry-moving-junk-removal-dumpsters-ai-nj-fl.jpg",
+    "pagePath": "/industries/moving-junk-removal-dumpsters",
+    "geoHub": "red-bank-nj",
+    "title": "Moving Companies, Junk Removal & Roll-Off Dumpster AI SEO & Booking",
+    "subject": "Local Movers, Estate Cleanouts and Roll-Off Dumpster Rental AI Growth",
+    "alt": "Clean branded-free white moving truck parked on a tree-lined residential street with tidy cardboard moving boxes on a sunlit porch",
+    "description": "Book residential moves, estate cleanouts, and contractor roll-off dumpsters 24/7 using AI Voice volume intake, SMS photo quotes, and 25-mile Local SEO.",
+    "keywords": [
+      "moving company SEO Monmouth County NJ",
+      "junk removal marketing Delray Beach FL",
+      "roll-off dumpster rental Google Maps SEO",
+      "24/7 AI booking for movers",
+      "estate cleanout lead generation"
+    ]
+  },
+  "ind-insurance-cpa-financial-advisors": {
+    "publicPath": "/images/heroes/industry-insurance-cpa-financial-advisors-aeo-nj-fl.jpg",
+    "pagePath": "/industries/insurance-cpa-financial-advisors",
+    "geoHub": "holmdel-hazlet-nj",
+    "title": "Independent Insurance, CPA & Fiduciary Wealth Advisor AEO & GEO",
+    "subject": "High-Trust Insurance Brokerage, Tax CPA & Wealth Management AI Search",
+    "alt": "Modern sunlit coastal wealth management and CPA advisory conference room with warm walnut table and architectural glass",
+    "description": "Earn authoritative ChatGPT, Perplexity & Google AI Overview recommendations for independent insurance agencies, CPAs, and fiduciary wealth advisors across NJ & FL.",
+    "keywords": [
+      "CPA firm SEO Monmouth County NJ",
+      "independent insurance agency marketing FL NJ",
+      "fiduciary wealth advisor GEO ChatGPT SEO",
+      "coastal flood insurance local SEO",
+      "Holmdel Red Bank advisory marketing"
     ]
   }
 }
