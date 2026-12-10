@@ -125,13 +125,18 @@ const structuredData = {
       image: {
         '@type': 'ImageObject',
         url: `${siteUrl}/assets/og-share.jpg`,
+        contentUrl: `${siteUrl}/assets/og-share.jpg`,
         width: 1200,
         height: 630,
         caption:
           'Lion Heart Advertising: Atlantic Highlands, NJ (07716) AI SEO, AEO, GEO & 24/7 Voice Agency',
-        creator: { '@id': `${siteUrl}/#agency` },
+        creator: {
+          '@type': 'Organization',
+          name: 'Lion Heart Advertising',
+        },
         creditText: 'Lion Heart Advertising',
-        copyrightNotice: '© Lion Heart Advertising',
+        copyrightNotice: '© 2009–2026 Lion Heart Advertising',
+        license: `${siteUrl}/terms#image-license`,
         acquireLicensePage: `${siteUrl}/contact`,
         contentLocation: {
           '@type': 'Place',

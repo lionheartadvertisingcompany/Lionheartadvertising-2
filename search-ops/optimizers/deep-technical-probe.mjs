@@ -160,6 +160,18 @@ function inspectJsonLdDeep(html, pageUrl) {
       if (!n.provider) schemaIssues.push('Service missing provider')
       if (!n.areaServed) schemaIssues.push('Service missing areaServed')
     }
+
+    // Validate ImageObject (Google Image Metadata Rich Results)
+    if (tList.includes('ImageObject')) {
+      for (const f of ['contentUrl', 'creditText', 'copyrightNotice', 'license', 'acquireLicensePage']) {
+        if (!n[f]) schemaIssues.push(`ImageObject missing ${f}`)
+      }
+      const c = n.creator
+      const cTypes = c ? (Array.isArray(c['@type']) ? c['@type'] : [c['@type']]) : []
+      if (!c || (!cTypes.includes('Organization') && !cTypes.includes('Person')) || !c.name) {
+        schemaIssues.push('ImageObject invalid creator (must be inline Organization or Person with name)')
+      }
+    }
   }
 
   const duplicateIds = [...idMap.entries()].filter(([, c]) => c > 1).map(([id]) => id)

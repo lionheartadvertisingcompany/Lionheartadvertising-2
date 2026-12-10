@@ -82,6 +82,11 @@ export default function TermsPage() {
               <p>
                 Because standard monthly plans carry zero long-term contracts, you may pause or cancel upcoming monthly billing prior to your next cycle simply by calling <a href="tel:7327574841">(732) 757-4841</a> or contacting our office at <strong>66 West Washington Ave, Atlantic Highlands, NJ 07716</strong> with zero exit penalties. These Terms are governed by the laws of the State of New Jersey. See also our <Link href="/privacy-policy">Privacy Policy</Link>.
               </p>
+
+              <h2 id="image-license">6. Image Copyright &amp; Licensing</h2>
+              <p>
+                All original photographs, brand graphics, hero imagery, and case-study visuals published on <strong>lionheartadvertising.com</strong> are © 2009–2026 Lion Heart Advertising (all rights reserved) unless explicitly credited otherwise. Editorial, press, or commercial image reuse requires written permission and attribution to <strong>Lion Heart Advertising</strong>. To request media usage or licensing rights, submit a request via our <Link href="/contact">Contact page</Link> or call <a href="tel:7327574841">(732) 757-4841</a>.
+              </p>
             </article>
           </div>
         </section>
