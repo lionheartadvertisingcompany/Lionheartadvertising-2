@@ -1,5 +1,3 @@
-'use client'
-
 import { Logo } from '@/components/logo'
 import { SocialLinks } from '@/components/social-links'
 import Link from 'next/link'
@@ -26,13 +24,13 @@ const columns = [
     ],
   },
   {
-    heading: 'Resources & Proof',
+    heading: 'DIY Library & Proof',
     links: [
-      { label: 'Compare Agencies & Pricing', href: '/compare' },
+      { label: 'DIY Learning Blog (20 Guides)', href: '/blog' },
+      { label: 'DIY Step-by-Step SOPs (9)', href: '/diy' },
+      { label: 'Live AI Voice Demos', href: '/demos/ai-voice' },
       { label: 'Client Case Studies', href: '/showcase' },
-      { label: '20 Strategy Blog Guides', href: '/blog' },
-      { label: 'DIY Outsourcing SOPs', href: '/diy' },
-      { label: 'Free Strategy Audit', href: '/contact' },
+      { label: 'Compare Us & Free Audit', href: '/compare' },
     ],
   },
 ]
@@ -40,35 +38,52 @@ const columns = [
 export function SiteFooter() {
   return (
     <footer className="lh-footer">
-      <div className="lh-wrap py-12">
+      <div className="lh-wrap py-12 lg:py-16">
         <div className="lh-footer-grid">
           <div className="lg:col-span-5">
-            <Link href="/" className="inline-flex items-center" aria-label="Lion Heart Advertising Home">
+            <Link
+              href="/"
+              className="inline-flex min-h-11 items-center"
+              aria-label="Lion Heart Advertising Home"
+            >
               <Logo variant="dark" className="h-12 w-auto" />
             </Link>
-            <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/80">
-              Autonomous SEO, AEO, GEO, 100/100 Core Web Vitals Next.js web design, and 24/7 bilingual AI Voice &amp; missed-call SMS rescue. Month-to-month with 100% client ownership.
+            <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/82">
+              Local SEO, ChatGPT &amp; AI search optimization, fast Next.js websites, and 24/7 bilingual AI phone answering—month-to-month with 100% client ownership.
             </p>
-            <address className="mt-5 space-y-1 text-xs not-italic text-white/80">
-              <p><strong className="text-white">NJ HQ:</strong> 66 West Washington Ave, Atlantic Highlands, NJ 07716</p>
-              <p><strong className="text-white">FL Hub:</strong> 2235 Spring Harbor Drive, Delray Beach, FL 33445</p>
-              <p><strong className="text-white">Metro Hub:</strong> 86 Bloomfield Ave, Newark, NJ 07104</p>
-              <p className="pt-1.5">
-                <a href="tel:7327574841" className="font-bold text-[#dd9933] hover:underline">(732) 757-4841</a>{' '}
-                • Mon–Fri 9:00 AM–5:00 PM EST • 24/7 AI Voice
+            <address className="mt-5 space-y-1.5 text-sm not-italic text-white/82">
+              <p>
+                <strong className="text-white">NJ HQ:</strong> 66 West Washington Ave, Atlantic Highlands, NJ 07716
+              </p>
+              <p>
+                <strong className="text-white">FL Hub:</strong> 2235 Spring Harbor Drive, Delray Beach, FL 33445
+              </p>
+              <p>
+                <strong className="text-white">Metro Office:</strong> 86 Bloomfield Ave, Newark, NJ 07104
+              </p>
+              <p className="pt-1">
+                <a
+                  href="tel:7327574841"
+                  className="inline-flex min-h-11 items-center font-bold text-[#e8b84b] underline decoration-[#e8b84b]/60 underline-offset-4 hover:text-white"
+                >
+                  (732) 757-4841
+                </a>{' '}
+                <span className="text-xs text-white/75">· Mon–Fri 9–5 EST · 24/7 AI Voice</span>
               </p>
             </address>
             <SocialLinks variant="dark" />
           </div>
 
-          <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7">
+          <div className="grid grid-cols-1 gap-8 sm:grid-cols-3 lg:col-span-7">
             {columns.map((col) => (
               <div key={col.heading}>
                 <h3 className="lh-eyebrow-gold">{col.heading}</h3>
-                <ul className="mt-3.5 space-y-2">
+                <ul className="mt-3 space-y-0.5">
                   {col.links.map((link) => (
                     <li key={link.href}>
-                      <Link href={link.href} className="lh-footer-link">{link.label}</Link>
+                      <Link href={link.href} className="lh-footer-link">
+                        {link.label}
+                      </Link>
                     </li>
                   ))}
                 </ul>
@@ -78,23 +93,32 @@ export function SiteFooter() {
         </div>
 
         <div className="lh-footer-bar">
-          <p className="font-mono text-xs text-white/70">
-            © 2026 Lion Heart Advertising • Founded 2009 • Atlantic Highlands, NJ &amp; Delray Beach, FL
+          <p className="font-mono text-xs text-white/75">
+            © 2026 Lion Heart Advertising · Founded 2009 · Atlantic Highlands, NJ &amp; Delray Beach, FL
           </p>
-          <div className="flex flex-wrap items-center gap-4 font-mono text-xs">
-            <Link href="/agency" className="lh-footer-link">Agency</Link>
-            <Link href="/privacy-policy" className="lh-footer-link">Privacy</Link>
-            <Link href="/terms" className="lh-footer-link">Terms</Link>
-            <a href="/llms.txt" className="lh-footer-link">llms.txt</a>
-            <a href="/sitemap.xml" className="lh-footer-link">sitemap.xml</a>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-1 font-mono text-xs">
+            <Link href="/agency" className="lh-footer-link">
+              Agency
+            </Link>
+            <Link href="/qa" className="lh-footer-link">
+              Q&amp;A
+            </Link>
+            <Link href="/contact" className="lh-footer-link">
+              Contact
+            </Link>
+            <Link href="/privacy-policy" className="lh-footer-link">
+              Privacy
+            </Link>
+            <Link href="/terms" className="lh-footer-link">
+              Terms
+            </Link>
+            <a href="/llms.txt" className="lh-footer-link">
+              llms.txt
+            </a>
+            <a href="/sitemap.xml" className="lh-footer-link">
+              sitemap.xml
+            </a>
           </div>
-        </div>
-      </div>
-
-      <div className="lh-mobile-dock">
-        <div className="grid grid-cols-2 gap-2">
-          <a href="tel:7327574841" className="lh-dock-call">Call (732) 757-4841</a>
-          <Link href="/#ai-audit" className="lh-dock-audit">Free AI Audit ↗</Link>
         </div>
       </div>
     </footer>

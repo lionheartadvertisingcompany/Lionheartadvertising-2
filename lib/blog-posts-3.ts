@@ -7,7 +7,7 @@ export const blogPostsPart3: BlogPost[] = [
     title: 'How to Expand Your Google Map Pack Visibility Across a 20-Mile NJ Service Radius',
     metaTitle: 'Expand Google Map Pack Radius 20 Miles NJ | Lion Heart',
     metaDesc:
-      'Stop ranking only two miles from your storefront. Use geo-circumference hubs, EXIF-tagged photography, GBP hygiene, and review velocity across Monmouth County NJ.',
+      'Stop ranking only two miles from your storefront. Use geo hubs, EXIF photography, GBP hygiene, and review velocity across Monmouth County NJ.',
     category: 'Lead Generation & SEM',
     serviceSlug: 'digital-marketing',
     serviceLabel: 'Digital Marketing & Local Growth',
@@ -84,7 +84,7 @@ export const blogPostsPart3: BlogPost[] = [
     title: 'Earned Backlinks & Digital PR vs. Spammy Link Packages: What Passes Ahrefs & Google',
     metaTitle: 'Earned Backlinks & Digital PR vs Link Spam | Lion Heart',
     metaDesc:
-      'Why cheap PBN backlink packages fail Ahrefs and Google SpamBrain—and how white-hat Digital PR, local authority links, and original tools build real Domain Rating.',
+      'Why cheap PBN link packages fail Ahrefs and Google SpamBrain—and how white-hat Digital PR, local authority links, and tools build Domain Rating.',
     category: 'Digital PR & Branding',
     serviceSlug: 'public-relations',
     serviceLabel: 'Public Relations & Digital PR',
@@ -173,7 +173,7 @@ export const blogPostsPart3: BlogPost[] = [
     title: 'How AP-Style Press Releases & Local News Mentions Fuel GEO & AI Brand Citations',
     metaTitle: 'AP Press Releases for GEO & AI Brand Citations | Lion Heart',
     metaDesc:
-      'Learn how factual AP-style press releases and regional news mentions build verifiable entity consensus that convinces ChatGPT and Perplexity to cite your brand.',
+      'Learn how factual AP-style press releases and regional news mentions build verifiable entity consensus that earns ChatGPT & Perplexity citations.',
     category: 'Digital PR & Branding',
     serviceSlug: 'public-relations',
     serviceLabel: 'Public Relations & Digital PR',
@@ -248,7 +248,7 @@ export const blogPostsPart3: BlogPost[] = [
     title: 'Why Cohesive Brand Identity & Visual Trust Signals Raise Local Conversion Rates',
     metaTitle: 'Brand Identity & Trust Signals Conversion ROI | Lion Heart',
     metaDesc:
-      'Discover how consistent logos, disciplined typography, executive color architecture, and authentic local photography lift conversion rates and protect margins.',
+      'Discover how consistent logos, disciplined typography, executive color architecture, and authentic local photography lift conversions & margins.',
     category: 'Digital PR & Branding',
     serviceSlug: 'branding-design',
     serviceLabel: 'Branding & Creative Design',
@@ -323,7 +323,7 @@ export const blogPostsPart3: BlogPost[] = [
     title: 'How to Rebrand or Redesign Your Website Without Losing Google Rankings or Backlinks',
     metaTitle: 'Website Redesign & Rebranding SEO Checklist | Lion Heart',
     metaDesc:
-      'Prevent 404 traffic crashes during a website overhaul or rebrand. Follow our zero-drop 301 redirect map, canonical audit, GSC sitemap & IndexNow migration SOP.',
+      'Prevent 404 traffic crashes during a website redesign. Follow our zero-drop 301 redirect map, canonical audit, GSC sitemap & IndexNow migration SOP.',
     category: 'Digital PR & Branding',
     serviceSlug: 'branding-design',
     serviceLabel: 'Branding & Creative Design',

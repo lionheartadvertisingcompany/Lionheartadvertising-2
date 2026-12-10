@@ -649,7 +649,7 @@ export const servicesData: Record<string, ServiceData> = {
   'content-creation': {
     slug: 'content-creation',
     heroImageKey: 'hero-content-creation',
-    metaTitle: 'Human-Voice Content Creation & SEO Copywriting NJ | Lion Heart',
+    metaTitle: 'Human-Voice Content & SEO Copywriting NJ | Lion Heart',
     metaDesc:
       'Beat generic AI slop with candid, deeply researched human-voice SEO content, hub-and-spoke topic clusters, and AEO/GEO authority writing in NJ.',
     tagline: 'HUMAN-VOICE EDITORIAL // E-E-A-T TOPIC CLUSTERS',
@@ -739,7 +739,7 @@ export const servicesData: Record<string, ServiceData> = {
     heroImageKey: 'hero-social-media',
     metaTitle: 'Social Media Management & Paid Social NJ | Lion Heart',
     metaDesc:
-      'Done-for-you social media management, Meta & LinkedIn Paid Social, and short-form Reels engineered for measurable local leads across Monmouth NJ & South FL.',
+      'Done-for-you social media management, Meta & LinkedIn Paid Social, and short-form Reels engineered for local leads across Monmouth NJ & South FL.',
     tagline: 'PAID & ORGANIC SOCIAL // META • LINKEDIN • REELS',
     h1: 'Social Media Management, Paid Social & Short-Form Reels',
     lead: 'Turn scroll-stopping local Reels, targeted Meta Lead Ads, and LinkedIn B2B campaigns into booked appointments—not vanity likes that never pay payroll.',
@@ -983,7 +983,7 @@ export const servicesData: Record<string, ServiceData> = {
   'reputation-review-management': {
     slug: 'reputation-review-management',
     heroImageKey: 'hero-reputation-mgmt',
-    metaTitle: 'Reputation Management & 5-Star Google Reviews NJ | Lion Heart',
+    metaTitle: 'Reputation Management & 5-Star Reviews NJ | Lion Heart',
     metaDesc:
       'Climb Google Maps and win ChatGPT trust with automated 5-star review velocity, town-tagged replies & multi-directory reputation management across NJ & FL.',
     tagline: 'MAP PACK TRUST MOAT // 5-STAR VELOCITY & ORM',

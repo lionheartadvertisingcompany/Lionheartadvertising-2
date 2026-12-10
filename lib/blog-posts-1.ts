@@ -363,7 +363,7 @@ export const blogPostsPart1: BlogPost[] = [
     slug: 'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
     imageKey: 'blog-05-rank-chatgpt-perplexity-aio',
     title: 'How Local Businesses Win ChatGPT, Perplexity & Google AI Overviews in 2026',
-    metaTitle: 'How to Rank in ChatGPT, Perplexity & AI Overviews | Lion Heart',
+    metaTitle: 'Rank in ChatGPT, Perplexity & AI Overviews | Lion Heart',
     metaDesc:
       'Step-by-step AEO & GEO playbook for Monmouth County NJ and local businesses to earn named brand recommendations in ChatGPT, Perplexity & Google AI.',
     category: 'AEO / GEO & AI Search',

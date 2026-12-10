@@ -246,7 +246,7 @@ export const flRingOneLocations: GeoLocationData[] = [
     ],
     metaTitle: 'West Delray Beach & 33446 Local SEO & AI | Lion Heart',
     metaDesc:
-      'Local SEO, AEO, GEO & 24/7 AI Voice for West Delray (33446, 33484), Delray Marketplace, Kings Point & Jog Rd businesses. Month-to-month from $499/mo.',
+      'Local SEO, AEO, GEO & 24/7 AI Voice for West Delray (33446, 33484), Delray Marketplace & Kings Point businesses. Month-to-month from $499/mo.',
     h1: 'West Delray Beach & Delray Marketplace, FL Local SEO, AEO & AI Voice',
     eyebrow: 'WEST ATLANTIC & JOG RD CORRIDOR // 4 MILES FROM OUR FL HUB',
     heroLead:
@@ -553,7 +553,7 @@ export const flRingOneLocations: GeoLocationData[] = [
     ],
     metaTitle: 'Ocean Ridge, Lantana & Manalapan FL SEO | Lion Heart',
     metaDesc:
-      'Coastal SEO, GEO, AEO & 24/7 AI concierge for Ocean Ridge, Briny Breezes, Lantana & Manalapan (33435, 33462) along A1A and Plaza del Mar from $499/mo.',
+      'Coastal SEO, GEO, AEO & 24/7 AI concierge for Ocean Ridge, Briny Breezes, Lantana & Manalapan (33435, 33462) along A1A from $499/mo.',
     h1: 'Ocean Ridge, Lantana & Manalapan, FL Coastal SEO, GEO & AI Concierge',
     eyebrow: 'A1A COASTAL ENCLAVE // 6 MILES FROM OUR DELRAY BEACH HUB',
     heroLead:

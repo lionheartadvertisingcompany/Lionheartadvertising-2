@@ -42,11 +42,11 @@ interface AuditResult {
 
 const regionNotes: Record<MarketRegion, string> = {
   'atlantic-highlands-nj':
-    'In the Atlantic Highlands, Middletown, Rumson & Red Bank corridor, legacy agencies charge $5,000+/mo retainers while neglecting llms.txt, ChatGPT/Perplexity entity schema, and 24/7 AI voice reception.',
+    'Across Atlantic Highlands, Middletown, Rumson & Red Bank, legacy agencies bill $5,000+/mo while neglecting llms.txt, ChatGPT/Perplexity entity schema, and 24/7 AI voice reception.',
   'delray-fl':
-    'In the Delray Beach & Boca Raton corridor, 78% of local service businesses lack llms.txt and bilingual 60-second missed-call text-back—losing 30–40% of after-hours inbound calls to competitors.',
+    'Across Delray Beach & Boca Raton, 78% of local service businesses lack llms.txt and bilingual 60-second missed-call text-back—losing 30–40% of after-hours inbound calls to competitors.',
   national:
-    'Across competitive U.S. markets, answer engines (ChatGPT, Perplexity, Gemini, Google AI Overviews) now intercept over 42% of commercial searches before buyers ever click a traditional link.',
+    'Across competitive U.S. markets, answer engines (ChatGPT, Perplexity, Gemini, Google AI Overviews) intercept over 42% of commercial searches before buyers ever click a traditional link.',
 }
 
 export function AiAuditScanner() {
@@ -125,95 +125,83 @@ export function AiAuditScanner() {
   }
 
   return (
-    <section
-      id="ai-audit"
-      className="relative overflow-hidden border-b border-[#0504aa]/20 bg-gradient-to-br from-[#0b3655] via-[#1c66a0] to-[#0504aa] py-20 text-white lg:py-28"
-    >
-      <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
-        <div className="grid gap-12 lg:grid-cols-12 lg:items-start">
+    <section id="ai-audit" className="lh-section-navy">
+      <div className="lh-wrap">
+        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start lg:gap-12">
           <div className="lg:col-span-5">
-            <p className="inline-block rounded-full border border-[#dd9933]/50 bg-[#0b3655]/80 px-3.5 py-1.5 font-mono text-[0.7rem] font-bold uppercase tracking-widest text-[#dd9933]">
-              LIVE CRAWL DIAGNOSTIC // SAVE $1,500 AUDIT FEE
+            <p className="lh-eyebrow-gold">
+              FREE LIVE CRAWL DIAGNOSTIC · SAVE $1,500 AUDIT FEE
             </p>
 
-            <h2 className="mt-5 text-balance text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
-              Are ChatGPT, Google AI &amp; Missed Calls Sending Your Leads to Competitors?
+            <h2 className="lh-h2-light">
+              See What Google, ChatGPT &amp; Callers Actually Experience on Your Site.
             </h2>
 
-            <p className="mt-5 text-pretty text-base leading-relaxed text-white/85 sm:text-lg">
-              Other agencies in Monmouth County and South Florida charge up to{' '}
-              <strong className="text-[#dd9933]">$1,500</strong> just for an Answer
-              Engine (AEO) audit. Enter your live domain below—our server inspects your
-              real HTML, <code className="text-[#dd9933]">llms.txt</code>, Schema.org
-              JSON-LD, Text-to-HTML ratio, and call-capture readiness in seconds.
+            <p className="mt-4 text-base leading-relaxed text-white/85">
+              Most agencies charge up to <strong className="text-[#e8b84b]">$1,500</strong> for an AI visibility audit. Enter your domain to inspect your live HTML, <code className="text-[#e8b84b]">llms.txt</code>, Schema.org JSON-LD, Text-to-HTML ratio, and missed-call readiness in seconds—zero login required.
             </p>
 
-            <div className="mt-8 space-y-4 rounded-2xl border border-white/15 bg-[#0b3655]/75 p-6 backdrop-blur-md">
-              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#dd9933]">
-                Live Regional Intelligence Note
+            <div className="mt-7 border-t border-white/20 pt-5">
+              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#e8b84b]">
+                Regional Intelligence Note
               </p>
-              <p className="text-sm leading-relaxed text-white/90">
+              <p className="mt-2 text-sm leading-relaxed text-white/85">
                 {regionNotes[region]}
               </p>
-              <p className="border-t border-white/15 pt-4 text-xs font-semibold text-[#dd9933]">
-                ✓ Zero Lock-In Contracts &nbsp;•&nbsp; ✓ 100% Guaranteed ROI Focus
+              <p className="mt-4 font-mono text-xs text-white/75">
+                Zero lock-in contracts · 100% transparent scores
               </p>
             </div>
           </div>
 
           <div className="lg:col-span-7">
-            <div className="rounded-3xl border border-white/20 bg-white p-6 text-[#0b3655] shadow-2xl sm:p-8">
-              <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#0504aa]/10 pb-4">
-                <div>
-                  <span className="font-mono text-[0.7rem] font-bold uppercase tracking-widest text-[#0504aa]">
-                    LION HEART LIVE SERVER TELEMETRY
-                  </span>
-                  <h3 className="text-xl font-bold tracking-tight text-[#0b3655]">
-                    Instant AI Visibility &amp; Revenue Leak Scanner
-                  </h3>
-                </div>
-                <span className="rounded-full bg-[#ec7834]/15 px-3 py-1 font-mono text-xs font-bold text-[#ec7834]">
-                  LIVE CRAWLER
-                </span>
+            <div className="rounded-md border border-white/15 bg-white p-6 text-[#071a2f] sm:p-8">
+              <div className="border-b border-[#071a2f]/14 pb-4">
+                <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#0504aa]">
+                  Live Server Telemetry Scanner
+                </p>
+                <h3 className="mt-1 text-xl font-extrabold tracking-tight text-[#071a2f]">
+                  Instant AI Visibility &amp; Revenue Leak Audit
+                </h3>
               </div>
 
               <form onSubmit={handleRunScan} className="mt-6 space-y-5">
                 <div>
                   <label
                     htmlFor="audit-url"
-                    className="block text-xs font-bold uppercase tracking-wider text-[#0b3655]"
+                    className="block text-sm font-bold text-[#071a2f]"
                   >
-                    1. Enter Your Live Website Domain (e.g. yourbusiness.com)
+                    1. Your website domain
                   </label>
                   <input
                     id="audit-url"
                     type="text"
                     value={url}
                     onChange={(e) => setUrl(e.target.value)}
-                    placeholder="e.g., jerseyshoreroofing.com or yourcompany.com"
-                    className="mt-2 w-full rounded-xl border border-[#0504aa]/25 bg-[#f6f7f9] px-4 py-3 text-sm font-medium text-[#0b3655] placeholder:text-[#0b3655]/45 focus:border-[#0504aa] focus:bg-white focus:outline-none"
+                    placeholder="e.g., jerseyshoreroofing.com"
+                    className="mt-2 min-h-12 w-full rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-4 py-3 text-base font-medium text-[#071a2f] placeholder:text-[#4a6075] focus:border-[#0504aa] focus:bg-white focus:outline-none"
                     required
                   />
                 </div>
 
-                <div className="grid gap-4 sm:grid-cols-2">
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                   <div>
                     <label
                       htmlFor="audit-region"
-                      className="block text-xs font-bold uppercase tracking-wider text-[#0b3655]"
+                      className="block text-sm font-bold text-[#071a2f]"
                     >
-                      2. Select Target Market Corridor
+                      2. Market corridor
                     </label>
                     <select
                       id="audit-region"
                       value={region}
                       onChange={(e) => setRegion(e.target.value as MarketRegion)}
-                      className="mt-2 w-full rounded-xl border border-[#0504aa]/25 bg-[#f6f7f9] px-3.5 py-3 text-sm font-medium text-[#0b3655] focus:border-[#0504aa] focus:bg-white focus:outline-none"
+                      className="mt-2 min-h-12 w-full rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3.5 py-3 text-base font-medium text-[#071a2f] focus:border-[#0504aa] focus:bg-white focus:outline-none"
                     >
                       <option value="atlantic-highlands-nj">
                         Atlantic Highlands / Monmouth County, NJ
                       </option>
-                      <option value="delray-fl">Delray Beach / South FL Corridor</option>
+                      <option value="delray-fl">Delray Beach / South FL</option>
                       <option value="national">National / Multi-State</option>
                     </select>
                   </div>
@@ -221,19 +209,19 @@ export function AiAuditScanner() {
                   <div>
                     <label
                       htmlFor="audit-spend"
-                      className="block text-xs font-bold uppercase tracking-wider text-[#0b3655]"
+                      className="block text-sm font-bold text-[#071a2f]"
                     >
-                      3. Current Monthly Marketing Spend
+                      3. Current monthly spend
                     </label>
                     <select
                       id="audit-spend"
                       value={spend}
                       onChange={(e) => setSpend(e.target.value as SpendTier)}
-                      className="mt-2 w-full rounded-xl border border-[#0504aa]/25 bg-[#f6f7f9] px-3.5 py-3 text-sm font-medium text-[#0b3655] focus:border-[#0504aa] focus:bg-white focus:outline-none"
+                      className="mt-2 min-h-12 w-full rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3.5 py-3 text-base font-medium text-[#071a2f] focus:border-[#0504aa] focus:bg-white focus:outline-none"
                     >
                       <option value="starter">Under $1,500 / month</option>
                       <option value="growth">$1,500 – $5,000 / month</option>
-                      <option value="legacy">$5,000 – $15,000+ / month (Agency Retainer)</option>
+                      <option value="legacy">$5,000 – $15,000+ / month</option>
                     </select>
                   </div>
                 </div>
@@ -241,167 +229,149 @@ export function AiAuditScanner() {
                 <button
                   type="submit"
                   disabled={scanning}
-                  className="w-full rounded-xl bg-[#ec7834] px-6 py-4 text-base font-bold text-white shadow-lg transition-colors hover:bg-[#d4621f] disabled:opacity-60"
+                  className="lh-btn-primary w-full disabled:opacity-60"
                 >
                   {scanning
-                    ? 'Crawling Live HTML, llms.txt, robots.txt & Schema...'
-                    : 'Run Free Live AI & AEO Audit ↗'}
+                    ? 'Crawling Live HTML, llms.txt & Schema...'
+                    : 'Run Free Live Site & AI Audit →'}
                 </button>
               </form>
 
               {errorMsg && (
-                <p className="mt-4 rounded-xl border border-red-300 bg-red-50 p-3 text-xs font-semibold text-red-700">
+                <p className="mt-4 rounded-md border border-red-300 bg-red-50 p-3.5 text-sm font-semibold text-red-800">
                   {errorMsg}
                 </p>
               )}
 
               {result && !scanning && (
-                <div className="mt-8 space-y-5 border-t border-[#0504aa]/15 pt-6">
-                  <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-[#0b3655] px-4 py-3 text-white">
+                <div className="mt-8 space-y-6 border-t border-[#071a2f]/18 pt-6">
+                  <div className="flex flex-col justify-between gap-2 border-l-4 border-[#ec7834] bg-[#faf8f4] p-4 sm:flex-row sm:items-center">
                     <div>
-                      <span className="font-mono text-[0.68rem] uppercase tracking-widest text-[#dd9933]">
+                      <span className="font-mono text-xs font-bold uppercase tracking-widest text-[#7a631f]">
                         {result.mode === 'live'
-                          ? 'LIVE SERVER TELEMETRY REPORT:'
-                          : 'REGIONAL BENCHMARK REPORT:'}
+                          ? 'Live Server Telemetry Report'
+                          : 'Regional Benchmark Report'}
                       </span>
-                      <p className="text-base font-bold text-white">{result.domain}</p>
+                      <p className="text-lg font-extrabold text-[#071a2f]">{result.domain}</p>
                     </div>
-                    <div className="text-right">
-                      <span className="font-mono text-[0.68rem] uppercase tracking-widest text-[#3993d5]">
-                        ESTIMATED RETAINER SAVINGS
+                    <div className="sm:text-right">
+                      <span className="font-mono text-xs uppercase tracking-widest text-[#33485c]">
+                        Est. Retainer Savings
                       </span>
-                      <p className="text-lg font-bold text-[#ec7834]">
+                      <p className="text-xl font-extrabold text-[#ec7834]">
                         {result.estimatedAnnualSavings}
                       </p>
                     </div>
                   </div>
 
                   {result.telemetry && result.mode === 'live' && (
-                    <div className="flex flex-wrap gap-2 text-[0.7rem] font-mono">
-                      <span className="rounded-md bg-[#f6f7f9] px-2.5 py-1 font-semibold text-[#0b3655]">
-                        HTTP {result.telemetry.httpStatus} ({result.telemetry.responseTimeMs}ms)
-                      </span>
-                      <span className="rounded-md bg-[#f6f7f9] px-2.5 py-1 font-semibold text-[#0b3655]">
-                        llms.txt: {result.telemetry.hasLlmsTxt ? 'FOUND ✓' : 'MISSING ✕'}
-                      </span>
-                      <span className="rounded-md bg-[#f6f7f9] px-2.5 py-1 font-semibold text-[#0b3655]">
-                        sitemap.xml: {result.telemetry.hasSitemap ? 'FOUND ✓' : 'MISSING ✕'}
-                      </span>
-                      <span className="rounded-md bg-[#f6f7f9] px-2.5 py-1 font-semibold text-[#0b3655]">
-                        Text/HTML: {result.telemetry.textHtmlRatio}% ({result.telemetry.wordCount}w)
-                      </span>
+                    <div className="flex flex-wrap gap-x-4 gap-y-1 border-y border-[#071a2f]/14 py-3 font-mono text-xs text-[#071a2f]">
+                      <span>HTTP {result.telemetry.httpStatus} ({result.telemetry.responseTimeMs}ms)</span>
+                      <span>llms.txt: {result.telemetry.hasLlmsTxt ? 'FOUND' : 'MISSING'}</span>
+                      <span>sitemap.xml: {result.telemetry.hasSitemap ? 'FOUND' : 'MISSING'}</span>
+                      <span>Text/HTML: {result.telemetry.textHtmlRatio}% ({result.telemetry.wordCount}w)</span>
                     </div>
                   )}
 
-                  <div className="grid grid-cols-3 gap-3">
-                    <div className="rounded-xl border border-[#ec7834]/30 bg-[#ec7834]/10 p-3.5 text-center">
-                      <p className="font-mono text-[0.65rem] font-bold uppercase tracking-wider text-[#0b3655]">
+                  <div className="grid grid-cols-1 gap-4 border-b border-[#071a2f]/14 pb-5 sm:grid-cols-3">
+                    <div>
+                      <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#33485c]">
                         AEO / ChatGPT
                       </p>
-                      <p className="mt-1 text-2xl font-bold text-[#ec7834]">
+                      <p className="mt-1 text-3xl font-extrabold text-[#ec7834]">
                         {result.aeoScore}/100
                       </p>
                     </div>
-                    <div className="rounded-xl border border-[#8c742b]/30 bg-[#8c742b]/10 p-3.5 text-center">
-                      <p className="font-mono text-[0.65rem] font-bold uppercase tracking-wider text-[#0b3655]">
+                    <div>
+                      <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#33485c]">
                         SEO &amp; Schema
                       </p>
-                      <p className="mt-1 text-2xl font-bold text-[#8c742b]">
+                      <p className="mt-1 text-3xl font-extrabold text-[#7a631f]">
                         {result.schemaScore}/100
                       </p>
                     </div>
-                    <div className="rounded-xl border border-[#0504aa]/30 bg-[#0504aa]/10 p-3.5 text-center">
-                      <p className="font-mono text-[0.65rem] font-bold uppercase tracking-wider text-[#0b3655]">
+                    <div>
+                      <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#33485c]">
                         24/7 Call Capture
                       </p>
-                      <p className="mt-1 text-2xl font-bold text-[#0504aa]">
+                      <p className="mt-1 text-3xl font-extrabold text-[#0504aa]">
                         {result.voiceScore}/100
                       </p>
                     </div>
                   </div>
 
-                  <div className="space-y-3">
+                  <div className="divide-y divide-[#071a2f]/14">
                     {result.findings.map((f) => (
-                      <div
-                        key={f.title}
-                        className="rounded-xl border border-[#0504aa]/15 bg-[#f6f7f9] p-4"
-                      >
-                        <h4 className="text-sm font-bold text-[#0b3655]">
+                      <div key={f.title} className="py-4 first:pt-0">
+                        <h4 className="text-base font-bold text-[#071a2f]">
                           <span
                             className={
                               f.status === 'pass'
-                                ? 'mr-1.5 text-emerald-700'
+                                ? 'mr-2 text-emerald-700'
                                 : f.status === 'warning'
-                                  ? 'mr-1.5 text-[#8c742b]'
-                                  : 'mr-1.5 text-[#ec7834]'
+                                  ? 'mr-2 text-[#8c742b]'
+                                  : 'mr-2 text-[#ec7834]'
                             }
                           >
                             {f.status === 'pass' ? '✓' : '▲'}
                           </span>
                           {f.title}
                         </h4>
-                        <p className="mt-1 text-xs leading-relaxed text-[#0b3655]/80">
+                        <p className="mt-1 text-sm leading-relaxed text-[#33485c]">
                           {f.detail}
                         </p>
-                        <p className="mt-2 text-xs font-semibold text-[#0504aa]">
-                          → Lion Heart Fix: {f.fix}
+                        <p className="mt-2 text-sm font-semibold text-[#0504aa]">
+                          Fix: {f.fix}
                         </p>
                       </div>
                     ))}
                   </div>
 
-                  {/* Direct Email Report Capture */}
                   {leadSent ? (
-                    <div className="rounded-xl border border-emerald-300 bg-emerald-50 p-4 text-center text-xs font-semibold text-emerald-900">
-                      ✓ Sent! Our Atlantic Highlands / Delray Beach team received your live audit for{' '}
-                      <strong>{result.domain}</strong> and will follow up with your custom fix plan.
+                    <div className="rounded-md border border-emerald-700/30 bg-emerald-50 p-4 text-sm font-semibold text-emerald-900">
+                      ✓ Sent. Our Atlantic Highlands / Delray Beach team received your live audit for{' '}
+                      <strong>{result.domain}</strong> and will follow up with your written fix plan.
                     </div>
                   ) : (
                     <form
                       onSubmit={handleEmailReport}
-                      className="rounded-xl border border-[#0504aa]/20 bg-[#0504aa]/5 p-4"
+                      className="border-t border-[#071a2f]/18 pt-5"
                     >
-                      <p className="text-xs font-bold uppercase tracking-wider text-[#0504aa]">
-                        Get Your Written Fix Blueprint &amp; 15-Minute Walkthrough
+                      <p className="text-sm font-bold text-[#071a2f]">
+                        Email me the written fix checklist &amp; 15-minute walkthrough
                       </p>
-                      <div className="mt-2.5 grid gap-2 sm:grid-cols-3">
+                      <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
                         <input
                           type="email"
                           required
                           value={leadEmail}
                           onChange={(e) => setLeadEmail(e.target.value)}
                           placeholder="Your email"
-                          className="rounded-lg border border-[#0504aa]/25 bg-white px-3 py-2 text-xs text-[#0b3655]"
+                          className="min-h-12 rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3.5 py-2.5 text-sm text-[#071a2f]"
                         />
                         <input
                           type="tel"
                           value={leadPhone}
                           onChange={(e) => setLeadPhone(e.target.value)}
                           placeholder="Phone (optional)"
-                          className="rounded-lg border border-[#0504aa]/25 bg-white px-3 py-2 text-xs text-[#0b3655]"
+                          className="min-h-12 rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3.5 py-2.5 text-sm text-[#071a2f]"
                         />
                         <button
                           type="submit"
                           disabled={leadSaving}
-                          className="rounded-lg bg-[#0504aa] px-4 py-2 text-xs font-bold text-white hover:bg-[#0b3655] disabled:opacity-60"
+                          className="lh-btn-navy w-full disabled:opacity-60"
                         >
-                          {leadSaving ? 'Sending...' : 'Send My Fix Plan ↗'}
+                          {leadSaving ? 'Sending...' : 'Send Fix Plan →'}
                         </button>
                       </div>
                     </form>
                   )}
 
-                  <div className="flex flex-col gap-3 sm:flex-row">
-                    <Link
-                      href="/services/aeo-geo-ai-search"
-                      className="flex-1 rounded-xl border border-[#0504aa] px-5 py-3 text-center text-xs font-bold text-[#0504aa] hover:bg-[#0504aa] hover:text-white"
-                    >
-                      Explore AEO &amp; GEO Engine
+                  <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:items-center sm:gap-6">
+                    <Link href="/services/aeo-geo-ai-search" className="lh-text-link">
+                      Explore AEO &amp; GEO Engine →
                     </Link>
-                    <a
-                      href="tel:7327574841"
-                      className="rounded-xl bg-[#ec7834] px-5 py-3 text-center text-xs font-bold text-white hover:bg-[#d4621f]"
-                    >
+                    <a href="tel:7327574841" className="lh-text-link">
                       Call (732) 757-4841
                     </a>
                   </div>

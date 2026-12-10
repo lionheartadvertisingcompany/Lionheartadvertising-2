@@ -15,6 +15,7 @@
   --color-brand-sky: #3993d5;
   --color-brand-navy: #0b3655;
   --color-brand-ink: #071a2f;
+  --color-brand-paper: #faf8f4;
   --color-brand-call: #1e73be;
   --color-ring: var(--ring);
   --color-input: var(--input);
@@ -34,18 +35,23 @@
   --color-card: var(--card);
   --color-foreground: var(--foreground);
   --color-background: var(--background);
-  --radius-sm: calc(var(--radius) * 0.6);
-  --radius-md: calc(var(--radius) * 0.8);
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: calc(var(--radius) * 0.75);
   --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) * 1.4);
-  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-xl: calc(var(--radius) * 1.25);
+  --radius-2xl: calc(var(--radius) * 1.5);
 }
 
 :root {
   color-scheme: light;
   --background: #ffffff;
   --foreground: #071a2f;
-  --card: #f6f8fb;
+  --paper: #faf8f4;
+  --ink: #071a2f;
+  --ink-muted: #33485c;
+  --hairline: rgba(7, 26, 47, 0.14);
+  --hairline-strong: rgba(7, 26, 47, 0.28);
+  --card: #faf8f4;
   --card-foreground: #071a2f;
   --popover: #ffffff;
   --popover-foreground: #071a2f;
@@ -53,15 +59,15 @@
   --primary-foreground: #ffffff;
   --secondary: #8c742b;
   --secondary-foreground: #ffffff;
-  --muted: #eef2f7;
-  --muted-foreground: #3f5368;
+  --muted: #f2eee6;
+  --muted-foreground: #33485c;
   --accent: #ec7834;
   --accent-foreground: #ffffff;
-  --destructive: #c83333;
-  --border: rgba(11, 54, 85, 0.13);
-  --input: rgba(11, 54, 85, 0.2);
+  --destructive: #b92828;
+  --border: rgba(7, 26, 47, 0.14);
+  --input: rgba(7, 26, 47, 0.24);
   --ring: #0504aa;
-  --radius: 0.875rem;
+  --radius: 0.375rem;
 }
 
 @layer base {
@@ -72,83 +78,93 @@
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
   }
+  section[id],
+  div[id],
+  h2[id],
+  h3[id] {
+    scroll-margin-top: 6.75rem;
+  }
   body {
     background: var(--background);
     color: var(--foreground);
     overflow-x: clip;
+    font-size: 1rem;
+    line-height: 1.65;
   }
 }
 
 /* =========================================================================
-   Lean Semantic Layout & UI Primitives (Maximizes UX Polish + Text/HTML Ratio)
+   Lion Heart Maritime Editorial Ledger — Distinctive Visual System
+   Zero generic gradients. Crisp architectural hairlines. Mobile-first 44px+ targets.
    ========================================================================= */
 
 .lh-wrap {
   width: 100%;
-  max-width: 74rem;
+  max-width: 72rem;
   margin-inline: auto;
-  padding-inline: 1rem;
+  padding-inline: 1.125rem;
 }
 @media (min-width: 640px) {
   .lh-wrap {
-    padding-inline: 1.5rem;
+    padding-inline: 1.75rem;
   }
 }
 
 .lh-wrap-narrow {
   width: 100%;
-  max-width: 52rem;
+  max-width: 48rem;
   margin-inline: auto;
-  padding-inline: 1rem;
+  padding-inline: 1.125rem;
 }
 @media (min-width: 640px) {
   .lh-wrap-narrow {
-    padding-inline: 1.5rem;
+    padding-inline: 1.75rem;
   }
 }
 
 .lh-section {
-  padding-block: 4rem;
-  border-bottom: 1px solid rgba(11, 54, 85, 0.1);
+  padding-block: 3.5rem;
+  border-bottom: 1px solid var(--hairline);
   background: #ffffff;
   content-visibility: auto;
-  contain-intrinsic-size: auto 640px;
+  contain-intrinsic-size: auto 620px;
 }
 .lh-section-tint {
-  padding-block: 4rem;
-  border-bottom: 1px solid rgba(11, 54, 85, 0.1);
-  background: #f5f7fb;
+  padding-block: 3.5rem;
+  border-bottom: 1px solid var(--hairline);
+  background: #faf8f4;
   content-visibility: auto;
-  contain-intrinsic-size: auto 640px;
+  contain-intrinsic-size: auto 620px;
 }
 .lh-section-navy {
-  padding-block: 4rem;
-  border-bottom: 1px solid rgba(221, 153, 51, 0.22);
-  background: linear-gradient(135deg, #061526 0%, #0b2d4d 58%, #0504aa 100%);
+  padding-block: 3.75rem;
+  border-top: 2px solid #8c742b;
+  border-bottom: 1px solid rgba(232, 184, 75, 0.25);
+  background: #071a2f;
   color: #ffffff;
 }
 @media (min-width: 1024px) {
   .lh-section,
   .lh-section-tint,
   .lh-section-navy {
-    padding-block: 5.5rem;
+    padding-block: 5.25rem;
   }
 }
 
-/* Cinematic Geo-Optimized Page Hero */
+/* Architectural Hero (Dark Photographic Anchor) */
 .lh-hero {
   position: relative;
   overflow: hidden;
-  background: #061526;
+  background: #071a2f;
   color: #ffffff;
-  border-bottom: 2px solid rgba(221, 153, 51, 0.45);
-  padding-top: 6.75rem;
-  padding-bottom: 4rem;
+  border-bottom: 2px solid #8c742b;
+  padding-top: 5.25rem;
+  padding-bottom: 2.75rem;
 }
 @media (min-width: 1024px) {
   .lh-hero {
-    padding-top: 9.25rem;
-    padding-bottom: 5.25rem;
+    padding-top: 8.5rem;
+    padding-bottom: 4.75rem;
   }
 }
 .lh-hero-bg {
@@ -158,84 +174,85 @@
   height: 100%;
   object-fit: cover;
   object-position: center;
-  opacity: 1;
-  filter: saturate(1.08) contrast(1.03);
+  opacity: 0.34;
+  filter: saturate(0.88) contrast(1.04);
 }
 .lh-hero-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    98deg,
-    rgba(6, 21, 38, 0.80) 0%,
-    rgba(7, 26, 47, 0.52) 48%,
-    rgba(6, 21, 38, 0.18) 100%
-  );
-}
-@media (max-width: 767px) {
-  .lh-hero-scrim {
-    background: linear-gradient(
-      180deg,
-      rgba(6, 21, 38, 0.50) 0%,
-      rgba(7, 26, 47, 0.72) 52%,
-      rgba(6, 21, 38, 0.86) 100%
-    );
-  }
+  background: rgba(7, 26, 47, 0.68);
 }
 .lh-hero-content {
   position: relative;
   z-index: 2;
 }
-.lh-hero h1,
-.lh-hero p {
-  text-shadow: 0 2px 18px rgba(6, 21, 38, 0.58);
+
+/* Editorial Paper Masthead (Used for DIY Learning Blog & Articles — Immediate Content) */
+.lh-editorial-hero {
+  background: #faf8f4;
+  color: #071a2f;
+  border-bottom: 1px solid var(--hairline-strong);
+  padding-top: 5.25rem;
+  padding-bottom: 2.25rem;
+}
+@media (min-width: 1024px) {
+  .lh-editorial-hero {
+    padding-top: 8rem;
+    padding-bottom: 3rem;
+  }
 }
 
-/* Typography & Eyebrows */
+/* Typography & Structural Eyebrows (Plain Mono Hairline Markers — Zero Pills) */
 .lh-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
+  display: block;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: #8c742b;
+  letter-spacing: 0.11em;
+  color: #7a631f;
 }
 .lh-eyebrow-gold {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
+  display: block;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.12em;
-  color: #dd9933;
+  letter-spacing: 0.11em;
+  color: #e8b84b;
 }
 .lh-h1 {
-  margin-top: 1rem;
-  font-size: clamp(2.1rem, 4.4vw, 3.75rem);
+  margin-top: 0.85rem;
+  font-size: clamp(2rem, 4.6vw, 3.65rem);
   font-weight: 800;
   line-height: 1.07;
   letter-spacing: -0.03em;
   color: #ffffff;
   text-wrap: balance;
 }
-.lh-h2 {
-  margin-top: 0.65rem;
-  font-size: clamp(1.7rem, 3vw, 2.65rem);
+.lh-h1-ink {
+  margin-top: 0.75rem;
+  font-size: clamp(1.95rem, 4vw, 3.15rem);
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: #071a2f;
+  text-wrap: balance;
+}
+.lh-h2 {
+  margin-top: 0.6rem;
+  font-size: clamp(1.65rem, 3vw, 2.55rem);
+  font-weight: 800;
+  line-height: 1.14;
   letter-spacing: -0.025em;
   color: #071a2f;
   text-wrap: balance;
 }
 .lh-h2-light {
-  margin-top: 0.65rem;
-  font-size: clamp(1.7rem, 3vw, 2.65rem);
+  margin-top: 0.6rem;
+  font-size: clamp(1.65rem, 3vw, 2.55rem);
   font-weight: 800;
-  line-height: 1.15;
+  line-height: 1.14;
   letter-spacing: -0.025em;
   color: #ffffff;
   text-wrap: balance;
@@ -246,149 +263,250 @@
   font-weight: 400;
 }
 
-/* Buttons (48px touch-friendly mobile targets) */
+/* Architectural Buttons — Crisp 6px Corners, 48-52px Tap Targets, One Primary CTA */
 .lh-btn-primary {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  text-align: center;
   gap: 0.5rem;
-  min-height: 3rem;
-  padding: 0.75rem 1.55rem;
-  border-radius: 9999px;
+  min-height: 3.25rem;
+  padding: 0.8rem 1.65rem;
+  border-radius: 0.375rem;
   background: #ec7834;
   color: #ffffff;
-  font-size: 0.9375rem;
+  font-size: 1rem;
   font-weight: 700;
-  box-shadow: 0 8px 22px rgba(236, 120, 52, 0.34);
-  transition: transform 0.18s ease, background-color 0.18s ease;
+  letter-spacing: -0.01em;
+  transition: background-color 0.16s ease, transform 0.16s ease;
 }
 .lh-btn-primary:hover {
   background: #d4621f;
-  transform: translateY(-1px);
 }
+.lh-btn-primary:active {
+  transform: translateY(1px);
+}
+
 .lh-btn-outline-light {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  text-align: center;
   gap: 0.5rem;
   min-height: 3rem;
-  padding: 0.75rem 1.45rem;
-  border-radius: 9999px;
-  border: 1px solid rgba(255, 255, 255, 0.3);
-  background: rgba(255, 255, 255, 0.1);
+  padding: 0.7rem 1.35rem;
+  border-radius: 0.375rem;
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  background: transparent;
   color: #ffffff;
   font-size: 0.9375rem;
   font-weight: 600;
-  backdrop-filter: blur(8px);
-  transition: background-color 0.18s ease, border-color 0.18s ease;
+  transition: background-color 0.16s ease, border-color 0.16s ease;
 }
 .lh-btn-outline-light:hover {
-  background: rgba(255, 255, 255, 0.18);
-  border-color: rgba(221, 153, 51, 0.7);
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #e8b84b;
 }
+
 .lh-btn-navy {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  text-align: center;
   gap: 0.5rem;
-  min-height: 2.85rem;
+  min-height: 3rem;
   padding: 0.7rem 1.4rem;
-  border-radius: 9999px;
+  border-radius: 0.375rem;
   background: #071a2f;
   color: #ffffff;
-  font-size: 0.875rem;
+  font-size: 0.9375rem;
   font-weight: 700;
-  transition: background-color 0.18s ease;
+  transition: background-color 0.16s ease;
 }
 .lh-btn-navy:hover {
   background: #0504aa;
 }
+
 .lh-btn-outline {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  text-align: center;
   gap: 0.5rem;
-  min-height: 2.85rem;
-  padding: 0.7rem 1.4rem;
-  border-radius: 9999px;
-  border: 1.5px solid #0504aa;
-  color: #0504aa;
-  font-size: 0.875rem;
+  min-height: 3rem;
+  padding: 0.7rem 1.35rem;
+  border-radius: 0.375rem;
+  border: 1.5px solid #071a2f;
+  background: transparent;
+  color: #071a2f;
+  font-size: 0.9375rem;
   font-weight: 700;
-  transition: background-color 0.18s ease, color 0.18s ease;
+  transition: background-color 0.16s ease, color 0.16s ease;
 }
 .lh-btn-outline:hover {
-  background: #0504aa;
+  background: #071a2f;
   color: #ffffff;
 }
 
-/* Surfaces & Cards */
-.lh-card {
-  border-radius: 1.15rem;
-  border: 1px solid rgba(11, 54, 85, 0.13);
-  background: #ffffff;
-  box-shadow: 0 2px 12px rgba(7, 26, 47, 0.04);
+/* Understated Secondary Link (44px+ Tap Target, Never Competes with Primary CTA) */
+.lh-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: #0504aa;
+  text-decoration: underline;
+  text-decoration-color: rgba(140, 116, 43, 0.65);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
-.lh-card-tint {
-  border-radius: 1.15rem;
-  border: 1px solid rgba(11, 54, 85, 0.12);
-  background: #f6f8fb;
+.lh-text-link:hover {
+  color: #ec7834;
+  text-decoration-color: #ec7834;
 }
-.lh-card-hover {
-  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+.lh-text-link-light {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.92);
+  text-decoration: underline;
+  text-decoration-color: rgba(232, 184, 75, 0.7);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 4px;
+  transition: color 0.15s ease;
 }
-.lh-card-hover:hover {
-  transform: translateY(-3px);
-  border-color: rgba(5, 4, 170, 0.35);
-  box-shadow: 0 14px 32px rgba(7, 26, 47, 0.09);
+.lh-text-link-light:hover {
+  color: #e8b84b;
 }
 
+/* Architectural Hairline Surfaces & Ledger Rows */
+.lh-ledger-row {
+  border-top: 1px solid var(--hairline);
+  padding-block: 1.5rem;
+}
+.lh-ledger-row:last-child {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.lh-card {
+  border-radius: 0.375rem;
+  border: 1px solid var(--hairline);
+  background: #ffffff;
+}
+.lh-card-tint {
+  border-radius: 0.375rem;
+  border: 1px solid var(--hairline);
+  background: #faf8f4;
+}
+.lh-card-hover {
+  transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+.lh-card-hover:hover {
+  border-color: #071a2f;
+  background: #ffffff;
+}
+
+/* Architectural Inline Tag / Link (Square 4px corner, >= 44px mobile tap target) */
 .lh-pill {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  border-radius: 9999px;
-  border: 1px solid rgba(5, 4, 170, 0.16);
+  min-height: 2.75rem;
+  border-radius: 0.25rem;
+  border: 1px solid var(--hairline-strong);
   background: #ffffff;
-  padding: 0.3rem 0.8rem;
+  padding: 0.45rem 0.85rem;
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 600;
-  color: #0b3655;
+  color: #071a2f;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+.lh-pill:hover {
+  border-color: #0504aa;
+  color: #0504aa;
 }
 
-/* Breadcrumbs */
+/* DIY Blog Track Filter Tab (Underlined Editorial Tab — Zero Pills, 44px+ Touch) */
+.lh-track-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.85rem;
+  padding: 0.5rem 0.25rem;
+  border-bottom: 2px solid transparent;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #33485c;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+.lh-track-tab:hover {
+  color: #071a2f;
+}
+.lh-track-tab[aria-selected='true'] {
+  color: #071a2f;
+  font-weight: 800;
+  border-bottom-color: #ec7834;
+}
+
+/* Breadcrumbs (44px tap targets on mobile) */
 .lh-crumb {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.45rem;
+  gap: 0.25rem 0.45rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: rgba(255, 255, 255, 0.76);
-  margin-bottom: 1.25rem;
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.78);
+  margin-bottom: 0.85rem;
+}
+.lh-crumb a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
 }
 .lh-crumb a:hover {
-  color: #dd9933;
+  color: #e8b84b;
+}
+.lh-crumb-ink {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: #4a6075;
+  margin-bottom: 0.5rem;
+}
+.lh-crumb-ink a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  color: #071a2f;
+  font-weight: 600;
+}
+.lh-crumb-ink a:hover {
+  color: #0504aa;
+  text-decoration: underline;
 }
 
-/* Native HTML5 Semantic FAQ Accordion (Zero Client JS, 100% Indexable) */
+/* Native HTML5 Semantic FAQ Accordion (Hairline Editorial Ledger — Zero Bubble Cards) */
 .lh-faq-list {
   display: flex;
   flex-direction: column;
-  gap: 0.85rem;
+  border-top: 1px solid var(--hairline-strong);
 }
 .lh-faq {
-  border-radius: 1rem;
-  border: 1px solid rgba(11, 54, 85, 0.14);
-  background: #f6f8fb;
-  overflow: hidden;
-  transition: border-color 0.15s ease, background-color 0.15s ease;
-}
-.lh-faq[open] {
-  border-color: rgba(5, 4, 170, 0.3);
-  background: #ffffff;
-  box-shadow: 0 8px 24px rgba(7, 26, 47, 0.05);
+  border-bottom: 1px solid var(--hairline);
+  background: transparent;
 }
 .lh-faq summary {
   list-style: none;
@@ -397,8 +515,9 @@
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 1.2rem 1.35rem;
-  font-size: 1.05rem;
+  min-height: 3.5rem;
+  padding: 1.1rem 0;
+  font-size: 1.0625rem;
   font-weight: 700;
   line-height: 1.35;
   color: #071a2f;
@@ -409,62 +528,74 @@
 .lh-faq summary::after {
   content: '+';
   flex-shrink: 0;
-  width: 1.75rem;
-  height: 1.75rem;
+  width: 2rem;
+  height: 2rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border-radius: 9999px;
-  background: rgba(5, 4, 170, 0.08);
-  color: #0504aa;
+  border-radius: 0.25rem;
+  border: 1px solid var(--hairline-strong);
+  color: #071a2f;
   font-family: var(--font-mono);
   font-size: 1.1rem;
   font-weight: 700;
 }
 .lh-faq[open] summary::after {
   content: '−';
+  border-color: #ec7834;
   background: #ec7834;
   color: #ffffff;
 }
 .lh-faq p {
-  padding: 0 1.35rem 1.35rem;
-  font-size: 0.965rem;
+  padding: 0 0 1.35rem;
+  max-width: 64ch;
+  font-size: 1rem;
   line-height: 1.72;
-  color: #2b4056;
+  color: #263b50;
 }
 
-/* Editorial Long-Form Prose (High Text/HTML Ratio & Magazine Readability) */
+/* Editorial Long-Form Prose (Optimal 64ch Reading Measure & High Readability) */
 .lh-prose {
-  color: #16293d;
+  color: #1c3145;
   font-size: 1.0625rem;
-  line-height: 1.82;
+  line-height: 1.8;
+}
+@media (min-width: 768px) {
+  .lh-prose {
+    font-size: 1.1rem;
+    line-height: 1.82;
+  }
 }
 .lh-prose h2 {
   color: #071a2f;
-  font-size: clamp(1.55rem, 2.5vw, 2.15rem);
+  font-size: clamp(1.5rem, 2.5vw, 2.05rem);
   font-weight: 800;
   line-height: 1.2;
   letter-spacing: -0.025em;
   margin-top: 2.75rem;
-  margin-bottom: 1rem;
+  margin-bottom: 0.9rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--hairline);
 }
 .lh-prose h2:first-child {
   margin-top: 0;
+  padding-top: 0;
+  border-top: none;
 }
 .lh-prose h3 {
-  color: #0504aa;
-  font-size: 1.28rem;
+  color: #071a2f;
+  font-size: 1.25rem;
   font-weight: 700;
   line-height: 1.32;
   margin-top: 2rem;
-  margin-bottom: 0.7rem;
+  margin-bottom: 0.65rem;
 }
 .lh-prose p {
   margin-bottom: 1.25rem;
 }
 .lh-prose ul,
 .lh-prose ol {
-  margin: 1.15rem 0 1.55rem 1.35rem;
+  margin: 1.1rem 0 1.5rem 1.35rem;
 }
 .lh-prose ul {
   list-style: disc;
@@ -482,28 +613,27 @@
 }
 .lh-prose code {
   font-family: var(--font-mono);
-  font-size: 0.88em;
-  background: #eef2f7;
-  color: #0504aa;
-  padding: 0.12rem 0.4rem;
-  border-radius: 0.35rem;
+  font-size: 0.87em;
+  background: #f2eee6;
+  color: #071a2f;
+  padding: 0.14rem 0.4rem;
+  border-radius: 0.25rem;
 }
 .lh-prose a {
   color: #0504aa;
   font-weight: 600;
   text-decoration: underline;
-  text-decoration-color: #dd9933;
-  text-decoration-thickness: 2px;
+  text-decoration-color: #8c742b;
+  text-decoration-thickness: 1.5px;
   text-underline-offset: 3px;
 }
 .lh-prose a:hover {
   color: #ec7834;
 }
 .lh-prose blockquote {
-  border-left: 4px solid #ec7834;
-  background: #f5f7fb;
-  padding: 1.2rem 1.45rem;
-  border-radius: 0 0.9rem 0.9rem 0;
+  border-left: 3px solid #ec7834;
+  background: #faf8f4;
+  padding: 1.15rem 1.4rem;
   margin: 1.85rem 0;
   color: #071a2f;
 }
@@ -511,30 +641,31 @@
   width: 100%;
   border-collapse: collapse;
   margin: 1.75rem 0;
-  font-size: 0.92rem;
+  font-size: 0.9375rem;
 }
 .lh-prose th {
-  background: #071a2f;
-  color: #ffffff;
+  border-bottom: 2px solid #071a2f;
+  background: #faf8f4;
+  color: #071a2f;
   text-align: left;
-  padding: 0.75rem 1rem;
-  font-weight: 700;
+  padding: 0.75rem 0.9rem;
+  font-weight: 800;
 }
 .lh-prose td {
-  border-bottom: 1px solid rgba(11, 54, 85, 0.14);
-  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--hairline);
+  padding: 0.75rem 0.9rem;
   vertical-align: top;
 }
 
-/* Header & Footer Lean Classes */
+/* Header & Footer — Architectural Simplicity, 44px+ Mobile Tap Targets */
 .lh-header {
   position: fixed;
   inset-inline: 0;
   top: 0;
   z-index: 50;
-  border-bottom: 1px solid rgba(7, 26, 47, 0.1);
-  background: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--hairline);
+  background: rgba(255, 255, 255, 0.97);
+  backdrop-filter: blur(8px);
 }
 .lh-topbar {
   display: none;
@@ -548,21 +679,24 @@
 }
 .lh-topbar-in {
   display: flex;
-  height: 2.25rem;
+  height: 2.15rem;
   align-items: center;
   justify-content: space-between;
   font-size: 0.75rem;
 }
 .lh-navbar {
   display: flex;
-  height: 4rem;
+  height: 4.25rem;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
 }
 .lh-nav-link {
-  padding: 0.35rem 0.15rem;
-  font-size: 0.84rem;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-inline: 0.25rem;
+  font-size: 0.875rem;
   font-weight: 600;
   color: #071a2f;
   transition: color 0.15s ease;
@@ -570,65 +704,53 @@
 .lh-nav-link:hover {
   color: #0504aa;
 }
-.lh-nav-scan {
-  display: inline-flex;
-  height: 2.45rem;
-  align-items: center;
-  border-radius: 9999px;
-  border: 1px solid rgba(5, 4, 170, 0.25);
-  background: rgba(5, 4, 170, 0.05);
-  padding-inline: 1rem;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: #0504aa;
-}
-.lh-nav-scan:hover {
-  background: #0504aa;
-  color: #ffffff;
-}
 .lh-nav-cta {
   display: inline-flex;
-  height: 2.45rem;
+  min-height: 2.75rem;
   align-items: center;
-  border-radius: 9999px;
+  justify-content: center;
+  border-radius: 0.375rem;
   background: #ec7834;
-  padding-inline: 1rem;
-  font-size: 0.75rem;
+  padding-inline: 1.15rem;
+  font-size: 0.84rem;
   font-weight: 700;
   color: #ffffff;
+  transition: background-color 0.15s ease;
 }
 .lh-nav-cta:hover {
   background: #d4621f;
 }
 .lh-mob-tel {
   display: inline-flex;
-  width: 2.5rem;
-  height: 2.5rem;
+  width: 2.75rem;
+  height: 2.75rem;
   align-items: center;
   justify-content: center;
-  border-radius: 9999px;
-  background: #071a2f;
-  color: #ffffff;
+  border-radius: 0.375rem;
+  border: 1px solid var(--hairline-strong);
+  background: #faf8f4;
+  color: #071a2f;
 }
-@media (min-width: 768px) {
+@media (min-width: 1024px) {
   .lh-mob-tel {
     display: none;
   }
 }
 .lh-mob-btn {
   display: inline-flex;
-  width: 2.5rem;
-  height: 2.5rem;
+  width: 2.75rem;
+  height: 2.75rem;
   align-items: center;
   justify-content: center;
-  border-radius: 0.5rem;
-  border: 1px solid rgba(7, 26, 47, 0.2);
+  border-radius: 0.375rem;
+  border: 1px solid var(--hairline-strong);
+  background: #ffffff;
   color: #071a2f;
 }
 .lh-mob-drawer {
-  max-height: calc(100vh - 4rem);
+  max-height: calc(100vh - 4.25rem);
   overflow-y: auto;
-  border-top: 1px solid rgba(7, 26, 47, 0.1);
+  border-top: 1px solid var(--hairline);
   background: #ffffff;
   box-shadow: 0 20px 40px rgba(7, 26, 47, 0.12);
 }
@@ -639,27 +761,22 @@
 }
 .lh-mob-link {
   display: flex;
-  min-height: 2.85rem;
+  min-height: 3rem;
   align-items: center;
-  border-radius: 0.5rem;
-  padding-inline: 0.75rem;
-  font-size: 0.95rem;
+  border-bottom: 1px solid var(--hairline);
+  padding-inline: 0.25rem;
+  font-size: 1rem;
   font-weight: 600;
   color: #071a2f;
 }
 .lh-mob-link:hover {
-  background: #f5f7fb;
+  color: #0504aa;
 }
+
 .lh-footer {
-  border-top: 1px solid rgba(221, 153, 51, 0.3);
-  background: #061526;
-  padding-bottom: 5rem;
+  border-top: 2px solid #8c742b;
+  background: #071a2f;
   color: #ffffff;
-}
-@media (min-width: 768px) {
-  .lh-footer {
-    padding-bottom: 0;
-  }
 }
 .lh-footer-grid {
   display: grid;
@@ -674,77 +791,66 @@
   margin-top: 2.5rem;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 1rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
   padding-top: 1.5rem;
 }
-@media (min-width: 640px) {
+@media (min-width: 768px) {
   .lh-footer-bar {
     flex-direction: row;
+    align-items: center;
   }
 }
 .lh-footer-link {
-  font-size: 0.875rem;
-  color: rgba(255, 255, 255, 0.82);
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-size: 0.9375rem;
+  color: rgba(255, 255, 255, 0.86);
   transition: color 0.15s ease;
 }
-.lh-footer-link:hover {
-  color: #dd9933;
+@media (min-width: 768px) {
+  .lh-footer-link {
+    min-height: 2.25rem;
+    font-size: 0.875rem;
+  }
 }
+.lh-footer-link:hover {
+  color: #e8b84b;
+}
+
 .lh-social-row {
-  margin-top: 1.15rem;
+  margin-top: 1.25rem;
   display: flex;
   flex-wrap: wrap;
-  gap: 0.45rem;
+  gap: 0.5rem;
 }
 .lh-social-pill {
   display: inline-flex;
   align-items: center;
-  border-radius: 9999px;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  background: rgba(255, 255, 255, 0.06);
-  padding: 0.3rem 0.72rem;
-  font-size: 0.72rem;
+  justify-content: center;
+  min-height: 2.75rem;
+  border-radius: 0.25rem;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: transparent;
+  padding: 0.45rem 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
   font-weight: 600;
-  color: rgba(255, 255, 255, 0.88);
-  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+  color: rgba(255, 255, 255, 0.92);
+  transition: border-color 0.15s ease, color 0.15s ease;
 }
 .lh-social-pill:hover {
-  border-color: #dd9933;
-  background: rgba(221, 153, 51, 0.14);
-  color: #dd9933;
+  border-color: #e8b84b;
+  color: #e8b84b;
 }
-.lh-mobile-dock {
-  position: fixed;
-  inset-inline: 0;
-  bottom: 0;
-  z-index: 50;
-  border-top: 1px solid rgba(255, 255, 255, 0.15);
-  background: rgba(6, 21, 38, 0.96);
-  padding: 0.6rem;
-  backdrop-filter: blur(10px);
+
+.lh-tab-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
 }
-@media (min-width: 768px) {
-  .lh-mobile-dock {
-    display: none;
-  }
-}
-.lh-dock-call,
-.lh-dock-audit {
-  display: flex;
-  min-height: 2.75rem;
-  align-items: center;
-  justify-content: center;
-  border-radius: 9999px;
-  font-size: 0.78rem;
-  font-weight: 700;
-  color: #ffffff;
-}
-.lh-dock-call {
-  background: #1e73be;
-}
-.lh-dock-audit {
-  background: #ec7834;
+.lh-tab-scroll::-webkit-scrollbar {
+  display: none;
 }

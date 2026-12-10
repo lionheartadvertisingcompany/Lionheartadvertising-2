@@ -162,7 +162,7 @@ export const blogPostsPart4: BlogPost[] = [
     title: 'Video SEO & VideoObject Schema: Ranking Local Commercial Videos on Google & YouTube',
     metaTitle: 'Video SEO & VideoObject Schema Guide | Lion Heart',
     metaDesc:
-      'Stop letting great videos sit at 40 views. Use VideoObject JSON-LD schema, clean transcripts, chapters, and fast facades to win Google & YouTube search.',
+      'Stop letting great videos sit at 40 views. Use VideoObject JSON-LD schema, transcripts, chapters, and fast facades to win Google & YouTube.',
     category: 'Custom AI & Video',
     serviceSlug: 'video-production',
     serviceLabel: 'Commercial Video Production',
@@ -238,7 +238,7 @@ export const blogPostsPart4: BlogPost[] = [
     title: 'Short-Form Commercial Video Ads That Convert: 3-Second Hooks, Proof & Direct CTAs',
     metaTitle: 'Short-Form Commercial Video Ads That Convert | Lion Heart',
     metaDesc:
-      'Stop burning paid social budgets on vague brand montages. Master the 3-second local hook, visual proof, audio clarity, and direct CTA structure that books calls.',
+      'Stop burning paid social budgets on vague montages. Master the 3-second local hook, visual proof, audio clarity, and direct CTA that books calls.',
     category: 'Custom AI & Video',
     serviceSlug: 'video-production',
     serviceLabel: 'Commercial Video Production',

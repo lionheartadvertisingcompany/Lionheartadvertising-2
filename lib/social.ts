@@ -7,6 +7,7 @@ export const SOCIAL_PROFILES: SocialProfile[] = [
   { label: 'LinkedIn', href: 'https://www.linkedin.com/company/lion-heart-advertising' },
   { label: 'YouTube', href: 'https://www.youtube.com/@LionHeartAdvertising' },
   { label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61582604911477' },
+  { label: 'Pinterest', href: 'https://www.pinterest.com/lionheartadvertisingcompany/' },
   { label: 'Bluesky', href: 'https://bsky.app/profile/lionheartadvertisi.bsky.social' },
   { label: 'Reddit', href: 'https://www.reddit.com/user/No_Bumblebee8492/' },
   { label: 'Tumblr', href: 'https://www.tumblr.com/lionheartadvertising' },

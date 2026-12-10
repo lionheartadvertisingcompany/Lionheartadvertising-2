@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { atlanticHighlandsLocations, delrayBeachLocations } from '@/lib/locations-data'
 import { allIndustries } from '@/lib/industries-data'
+import { HomeDirectoryTabs } from '@/components/home-directory-tabs'
 
 const homeFaqs = [
   {
@@ -89,89 +90,26 @@ export function MonmouthEditorial() {
           </p>
         </article>
 
-        <div className="lh-card-tint mt-8 p-6 sm:p-7">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <h3 className="text-lg font-bold text-[#071a2f]">
-              Atlantic Highlands, NJ 25-Mile Geo-Circumference Guides
-            </h3>
-            <Link
-              href="/locations#atlantic-highlands-nj"
-              className="font-mono text-xs font-bold uppercase tracking-wider text-[#0504aa] hover:underline"
-            >
-              All 20 NJ/NY Hubs →
-            </Link>
-          </div>
-          <div className="mt-5 grid gap-3 sm:grid-cols-2 md:grid-cols-3">
-            {atlanticHighlandsLocations.map((loc) => (
-              <Link
-                key={loc.slug}
-                href={`/locations/${loc.slug}`}
-                className="lh-card lh-card-hover px-4 py-3 text-sm"
-              >
-                <span className="block font-bold text-[#071a2f]">{loc.name}</span>
-                <span className="block font-mono text-[0.68rem] text-[#8c742b]">
-                  {loc.distanceFromHQ} • {loc.zipCodes[0]}
-                </span>
-              </Link>
-            ))}
-          </div>
-        </div>
-
-        <div className="lh-card-tint mt-6 p-6 sm:p-7">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <h3 className="text-lg font-bold text-[#071a2f]">
-              Delray Beach, FL 20-Mile South Florida Circumference Guides
-            </h3>
-            <Link
-              href="/locations#delray-beach-fl"
-              className="font-mono text-xs font-bold uppercase tracking-wider text-[#ec7834] hover:underline"
-            >
-              All 12 FL Towns →
-            </Link>
-          </div>
-          <div className="mt-5 grid gap-3 sm:grid-cols-2 md:grid-cols-3">
-            {delrayBeachLocations.map((loc) => (
-              <Link
-                key={loc.slug}
-                href={`/locations/${loc.slug}`}
-                className="lh-card lh-card-hover px-4 py-3 text-sm"
-              >
-                <span className="block font-bold text-[#071a2f]">{loc.name}</span>
-                <span className="block font-mono text-[0.68rem] text-[#8c742b]">
-                  {loc.distanceFromHQ} • {loc.zipCodes[0]}
-                </span>
-              </Link>
-            ))}
-          </div>
-        </div>
-
-        <div className="lh-card-tint mt-6 p-6 sm:p-7">
-          <div className="flex flex-wrap items-center justify-between gap-2">
-            <h3 className="text-lg font-bold text-[#071a2f]">
-              AI-Driven Service Industry Blueprints (12 High-ROI Niches)
-            </h3>
-            <Link
-              href="/industries"
-              className="font-mono text-xs font-bold uppercase tracking-wider text-[#0504aa] hover:underline"
-            >
-              All 12 Service Niches →
-            </Link>
-          </div>
-          <div className="mt-5 grid gap-3 sm:grid-cols-2 md:grid-cols-3">
-            {allIndustries.map((ind) => (
-              <Link
-                key={ind.slug}
-                href={`/industries/${ind.slug}`}
-                className="lh-card lh-card-hover px-4 py-3 text-sm"
-              >
-                <span className="block font-bold text-[#071a2f]">{ind.shortName}</span>
-                <span className="block font-mono text-[0.68rem] text-[#8c742b]">
-                  {ind.avgTicketRange}
-                </span>
-              </Link>
-            ))}
-          </div>
-        </div>
+        <HomeDirectoryTabs
+          industryItems={allIndustries.map((ind) => ({
+            slug: ind.slug,
+            href: `/industries/${ind.slug}`,
+            title: ind.shortName,
+            meta: ind.avgTicketRange,
+          }))}
+          njItems={atlanticHighlandsLocations.map((loc) => ({
+            slug: loc.slug,
+            href: `/locations/${loc.slug}`,
+            title: loc.name,
+            meta: `${loc.distanceFromHQ} • ${loc.zipCodes[0]}`,
+          }))}
+          flItems={delrayBeachLocations.map((loc) => ({
+            slug: loc.slug,
+            href: `/locations/${loc.slug}`,
+            title: loc.name,
+            meta: `${loc.distanceFromHQ} • ${loc.zipCodes[0]}`,
+          }))}
+        />
 
         <div className="mt-14 border-t border-[#071a2f]/10 pt-12">
           <p className="lh-eyebrow">DIRECT ANSWERS // QUICK FACTS FOR OWNERS &amp; AI ENGINES</p>

@@ -34,7 +34,7 @@ export function PageHero({
       <div className="lh-hero-scrim" aria-hidden="true" />
 
       <div className="lh-wrap lh-hero-content">
-        <div className="max-w-4xl">
+        <div className="max-w-3xl">
           {breadcrumbs && breadcrumbs.length > 0 && (
             <nav aria-label="Breadcrumb" className="lh-crumb">
               {breadcrumbs.map((item, idx) => (
@@ -43,7 +43,7 @@ export function PageHero({
                   {item.href ? (
                     <Link href={item.href}>{item.label}</Link>
                   ) : (
-                    <span className="text-[#dd9933]">{item.label}</span>
+                    <span className="text-[#e8b84b]">{item.label}</span>
                   )}
                 </span>
               ))}
@@ -52,33 +52,33 @@ export function PageHero({
 
           <p className="lh-eyebrow-gold">{eyebrow}</p>
           <h1 className="lh-h1">{title}</h1>
-          <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/90 sm:text-lg">
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/90 sm:text-lg">
             {lead}
           </p>
 
           {metaLine && (
-            <p className="mt-4 font-mono text-xs text-[#dd9933]">{metaLine}</p>
+            <p className="mt-4 font-mono text-xs text-[#e8b84b]">{metaLine}</p>
           )}
 
           {(primaryCta || secondaryCta) && (
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-6">
               {primaryCta &&
                 (primaryCta.isTel ? (
-                  <a href={primaryCta.href} className="lh-btn-primary">
+                  <a href={primaryCta.href} className="lh-btn-primary w-full sm:w-auto">
                     {primaryCta.label}
                   </a>
                 ) : (
-                  <Link href={primaryCta.href} className="lh-btn-primary">
+                  <Link href={primaryCta.href} className="lh-btn-primary w-full sm:w-auto">
                     {primaryCta.label}
                   </Link>
                 ))}
               {secondaryCta &&
                 (secondaryCta.isTel ? (
-                  <a href={secondaryCta.href} className="lh-btn-outline-light">
+                  <a href={secondaryCta.href} className="lh-text-link-light justify-center sm:justify-start">
                     {secondaryCta.label}
                   </a>
                 ) : (
-                  <Link href={secondaryCta.href} className="lh-btn-outline-light">
+                  <Link href={secondaryCta.href} className="lh-text-link-light justify-center sm:justify-start">
                     {secondaryCta.label}
                   </Link>
                 ))}

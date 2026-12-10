@@ -13,7 +13,7 @@ const pageUrl = `${SITE_URL}/showcase`
 const cases: ShowcaseCase[] = [
   {
     id: 'aastro',
-    img: '/assets/case-aastro.png',
+    img: '/images/heroes/case-aastro-roofing-fl-sm.webp',
     alt: 'AASTRO Roofing Company Delray Beach SEO and SEM local search marketing case study',
     category: 'SEO & SEM',
     filterGroup: 'seo',
@@ -22,35 +22,41 @@ const cases: ShowcaseCase[] = [
     goal: 'Scale local lead calls for a residential roofing company while slashing bloated paid search acquisition costs.',
     results:
       'Organic rankings jumped 300% across the target service radius while paid Cost Per Acquisition fell by more than $50 per conversion.',
+    ctaLabel: 'See Roofing AI Blueprint',
+    ctaHref: '/industries/roofing-storm-restoration',
   },
   {
     id: 'diversified',
-    img: '/assets/case-diversified.jpg',
+    img: '/images/heroes/case-diversified-roofing-fl-sm.webp',
     alt: 'Diversified Roofing lead capture funnel audit and local organic keyword optimization case study',
-    category: 'Funnel Leak Audit & SEO',
+    category: 'Funnel Leak Rescue',
     filterGroup: 'funnel',
     metric: '100% Lead Recovery',
     title: 'Diversified Roofing',
     goal: 'Reclaim homeowner roofing leads that legacy site routing was quietly leaking toward third-party competitors.',
     results:
       'Audited form and routing code, restored exclusive direct inbox/phone ownership, and launched local organic optimization driving immediate calls.',
+    ctaLabel: 'See Web CRO & Funnel Audits',
+    ctaHref: '/services/web-development',
   },
   {
     id: 'bigapple',
-    img: '/assets/case-bigapple.png',
+    img: '/images/heroes/case-big-apple-bazaar-fl-sm.webp',
     alt: 'The Big Apple Shopping Bazaar regional paid ads and Bing local marketing case study',
     category: 'Bing & Google SEM',
     filterGroup: 'sem',
-    metric: 'Higher Foot Traffic & Lower CPC',
+    metric: 'Lower CPC • Higher Foot Traffic',
     title: 'The Big Apple Shopping Bazaar',
     goal: 'Drive regional foot traffic and merchant inquiries to a high-volume Delray Beach jewelry exchange and bazaar venue.',
     results:
-      'Engineered high-CTR Microsoft (Bing) and Google localized search ads paired with directory hygiene—boosting seasonal visitor volume at lower CPCs.',
+      'Engineered high-CTR Microsoft (Bing) and Google localized search ads paired with directory hygiene, boosting seasonal visitor volume at lower CPCs.',
+    ctaLabel: 'See Digital Marketing & Bing SEM',
+    ctaHref: '/services/digital-marketing',
   },
   {
     id: 'dragon',
-    img: '/assets/case-dragon.jpg',
-    alt: 'Dragon Drops Coffee Bruce Lee branding visual package design case study',
+    img: '/images/heroes/case-dragon-drops-coffee-nj-sm.webp',
+    alt: 'Dragon Drops Coffee specialty beverage brand identity and packaging architecture case study',
     category: 'Branding & Packaging',
     filterGroup: 'branding',
     metric: 'Executive Pitch Approved',
@@ -58,10 +64,12 @@ const cases: ShowcaseCase[] = [
     goal: 'Create a high-impact visual identity and packaging architecture for an ambitious specialty beverage brand.',
     results:
       'Delivered complete brand positioning, logo architecture, and tactile package mockups pitched directly to Shannon Lee featuring Bruce Lee.',
+    ctaLabel: 'See Branding & Creative Design',
+    ctaHref: '/services/branding-design',
   },
   {
     id: 'panchos',
-    img: '/assets/case-panchos.jpg',
+    img: '/images/heroes/case-los-panchos-restaurant-fl-sm.webp',
     alt: 'Local Restaurant Grand Opening SEO maps and social launch case study',
     category: 'Local SEO & Launch',
     filterGroup: 'branding',
@@ -70,18 +78,22 @@ const cases: ShowcaseCase[] = [
     goal: 'Build immediate local awareness, visual identity, and Map Pack dominance for a neighborhood restaurant grand opening.',
     results:
       'Created signature mascot branding, verified Google Maps footprint, conversion landing page, and local launch campaigns driving packed tables.',
+    ctaLabel: 'See Hospitality & Local Launch SEO',
+    ctaHref: '/industries/real-estate-commercial-hospitality',
   },
   {
     id: 'fred',
-    img: '/assets/case-fred.png',
+    img: '/images/heroes/case-real-estate-auctioneer-nj-sm.webp',
     alt: 'Real Estate Auctioneer local directory optimization and search engine visibility case study',
-    category: 'Zero-to-One Local SEO',
+    category: 'Zero-to-One SEO',
     filterGroup: 'seo',
     metric: 'Page-1 Local Visibility',
     title: 'Real Estate Auctioneer SEO',
     goal: 'Establish prominent local search visibility from zero online presence for an independent real estate auctioneer.',
     results:
-      'Built clean semantic architecture, structured Schema.org entity markup, and verified local citations—capturing page-one geographic rankings.',
+      'Built clean semantic architecture, structured Schema.org entity markup, and verified local citations capturing page-one geographic rankings.',
+    ctaLabel: 'See AEO, GEO & Local Search',
+    ctaHref: '/services/aeo-geo-ai-search',
   },
 ]
 

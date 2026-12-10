@@ -34,7 +34,7 @@ export function BlogDirectory({ posts, categories }: BlogDirectoryProps) {
       <div
         role="tablist"
         aria-label="Filter articles by topic"
-        className="flex gap-2 overflow-x-auto pb-2 md:flex-wrap md:overflow-visible"
+        className="lh-tab-scroll flex gap-2 overflow-x-auto pb-1 md:flex-wrap md:overflow-visible"
       >
         {['All', ...categories].map((cat) => {
           const active = activeCategory === cat
@@ -47,11 +47,11 @@ export function BlogDirectory({ posts, categories }: BlogDirectoryProps) {
               onClick={() => setActiveCategory(cat)}
               className={
                 active
-                  ? 'shrink-0 rounded-full bg-[#071a2f] px-4 py-2 text-xs font-bold text-white'
-                  : 'shrink-0 rounded-full border border-[#071a2f]/15 bg-white px-4 py-2 text-xs font-semibold text-[#071a2f] hover:border-[#0504aa]'
+                  ? 'min-h-[44px] shrink-0 rounded-full bg-[#071a2f] px-4 py-2 text-xs font-bold text-white md:min-h-[38px]'
+                  : 'min-h-[44px] shrink-0 rounded-full border border-[#071a2f]/18 bg-white px-4 py-2 text-xs font-semibold text-[#071a2f] hover:border-[#0504aa] md:min-h-[38px]'
               }
             >
-              {cat === 'All' ? `All Guides (${posts.length})` : cat}
+              {cat === 'All' ? `All (${posts.length})` : cat}
             </button>
           )
         })}

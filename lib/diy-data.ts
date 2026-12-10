@@ -121,7 +121,7 @@ export const diyData: Record<string, DIYGuideData> = {
   'clean-phone-number': {
     slug: 'clean-phone-number',
     heroImageKey: 'diy-clean-phone-number',
-    metaTitle: 'How to Fix Spam Likely Phone Number & Call Tracking | Lion Heart',
+    metaTitle: 'Fix Spam Likely Phone Numbers & Call Tracking | Lion Heart',
     metaDesc:
       'Remove T-Mobile, Verizon & AT&T Spam Likely flags via FreeCallerRegistry and configure clean Twilio inbound call tracking with whisper prompts.',
     tagline: 'DIY PHONE REPUTATION // CALLER ID & TRACKING SOP',
@@ -289,7 +289,7 @@ export const diyData: Record<string, DIYGuideData> = {
   'keyword-research': {
     slug: 'keyword-research',
     heroImageKey: 'diy-keyword-research',
-    metaTitle: 'How to Outsource High-Intent Keyword Research | Lion Heart DIY',
+    metaTitle: 'Outsource High-Intent Keyword Research | Lion Heart DIY',
     metaDesc:
       'Extract high-converting commercial keywords and AI buyer questions using Semrush/Ahrefs exports without paying $1,000 agency research markups.',
     tagline: 'DIY KEYWORD & AEO RESEARCH // COMMERCIAL INTENT',
@@ -456,7 +456,7 @@ export const diyData: Record<string, DIYGuideData> = {
   'local-ads-video': {
     slug: 'local-ads-video',
     heroImageKey: 'diy-local-ads-video',
-    metaTitle: 'DIY Google Local Service Ads (LSA) & Video Guide | Lion Heart',
+    metaTitle: 'DIY Google Local Service Ads & Video Guide | Lion Heart',
     metaDesc:
       'Set up Google Guaranteed Local Service Ads (pay-per-lead) directly and commission crisp commercial spokesperson videos without $5,000 markups.',
     tagline: 'DIY PAID LEADS & VIDEO // GOOGLE GUARANTEED LSA',
@@ -626,7 +626,7 @@ export const diyData: Record<string, DIYGuideData> = {
     heroImageKey: 'diy-on-page',
     metaTitle: 'DIY On-Page SEO, Headings & Schema Checklist | Lion Heart',
     metaDesc:
-      'Audit and fix every on-page SEO signal Semrush, Ahrefs & Google inspect: unique titles, single H1, high text-to-HTML ratio, internal links & JSON-LD.',
+      'Audit every on-page SEO signal Semrush, Ahrefs & Google inspect: unique titles, single H1, high text-to-HTML ratio, internal links & JSON-LD.',
     tagline: 'DIY ON-PAGE SEO // TECHNICAL & CONTENT CHECKLIST',
     h1: 'How to Outsource & Audit On-Page SEO Optimization',
     lead: 'Master the exact on-page signals that make Google Search Console, Bing Webmaster Tools, Semrush, and Ahrefs turn 100% green—without paying $800/page agency markups.',
@@ -648,7 +648,7 @@ export const diyData: Record<string, DIYGuideData> = {
         number: '02',
         title: 'Enforce Clean H1 → H2 → H3 Semantic Heading Hierarchy',
         description:
-          'Use strictly one <h1> tag per page declaring the primary topic. Organize major sections under clear <h2> tags—including question-phrased headings that directly answer buyer questions for Answer Engine Optimization (AEO)—and nest sub-points cleanly under <h3> tags.',
+          'Use strictly one H1 heading per page declaring the primary topic. Organize major sections under clear H2 headings (including question-phrased headings that directly answer buyer questions for Answer Engine Optimization) and nest sub-points cleanly under H3 headings.',
       },
       {
         number: '03',
@@ -669,7 +669,7 @@ export const diyData: Record<string, DIYGuideData> = {
     legiitLink: 'https://www.legiit.com/services/seo/on-page',
     checklist: [
       'Unique <title> (40–60 chars) and meta description (125–155 chars) with zero site-wide duplicates.',
-      'Strictly one <h1> tag per page and logical <h2> / <h3> heading outline including AEO buyer questions.',
+      'Strictly one H1 tag per page and logical H2 / H3 heading outline including AEO buyer questions.',
       'Self-referencing HTTPS canonical tag matches live URL with zero redirect chains or 404 internal links.',
       'Visible copy exceeds 800 words of authentic human prose with raw text-to-HTML ratio comfortably above 12%.',
       'At least 3 contextual internal links connecting to parent service hubs, local pages, and supporting guides.',

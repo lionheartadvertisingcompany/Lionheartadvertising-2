@@ -54,7 +54,7 @@ const tiers = [
       '100/100 Core Web Vitals Next.js Web Architecture',
       'Named ChatGPT, Perplexity & Gemini Citation Schema',
       'Automated On-Page SEO, AEO, GEO & llms.txt',
-      '100% Guaranteed ROI • Zero Lock-In Contract',
+      'Month-to-Month Accountability • Zero Lock-In',
     ],
   },
   {
@@ -81,30 +81,30 @@ export function Economics() {
           <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
             03 — THE ECONOMICS // NJ &amp; FL MARKET RECONNAISSANCE
           </p>
-          <h2 className="mt-3 text-balance text-4xl font-bold leading-tight tracking-tight text-[#0504aa] sm:text-5xl">
-            See What Local Competitors Charge—And Why Smart Owners Switch to Lion Heart.
+          <h2 className="mt-3 text-balance text-3xl font-extrabold leading-tight tracking-tight text-[#071a2f] sm:text-5xl">
+            See What Local Competitors Charge and Why Smart Owners Switch.
           </h2>
-          <p className="mt-5 text-pretty text-lg leading-relaxed text-[#0b3655]/85">
+          <p className="mt-5 text-pretty text-lg leading-relaxed text-[#3f5368]">
             We benchmarked agency pricing across{' '}
-            <strong className="text-[#0b3655]">Monmouth County, NJ</strong> and{' '}
-            <strong className="text-[#0b3655]">Palm Beach County, FL</strong>. When AI
+            <strong className="text-[#071a2f]">Monmouth County, NJ</strong> and{' '}
+            <strong className="text-[#071a2f]">Palm Beach County, FL</strong>. When AI
             automates the repetitive technical heavy lifting, your budget stops
             leaking into bloated retainers.
           </p>
         </div>
 
-        <div className="mt-14 grid gap-6 lg:grid-cols-3">
-          <div className="rounded-2xl border border-[#0b3655]/15 bg-[#f6f7f9] p-7">
-            <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#0b3655]/60">
+        <div className="mt-12 grid items-stretch gap-6 lg:grid-cols-3">
+          <div className="flex h-full flex-col rounded-2xl border border-[#071a2f]/12 bg-[#f5f7fb] p-7">
+            <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#3f5368]">
               Legacy Red Bank / Boca Agencies
             </p>
-            <p className="mt-4 text-3xl font-bold tracking-tight text-[#0b3655]/70 line-through decoration-red-600/70">
-              $5,000–$15,000<span className="text-base font-normal">/mo</span>
+            <p className="mt-4 whitespace-nowrap text-3xl font-extrabold tracking-tight text-[#071a2f]/75 line-through decoration-red-600/70">
+              $5k–$15k<span className="text-base font-normal">/mo</span>
             </p>
-            <p className="mt-1 text-xs font-medium text-red-600">
+            <p className="mt-1 text-xs font-medium text-red-700">
               + $20,000 Minimum Web Builds &amp; 12-Mo Lock-In
             </p>
-            <ul className="mt-7 space-y-3.5 text-sm text-[#0b3655]/80">
+            <ul className="mt-7 flex-1 space-y-3.5 text-sm text-[#3f5368]">
               {legacyAgency.map((item) => (
                 <li key={item} className="flex items-start gap-2.5">
                   <span aria-hidden="true" className="font-bold text-red-600">✕</span>
@@ -114,17 +114,17 @@ export function Economics() {
             </ul>
           </div>
 
-          <div className="rounded-2xl border border-[#0b3655]/15 bg-[#f6f7f9] p-7">
+          <div className="flex h-full flex-col rounded-2xl border border-[#071a2f]/12 bg-[#f5f7fb] p-7">
             <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
               Piecemeal AEO &amp; Tool Vendors
             </p>
-            <p className="mt-4 text-3xl font-bold tracking-tight text-[#0b3655]/80 line-through decoration-[#ec7834]">
-              $2,500–$7,000<span className="text-base font-normal">/mo</span>
+            <p className="mt-4 whitespace-nowrap text-3xl font-extrabold tracking-tight text-[#071a2f]/80 line-through decoration-[#ec7834]">
+              $2.5k–$7k<span className="text-base font-normal">/mo</span>
             </p>
             <p className="mt-1 text-xs font-medium text-[#8c742b]">
               + $1,500 Audit Fees &amp; 4 Separate Subscriptions
             </p>
-            <ul className="mt-7 space-y-3.5 text-sm text-[#0b3655]/80">
+            <ul className="mt-7 flex-1 space-y-3.5 text-sm text-[#3f5368]">
               {fragmentedVendors.map((item) => (
                 <li key={item} className="flex items-start gap-2.5">
                   <span aria-hidden="true" className="font-bold text-[#ec7834]">✕</span>
@@ -134,23 +134,23 @@ export function Economics() {
             </ul>
           </div>
 
-          <div className="relative rounded-2xl border-2 border-[#0504aa] bg-gradient-to-b from-[#0b3655] to-[#0504aa] p-7 text-white shadow-xl">
+          <div className="relative flex h-full flex-col rounded-2xl border-2 border-[#0504aa] bg-gradient-to-b from-[#071a2f] to-[#0b3655] p-7 text-white shadow-xl">
             <span className="absolute -top-3.5 right-6 rounded-full bg-[#ec7834] px-3.5 py-1 font-mono text-[0.68rem] font-bold uppercase tracking-wider text-white shadow">
-              100% Guaranteed ROI
+              Month-to-Month ROI
             </span>
-            <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#dd9933]">
+            <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#f3c15b]">
               The Lion Heart Max Mode Model
             </p>
-            <p className="mt-4 text-3xl font-bold tracking-tight text-white">
+            <p className="mt-4 whitespace-nowrap text-3xl font-extrabold tracking-tight text-white">
               From $499<span className="text-base font-normal text-white/80">/mo</span>
             </p>
-            <p className="mt-1 text-xs font-semibold text-[#dd9933]">
+            <p className="mt-1 text-xs font-semibold text-[#f3c15b]">
               Month-to-Month • Zero Lock-In • All-In-One AI Stack
             </p>
-            <ul className="mt-7 space-y-3.5 text-sm font-medium text-white">
+            <ul className="mt-7 flex-1 space-y-3.5 text-sm font-medium text-white">
               {lionheartMax.map((item) => (
                 <li key={item} className="flex items-start gap-2.5">
-                  <span aria-hidden="true" className="font-bold text-[#dd9933]">✓</span>
+                  <span aria-hidden="true" className="font-bold text-[#f3c15b]">✓</span>
                   <span>{item}</span>
                 </li>
               ))}
@@ -163,7 +163,7 @@ export function Economics() {
             <span className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
               TRANSPARENT MONTH-TO-MONTH TIERS
             </span>
-            <h3 className="mt-2 text-3xl font-bold tracking-tight text-[#0504aa] sm:text-4xl">
+            <h3 className="mt-2 text-3xl font-extrabold tracking-tight text-[#071a2f] sm:text-4xl">
               No Hidden Retainers. Choose Your Growth Velocity.
             </h3>
           </div>

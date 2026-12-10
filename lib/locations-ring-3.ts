@@ -195,7 +195,7 @@ export const ringThreeLocations: GeoLocationData[] = [
       'Automotive Repair, Dealerships & Commercial Fleet Services Along Route 9',
       'Home Remodeling, Kitchen/Bath & Custom Builders Serving 07731',
     ],
-    metaTitle: 'Howell NJ SEO, AEO, Web Design & AI Voice Agency | Lion Heart',
+    metaTitle: 'Howell NJ SEO, AEO & AI Voice Agency | Lion Heart',
     metaDesc:
       'Grow your Howell Township (07731), NJ business with 25-mile Local SEO, AEO, GEO, Next.js websites & 24/7 AI Voice call capture from $499/mo.',
     h1: 'Howell Township, NJ (07731) SEO, AEO, GEO & 24/7 AI Voice Agency',
@@ -617,7 +617,7 @@ export const ringThreeLocations: GeoLocationData[] = [
     ],
     metaTitle: 'Staten Island NY SEO, AEO & AI Agency | Lion Heart',
     metaDesc:
-      'Just across Raritan Bay from Atlantic Highlands—Local SEO, AEO, GEO, 100/100 Next.js web design & 24/7 bilingual AI Voice for Staten Island NY from $499/mo.',
+      'Across Raritan Bay from Atlantic Highlands—Local SEO, AEO, GEO, Next.js web design & 24/7 bilingual AI Voice for Staten Island NY from $499/mo.',
     h1: 'Staten Island, NY SEO, AEO, GEO & 24/7 AI Voice Agency',
     eyebrow: 'RING 3 // ACROSS RARITAN BAY & OUTERBRIDGE CORRIDOR (10301–10314)',
     heroLead:

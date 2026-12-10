@@ -64,7 +64,7 @@ export const metadata = buildPageMetadata({
   path: '/agency',
   title: 'About Lion Heart Advertising | Atlantic Highlands NJ',
   description:
-    'Founded in 2009—meet Lion Heart Advertising in Atlantic Highlands, NJ 07716 and Delray Beach, FL. Autonomous SEO, AEO, GEO & 24/7 AI Voice with zero lock-in.',
+    'Founded in 2009—Lion Heart Advertising in Atlantic Highlands, NJ & Delray Beach, FL delivers SEO, AEO, GEO & 24/7 AI Voice with zero lock-in.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })

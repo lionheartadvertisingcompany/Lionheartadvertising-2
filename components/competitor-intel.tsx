@@ -65,9 +65,9 @@ const aiWeapons = [
 
 const principles = [
   {
-    num: '15+',
-    title: '15+ Years Industry Experience',
-    desc: 'Battle-tested advertising veterans combining 15+ years of direct-response mastery with modern AI automation.',
+    num: '17+',
+    title: '17+ Years Operating History',
+    desc: 'Founded in July 2009, combining direct-response advertising mastery with modern AI automation.',
   },
   {
     num: '50+',
@@ -76,7 +76,7 @@ const principles = [
   },
   {
     num: 'A+',
-    title: 'Creative & Professional',
+    title: 'Creative & Technical Rigor',
     desc: 'High-contrast brand authority paired with precision technical execution that commands trust immediately.',
   },
   {
@@ -86,8 +86,8 @@ const principles = [
   },
   {
     num: 'ROI',
-    title: '100% Guaranteed ROI',
-    desc: 'Marketing must generate measurable profit. Every campaign is engineered around lowering your CPA and compounding ROI.',
+    title: 'Month-to-Month ROI Accountability',
+    desc: 'Marketing must generate measurable profit. Every campaign is built around lowering your CPA and booking live calls.',
   },
 ]
 
@@ -95,20 +95,20 @@ export function CompetitorIntel() {
   return (
     <section
       id="max-arsenal"
-      className="border-b border-[#0504aa]/15 bg-[#f4f4f4] py-20 lg:py-28"
+      className="lh-section-tint"
     >
-      <div className="mx-auto max-w-6xl px-4 sm:px-6">
+      <div className="lh-wrap">
         <div className="max-w-3xl">
-          <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
+          <p className="lh-eyebrow">
             MAX MODE ARSENAL // CLOSING EVERY COMPETITOR GAP
           </p>
-          <h2 className="mt-3 text-balance text-4xl font-bold leading-tight tracking-tight text-[#0504aa] sm:text-5xl">
-            Everything Local AI &amp; Legacy Agencies Charge Extra For—Unified in One Engine.
+          <h2 className="mt-3 text-balance text-3xl font-extrabold leading-tight tracking-tight text-[#071a2f] sm:text-5xl">
+            Everything Local AI &amp; Legacy Agencies Charge Extra For. Unified in One Engine.
           </h2>
-          <p className="mt-5 text-pretty text-lg leading-relaxed text-[#0b3655]/85">
+          <p className="mt-5 text-pretty text-lg leading-relaxed text-[#3f5368]">
             We audited every AI and digital agency from{' '}
-            <strong className="text-[#0b3655]">Atlantic Highlands &amp; Red Bank, NJ</strong> to{' '}
-            <strong className="text-[#0b3655]">Delray Beach &amp; Boca Raton, FL</strong>.
+            <strong className="text-[#071a2f]">Atlantic Highlands &amp; Red Bank, NJ</strong> to{' '}
+            <strong className="text-[#071a2f]">Delray Beach &amp; Boca Raton, FL</strong>.
             Instead of piecing together separate vendors for web design, AEO audits,
             and AI voice receptionists, Lion Heart gives you the entire autonomous
             stack under one roof.

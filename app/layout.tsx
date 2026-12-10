@@ -40,6 +40,13 @@ export const metadata: Metadata = {
   authors: [{ name: 'Lion Heart Advertising', url: `${siteUrl}/agency` }],
   creator: 'Lion Heart Advertising',
   publisher: 'Lion Heart Advertising',
+  alternates: {
+    types: {
+      'application/rss+xml': [
+        { url: `${siteUrl}/rss.xml`, title: 'Lion Heart Advertising Strategy Blog RSS Feed' },
+      ],
+    },
+  },
   verification: {
     google: process.env.NEXT_PUBLIC_GSC_VERIFICATION || undefined,
     other: process.env.NEXT_PUBLIC_BING_VERIFICATION
@@ -184,78 +191,6 @@ const structuredData = {
         { '@type': 'AdministrativeArea', name: 'Staten Island, NY' },
         { '@type': 'AdministrativeArea', name: 'Palm Beach County, FL' },
         { '@type': 'AdministrativeArea', name: 'Broward County, FL' },
-      ],
-      department: [
-        {
-          '@type': 'LocalBusiness',
-          '@id': `${siteUrl}/#delray-hub`,
-          name: 'Lion Heart Advertising — Delray Beach Hub',
-          description:
-            'South Florida SEO, AEO, GEO, Next.js web design, and 24/7 bilingual AI Voice hub serving Palm Beach and North Broward Counties.',
-          telephone: '+1-732-757-4841',
-          priceRange: '$$',
-          openingHoursSpecification: [
-            {
-              '@type': 'OpeningHoursSpecification',
-              dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-              opens: '09:00',
-              closes: '17:00',
-            },
-          ],
-          contactPoint: {
-            '@type': 'ContactPoint',
-            telephone: '+1-732-757-4841',
-            contactType: 'sales',
-            areaServed: 'US',
-            availableLanguage: ['English', 'Spanish'],
-          },
-          geo: { '@type': 'GeoCoordinates', latitude: 26.4465, longitude: -80.0956 },
-          address: {
-            '@type': 'PostalAddress',
-            streetAddress: '2235 Spring Harbor Drive',
-            addressLocality: 'Delray Beach',
-            addressRegion: 'FL',
-            postalCode: '33445',
-            addressCountry: 'US',
-          },
-        },
-        {
-          '@type': 'LocalBusiness',
-          '@id': `${siteUrl}/#newark-hub`,
-          name: 'Lion Heart Advertising — Newark Metro Office',
-          description:
-            'Northern New Jersey metro office supporting B2B SEO, AEO, GEO, and AI voice automation.',
-          telephone: '+1-732-757-4841',
-          priceRange: '$$',
-          openingHoursSpecification: [
-            {
-              '@type': 'OpeningHoursSpecification',
-              dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-              opens: '09:00',
-              closes: '17:00',
-            },
-          ],
-          contactPoint: {
-            '@type': 'ContactPoint',
-            telephone: '+1-732-757-4841',
-            contactType: 'sales',
-            areaServed: 'US',
-            availableLanguage: ['English', 'Spanish'],
-          },
-          address: {
-            '@type': 'PostalAddress',
-            streetAddress: '86 Bloomfield Ave',
-            addressLocality: 'Newark',
-            addressRegion: 'NJ',
-            postalCode: '07104',
-            addressCountry: 'US',
-          },
-        },
-      ],
-      makesOffer: [
-        { '@type': 'Offer', name: 'AI Voice & Local Map Pack Rescue Plan', price: '499.00', priceCurrency: 'USD' },
-        { '@type': 'Offer', name: 'Autonomous SEO + AEO + GEO Growth Engine', price: '995.00', priceCurrency: 'USD' },
-        { '@type': 'Offer', name: '14-Day Next.js + AEO Launch Sprint (One-Time Build)', price: '1995.00', priceCurrency: 'USD' },
       ],
     },
   ],

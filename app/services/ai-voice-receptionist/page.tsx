@@ -125,7 +125,7 @@ export default function AiVoiceReceptionistPage() {
           secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
         />
 
-        <section className="lh-section-tint">
+        <section id="ai-voice-demos" className="lh-section-tint">
           <div className="lh-wrap space-y-10">
             <AiVoiceSimulator />
             <MissedCallCalculator />

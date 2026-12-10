@@ -29,7 +29,7 @@ export const flRingTwoLocations: GeoLocationData[] = [
     ],
     metaTitle: 'Deerfield Beach & Lighthouse Point FL SEO | Lion Heart',
     metaDesc:
-      'Local SEO, ChatGPT GEO & bilingual AI Voice for Deerfield Beach (33441, 33442) & Lighthouse Point (33064) along Hillsboro Blvd & US-1 from $499/mo.',
+      'Local SEO, ChatGPT GEO & bilingual AI Voice for Deerfield Beach (33441) & Lighthouse Point (33064) along Hillsboro Blvd & US-1 from $499/mo.',
     h1: 'Deerfield Beach & Lighthouse Point, FL SEO, AEO, GEO & AI Voice',
     eyebrow: 'NORTH BROWARD GATEWAY // 11 MILES FROM OUR DELRAY BEACH HUB',
     heroLead:
@@ -335,7 +335,7 @@ export const flRingTwoLocations: GeoLocationData[] = [
     ],
     metaTitle: 'Wellington & Royal Palm Beach FL SEO & GEO | Lion Heart',
     metaDesc:
-      'Luxury equestrian, estate trades, medical & local SEO, AEO, GEO & 24/7 AI concierge across Wellington (33414, 33449) & Royal Palm Beach from $499/mo.',
+      'Luxury equestrian, estate trades, medical & local SEO, AEO, GEO & 24/7 AI concierge across Wellington (33414) & Royal Palm Beach from $499/mo.',
     h1: 'Wellington & Royal Palm Beach, FL Luxury SEO, GEO & 24/7 AI Concierge',
     eyebrow: 'EQUESTRIAN CAPITAL & WEST PALM BEACH COUNTY // 15 MILES FROM FL HUB',
     heroLead:
@@ -540,7 +540,7 @@ export const flRingTwoLocations: GeoLocationData[] = [
     ],
     metaTitle: 'West Palm Beach & Palm Beach FL SEO & GEO | Lion Heart',
     metaDesc:
-      'Enterprise & local SEO, ChatGPT GEO, Next.js web design & 24/7 AI Voice for West Palm Beach (33401), Wall Street South & Worth Ave (33480) from $499/mo.',
+      'Enterprise & local SEO, ChatGPT GEO, Next.js web design & 24/7 AI Voice for West Palm Beach (33401), Wall Street South & Worth Ave from $499/mo.',
     h1: 'West Palm Beach & Palm Beach, FL Enterprise SEO, AEO, GEO & AI Voice',
     eyebrow: 'WALL STREET SOUTH & WORTH AVE // 18 MILES FROM OUR DELRAY HUB',
     heroLead:

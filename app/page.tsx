@@ -44,6 +44,16 @@ const homePageSchema = {
       speakable: buildSpeakableSchema(['h1', '#monmouth-guide p:first-of-type', '#monmouth-guide blockquote']),
     },
     buildImageObjectSchema('hero-home', SITE_URL),
+    {
+      '@type': 'OfferCatalog',
+      '@id': `${SITE_URL}/#offers`,
+      name: 'Lion Heart Advertising Month-to-Month & Sprint Pricing',
+      itemListElement: [
+        { '@type': 'Offer', name: 'AI Voice & Local Map Pack Rescue Plan', price: '499.00', priceCurrency: 'USD' },
+        { '@type': 'Offer', name: 'Autonomous SEO + AEO + GEO Growth Engine', price: '995.00', priceCurrency: 'USD' },
+        { '@type': 'Offer', name: '14-Day Next.js + AEO Launch Sprint (One-Time Build)', price: '1995.00', priceCurrency: 'USD' },
+      ],
+    },
   ],
 }
 

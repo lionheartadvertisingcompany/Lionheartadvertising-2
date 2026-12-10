@@ -16,7 +16,7 @@ export const metadata: Metadata = buildPageMetadata({
   path: '/industries',
   title: 'AI-Driven Marketing & Automation for Service Industries',
   description:
-    'Autonomous SEO, AEO, GEO, Next.js web architecture & 24/7 bilingual AI Voice built for 12 high-LTV service niches across NJ, South Florida & nationwide.',
+    'Autonomous SEO, AEO, GEO, Next.js web builds & 24/7 bilingual AI Voice built for 12 high-LTV service niches across NJ, South FL & nationwide.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })

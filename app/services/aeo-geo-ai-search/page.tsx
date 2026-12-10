@@ -14,7 +14,7 @@ export const metadata: Metadata = buildPageMetadata({
   path: '/services/aeo-geo-ai-search',
   title: 'AEO, GEO & ChatGPT Citation Optimization | Lion Heart',
   description:
-    'Rank inside ChatGPT, Perplexity, Gemini & Google AI Overviews. Automated AEO, GEO, Schema & llms.txt for Atlantic Highlands NJ & FL from $995/mo.',
+    'Rank inside ChatGPT, Perplexity, Gemini & Google AI Overviews. Automated AEO, GEO, Schema & llms.txt for NJ & South FL from $995/mo.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
