@@ -3,6 +3,15 @@ import type { Metadata } from 'next'
 export const SITE_URL = 'https://lionheartadvertising.com'
 export const DEFAULT_OG_IMAGE = '/assets/og-share.jpg'
 
+export function buildSpeakableSchema(
+  cssSelectors: string[] = ['h1', '.lh-prose p:first-of-type', '.lh-prose blockquote'],
+) {
+  return {
+    '@type': 'SpeakableSpecification',
+    cssSelector: cssSelectors,
+  }
+}
+
 interface PageSeoOptions {
   path: string
   title: string

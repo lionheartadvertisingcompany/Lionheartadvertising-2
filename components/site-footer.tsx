@@ -12,7 +12,7 @@ const columns = [
       { label: 'AEO, GEO & ChatGPT Search', href: '/services/aeo-geo-ai-search' },
       { label: '12 AI Service Industries', href: '/industries' },
       { label: 'Next.js Web Development', href: '/services/web-development' },
-      { label: 'All 10 Agency Services', href: '/services' },
+      { label: 'All 14 Agency Services', href: '/services' },
     ],
   },
   {
@@ -22,16 +22,16 @@ const columns = [
       { label: 'Red Bank & Monmouth NJ', href: '/locations/red-bank-nj' },
       { label: 'Delray Beach (FL Hub)', href: '/locations/delray-beach-fl' },
       { label: 'Boca Raton & Boynton FL', href: '/locations/boca-raton-fl' },
-      { label: 'All 24 NJ & FL Area Guides', href: '/locations' },
+      { label: 'All 32 NJ & FL Area Guides', href: '/locations' },
     ],
   },
   {
     heading: 'Resources & Proof',
     links: [
-      { label: '20 Strategy Blog Guides', href: '/blog' },
+      { label: 'Compare Agencies & Pricing', href: '/compare' },
       { label: 'Client Case Studies', href: '/showcase' },
+      { label: '20 Strategy Blog Guides', href: '/blog' },
       { label: 'DIY Outsourcing SOPs', href: '/diy' },
-      { label: 'Agency & Q&A Help Center', href: '/qa' },
       { label: 'Free Strategy Audit', href: '/contact' },
     ],
   },

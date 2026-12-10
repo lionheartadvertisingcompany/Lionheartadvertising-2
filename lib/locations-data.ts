@@ -1,5 +1,6 @@
 import { ringOneLocations } from './locations-ring-1'
 import { ringTwoLocations } from './locations-ring-2'
+import { ringThreeLocations } from './locations-ring-3'
 import { flRingOneLocations } from './locations-fl-ring-1'
 import { flRingTwoLocations } from './locations-fl-ring-2'
 import type { GeoLocationData } from './locations-types'
@@ -9,6 +10,7 @@ export type { GeoLocationData, LocationFaq, LocationRegion, LocationSection } fr
 export const atlanticHighlandsLocations: GeoLocationData[] = [
   ...ringOneLocations,
   ...ringTwoLocations,
+  ...ringThreeLocations,
 ].map((loc) => ({ ...loc, region: loc.region ?? 'nj' }))
 
 export const delrayBeachLocations: GeoLocationData[] = [

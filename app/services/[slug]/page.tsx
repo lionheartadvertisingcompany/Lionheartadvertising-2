@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { servicesData, allServicesSummary } from '@/lib/services-data'
 import { blogPostsBySlug } from '@/lib/blog-data'
@@ -60,6 +60,17 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
   const structuredData = {
     '@context': 'https://schema.org',
     '@graph': [
+      {
+        '@type': 'WebPage',
+        '@id': `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: service.h1,
+        description: service.metaDesc,
+        isPartOf: { '@id': `${SITE_URL}/#website` },
+        about: { '@id': `${pageUrl}#service` },
+        primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        speakable: buildSpeakableSchema(['h1', 'aside p', '.lh-prose p:first-of-type']),
+      },
       {
         '@type': 'Service',
         '@id': `${pageUrl}#service`,

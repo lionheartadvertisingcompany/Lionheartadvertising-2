@@ -733,6 +733,334 @@ export const servicesData: Record<string, ServiceData> = {
     relatedDiySlugs: ['keyword-research', 'on-page', 'write-press-release'],
     relatedLocationSlugs: ['atlantic-highlands-nj', 'red-bank-nj', 'middletown-nj'],
   },
+
+  'social-media-marketing': {
+    slug: 'social-media-marketing',
+    heroImageKey: 'hero-social-media',
+    metaTitle: 'Social Media Management & Paid Social NJ | Lion Heart',
+    metaDesc:
+      'Done-for-you social media management, Meta & LinkedIn Paid Social, and short-form Reels engineered for measurable local leads across Monmouth NJ & South FL.',
+    tagline: 'PAID & ORGANIC SOCIAL // META • LINKEDIN • REELS',
+    h1: 'Social Media Management, Paid Social & Short-Form Reels',
+    lead: 'Turn scroll-stopping local Reels, targeted Meta Lead Ads, and LinkedIn B2B campaigns into booked appointments—not vanity likes that never pay payroll.',
+    directAnswer:
+      'Lion Heart Advertising delivers ROI-tracked social media management, Meta (Facebook & Instagram) Paid Social, LinkedIn B2B acquisition, and vertical short-form video Reels across Atlantic Highlands, Monmouth County NJ, and Delray Beach FL—integrated directly with fast Next.js landing pages and <30-second AI speed-to-lead follow-up.',
+    startingPrice: 'Custom & Bundled Plans',
+    paragraphs: [
+      'Across Red Bank, Asbury Park, Holmdel, Middletown, Freehold, and Delray Beach, local restaurants, med-spas, contractors, dental clinics, and B2B brands often start their marketing journey with social media. Yet most social media retainers burn $2,000 to $4,500/month publishing generic stock Canva templates that generate zero tracked phone calls or calendar bookings.',
+      'We treat social media as a direct-response customer acquisition and local trust channel. Every short-form vertical video, before-and-after project showcase, community spotlight, and paid Meta or LinkedIn ad connects cleanly to fast Next.js conversion pages, GA4 event tracking, and instant automated follow-up.',
+      'Better yet, when a prospect taps a Facebook or Instagram Lead Ad at 8:00 PM, our outbound AI Speed-to-Lead and under-60-second SMS workflows engage them immediately—multiplying paid social close rates without bloating your payroll.',
+    ],
+    subServices: [
+      {
+        badge: 'PAID SOCIAL',
+        title: 'Hyper-Local Meta (Facebook & Instagram) Lead Ads',
+        description:
+          'Zip-code and radius-targeted Meta acquisition and retargeting campaigns engineered around Cost Per Qualified Lead and closed revenue.',
+      },
+      {
+        badge: 'SHORT-FORM VIDEO',
+        title: 'Vertical Reels, YouTube Shorts & Local Proof Cuts',
+        description:
+          '3-second hook scripting, direct-response editing, captioning, and multi-platform distribution built for local hospitality, trades, and clinics.',
+      },
+      {
+        badge: 'B2B PIPELINE',
+        title: 'LinkedIn Executive & B2B Demand Generation',
+        description:
+          'Decision-maker targeting and founder thought leadership built for Bell Works Holmdel, Red Bank, Metropark, and Boca Raton B2B teams.',
+      },
+      {
+        badge: 'RETARGETING',
+        title: 'Omnichannel Visitor & Estimate Retargeting',
+        description:
+          'Stay visible in front of high-intent searchers who visited your site via Google or ChatGPT until they are ready to book.',
+      },
+      {
+        badge: 'SPEED-TO-LEAD',
+        title: 'Instant <30s AI Callback on Social Form Leads',
+        description:
+          'Social leads go cold in five minutes. Automated instant voice and SMS follow-up turns Meta form fills into confirmed calendar bookings.',
+      },
+      {
+        badge: 'ATTRIBUTION',
+        title: 'Closed-Loop CPA & Revenue Reporting',
+        description:
+          'Clean pixel, Conversions API (CAPI), and call tracking tying every paid social dollar directly to booked jobs rather than vanity reach.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How is Lion Heart’s social media marketing different from vanity posting retainers?',
+        answer:
+          'We never bill $3,000/month just to post stock graphics three times a week. Every social asset and paid Meta/LinkedIn campaign connects to sub-second Next.js landing pages, Conversions API attribution, and instant SMS/AI follow-up so you see real Cost Per Acquisition.',
+      },
+      {
+        question: 'Which industries see the fastest ROI from Meta Ads and short-form video in Monmouth County?',
+        answer:
+          'Med-spas, dental practices, restaurants, gyms, remodeling and roofing contractors, and real estate teams across Red Bank, Holmdel, Middletown, Asbury Park, and Delray Beach consistently see rapid bookings when visual proof pairs with under-60-second lead follow-up.',
+      },
+      {
+        question: 'Do we keep full ownership of our Meta Ad Account, Pixel, and creative files?',
+        answer:
+          'Yes, 100%. Every ad account, Business Manager asset, audience list, and raw video file remains strictly under your company’s ownership with month-to-month flexibility.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'short-form-commercial-video-ads-that-actually-convert',
+      'what-is-lead-generation-comprehensive-guide',
+      'measuring-lead-generation-effectiveness-metrics-guide',
+    ],
+    relatedServiceSlugs: ['video-production', 'digital-marketing', 'ai-voice-receptionist'],
+    relatedDiySlugs: ['local-ads-video', 'lead-generation', 'image-optimization'],
+    relatedLocationSlugs: ['red-bank-nj', 'asbury-park-ocean-township-nj', 'freehold-manalapan-nj'],
+  },
+
+  'bilingual-hispanic-marketing': {
+    slug: 'bilingual-hispanic-marketing',
+    heroImageKey: 'hero-bilingual-marketing',
+    metaTitle: 'Bilingual Hispanic Marketing NJ & FL | Lion Heart',
+    metaDesc:
+      'Capture English & Spanish buyers across Monmouth, Middlesex, Newark NJ & South FL with bilingual SEO, Ads, landing pages & 24/7 EN/ES AI Voice.',
+    tagline: 'ENGLISH & SPANISH GROWTH // NJ METRO & SOUTH FLORIDA',
+    h1: 'Bilingual & Hispanic Digital Marketing (English / Spanish)',
+    lead: 'Capture underserved Spanish-speaking and bilingual homeowners, patients, and B2B buyers across Central NJ and South Florida with culturally fluent SEO, paid ads, and 24/7 EN/ES AI voice intake.',
+    directAnswer:
+      'Lion Heart Advertising delivers complete English and Spanish digital marketing—bilingual Local SEO, Google/Meta Ads, culturally authentic Spanish landing pages, and native bilingual 24/7 AI Voice & SMS intake—for businesses across Long Branch, Asbury Park, New Brunswick, Freehold, Newark NJ, and Delray Beach / Palm Beach FL.',
+    startingPrice: 'From $499/mo (Voice) • Custom Campaigns',
+    paragraphs: [
+      'Across Long Branch, Asbury Park, Red Bank, Keyport, Freehold, Perth Amboy, New Brunswick, Elizabeth, Newark, and our entire South Florida Delray Beach / Lake Worth / Boynton Beach corridor, bilingual and Spanish-speaking households represent one of the fastest-growing, highest-loyalty buyer segments—yet 90% of local businesses ignore them completely or rely on awkward machine-translated pages.',
+      'Even when a company runs Spanish ads, the funnel breaks the moment a prospect calls the front desk and hits an English-only voicemail. Lion Heart solves both halves simultaneously: authentic English/Spanish search and ad visibility paired with our native bilingual 24/7 AI Voice Receptionist and <60-second SMS text-back.',
+      'Because Spanish commercial keywords across Google Search, Google Maps, and Meta Ads typically carry 25–45% lower Cost Per Click than English-only terms, early movers lock in dominant local market share at dramatically lower Cost Per Acquisition.',
+    ],
+    subServices: [
+      {
+        badge: 'BILINGUAL VOICE',
+        title: '24/7 Native English & Spanish AI Receptionist',
+        description:
+          'Automatically detects English or Spanish mid-call without clunky phone trees—qualifying leads in Spanish and delivering clean English CRM summaries to your team.',
+      },
+      {
+        badge: 'SPANISH SEO',
+        title: 'Culturally Fluent Spanish Local SEO & AEO',
+        description:
+          'Proper hreflang structure, authentic Spanish commercial keyword targeting, and bilingual Google Business Profile optimization across NJ and FL.',
+      },
+      {
+        badge: 'LOWER-CPC ADS',
+        title: 'Bilingual Google Search, LSA & Meta Campaigns',
+        description:
+          'Capture ready-to-buy Spanish and Spanglish queries at lower CPCs with dedicated conversion landing pages in the buyer’s preferred language.',
+      },
+      {
+        badge: 'SMS RESCUE',
+        title: 'Bilingual <60-Second Missed-Call SMS Follow-Up',
+        description:
+          'Engage Spanish-speaking callers via fluent two-way SMS automatically whenever your team is busy or closed.',
+      },
+      {
+        badge: 'CLINICS & LAW',
+        title: 'High-Trust Medical, Dental & Legal Bilingual Funnels',
+        description:
+          'Purpose-built for personal injury, immigration, family law, dental, urgent care, and home-service leaders across NJ and Palm Beach County.',
+      },
+      {
+        badge: 'REVIEWS',
+        title: 'Bilingual 5-Star Review Generation',
+        description:
+          'Invite satisfied Spanish-speaking customers to leave authentic Google reviews in their own voice—expanding Map Pack relevance across both languages.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which New Jersey and Florida corridors benefit most from Bilingual Digital Marketing?',
+        answer:
+          'In New Jersey, Long Branch, Asbury Park, Red Bank, Freehold, Keyport, Old Bridge, New Brunswick, Edison, Woodbridge, and Newark have massive bilingual buying power. In South Florida, Delray Beach, Lake Worth Beach, Boynton Beach, West Palm Beach, and Pompano Beach see huge ROI lifts from fluent English/Spanish search and phone capture.',
+      },
+      {
+        question: 'Do we need bilingual front-desk staff on payroll before launching Spanish campaigns?',
+        answer:
+          'No. Our $499/month 24/7 Bilingual AI Voice Receptionist and SMS text-back qualify Spanish callers naturally, capture job or appointment scope, book onto your calendar, and text your team a structured English summary instantly.',
+      },
+      {
+        question: 'Why not just drop a free Google Translate widget onto our website?',
+        answer:
+          'Client-side translate widgets do not create indexable Spanish URLs for Google Search or ChatGPT, and literal word-for-word translations destroy buyer trust. Authentic bilingual landing pages, clean hreflang markup, and localized Spanish keyword targeting rank permanently and convert far higher.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'bilingual-ai-receptionist-60-second-missed-call-text-back',
+      'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
+      'local-seo-google-map-pack-20-mile-radius-monmouth-county',
+    ],
+    relatedServiceSlugs: ['ai-voice-receptionist', 'digital-marketing', 'social-media-marketing'],
+    relatedDiySlugs: ['local-seo', 'claim-google-map', 'keyword-research'],
+    relatedLocationSlugs: ['long-branch-nj', 'east-brunswick-new-brunswick-nj', 'delray-beach-fl'],
+  },
+
+  'email-sms-retention': {
+    slug: 'email-sms-retention',
+    heroImageKey: 'hero-email-sms',
+    metaTitle: 'Email, SMS Marketing & Database Reactivation NJ | Lion Heart',
+    metaDesc:
+      'Turn dormant quotes and past clients into booked revenue with automated email lifecycle flows, A2P-compliant SMS & CRM reactivation across NJ & FL.',
+    tagline: 'LIFECYCLE RETENTION // EMAIL • A2P SMS • REACTIVATION',
+    h1: 'Email, SMS Lifecycle & Database Lead Reactivation',
+    lead: 'Your highest-margin revenue is already sitting inside your old estimates and past customer list. Turn dormant contacts into booked jobs on autopilot without buying another ad click.',
+    directAnswer:
+      'Lion Heart Advertising builds automated email newsletters, Klaviyo and GoHighLevel lifecycle flows, A2P-compliant SMS follow-ups, and conversational AI database reactivation campaigns that revive unclosed quotes and past customers across Monmouth County NJ and South Florida.',
+    startingPrice: 'Bundled & Custom Automation Plans',
+    paragraphs: [
+      'Most local service companies, medical practices, and B2B firms spend thousands every month chasing brand-new strangers on Google while sitting on 1,000 to 15,000 past customers and unclosed estimates collecting dust inside a spreadsheet or CRM. Every seasonal shift—spring AC tune-ups, fall roof checks, year-end dental benefits, or quarterly retainers—is predictable repeat revenue left on the table.',
+      'We engineer clean, high-deliverability email and A2P-10DLC-compliant SMS lifecycle engines that chase open estimates automatically, re-engage dormant past buyers with conversational check-ins, and nurture long-cycle prospects until they book.',
+      'Unlike spammy blast tools that wreck sender reputation, every sequence is properly authenticated (SPF, DKIM, DMARC, and A2P 10DLC compliance), written in a natural human voice, and tracked directly to recovered pipeline revenue.',
+    ],
+    subServices: [
+      {
+        badge: 'FAST CASH FLOW',
+        title: 'Conversational CRM Database Reactivation',
+        description:
+          'Targeted SMS and email reactivation sprints that turn dead quotes and 6–24 month old leads into booked calendar appointments within days.',
+      },
+      {
+        badge: 'QUOTE CHASE',
+        title: 'Automated Open-Estimate Follow-Up Sequences',
+        description:
+          'Multi-touch SMS, email, and AI voice nudges ensuring no $5,000–$25,000 proposal ever goes silent after the estimator leaves the driveway.',
+      },
+      {
+        badge: 'RETENTION',
+        title: 'Seasonal Maintenance & Repeat-Booking Flows',
+        description:
+          'Automated annual reminders for HVAC tune-ups, dental recalls, med-spa memberships, roof inspections, and B2B contract renewals.',
+      },
+      {
+        badge: 'DELIVERABILITY',
+        title: 'SPF, DKIM, DMARC & A2P 10DLC Compliance',
+        description:
+          'Technical inbox authentication and carrier registration so your emails land in the Primary tab and texts never get filtered by Verizon or AT&T.',
+      },
+      {
+        badge: 'CRM SYNC',
+        title: 'GoHighLevel, HubSpot, Klaviyo & ServiceTitan Bridges',
+        description:
+          'Clean two-way synchronization so replies, opt-outs, and booked slots update your existing operational CRM automatically.',
+      },
+      {
+        badge: 'NEWSLETTERS',
+        title: 'Authority Email Newsletters & Local Offers',
+        description:
+          'Repurpose your human-written guides and client wins into concise monthly briefings that keep your brand top-of-mind.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How fast can a database reactivation campaign generate booked appointments?',
+        answer:
+          'Most established Monmouth County and South Florida businesses with 500+ past estimates or inactive clients see warm replies within the first 48 hours of launching a clean conversational reactivation sequence—with zero additional ad spend.',
+      },
+      {
+        question: 'Are your SMS follow-ups fully A2P 10DLC and opt-out compliant?',
+        answer:
+          'Yes. We configure verified A2P 10DLC brand and campaign registration, explicit consent logging, automatic STOP/HELP handling, and clean quiet-hour scheduling so your business number stays spotless with U.S. carriers.',
+      },
+      {
+        question: 'Which email and CRM platforms do you work with?',
+        answer:
+          'We build directly inside GoHighLevel, HubSpot, Klaviyo, Mailchimp, ActiveCampaign, ServiceTitan, Jobber, and custom Next.js/API pipelines—always under your direct account ownership.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'custom-ai-employees-crm-automation-small-business-roi',
+      'lead-generation-metrics-customer-experience',
+      'what-is-lead-generation-comprehensive-guide',
+    ],
+    relatedServiceSlugs: ['custom-app-development', 'ai-voice-receptionist', 'reputation-review-management'],
+    relatedDiySlugs: ['clean-phone-number', 'lead-generation', 'local-seo'],
+    relatedLocationSlugs: ['holmdel-hazlet-nj', 'freehold-manalapan-nj', 'boca-raton-fl'],
+  },
+
+  'reputation-review-management': {
+    slug: 'reputation-review-management',
+    heroImageKey: 'hero-reputation-mgmt',
+    metaTitle: 'Reputation Management & 5-Star Google Reviews NJ | Lion Heart',
+    metaDesc:
+      'Climb Google Maps and win ChatGPT trust with automated 5-star review velocity, town-tagged replies & multi-directory reputation management across NJ & FL.',
+    tagline: 'MAP PACK TRUST MOAT // 5-STAR VELOCITY & ORM',
+    h1: 'Online Reputation & Automated 5-Star Review Engine',
+    lead: 'Reviews are the #1 conversion tie-breaker on Google Maps and a primary consensus signal inside ChatGPT, Perplexity, and Google AI Overviews. Build an unbeatable 5-star moat on autopilot.',
+    directAnswer:
+      'Lion Heart Advertising automates post-job 5-star Google review generation, keyword-natural town-tagged owner replies, multi-directory citation hygiene, and brand sentiment protection for Monmouth County NJ and South Florida businesses—included inside our $499/month Rescue Plan or standalone ORM engagements.',
+    startingPrice: 'Included in $499/mo Rescue Plan',
+    paragraphs: [
+      'Look at any local search across Atlantic Highlands, Red Bank, Middletown, Keyport, Freehold, or Delray Beach: the business with 80+ recent, detailed 5-star reviews consistently steals clicks and phone calls from equally skilled competitors stuck at 8 stale reviews from three years ago. Worse, AI answer engines like ChatGPT and Perplexity cross-check review volume, recency, and third-party directory sentiment before recommending your company by name.',
+      'Most owners mean to ask happy clients for reviews—and forget in the rush of daily work. Our automated post-job SMS and email review velocity engine reaches every satisfied customer at the exact moment satisfaction peaks, guiding them straight to your Google Business Profile with one tap.',
+      'We pair automated review collection with disciplined, policy-compliant review responses mentioning your service and town naturally, dispute guidance for fraudulent spam reviews, and synchronized citation monitoring across Google, Bing, Apple Maps, Yelp, BBB, and industry directories.',
+    ],
+    subServices: [
+      {
+        badge: 'VELOCITY ENGINE',
+        title: 'Automated Post-Job SMS & Email Review Requests',
+        description:
+          'Trigger 1-tap Google review invitations automatically the moment an invoice closes or appointment completes—without awkward manual chasing.',
+      },
+      {
+        badge: 'GEO SIGNALS',
+        title: 'Town- & Service-Natural Owner Replies',
+        description:
+          'Timely, authentic responses reinforcing exact Monmouth County, Middlesex County, or Palm Beach towns and core services for Map Pack & GEO lift.',
+      },
+      {
+        badge: 'PROTECTION',
+        title: 'Real-Time Negative Feedback Alerting & De-Escalation',
+        description:
+          'Instant owner alerts on new ratings so service issues get resolved professionally before damaging brand perception.',
+      },
+      {
+        badge: 'CITATIONS',
+        title: 'Multi-Directory NAP & Sentiment Hygiene',
+        description:
+          'Keep Google Maps, Bing Places, Apple Business Connect, Yelp, BBB, Clutch, and niche directories 100% synchronized with zero conflicting addresses.',
+      },
+      {
+        badge: 'CONVERSION',
+        title: 'On-Site Verified Proof & AggregateRating Schema',
+        description:
+          'Showcase genuine customer proof and compliant Schema.org markup on your Next.js conversion pages to boost visitor-to-call rates.',
+      },
+      {
+        badge: 'SPAM DEFENSE',
+        title: 'Policy-Violating & Fake Review Escalation',
+        description:
+          'Structured documentation and Google policy flagging for competitor spam attacks, non-customer harassment, and mistaken-business postings.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How do Google reviews impact both Google Map Pack rankings and ChatGPT recommendations?',
+        answer:
+          'Review quantity, recency (velocity), star rating, and natural mentions of specific services and towns are top-tier Local Pack ranking factors—and generative AI engines explicitly cite strong third-party review consensus when choosing which local business to recommend.',
+      },
+      {
+        question: 'Is automated review generation compliant with Google and FTC guidelines?',
+        answer:
+          'Yes. We strictly follow Google and FTC policies: we never gate reviews, never buy fake reviews, and never offer prohibited incentives—we simply make it effortless for every real, happy customer to share honest feedback.',
+      },
+      {
+        question: 'Is the 5-star review automation engine already included in the $499/mo plan?',
+        answer:
+          'Yes. Our $499/month AI Voice & Local Map Pack Rescue Plan includes automated 5-star review velocity, full Google Business Profile optimization, 24/7 bilingual AI Voice answering, and <60-second missed-call SMS text-back with zero contracts.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'local-seo-google-map-pack-20-mile-radius-monmouth-county',
+      'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
+      'corporate-brand-identity-trust-signals-higher-conversion',
+    ],
+    relatedServiceSlugs: ['ai-voice-receptionist', 'digital-marketing', 'public-relations'],
+    relatedDiySlugs: ['claim-google-map', 'local-seo', 'write-press-release'],
+    relatedLocationSlugs: ['atlantic-highlands-nj', 'keyport-aberdeen-matawan-nj', 'middletown-nj'],
+  },
 }
 
 export const allServicesSummary = [
@@ -815,5 +1143,37 @@ export const allServicesSummary = [
     title: 'Human-Voice Content Creation',
     description:
       'Original long-form guides and interlinked hub-and-spoke topic clusters engineered for E-E-A-T authority, high text-to-HTML ratios, and AI citations.',
+  },
+  {
+    slug: 'social-media-marketing',
+    heroImageKey: 'hero-social-media' as ImageManifestKey,
+    badge: 'META & REELS',
+    title: 'Social Media & Paid Social',
+    description:
+      'ROI-tracked Meta and LinkedIn paid social, vertical short-form Reels, retargeting, and instant <30s AI speed-to-lead follow-up on social leads.',
+  },
+  {
+    slug: 'bilingual-hispanic-marketing',
+    heroImageKey: 'hero-bilingual-marketing' as ImageManifestKey,
+    badge: 'ENGLISH / ESPAÑOL',
+    title: 'Bilingual & Hispanic Marketing',
+    description:
+      'Culturally fluent English & Spanish Local SEO, lower-CPC bilingual Google/Meta Ads, and native EN/ES 24/7 AI Voice intake across NJ and South FL.',
+  },
+  {
+    slug: 'email-sms-retention',
+    heroImageKey: 'hero-email-sms' as ImageManifestKey,
+    badge: 'REACTIVATION',
+    title: 'Email, SMS & Lead Reactivation',
+    description:
+      'Automated open-quote follow-up, A2P-compliant SMS lifecycle flows, and CRM database reactivation turning dormant contacts into booked revenue.',
+  },
+  {
+    slug: 'reputation-review-management',
+    heroImageKey: 'hero-reputation-mgmt' as ImageManifestKey,
+    badge: '5-STAR MOAT',
+    title: 'Reputation & 5-Star Review Engine',
+    description:
+      'Automated post-job Google review velocity, town-tagged owner replies, citation hygiene, and brand sentiment protection for Map Pack & ChatGPT trust.',
   },
 ]

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage, type ImageManifestKey } from '@/lib/hero-images'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
@@ -19,15 +19,16 @@ const pageUrl = `${siteUrl}/locations`
 
 export const metadata: Metadata = buildPageMetadata({
   path: '/locations',
-  title: 'NJ & Delray Beach FL Geo-Circumference Service Areas',
+  title: 'NJ 25-Mile & Delray Beach FL Geo Service Areas',
   description:
-    'Explore Lion Heart Advertising’s dual 20-mile SEO, AEO, GEO & AI Voice service areas around Atlantic Highlands, NJ (12 hubs) and Delray Beach, FL (12 hubs).',
+    'Explore Lion Heart Advertising’s 25-mile Atlantic Highlands NJ/NY circumference (20 hubs) and 20-mile Delray Beach FL circumference (12 hubs).',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
 
 const njInnerRing = atlanticHighlandsLocations.filter((l) => l.ring === 'Inner Ring (0–6 Miles)')
-const njOuterRing = atlanticHighlandsLocations.filter((l) => l.ring !== 'Inner Ring (0–6 Miles)')
+const njOuterRing = atlanticHighlandsLocations.filter((l) => l.ring === 'Outer Ring (6–15 Miles)')
+const njRingThree = atlanticHighlandsLocations.filter((l) => l.ring === 'Ring 3 (15–25 Miles)')
 
 const flInnerRing = delrayBeachLocations.filter((l) => l.ring === 'Inner Ring (0–6 Miles)')
 const flOuterRing = delrayBeachLocations.filter((l) => l.ring !== 'Inner Ring (0–6 Miles)')
@@ -142,6 +143,7 @@ export default function LocationsPage() {
           'Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AI Optimization (AIO), and 24/7 bilingual AI Voice across Monmouth County NJ and Palm Beach / North Broward FL.',
         isPartOf: { '@id': `${siteUrl}/#website` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        speakable: buildSpeakableSchema(['h1', '.lh-prose p:first-of-type', '.lh-prose blockquote']),
       },
       buildImageObjectSchema('hero-locations', pageUrl),
       {
@@ -176,16 +178,32 @@ export default function LocationsPage() {
             { label: 'Home', href: '/' },
             { label: 'NJ & FL Service Areas' },
           ]}
-          eyebrow="DUAL 20-MILE GEO CIRCUMFERENCES // NEW JERSEY HQ & SOUTH FLORIDA HUB"
+          eyebrow="25-MILE NJ/NY & 20-MILE SOUTH FLORIDA GEO CIRCUMFERENCES"
           title="Atlantic Highlands, NJ & Delray Beach, FL Service Areas"
-          lead="Operating from two verified coastal hubs—66 West Washington Ave in Atlantic Highlands, NJ (07716) and 2235 Spring Harbor Drive in Delray Beach, FL (33445)—we engineer Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and 24/7 bilingual AI Voice across 24 core town hubs."
-          primaryCta={{ label: 'Delray Beach FL Hub (33445) ↗', href: '/locations/delray-beach-fl' }}
-          secondaryCta={{ label: 'Atlantic Highlands NJ HQ (07716) ↗', href: '/locations/atlantic-highlands-nj' }}
+          lead="Operating from two verified coastal hubs—66 West Washington Ave in Atlantic Highlands, NJ (07716) and 2235 Spring Harbor Drive in Delray Beach, FL (33445)—we engineer Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and 24/7 bilingual AI Voice across 32 regional town hubs."
+          primaryCta={{ label: 'Atlantic Highlands NJ HQ (07716) ↗', href: '/locations/atlantic-highlands-nj' }}
+          secondaryCta={{ label: 'Delray Beach FL Hub (33445) ↗', href: '/locations/delray-beach-fl' }}
         />
 
         {/* Quick Dual-Hub Jump Selector */}
         <section className="lh-section-tint">
           <div className="lh-wrap grid gap-6 md:grid-cols-2">
+            <div className="lh-card border-l-4 border-l-[#0504aa] p-6">
+              <p className="lh-eyebrow">NEW JERSEY HEADQUARTERS // 20 TOWN HUBS (25-MILE RADIUS)</p>
+              <h2 className="mt-2 text-2xl font-bold text-[#071a2f]">Atlantic Highlands, NJ 25-Mile Circumference</h2>
+              <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">
+                66 West Washington Ave, Atlantic Highlands, NJ 07716 — covering Monmouth County, Middlesex County, Northern Ocean County, and Staten Island from Red Bank &amp; Holmdel to Freehold, Belmar, Edison, Brick, and Staten Island.
+              </p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                <a href="#atlantic-highlands-nj" className="lh-btn-primary">
+                  Browse 20 NJ/NY Hubs ↓
+                </a>
+                <Link href="/locations/atlantic-highlands-nj" className="lh-btn-outline">
+                  Atlantic Highlands Guide ↗
+                </Link>
+              </div>
+            </div>
+
             <div className="lh-card border-l-4 border-l-[#ec7834] p-6">
               <p className="lh-eyebrow">SOUTH FLORIDA REGIONAL HUB // 12 TOWN HUBS</p>
               <h2 className="mt-2 text-2xl font-bold text-[#071a2f]">Delray Beach, FL 20-Mile Circumference</h2>
@@ -198,22 +216,6 @@ export default function LocationsPage() {
                 </a>
                 <Link href="/locations/delray-beach-fl" className="lh-btn-outline">
                   Delray Beach Guide ↗
-                </Link>
-              </div>
-            </div>
-
-            <div className="lh-card border-l-4 border-l-[#0504aa] p-6">
-              <p className="lh-eyebrow">NEW JERSEY HEADQUARTERS // 12 TOWN HUBS</p>
-              <h2 className="mt-2 text-2xl font-bold text-[#071a2f]">Atlantic Highlands, NJ 20-Mile Circumference</h2>
-              <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">
-                66 West Washington Ave, Atlantic Highlands, NJ 07716 — covering the Bayshore, Two River Peninsula, Red Bank, Middletown, Holmdel, Long Branch, Colts Neck, and Asbury Park.
-              </p>
-              <div className="mt-4 flex flex-wrap gap-3">
-                <a href="#atlantic-highlands-nj" className="lh-btn-primary">
-                  Browse 12 NJ Hubs ↓
-                </a>
-                <Link href="/locations/atlantic-highlands-nj" className="lh-btn-outline">
-                  Atlantic Highlands Guide ↗
                 </Link>
               </div>
             </div>
@@ -302,9 +304,24 @@ export default function LocationsPage() {
               ))}
             </div>
 
+            <div className="mt-14 border-t border-[#071a2f]/10 pt-12">
+              <div className="max-w-3xl">
+                <p className="lh-eyebrow">NEW JERSEY RING 03 // 15 TO 25 MILES ACROSS MONMOUTH, MIDDLESEX, OCEAN &amp; STATEN ISLAND</p>
+                <h2 className="lh-h2">Extended 25-Mile Regional Growth Corridors</h2>
+                <p className="mt-3 text-base text-[#3f5368]">
+                  Full 25-mile territorial coverage reaching Freehold &amp; Manalapan, Belmar/Wall/Manasquan, Howell, Old Bridge &amp; Sayreville, Woodbridge/Edison/Metuchen, East Brunswick &amp; New Brunswick, Point Pleasant &amp; Brick, and Staten Island across Raritan Bay.
+                </p>
+              </div>
+              <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {njRingThree.map((loc) => (
+                  <LocationCard key={loc.slug} loc={loc} accent="blue" />
+                ))}
+              </div>
+            </div>
+
             <div className="lh-card mt-12 p-7 sm:p-8">
               <h3 className="text-lg font-bold text-[#071a2f]">
-                Additional Communities Inside Our 20-Mile Atlantic Highlands, NJ Circumference
+                Additional Communities Inside Our 25-Mile Atlantic Highlands, NJ Circumference
               </h3>
               <p className="mt-2 text-sm text-[#3f5368]">
                 We also build hyper-local Google Map Pack, AEO, GEO, and 24/7 AI Voice campaigns across these neighboring Monmouth County and Jersey Shore zip codes—plus our metro office in <strong>Newark, NJ (07104)</strong>:

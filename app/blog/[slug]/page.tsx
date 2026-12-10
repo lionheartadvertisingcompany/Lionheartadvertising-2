@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
-import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { allBlogPosts, blogPostsBySlug } from '@/lib/blog-data'
 import { locationsBySlug } from '@/lib/locations-data'
@@ -70,6 +70,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           '@type': 'Organization',
           '@id': `${SITE_URL}/#agency`,
           name: 'Lion Heart Advertising',
+          url: `${SITE_URL}/agency`,
         },
         publisher: { '@id': `${SITE_URL}/#agency` },
         about: {
@@ -77,6 +78,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           name: post.serviceLabel,
           url: `${SITE_URL}/services/${post.serviceSlug}`,
         },
+        speakable: buildSpeakableSchema(['h1', 'aside p', '.lh-prose p:first-of-type']),
       },
       buildImageObjectSchema(post.imageKey, pageUrl),
       {

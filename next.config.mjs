@@ -128,6 +128,27 @@ const nextConfig = {
         destination: '/locations',
         permanent: true,
       },
+      // Additional legacy WordPress routes captured in GSC crawl history
+      {
+        source: '/marketing-agency/blog',
+        destination: '/blog',
+        permanent: true,
+      },
+      {
+        source: '/marketing-agency/:path*',
+        destination: '/blog',
+        permanent: true,
+      },
+      {
+        source: '/the-power-of-landing-pages-unlocking-conversions-and-boosting-your-online-presence',
+        destination: '/blog/high-converting-local-service-landing-page-ux-checklist',
+        permanent: true,
+      },
+      {
+        source: '/the-ultimate-guide-to-start-up-companies-navigating-the-journey-to-success',
+        destination: '/blog',
+        permanent: true,
+      },
       // Dead WordPress / RankMath sitemaps -> clean Next.js sitemap.xml
       {
         source: '/sitemap',
@@ -190,6 +211,15 @@ const nextConfig = {
       },
       {
         source: '/images/(.*)',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable',
+          },
+        ],
+      },
+      {
+        source: '/engine-visual.webp',
         headers: [
           {
             key: 'Cache-Control',

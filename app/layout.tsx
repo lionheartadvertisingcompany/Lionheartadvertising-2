@@ -111,6 +111,8 @@ const structuredData = {
       '@type': ['AdvertisingAgency', 'LocalBusiness'],
       '@id': `${siteUrl}/#agency`,
       name: 'Lion Heart Advertising',
+      description:
+        'AI-first SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js web design, and 24/7 bilingual AI Voice lead capture agency serving Monmouth County NJ, South Florida, and nationwide clients since 2009.',
       url: siteUrl,
       foundingDate: '2009-07-18',
       logo: `${siteUrl}/assets/logo-main.png`,
@@ -121,6 +123,10 @@ const structuredData = {
         height: 630,
         caption:
           'Lion Heart Advertising — Atlantic Highlands, NJ (07716) AI SEO, AEO, GEO & 24/7 Voice Agency',
+        creator: { '@id': `${siteUrl}/#agency` },
+        creditText: 'Lion Heart Advertising',
+        copyrightNotice: '© Lion Heart Advertising',
+        acquireLicensePage: `${siteUrl}/contact`,
         contentLocation: {
           '@type': 'Place',
           name: '66 West Washington Ave, Atlantic Highlands, NJ 07716',
@@ -131,6 +137,23 @@ const structuredData = {
       priceRange: '$$',
       hasMap: 'https://www.google.com/maps?cid=16598263531711260387',
       sameAs: ENTITY_SAME_AS,
+      contactPoint: [
+        {
+          '@type': 'ContactPoint',
+          telephone: '+1-732-757-4841',
+          contactType: 'sales',
+          areaServed: 'US',
+          availableLanguage: ['English', 'Spanish'],
+        },
+      ],
+      openingHoursSpecification: [
+        {
+          '@type': 'OpeningHoursSpecification',
+          dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+          opens: '09:00',
+          closes: '17:00',
+        },
+      ],
       address: {
         '@type': 'PostalAddress',
         streetAddress: '66 West Washington Ave',
@@ -148,7 +171,7 @@ const structuredData = {
         {
           '@type': 'GeoCircle',
           geoMidpoint: { '@type': 'GeoCoordinates', latitude: 40.4079, longitude: -74.0343 },
-          geoRadius: '32187',
+          geoRadius: '40234',
         },
         {
           '@type': 'GeoCircle',
@@ -156,8 +179,83 @@ const structuredData = {
           geoRadius: '32187',
         },
         { '@type': 'AdministrativeArea', name: 'Monmouth County, NJ' },
+        { '@type': 'AdministrativeArea', name: 'Middlesex County, NJ' },
+        { '@type': 'AdministrativeArea', name: 'Ocean County, NJ' },
+        { '@type': 'AdministrativeArea', name: 'Staten Island, NY' },
         { '@type': 'AdministrativeArea', name: 'Palm Beach County, FL' },
         { '@type': 'AdministrativeArea', name: 'Broward County, FL' },
+      ],
+      department: [
+        {
+          '@type': 'LocalBusiness',
+          '@id': `${siteUrl}/#delray-hub`,
+          name: 'Lion Heart Advertising — Delray Beach Hub',
+          description:
+            'South Florida SEO, AEO, GEO, Next.js web design, and 24/7 bilingual AI Voice hub serving Palm Beach and North Broward Counties.',
+          telephone: '+1-732-757-4841',
+          priceRange: '$$',
+          openingHoursSpecification: [
+            {
+              '@type': 'OpeningHoursSpecification',
+              dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+              opens: '09:00',
+              closes: '17:00',
+            },
+          ],
+          contactPoint: {
+            '@type': 'ContactPoint',
+            telephone: '+1-732-757-4841',
+            contactType: 'sales',
+            areaServed: 'US',
+            availableLanguage: ['English', 'Spanish'],
+          },
+          geo: { '@type': 'GeoCoordinates', latitude: 26.4465, longitude: -80.0956 },
+          address: {
+            '@type': 'PostalAddress',
+            streetAddress: '2235 Spring Harbor Drive',
+            addressLocality: 'Delray Beach',
+            addressRegion: 'FL',
+            postalCode: '33445',
+            addressCountry: 'US',
+          },
+        },
+        {
+          '@type': 'LocalBusiness',
+          '@id': `${siteUrl}/#newark-hub`,
+          name: 'Lion Heart Advertising — Newark Metro Office',
+          description:
+            'Northern New Jersey metro office supporting B2B SEO, AEO, GEO, and AI voice automation.',
+          telephone: '+1-732-757-4841',
+          priceRange: '$$',
+          openingHoursSpecification: [
+            {
+              '@type': 'OpeningHoursSpecification',
+              dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+              opens: '09:00',
+              closes: '17:00',
+            },
+          ],
+          contactPoint: {
+            '@type': 'ContactPoint',
+            telephone: '+1-732-757-4841',
+            contactType: 'sales',
+            areaServed: 'US',
+            availableLanguage: ['English', 'Spanish'],
+          },
+          address: {
+            '@type': 'PostalAddress',
+            streetAddress: '86 Bloomfield Ave',
+            addressLocality: 'Newark',
+            addressRegion: 'NJ',
+            postalCode: '07104',
+            addressCountry: 'US',
+          },
+        },
+      ],
+      makesOffer: [
+        { '@type': 'Offer', name: 'AI Voice & Local Map Pack Rescue Plan', price: '499.00', priceCurrency: 'USD' },
+        { '@type': 'Offer', name: 'Autonomous SEO + AEO + GEO Growth Engine', price: '995.00', priceCurrency: 'USD' },
+        { '@type': 'Offer', name: '14-Day Next.js + AEO Launch Sprint (One-Time Build)', price: '1995.00', priceCurrency: 'USD' },
       ],
     },
   ],

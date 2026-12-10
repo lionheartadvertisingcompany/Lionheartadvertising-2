@@ -1,0 +1,154 @@
+{
+  "brand": "Lion Heart Advertising",
+  "primaryEmail": "lionheartadvertisingcompany@gmail.com",
+  "primaryHandle": "@lionheartadvertising",
+  "fallbackHandle": "@lionheartadv",
+  "canonicalSite": "https://lionheartadvertising.com",
+  "rssFeedPlanned": "https://lionheartadvertising.com/rss.xml",
+  "lastUpdated": "2026-12-09",
+  "channels": [
+    {
+      "id": "facebook",
+      "name": "Facebook Page",
+      "category": "blog-and-video",
+      "status": "existing-needs-optimization",
+      "url": "https://www.facebook.com/profile.php?id=61582604911477",
+      "targetVanityUrl": "https://www.facebook.com/lionheartadvertising",
+      "zapierMethod": "native: Facebook Pages",
+      "zapierReadyChecklist": "Claim vanity URL, optimize bio/about, confirm Full Control Admin in Meta Business Suite",
+      "includeInSameAs": true
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram (Business)",
+      "category": "video-and-social",
+      "status": "to-create",
+      "url": "",
+      "targetHandle": "@lionheartadvertising",
+      "zapierMethod": "native: Instagram for Business",
+      "zapierReadyChecklist": "Switch to Business account AND link to Facebook Page in Meta Business Suite",
+      "includeInSameAs": true
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube Channel",
+      "category": "video-primary",
+      "status": "to-create",
+      "url": "",
+      "targetHandle": "@lionheartadvertising",
+      "zapierMethod": "native: YouTube",
+      "zapierReadyChecklist": "Create Brand Account, verify via SMS for Intermediate features, create 5 playlists",
+      "includeInSameAs": true
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn Company Page",
+      "category": "blog-and-video",
+      "status": "to-create",
+      "url": "",
+      "targetUrl": "https://www.linkedin.com/company/lion-heart-advertising",
+      "zapierMethod": "native: LinkedIn",
+      "zapierReadyChecklist": "Confirm personal login has Super Admin role on Company Page",
+      "includeInSameAs": true
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest Business",
+      "category": "blog-and-video",
+      "status": "to-create",
+      "url": "",
+      "targetHandle": "@lionheartadvertising",
+      "zapierMethod": "native: Pinterest",
+      "zapierReadyChecklist": "Switch to Business, claim lionheartadvertising.com, create 7 initial boards",
+      "includeInSameAs": true
+    },
+    {
+      "id": "gbp",
+      "name": "Google Business Profile",
+      "category": "local-and-blog",
+      "status": "existing-optimized",
+      "url": "https://www.google.com/maps?cid=16598263531711260387",
+      "zapierMethod": "native: Google Business Profile",
+      "zapierReadyChecklist": "Add FB/IG/LI/YT/Pinterest to GBP Social Profiles; verify Owner/Manager Google OAuth",
+      "includeInSameAs": true
+    },
+    {
+      "id": "blogger",
+      "name": "Blogger (Google)",
+      "category": "blog-syndication",
+      "status": "to-create",
+      "url": "",
+      "targetUrl": "https://lionheartadvertising.blogspot.com",
+      "zapierMethod": "native: Blogger",
+      "zapierReadyChecklist": "Enable Meta Search Description; use 250-350 word summary + canonical link rule",
+      "includeInSameAs": true
+    },
+    {
+      "id": "tumblr",
+      "name": "Tumblr",
+      "category": "blog-syndication",
+      "status": "to-create",
+      "url": "",
+      "targetUrl": "https://lionheartadvertising.tumblr.com",
+      "zapierMethod": "native: Tumblr",
+      "zapierReadyChecklist": "Customize title/description/brand colors; standard OAuth in Zapier",
+      "includeInSameAs": true
+    },
+    {
+      "id": "wordpress",
+      "name": "WordPress.com",
+      "category": "blog-syndication",
+      "status": "to-create",
+      "url": "",
+      "targetUrl": "https://lionheartadvertising.wordpress.com",
+      "zapierMethod": "native: WordPress",
+      "zapierReadyChecklist": "Select Free plan, create 6 categories, publish About page, use summary + canonical link rule",
+      "includeInSameAs": true
+    },
+    {
+      "id": "bluesky",
+      "name": "Bluesky",
+      "category": "blog-microblog",
+      "status": "to-create",
+      "url": "",
+      "targetHandle": "lionheartadvertising.bsky.social",
+      "zapierMethod": "native: Bluesky",
+      "zapierReadyChecklist": "Generate App Password named 'Zapier Auto-Poster' in Privacy & Security settings",
+      "includeInSameAs": true
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit (Account + Owned Subreddit)",
+      "category": "blog-and-community",
+      "status": "to-create",
+      "url": "",
+      "targetUserUrl": "https://www.reddit.com/user/LionHeartAdvertising",
+      "targetSubredditUrl": "https://www.reddit.com/r/LionHeartAdvertising",
+      "zapierMethod": "native: Reddit",
+      "zapierReadyChecklist": "Create Public r/LionHeartAdvertising, add rules/flairs/welcome post; point Zapier ONLY to own sub",
+      "includeInSameAs": true
+    },
+    {
+      "id": "devto",
+      "name": "Dev.to",
+      "category": "canonical-blog-syndication",
+      "status": "to-create",
+      "url": "",
+      "targetUrl": "https://dev.to/lionheartadvertising",
+      "zapierMethod": "rss-canonical-import + webhook: DEV API",
+      "zapierReadyChecklist": "Enable RSS import with canonical checked once /rss.xml is live; optionally generate DEV API Key",
+      "includeInSameAs": true
+    },
+    {
+      "id": "hashnode",
+      "name": "Hashnode Publication",
+      "category": "canonical-blog-syndication",
+      "status": "to-create",
+      "url": "",
+      "targetUrl": "https://lionheartadvertising.hashnode.dev",
+      "zapierMethod": "webhook: Hashnode GraphQL API (PAT + Publication ID)",
+      "zapierReadyChecklist": "Create Publication, generate Developer PAT, save Publication ID for GraphQL originalArticleURL",
+      "includeInSameAs": true
+    }
+  ]
+}

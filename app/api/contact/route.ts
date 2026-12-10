@@ -9,6 +9,7 @@ interface ContactPayload {
   town?: string
   website?: string
   plan?: string
+  callWindow?: string
   message?: string
   smsConsent?: boolean
   source?: string
@@ -30,6 +31,7 @@ export async function POST(request: Request) {
     const town = String(body.town || '').trim().slice(0, 120)
     const website = String(body.website || '').trim().slice(0, 200)
     const plan = String(body.plan || '').trim().slice(0, 100)
+    const callWindow = String(body.callWindow || '').trim().slice(0, 120)
     const message = String(body.message || '').trim().slice(0, 3000)
     const smsConsent = Boolean(body.smsConsent)
     const source = String(body.source || 'contact-page').trim().slice(0, 60)
@@ -50,6 +52,7 @@ export async function POST(request: Request) {
       town: town || 'Not provided',
       website: website || 'Not provided',
       plan: plan || 'General Strategy Call',
+      callWindow: callWindow || 'Flexible',
       smsConsent,
       message,
     }
@@ -87,6 +90,7 @@ export async function POST(request: Request) {
             `Town / Territory: ${leadRecord.town}`,
             `Website: ${leadRecord.website}`,
             `Selected Plan: ${leadRecord.plan}`,
+            `Preferred Call Window: ${leadRecord.callWindow}`,
             `SMS Consent: ${leadRecord.smsConsent ? 'Yes' : 'No'}`,
             '',
             'Details:',

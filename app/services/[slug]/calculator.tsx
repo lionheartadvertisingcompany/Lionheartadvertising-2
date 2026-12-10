@@ -1,17 +1,14 @@
 'use client'
 
 import { useState } from 'react'
+import { AdBudgetCalculator } from '@/components/ad-budget-calculator'
 
 interface CalculatorProps {
   slug: string
 }
 
 export function ServiceCalculator({ slug }: CalculatorProps) {
-  // 1. digital-marketing: ROI Calculator
-  const [budget, setBudget] = useState(5000)
-  const [cpl, setCpl] = useState(50)
-  const [closeRate, setCloseRate] = useState(10)
-
+  // 1. digital-marketing: handled by multi-channel AdBudgetCalculator
   // 2. branding-design: Brand Checklist
   const [brandChecks, setBrandChecks] = useState([false, false, false, false, false])
   const brandLabels = [
@@ -52,60 +49,20 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
   // 8. content-creation: Content Repurposing
   const [assetInput, setAssetInput] = useState('blog')
 
+  // 9. email-sms-retention: Database Reactivation Estimator
+  const [dormantContacts, setDormantContacts] = useState(1200)
+  const [reactivationJobVal, setReactivationJobVal] = useState(1800)
+
+  // 10. reputation-review-management: Review Velocity Modeler
+  const [monthlyCompletedJobs, setMonthlyCompletedJobs] = useState(40)
+  const [currentReviews, setCurrentReviews] = useState(12)
+
   // Render correct calculator
   switch (slug) {
-    case 'digital-marketing': {
-      const leads = Math.round(budget / Math.max(1, cpl))
-      const customers = Math.round(leads * (closeRate / 100))
-      const cac = customers > 0 ? Math.round(budget / customers) : 0
-      return (
-        <div className="rounded-2xl border border-border bg-card p-8 shadow-sm space-y-6">
-          <h3 className="text-xl font-semibold tracking-tight text-foreground">ROI Projection Calculator</h3>
-          <div className="grid gap-4 sm:grid-cols-3">
-            <div>
-              <label className="block text-xs font-mono uppercase tracking-wider text-muted-foreground mb-1.5">Monthly Budget ($)</label>
-              <input
-                type="number"
-                value={budget}
-                onChange={(e) => setBudget(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
-              />
-            </div>
-            <div>
-              <label className="block text-xs font-mono uppercase tracking-wider text-muted-foreground mb-1.5">Target CPL ($)</label>
-              <input
-                type="number"
-                value={cpl}
-                onChange={(e) => setCpl(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
-              />
-            </div>
-            <div>
-              <label className="block text-xs font-mono uppercase tracking-wider text-muted-foreground mb-1.5">Close Rate (%)</label>
-              <input
-                type="number"
-                value={closeRate}
-                onChange={(e) => setCloseRate(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
-              />
-            </div>
-          </div>
-          <div className="grid gap-4 grid-cols-3 border-t border-border/60 pt-6">
-            <div className="text-center">
-              <span className="block text-2xl font-bold text-primary">{leads}</span>
-              <span className="text-[0.7rem] font-mono uppercase tracking-widest text-muted-foreground">Estimated Leads</span>
-            </div>
-            <div className="text-center">
-              <span className="block text-2xl font-bold text-primary">{customers}</span>
-              <span className="text-[0.7rem] font-mono uppercase tracking-widest text-muted-foreground">New Customers</span>
-            </div>
-            <div className="text-center">
-              <span className="block text-2xl font-bold text-primary">{customers > 0 ? `$${cac}` : 'N/A'}</span>
-              <span className="text-[0.7rem] font-mono uppercase tracking-widest text-muted-foreground">Estimated CAC</span>
-            </div>
-          </div>
-        </div>
-      )
+    case 'digital-marketing':
+    case 'social-media-marketing':
+    case 'bilingual-hispanic-marketing': {
+      return <AdBudgetCalculator />
     }
 
     case 'branding-design': {
@@ -562,6 +519,125 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
             <div className="text-center">
               <span className="block text-2xl font-bold text-primary">+{scripts}</span>
               <span className="text-[0.7rem] font-mono uppercase tracking-widest text-muted-foreground">Video Scripts</span>
+            </div>
+          </div>
+        </div>
+      )
+    }
+
+    case 'email-sms-retention': {
+      const revivedReplies = Math.round(dormantContacts * 0.08)
+      const bookedJobs = Math.max(1, Math.round(revivedReplies * 0.25))
+      const recoveredRev = bookedJobs * reactivationJobVal
+      return (
+        <div className="rounded-2xl border border-border bg-card p-8 shadow-sm space-y-6">
+          <h3 className="text-xl font-semibold tracking-tight text-foreground">
+            Dormant Database Reactivation Revenue Estimator
+          </h3>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label className="block text-xs font-mono uppercase tracking-wider text-muted-foreground mb-1.5">
+                Past Quotes / Dormant Contacts in CRM
+              </label>
+              <input
+                type="number"
+                min={100}
+                value={dormantContacts}
+                onChange={(e) => setDormantContacts(Number(e.target.value))}
+                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+              />
+            </div>
+            <div>
+              <label className="block text-xs font-mono uppercase tracking-wider text-muted-foreground mb-1.5">
+                Average Repeat / Reactivated Job Value ($)
+              </label>
+              <input
+                type="number"
+                min={100}
+                value={reactivationJobVal}
+                onChange={(e) => setReactivationJobVal(Number(e.target.value))}
+                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+              />
+            </div>
+          </div>
+          <div className="grid gap-4 grid-cols-3 border-t border-border/60 pt-6">
+            <div className="text-center">
+              <span className="block text-2xl font-bold text-primary">{revivedReplies}</span>
+              <span className="text-[0.7rem] font-mono uppercase tracking-widest text-muted-foreground">
+                Est. Warm Replies
+              </span>
+            </div>
+            <div className="text-center">
+              <span className="block text-2xl font-bold text-primary">{bookedJobs}</span>
+              <span className="text-[0.7rem] font-mono uppercase tracking-widest text-muted-foreground">
+                Est. Booked Jobs
+              </span>
+            </div>
+            <div className="text-center">
+              <span className="block text-2xl font-bold text-primary">
+                ${recoveredRev.toLocaleString()}
+              </span>
+              <span className="text-[0.7rem] font-mono uppercase tracking-widest text-muted-foreground">
+                Recovered Pipeline
+              </span>
+            </div>
+          </div>
+        </div>
+      )
+    }
+
+    case 'reputation-review-management': {
+      const monthlyNewReviews = Math.max(1, Math.round(monthlyCompletedJobs * 0.28))
+      const projectedSixMonth = currentReviews + monthlyNewReviews * 6
+      return (
+        <div className="rounded-2xl border border-border bg-card p-8 shadow-sm space-y-6">
+          <h3 className="text-xl font-semibold tracking-tight text-foreground">
+            6-Month Google Review Velocity Modeler
+          </h3>
+          <div className="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label className="block text-xs font-mono uppercase tracking-wider text-muted-foreground mb-1.5">
+                Completed Jobs / Patients Per Month
+              </label>
+              <input
+                type="number"
+                min={5}
+                value={monthlyCompletedJobs}
+                onChange={(e) => setMonthlyCompletedJobs(Number(e.target.value))}
+                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+              />
+            </div>
+            <div>
+              <label className="block text-xs font-mono uppercase tracking-wider text-muted-foreground mb-1.5">
+                Current Google Review Count
+              </label>
+              <input
+                type="number"
+                min={0}
+                value={currentReviews}
+                onChange={(e) => setCurrentReviews(Number(e.target.value))}
+                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+              />
+            </div>
+          </div>
+          <div className="grid gap-4 grid-cols-3 border-t border-border/60 pt-6">
+            <div className="text-center">
+              <span className="block text-2xl font-bold text-primary">+{monthlyNewReviews}/mo</span>
+              <span className="text-[0.7rem] font-mono uppercase tracking-widest text-muted-foreground">
+                Est. New 5★ Reviews
+              </span>
+            </div>
+            <div className="text-center">
+              <span className="block text-2xl font-bold text-primary">{projectedSixMonth}</span>
+              <span className="text-[0.7rem] font-mono uppercase tracking-widest text-muted-foreground">
+                Total in 6 Months
+              </span>
+            </div>
+            <div className="text-center">
+              <span className="block text-2xl font-bold text-primary">Top 3</span>
+              <span className="text-[0.7rem] font-mono uppercase tracking-widest text-muted-foreground">
+                Map Pack Velocity Target
+              </span>
             </div>
           </div>
         </div>

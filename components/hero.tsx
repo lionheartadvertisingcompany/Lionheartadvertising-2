@@ -41,7 +41,7 @@ export function Hero() {
             Run Free Live AI &amp; AEO Audit ↗
           </a>
           <Link href="/services" className="lh-btn-outline-light">
-            Explore All 10 Services
+            Explore All 14 Services
           </Link>
           <a href="tel:7327574841" className="lh-btn-outline-light">
             Call (732) 757-4841

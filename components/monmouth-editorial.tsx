@@ -11,7 +11,7 @@ const homeFaqs = [
   {
     question: 'Where is Lion Heart Advertising located, and which NJ and FL towns do you serve?',
     answer:
-      'We operate two verified 20-mile geo-circumference hubs: our New Jersey headquarters at 66 West Washington Ave, Atlantic Highlands, NJ 07716 (serving 12 Monmouth County hubs from Highlands and Middletown to Red Bank, Rumson, Holmdel, Long Branch, and Asbury Park) and our South Florida hub at 2235 Spring Harbor Drive, Delray Beach, FL 33445 (serving 12 Palm Beach & North Broward hubs from West Palm Beach and Wellington to Boynton Beach, Boca Raton, Parkland, and Pompano Beach).',
+      'We operate two verified coastal hubs: our New Jersey headquarters at 66 West Washington Ave, Atlantic Highlands, NJ 07716 (serving 20 hubs across a 25-mile Monmouth, Middlesex, Ocean & Staten Island circumference from Red Bank, Middletown, and Holmdel to Freehold, Belmar, Edison, Brick, and Staten Island) and our South Florida hub at 2235 Spring Harbor Drive, Delray Beach, FL 33445 (serving 12 Palm Beach & North Broward hubs).',
   },
   {
     question: 'Why does Lion Heart Advertising start at $499/month when Red Bank and Monmouth County agencies charge $5,000+?',
@@ -83,22 +83,22 @@ export function MonmouthEditorial() {
             </li>
           </ul>
 
-          <h3>Dual 20-Mile Circumferences: Atlantic Highlands, NJ &amp; Delray Beach, FL</h3>
+          <h3>25-Mile NJ/NY &amp; 20-Mile South Florida Circumferences</h3>
           <p>
-            In Monmouth County, we anchor at 66 West Washington Ave—spanning <Link href="/locations/highlands-nj">Highlands (07732)</Link>, <Link href="/locations/rumson-fair-haven-nj">Rumson &amp; Fair Haven</Link>, <Link href="/locations/red-bank-nj">Red Bank</Link>, and <Link href="/locations/holmdel-hazlet-nj">Holmdel</Link>. In South Florida, our hub at 2235 Spring Harbor Drive in <Link href="/locations/delray-beach-fl">Delray Beach (33445)</Link> radiates across <Link href="/locations/boca-raton-fl">Boca Raton</Link>, <Link href="/locations/boynton-beach-fl">Boynton Beach</Link>, <Link href="/locations/wellington-royal-palm-beach-fl">Wellington</Link>, and <Link href="/locations/west-palm-beach-palm-beach-fl">West Palm Beach</Link>. Explore all 24 regional guides below:
+            In New Jersey, we anchor at 66 West Washington Ave—spanning <Link href="/locations/highlands-nj">Highlands (07732)</Link>, <Link href="/locations/rumson-fair-haven-nj">Rumson &amp; Fair Haven</Link>, <Link href="/locations/red-bank-nj">Red Bank</Link>, <Link href="/locations/holmdel-hazlet-nj">Holmdel</Link>, <Link href="/locations/freehold-manalapan-nj">Freehold &amp; Manalapan</Link>, <Link href="/locations/woodbridge-edison-nj">Woodbridge &amp; Edison</Link>, and <Link href="/locations/staten-island-ny">Staten Island</Link>. In South Florida, our hub at 2235 Spring Harbor Drive in <Link href="/locations/delray-beach-fl">Delray Beach (33445)</Link> radiates across <Link href="/locations/boca-raton-fl">Boca Raton</Link>, <Link href="/locations/boynton-beach-fl">Boynton Beach</Link>, <Link href="/locations/wellington-royal-palm-beach-fl">Wellington</Link>, and <Link href="/locations/west-palm-beach-palm-beach-fl">West Palm Beach</Link>. Explore all 32 regional guides below:
           </p>
         </article>
 
         <div className="lh-card-tint mt-8 p-6 sm:p-7">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="text-lg font-bold text-[#071a2f]">
-              Atlantic Highlands, NJ 20-Mile Geo-Circumference Guides
+              Atlantic Highlands, NJ 25-Mile Geo-Circumference Guides
             </h3>
             <Link
               href="/locations#atlantic-highlands-nj"
               className="font-mono text-xs font-bold uppercase tracking-wider text-[#0504aa] hover:underline"
             >
-              All 12 NJ Towns →
+              All 20 NJ/NY Hubs →
             </Link>
           </div>
           <div className="mt-5 grid gap-3 sm:grid-cols-2 md:grid-cols-3">

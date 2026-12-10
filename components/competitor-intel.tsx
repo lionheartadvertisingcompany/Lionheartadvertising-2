@@ -2,31 +2,31 @@ import Link from 'next/link'
 
 const aiWeapons = [
   {
-    badge: 'REVENUE RECOVERY // < 60s RESPONSE',
+    badge: 'REVENUE RECOVERY // INBOUND + OUTBOUND < 30s',
     code: '01',
-    title: '24/7 AI Voice Receptionist & Missed-Call Text-Back Rescue',
-    subtitle: 'Never lose an after-hours or overflow call to the next listing on Google Maps.',
+    title: '24/7 Bilingual AI Voice, Outbound Speed-to-Lead & SMS Rescue',
+    subtitle: 'Answer every after-hours call AND dial new web-form leads in under 30 seconds.',
     description:
-      'While competitors let 35% of inbound calls go to voicemail, our bilingual (English/Spanish) AI Voice Agent answers in under 2 rings, qualifies the prospect, books directly into your calendar, and triggers an instant <60-second SMS rescue if a line is ever busy.',
+      'Single-channel voice shops only answer missed calls or wrap generic CRMs without fixing your search visibility. Our bilingual (English/Spanish) AI stack answers inbound calls in under 2 rings, triggers outbound speed-to-lead callbacks on fresh quote forms, and fires <60-second SMS rescue automatically.',
     metrics: [
-      '24/7/365 Live Call Answering & Calendar Booking',
+      '24/7/365 Inbound Answering + <30s Outbound Web-Lead Callbacks',
       'Instant <60-Second Missed-Call SMS Text-Back',
-      'Bilingual English & Spanish Voice Fluency',
+      'Native Bilingual English & Spanish Fluency (Zero Clunky Menus)',
     ],
     accentColor: 'border-[#ec7834]/35 bg-gradient-to-br from-white to-[#ec7834]/5',
     badgeColor: 'bg-[#ec7834] text-white',
   },
   {
-    badge: 'LLM CITATION ENGINE // AEO + GEO',
+    badge: 'LLM CITATION ENGINE // AEO + GEO + .MD AGENTS',
     code: '02',
-    title: 'Named Answer Engine Optimization (ChatGPT, Perplexity & Gemini)',
-    subtitle: 'Be the #1 recommended company when buyers ask AI who to hire.',
+    title: 'Named Answer Engine & Agent-Web Architecture (ChatGPT, Perplexity & Gemini)',
+    subtitle: 'Go far beyond auto-generated Yoast llms.txt files that competitors bolt onto WordPress.',
     description:
-      'Traditional SEO only fights for 10 blue links. Our AEO & GEO engine injects hyper-local JSON-LD entity graphs, question-first FAQ matrices, and llms.txt indexing so ChatGPT, Perplexity, Claude, and Google AI Overviews cite your business as the definitive local authority.',
+      'Dozens of local NJ agencies recently flipped on a WordPress plugin to auto-generate a basic llms.txt—while leaving bloated Divi/Elementor DOMs, broken schema, and zero direct-answer structure underneath. We engineer custom Next.js entity graphs, Speakable schema, 100%-parity llms.txt, and native .md Markdown endpoints so AI models cite you first.',
     metrics: [
-      'Full Schema.org LocalBusiness & Service Entity Graphs',
-      'llms.txt & AI Crawler Indexing Architecture',
-      'Zero $1,500 Standalone Audit Markups—Baked In Day 1',
+      'Connected @graph JSON-LD + SpeakableSpecification Schema',
+      '100%-Parity llms.txt + Native .md / text/markdown Agent Endpoints',
+      'Free Live Server-Side Audit Scanner—Zero $1,500 Standalone Audit Markups',
     ],
     accentColor: 'border-[#0504aa]/30 bg-gradient-to-br from-white to-[#0504aa]/5',
     badgeColor: 'bg-[#0504aa] text-white',

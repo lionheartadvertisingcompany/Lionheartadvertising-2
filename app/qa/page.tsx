@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
@@ -61,7 +61,7 @@ const faqs = [
     category: 'Local SEO & Timelines',
     question: 'What geographic areas around Atlantic Highlands, NJ do you serve?',
     answer:
-      'From our New Jersey headquarters at 66 West Washington Ave, Atlantic Highlands, NJ 07716, we actively serve a 20-mile Monmouth County circumference—including Highlands, Middletown, Leonardo, Belford, Navesink, Port Monmouth, Rumson, Fair Haven, Sea Bright, Monmouth Beach, Red Bank, Little Silver, Shrewsbury, Holmdel, Hazlet, Keyport, Aberdeen, Matawan, Eatontown, Tinton Falls, Long Branch, West Long Branch, Colts Neck, Marlboro, Freehold, and Asbury Park—plus our Delray Beach, FL hub and nationwide clients.',
+      'From our New Jersey headquarters at 66 West Washington Ave, Atlantic Highlands, NJ 07716, we actively serve a 25-mile Monmouth, Middlesex, Ocean & Staten Island circumference—including Highlands, Middletown, Rumson, Fair Haven, Sea Bright, Red Bank, Holmdel, Hazlet, Keyport, Eatontown, Long Branch, Colts Neck, Marlboro, Asbury Park, Freehold, Manalapan, Belmar, Wall, Manasquan, Howell, Old Bridge, Woodbridge, Edison, East Brunswick, New Brunswick, Point Pleasant, Brick, and Staten Island—plus our Delray Beach, FL hub and nationwide clients.',
   },
   {
     category: 'Technical SEO',
@@ -105,6 +105,7 @@ export default function QaPage() {
         url: pageUrl,
         name: 'Lion Heart Advertising Frequently Asked Questions',
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        speakable: buildSpeakableSchema(['h1', '.lh-faq summary', '.lh-faq p']),
         mainEntity: faqs.map((f) => ({
           '@type': 'Question',
           name: f.question,

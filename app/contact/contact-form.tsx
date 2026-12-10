@@ -10,6 +10,7 @@ export function ContactForm() {
   const [town, setTown] = useState('')
   const [website, setWebsite] = useState('')
   const [plan, setPlan] = useState('AI Voice & Local Map Pack Rescue ($499/mo)')
+  const [callWindow, setCallWindow] = useState('Next Business Day • Morning (9 AM – 12 PM EST)')
   const [message, setMessage] = useState('')
   const [smsConsent, setSmsConsent] = useState(false)
   const [companyFax, setCompanyFax] = useState('') // Honeypot
@@ -33,6 +34,7 @@ export function ContactForm() {
           town,
           website,
           plan,
+          callWindow,
           message,
           smsConsent,
           companyFax,
@@ -180,6 +182,9 @@ export function ContactForm() {
                 <option value="Autonomous SEO + AEO + GEO Engine ($995/mo)">
                   Autonomous SEO + AEO + GEO Engine ($995/mo)
                 </option>
+                <option value="14-Day Next.js + AEO Launch Sprint ($1,995 One-Time)">
+                  14-Day Next.js + AEO Launch Sprint ($1,995 One-Time)
+                </option>
                 <option value="Enterprise Territory Dominance (Custom)">
                   Enterprise Territory Dominance (Custom)
                 </option>
@@ -188,6 +193,34 @@ export function ContactForm() {
                 </option>
               </select>
             </div>
+          </div>
+
+          <div>
+            <label htmlFor="formCallWindow" className="mb-1.5 block text-sm font-semibold text-foreground">
+              Preferred 15-Minute Call Window (EST)
+            </label>
+            <select
+              id="formCallWindow"
+              value={callWindow}
+              onChange={(e) => setCallWindow(e.target.value)}
+              className="w-full rounded-lg border border-border bg-background px-3.5 py-2.5 text-sm text-foreground focus:border-primary focus:outline-none"
+            >
+              <option value="Next Business Day • Morning (9 AM – 12 PM EST)">
+                Next Business Day • Morning (9:00 AM – 12:00 PM EST)
+              </option>
+              <option value="Next Business Day • Midday (12 PM – 2:30 PM EST)">
+                Next Business Day • Midday (12:00 PM – 2:30 PM EST)
+              </option>
+              <option value="Next Business Day • Afternoon (2:30 PM – 5 PM EST)">
+                Next Business Day • Afternoon (2:30 PM – 5:00 PM EST)
+              </option>
+              <option value="This Week • Flexible (Text Me First)">
+                This Week • Flexible (Text Me First to Confirm)
+              </option>
+              <option value="Email Written Audit Only (No Call Yet)">
+                Email My Written Audit First (No Phone Call Yet)
+              </option>
+            </select>
           </div>
 
           <div>

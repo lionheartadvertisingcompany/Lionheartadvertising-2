@@ -1,30 +1,30 @@
 import Link from 'next/link'
 
 const legacyAgency = [
-  '$20,000+ upfront website build minimums',
+  '$15,000–$30,000+ upfront WordPress / Divi builds',
   '12-month ironclad retainer lock-in contracts',
-  'Manual, slow On-Page SEO billed at senior rates',
-  'Zero ChatGPT / Perplexity (AEO/GEO) entity engineering',
-  'No 24/7 AI Voice or <60s missed-call SMS rescue',
-  'Opaque monthly PDF reports with vanity metrics',
+  'Plugin-generated llms.txt bolted onto slow 2s+ templates',
+  'Manual SEO busywork billed at $5K–$15K/mo rates',
+  'Zero 24/7 bilingual AI Voice or <30s outbound speed-to-lead',
+  'Opaque monthly PDF decks detached from booked calls',
 ]
 
 const fragmentedVendors = [
-  '$1,500+ standalone fee just for an AEO audit',
-  '$4,000–$7,000 extra for AEO schema foundation',
-  'Separate $495/mo vendor for Google Business Profile',
-  'Separate subscription for AI Voice & CRM chatbots',
-  'Disconnected tools that never share attribution data',
-  'Still requires you to manage 3–4 separate vendors',
+  '$497–$750/mo GoHighLevel CRM wrappers with no Next.js or GEO',
+  '$1,500+ standalone AEO audit PDFs + $4K–$7K schema upsells',
+  '$1,997–$5,000 one-off websites with zero Map Pack or call rescue',
+  'Separate vendors for Paid Ads, Social Media, PR & Reviews',
+  'Disconnected tools that never share closed-loop CPA data',
+  'Still forces owners to manage 3–4 separate logins & invoices',
 ]
 
 const lionheartMax = [
-  '100% Automated On-Page SEO, AEO, GEO & AIO baked in',
-  'Free Instant AI & AEO Audit (Save $1,500 upfront)',
-  '24/7 Bilingual AI Voice Receptionist & <60s SMS Rescue',
-  '100/100 Core Web Vitals Next.js high-conversion build',
-  'Month-to-Month transparency — Zero lock-in contracts',
-  '100% Guaranteed ROI backed by 15+ years in NJ & FL',
+  '100/100 Core Web Vitals Next.js + Native .md Agent Endpoints',
+  'Automated SEO, AEO, GEO, Speakable Schema & llms.txt Parity',
+  '24/7 Bilingual AI Voice, <30s Outbound & <60s SMS Rescue',
+  'Free Live Server-Side AI Audit + Multi-Channel Ad Calculator',
+  'Month-to-Month Zero Lock-In + 14-Day Sprint Option ($1,995)',
+  '100% Client Ownership • 5.0 ★ Google Rated • Est. 2009',
 ]
 
 const tiers = [
@@ -225,6 +225,35 @@ export function Economics() {
                 </div>
               </div>
             ))}
+          </div>
+          <div className="mt-10 rounded-2xl border border-[#0504aa]/20 bg-[#f5f7fb] p-6 sm:p-7">
+            <div className="flex flex-col items-start justify-between gap-5 lg:flex-row lg:items-center">
+              <div className="max-w-3xl">
+                <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#8c742b]">
+                  PREFER A ONE-TIME BUILD FIRST? // PRODUCTIZED 14-DAY LAUNCH SPRINT
+                </p>
+                <h4 className="mt-1.5 text-2xl font-extrabold tracking-tight text-[#071a2f]">
+                  14-Day Next.js + AEO/GEO Foundation Sprint — $1,995 One-Time
+                </h4>
+                <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">
+                  Not ready for a monthly plan yet? Launch a custom, sub-second 100/100 Core Web Vitals Next.js website with full LocalBusiness/FAQPage/Speakable JSON-LD schema, <code>llms.txt</code>, clean NAP alignment, and Google Business Profile overhaul in 14 days flat—with <strong>100% codebase &amp; domain ownership</strong> and zero ongoing obligation.
+                </p>
+              </div>
+              <div className="flex shrink-0 flex-wrap gap-3">
+                <Link
+                  href="/contact"
+                  className="rounded-full bg-[#ec7834] px-6 py-3 text-xs font-bold text-white shadow hover:bg-[#d4621f]"
+                >
+                  Book 14-Day Sprint ↗
+                </Link>
+                <Link
+                  href="/compare"
+                  className="rounded-full border border-[#0504aa] px-5 py-3 text-xs font-bold text-[#0504aa] hover:bg-[#0504aa] hover:text-white"
+                >
+                  See Full Agency Comparison →
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
       </div>

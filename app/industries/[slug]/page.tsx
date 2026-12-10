@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { allIndustries, industriesBySlug } from '@/lib/industries-data'
 import { locationsBySlug } from '@/lib/locations-data'
@@ -59,6 +59,7 @@ export default async function IndustryDetailPage({ params }: PageProps) {
         isPartOf: { '@id': `${siteUrl}/#website` },
         about: { '@id': `${siteUrl}/#agency` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        speakable: buildSpeakableSchema(['h1', '.lh-card p', '.lh-prose p:first-of-type']),
       },
       buildImageObjectSchema(ind.heroImageKey, pageUrl),
       {
@@ -66,6 +67,15 @@ export default async function IndustryDetailPage({ params }: PageProps) {
         '@id': `${pageUrl}#service`,
         name: `AI-Driven SEO, AEO, GEO & 24/7 Voice Automation for ${ind.name}`,
         provider: { '@id': `${siteUrl}/#agency` },
+        areaServed: [
+          { '@type': 'AdministrativeArea', name: 'Monmouth County, NJ' },
+          { '@type': 'AdministrativeArea', name: 'Middlesex County, NJ' },
+          { '@type': 'AdministrativeArea', name: 'Ocean County, NJ' },
+          { '@type': 'AdministrativeArea', name: 'Staten Island, NY' },
+          { '@type': 'AdministrativeArea', name: 'Palm Beach County, FL' },
+          { '@type': 'AdministrativeArea', name: 'Broward County, FL' },
+          { '@type': 'Country', name: 'United States' },
+        ],
         audience: { '@type': 'Audience', audienceType: ind.name },
         offers: [
           {

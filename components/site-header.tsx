@@ -28,7 +28,7 @@ export function SiteHeader() {
               (732) 757-4841
             </a>
             <span className="text-white/75">
-              66 W Washington Ave, Atlantic Highlands, NJ 07716 • Delray Beach, FL
+              66 West Washington Ave, Atlantic Highlands, NJ 07716 • Delray Beach, FL
             </span>
           </div>
           <span className="font-mono text-[0.68rem] font-semibold uppercase tracking-wider text-[#dd9933]">

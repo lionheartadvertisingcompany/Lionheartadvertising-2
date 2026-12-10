@@ -9,6 +9,7 @@
     "lint": "eslint .",
     "ops:check": "node search-ops/workflows/check-setup.mjs",
     "ops:audit": "node search-ops/optimizers/audit-seo-aio-aeo-geo.mjs",
+    "ops:deep": "node search-ops/optimizers/deep-technical-probe.mjs",
     "ops:llms": "node search-ops/optimizers/sync-llms.mjs --write-appendix",
     "ops:cwv": "node search-ops/optimizers/pagespeed.mjs",
     "ops:gsc": "node search-ops/webmasters/gsc.mjs report",

@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { allServicesSummary } from '@/lib/services-data'
 import { SiteHeader } from '@/components/site-header'
@@ -15,7 +15,7 @@ export const metadata = buildPageMetadata({
   path: '/services',
   title: 'SEO, AEO, Web Design & AI Voice Services | Lion Heart',
   description:
-    'Explore 10 ROI-driven marketing services in Atlantic Highlands NJ & Delray Beach FL: SEO, AEO, GEO, Next.js web design, Digital PR, and 24/7 AI Voice.',
+    'Explore 14 ROI-driven marketing services in Atlantic Highlands NJ & Delray Beach FL: SEO, AEO, GEO, Next.js, Social, Bilingual, PR & 24/7 AI Voice.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
@@ -49,6 +49,7 @@ export default function ServicesPage() {
         name: 'Lion Heart Advertising Full-Stack AI & Digital Marketing Services',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        speakable: buildSpeakableSchema(['h1', '.lh-prose p:first-of-type', '.lh-prose blockquote']),
       },
       buildImageObjectSchema('hero-services', pageUrl),
       {
@@ -83,7 +84,7 @@ export default function ServicesPage() {
             { label: 'Home', href: '/' },
             { label: 'Services' },
           ]}
-          eyebrow="10 UNIFIED GROWTH CHANNELS // ZERO LOCK-IN"
+          eyebrow="14 UNIFIED GROWTH CHANNELS // ZERO LOCK-IN"
           title="AI-First Marketing, Search & Conversion Services"
           lead="Stop paying four fragmented vendors to work against each other. Every service below plugs into one ROI-accountable ecosystem built in Atlantic Highlands, NJ and Delray Beach, FL—starting at $499 to $995/month."
           primaryCta={{ label: 'Run Free Live AI Audit ↗', href: '/#ai-audit' }}
@@ -94,7 +95,7 @@ export default function ServicesPage() {
           <div className="lh-wrap">
             <div className="max-w-3xl">
               <p className="lh-eyebrow">CAPABILITIES PORTFOLIO</p>
-              <h2 className="lh-h2">Ten Specialized Channels. One Revenue Engine.</h2>
+              <h2 className="lh-h2">Fourteen Specialized Channels. One Revenue Engine.</h2>
               <p className="mt-3 text-base text-[#3f5368]">
                 Click any capability below to inspect deliverables, interactive ROI calculators, transparent pricing tiers, and supporting field guides.
               </p>
