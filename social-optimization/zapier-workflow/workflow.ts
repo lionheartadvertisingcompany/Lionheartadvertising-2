@@ -128,6 +128,7 @@ const workflow = defineDurable({
 
     const isWeekend = wkndFlag === 1;
     const imageUrl = `${SITE_URL}${image}`;
+    const pinImageUrl = `${SITE_URL}/images/pinterest/pin-day-${String(day).padStart(2, "0")}.jpg`;
     const boardId = BOARDS[boardIdx] ?? BOARDS[1];
 
     const gbpUrl = buildUtmUrl(path, "gbp", "local", day);
@@ -329,7 +330,7 @@ const workflow = defineDurable({
           board_id: boardId,
           title: pinTitle.slice(0, 100),
           description: pinDesc,
-          image_url: imageUrl,
+          image_url: pinImageUrl,
           source_url: pinUrl,
         },
       }),

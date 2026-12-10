@@ -24,3 +24,13 @@ node_modules
 __pycache__/
 *.pyc
 
+# Raw media drops & local rendered video batches (keep repo fast; deploy staged Shorts via public/videos/)
+social-optimization/raw-drops/**/*.mp4
+social-optimization/raw-drops/**/*.mov
+social-optimization/raw-drops/**/*.mkv
+social-optimization/raw-drops/**/*.m4a
+social-optimization/raw-drops/**/*.wav
+social-optimization/raw-drops/**/*.mp3
+social-optimization/video-factory/rendered-shorts/*.mp4
+
+
