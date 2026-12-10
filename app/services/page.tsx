@@ -5,6 +5,7 @@ import { allServicesSummary } from '@/lib/services-data'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
+import { GeoPicture } from '@/components/geo-picture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
 
 const hero = getHeroImage('hero-services')
@@ -100,53 +101,46 @@ export default function ServicesPage() {
             </div>
 
             <div className="mt-10 grid gap-7 md:grid-cols-2 lg:grid-cols-3">
-              {allServicesSummary.map((service) => {
-                const img = getHeroImage(service.heroImageKey)
-                return (
-                  <article
-                    key={service.slug}
-                    className="lh-card lh-card-hover flex flex-col justify-between overflow-hidden"
-                  >
-                    <div>
-                      <Link
-                        href={`/services/${service.slug}`}
-                        className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]"
-                      >
-                        <img
-                          src={img.publicPath}
-                          alt={img.alt}
-                          width={1280}
-                          height={720}
-                          loading="lazy"
-                          decoding="async"
-                          className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"
-                        />
-                      </Link>
-                      <div className="p-6 pb-0">
-                        <span className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#8c742b]">
-                          {service.badge}
-                        </span>
-                        <h3 className="mt-2 text-xl font-bold tracking-tight text-[#071a2f]">
-                          <Link href={`/services/${service.slug}`} className="hover:text-[#0504aa]">
-                            {service.title}
-                          </Link>
-                        </h3>
-                        <p className="mt-2.5 text-sm leading-relaxed text-[#3f5368]">
-                          {service.description}
-                        </p>
-                      </div>
+              {allServicesSummary.map((service) => (
+                <article
+                  key={service.slug}
+                  className="lh-card lh-card-hover flex flex-col justify-between overflow-hidden"
+                >
+                  <div>
+                    <Link
+                      href={`/services/${service.slug}`}
+                      className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]"
+                    >
+                      <GeoPicture
+                        imageKey={service.heroImageKey}
+                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 380px"
+                        className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"
+                      />
+                    </Link>
+                    <div className="p-6 pb-0">
+                      <span className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#8c742b]">
+                        {service.badge}
+                      </span>
+                      <h3 className="mt-2 text-xl font-bold tracking-tight text-[#071a2f]">
+                        <Link href={`/services/${service.slug}`} className="hover:text-[#0504aa]">
+                          {service.title}
+                        </Link>
+                      </h3>
+                      <p className="mt-2.5 text-sm leading-relaxed text-[#3f5368]">
+                        {service.description}
+                      </p>
                     </div>
-                    <div className="p-6 pt-5">
-                      <Link
-                        href={`/services/${service.slug}`}
-                        className="lh-btn-outline w-full text-center"
-                      >
-                        Explore Channel →
-                      </Link>
-                    </div>
-                  </article>
-                )
-              })}
+                  </div>
+                  <div className="p-6 pt-5">
+                    <Link
+                      href={`/services/${service.slug}`}
+                      className="lh-btn-outline w-full text-center"
+                    >
+                      Explore Channel →
+                    </Link>
+                  </div>
+                </article>
+              ))}
             </div>
           </div>
         </section>

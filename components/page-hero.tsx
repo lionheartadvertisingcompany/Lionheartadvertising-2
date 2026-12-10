@@ -1,5 +1,6 @@
 import Link from 'next/link'
-import { getHeroImage, type ImageManifestKey } from '@/lib/hero-images'
+import { type ImageManifestKey } from '@/lib/hero-images'
+import { GeoPicture } from '@/components/geo-picture'
 
 export interface BreadcrumbItem {
   label: string
@@ -27,20 +28,9 @@ export function PageHero({
   secondaryCta,
   metaLine,
 }: PageHeroProps) {
-  const hero = getHeroImage(imageKey)
-
   return (
     <section className="lh-hero">
-      <img
-        src={hero.publicPath}
-        alt={hero.alt}
-        width={hero.width}
-        height={hero.height}
-        fetchPriority="high"
-        loading="eager"
-        decoding="async"
-        className="lh-hero-bg"
-      />
+      <GeoPicture imageKey={imageKey} priority sizes="100vw" className="lh-hero-bg" />
       <div className="lh-hero-scrim" aria-hidden="true" />
 
       <div className="lh-wrap lh-hero-content">

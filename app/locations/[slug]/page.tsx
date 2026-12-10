@@ -6,6 +6,7 @@ import { buildImageObjectSchema, getHeroImage, type ImageManifestKey } from '@/l
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
+import { GeoPicture } from '@/components/geo-picture'
 import { allLocations, locationsBySlug } from '@/lib/locations-data'
 import { getBlogPostsByLocation } from '@/lib/blog-data'
 
@@ -287,37 +288,30 @@ export default async function LocationDetailPage({ params }: PageProps) {
             <p className="lh-eyebrow">LOCAL GROWTH READING // STRATEGY BLOG</p>
             <h2 className="lh-h2">Recommended Guides for {loc.shortName} Businesses</h2>
             <div className="mt-8 grid gap-6 md:grid-cols-3">
-              {relatedBlogs.map((post) => {
-                const postImg = getHeroImage(post.imageKey)
-                return (
-                  <article key={post.slug} className="lh-card lh-card-hover overflow-hidden">
-                    <Link
-                      href={`/blog/${post.slug}`}
-                      className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]"
-                    >
-                      <img
-                        src={postImg.publicPath}
-                        alt={postImg.alt}
-                        width={1280}
-                        height={720}
-                        loading="lazy"
-                        decoding="async"
-                        className="h-full w-full object-cover"
-                      />
-                    </Link>
-                    <div className="p-5">
-                      <span className="font-mono text-[0.68rem] font-bold uppercase text-[#8c742b]">
-                        {post.category} • {post.readingTime}
-                      </span>
-                      <h3 className="mt-2 text-base font-bold leading-snug text-[#071a2f]">
-                        <Link href={`/blog/${post.slug}`} className="hover:text-[#0504aa]">
-                          {post.title}
-                        </Link>
-                      </h3>
-                    </div>
-                  </article>
-                )
-              })}
+              {relatedBlogs.map((post) => (
+                <article key={post.slug} className="lh-card lh-card-hover overflow-hidden">
+                  <Link
+                    href={`/blog/${post.slug}`}
+                    className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]"
+                  >
+                    <GeoPicture
+                      imageKey={post.imageKey}
+                      sizes="(max-width: 768px) 100vw, 380px"
+                      className="h-full w-full object-cover"
+                    />
+                  </Link>
+                  <div className="p-5">
+                    <span className="font-mono text-[0.68rem] font-bold uppercase text-[#8c742b]">
+                      {post.category} • {post.readingTime}
+                    </span>
+                    <h3 className="mt-2 text-base font-bold leading-snug text-[#071a2f]">
+                      <Link href={`/blog/${post.slug}`} className="hover:text-[#0504aa]">
+                        {post.title}
+                      </Link>
+                    </h3>
+                  </div>
+                </article>
+              ))}
             </div>
           </div>
         </section>

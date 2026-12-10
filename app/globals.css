@@ -1,6 +1,4 @@
 @import 'tailwindcss';
-@import 'tw-animate-css';
-@import 'shadcn/tailwind.css';
 
 @custom-variant dark (&:is(.dark *));
 
@@ -113,11 +111,15 @@
   padding-block: 4rem;
   border-bottom: 1px solid rgba(11, 54, 85, 0.1);
   background: #ffffff;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 640px;
 }
 .lh-section-tint {
   padding-block: 4rem;
   border-bottom: 1px solid rgba(11, 54, 85, 0.1);
   background: #f5f7fb;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 640px;
 }
 .lh-section-navy {
   padding-block: 4rem;
@@ -139,7 +141,7 @@
   overflow: hidden;
   background: #061526;
   color: #ffffff;
-  border-bottom: 2px solid rgba(221, 153, 51, 0.35);
+  border-bottom: 2px solid rgba(221, 153, 51, 0.45);
   padding-top: 6.75rem;
   padding-bottom: 4rem;
 }
@@ -156,21 +158,36 @@
   height: 100%;
   object-fit: cover;
   object-position: center;
-  opacity: 0.44;
+  opacity: 1;
+  filter: saturate(1.08) contrast(1.03);
 }
 .lh-hero-scrim {
   position: absolute;
   inset: 0;
   background: linear-gradient(
-    110deg,
-    rgba(6, 21, 38, 0.94) 0%,
-    rgba(11, 45, 77, 0.82) 52%,
-    rgba(6, 21, 38, 0.66) 100%
+    98deg,
+    rgba(6, 21, 38, 0.80) 0%,
+    rgba(7, 26, 47, 0.52) 48%,
+    rgba(6, 21, 38, 0.18) 100%
   );
+}
+@media (max-width: 767px) {
+  .lh-hero-scrim {
+    background: linear-gradient(
+      180deg,
+      rgba(6, 21, 38, 0.50) 0%,
+      rgba(7, 26, 47, 0.72) 52%,
+      rgba(6, 21, 38, 0.86) 100%
+    );
+  }
 }
 .lh-hero-content {
   position: relative;
   z-index: 2;
+}
+.lh-hero h1,
+.lh-hero p {
+  text-shadow: 0 2px 18px rgba(6, 21, 38, 0.58);
 }
 
 /* Typography & Eyebrows */

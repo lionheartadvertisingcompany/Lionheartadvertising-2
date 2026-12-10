@@ -7,13 +7,14 @@ const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
   variable: '--font-jakarta',
   display: 'swap',
-  weight: ['400', '500', '600', '700', '800'],
+  weight: ['400', '600', '700', '800'],
 })
 
 const instrumentSerif = Instrument_Serif({
   subsets: ['latin'],
   variable: '--font-instrument',
   display: 'swap',
+  preload: false,
   weight: '400',
   style: ['normal', 'italic'],
 })
@@ -22,6 +23,7 @@ const geistMono = Geist_Mono({
   subsets: ['latin'],
   variable: '--font-geist-mono',
   display: 'swap',
+  preload: false,
 })
 
 const siteUrl = 'https://lionheartadvertising.com'

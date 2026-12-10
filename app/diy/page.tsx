@@ -4,6 +4,7 @@ import { buildImageObjectSchema, getHeroImage, type ImageManifestKey } from '@/l
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
+import { GeoPicture } from '@/components/geo-picture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
 
 const hero = getHeroImage('hero-diy')
@@ -148,45 +149,38 @@ export default function DiyPage() {
             </div>
 
             <div className="mt-10 grid gap-7 md:grid-cols-2">
-              {categories.map((cat) => {
-                const img = getHeroImage(cat.imageKey)
-                return (
-                  <article key={cat.title} className="lh-card lh-card-hover overflow-hidden">
-                    <div className="aspect-[16/9] w-full overflow-hidden bg-[#061526]">
-                      <img
-                        src={img.publicPath}
-                        alt={img.alt}
-                        width={1280}
-                        height={720}
-                        loading="lazy"
-                        decoding="async"
-                        className="h-full w-full object-cover"
-                      />
-                    </div>
-                    <div className="p-7">
-                      <h3 className="text-2xl font-bold tracking-tight text-[#071a2f]">
-                        {cat.title}
-                      </h3>
-                      <p className="mt-2.5 text-sm leading-relaxed text-[#3f5368]">
-                        {cat.description}
-                      </p>
-                      <ul className="mt-5 space-y-2.5 border-t border-[#071a2f]/10 pt-4">
-                        {cat.guides.map((g) => (
-                          <li key={g.slug}>
-                            <Link
-                              href={`/diy/${g.slug}`}
-                              className="inline-flex items-start gap-2 text-sm font-bold text-[#0504aa] hover:text-[#ec7834]"
-                            >
-                              <span aria-hidden="true" className="text-[#ec7834]">→</span>
-                              <span>{g.label}</span>
-                            </Link>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  </article>
-                )
-              })}
+              {categories.map((cat) => (
+                <article key={cat.title} className="lh-card lh-card-hover overflow-hidden">
+                  <div className="aspect-[16/9] w-full overflow-hidden bg-[#061526]">
+                    <GeoPicture
+                      imageKey={cat.imageKey}
+                      sizes="(max-width: 768px) 100vw, 560px"
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
+                  <div className="p-7">
+                    <h3 className="text-2xl font-bold tracking-tight text-[#071a2f]">
+                      {cat.title}
+                    </h3>
+                    <p className="mt-2.5 text-sm leading-relaxed text-[#3f5368]">
+                      {cat.description}
+                    </p>
+                    <ul className="mt-5 space-y-2.5 border-t border-[#071a2f]/10 pt-4">
+                      {cat.guides.map((g) => (
+                        <li key={g.slug}>
+                          <Link
+                            href={`/diy/${g.slug}`}
+                            className="inline-flex items-start gap-2 text-sm font-bold text-[#0504aa] hover:text-[#ec7834]"
+                          >
+                            <span aria-hidden="true" className="text-[#ec7834]">→</span>
+                            <span>{g.label}</span>
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </article>
+              ))}
             </div>
           </div>
         </section>

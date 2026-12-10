@@ -70,8 +70,8 @@ export function BlogDirectory({ posts, categories }: BlogDirectoryProps) {
               <img
                 src={post.imgSrc}
                 alt={post.imgAlt}
-                width={1280}
-                height={720}
+                width={640}
+                height={360}
                 loading={idx < 6 ? 'eager' : 'lazy'}
                 decoding="async"
                 className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"

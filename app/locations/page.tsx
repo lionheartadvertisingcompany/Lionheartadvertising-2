@@ -11,6 +11,7 @@ import {
   type GeoLocationData,
 } from '@/lib/locations-data'
 import { InterlinkMesh } from '@/components/interlink-mesh'
+import { GeoPicture } from '@/components/geo-picture'
 
 const siteUrl = SITE_URL
 const hero = getHeroImage('hero-locations')
@@ -91,7 +92,6 @@ const locationHubFaqs = [
 ]
 
 function LocationCard({ loc, accent }: { loc: GeoLocationData; accent: 'blue' | 'orange' }) {
-  const locImg = getHeroImage(`loc-${loc.slug}` as ImageManifestKey)
   const badgeClass =
     accent === 'blue'
       ? 'rounded-full bg-[#0504aa]/10 px-2.5 py-0.5 text-[#0504aa]'
@@ -101,13 +101,9 @@ function LocationCard({ loc, accent }: { loc: GeoLocationData; accent: 'blue' | 
     <article className="lh-card lh-card-hover flex flex-col justify-between overflow-hidden">
       <div>
         <Link href={`/locations/${loc.slug}`} className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]">
-          <img
-            src={locImg.publicPath}
-            alt={locImg.alt}
-            width={1280}
-            height={720}
-            loading="lazy"
-            decoding="async"
+          <GeoPicture
+            imageKey={`loc-${loc.slug}` as ImageManifestKey}
+            sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 380px"
             className="h-full w-full object-cover"
           />
         </Link>

@@ -1,21 +1,10 @@
 import Link from 'next/link'
-import { getHeroImage } from '@/lib/hero-images'
+import { GeoPicture } from '@/components/geo-picture'
 
 export function Hero() {
-  const hero = getHeroImage('hero-home')
-
   return (
     <section id="top" className="lh-hero">
-      <img
-        src={hero.publicPath}
-        alt={hero.alt}
-        width={hero.width}
-        height={hero.height}
-        fetchPriority="high"
-        loading="eager"
-        decoding="async"
-        className="lh-hero-bg"
-      />
+      <GeoPicture imageKey="hero-home" priority sizes="100vw" className="lh-hero-bg" />
       <div className="lh-hero-scrim" aria-hidden="true" />
 
       <div className="lh-wrap lh-hero-content">

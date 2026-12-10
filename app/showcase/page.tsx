@@ -164,7 +164,7 @@ export default function ShowcasePage() {
                 <article key={c.id} className="lh-card lh-card-hover flex flex-col overflow-hidden">
                   <div className="aspect-[16/10] w-full overflow-hidden bg-[#061526]">
                     <img
-                      src={c.img}
+                      src={c.img.replace(/\.(png|jpg)$/i, '.webp')}
                       alt={c.alt}
                       width={960}
                       height={600}

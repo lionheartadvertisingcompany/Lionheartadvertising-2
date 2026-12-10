@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { allBlogPosts } from '@/lib/blog-data'
-import { getHeroImage } from '@/lib/hero-images'
+import { GeoPicture } from '@/components/geo-picture'
 
 const featuredSlugs = [
   'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
@@ -33,57 +33,50 @@ export function HomeBlogStrip() {
         </div>
 
         <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {featured.map((post) => {
-            const img = getHeroImage(post.imageKey)
-            return (
-              <article
-                key={post.slug}
-                className="lh-card lh-card-hover flex flex-col justify-between overflow-hidden"
-              >
-                <div>
-                  <Link
-                    href={`/blog/${post.slug}`}
-                    className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]"
-                  >
-                    <img
-                      src={img.publicPath}
-                      alt={img.alt}
-                      width={1280}
-                      height={720}
-                      loading="lazy"
-                      decoding="async"
-                      className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"
-                    />
-                  </Link>
-                  <div className="p-6 pb-0">
-                    <span className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#8c742b]">
-                      {post.category} • {post.readingTime}
-                    </span>
-                    <h3 className="mt-2 text-lg font-bold leading-snug text-[#071a2f]">
-                      <Link href={`/blog/${post.slug}`} className="hover:text-[#0504aa]">
-                        {post.title}
-                      </Link>
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">{post.excerpt}</p>
-                  </div>
+          {featured.map((post) => (
+            <article
+              key={post.slug}
+              className="lh-card lh-card-hover flex flex-col justify-between overflow-hidden"
+            >
+              <div>
+                <Link
+                  href={`/blog/${post.slug}`}
+                  className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]"
+                >
+                  <GeoPicture
+                    imageKey={post.imageKey}
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 380px"
+                    className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"
+                  />
+                </Link>
+                <div className="p-6 pb-0">
+                  <span className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#8c742b]">
+                    {post.category} • {post.readingTime}
+                  </span>
+                  <h3 className="mt-2 text-lg font-bold leading-snug text-[#071a2f]">
+                    <Link href={`/blog/${post.slug}`} className="hover:text-[#0504aa]">
+                      {post.title}
+                    </Link>
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">{post.excerpt}</p>
                 </div>
-                <div className="flex items-center justify-between p-6 pt-5 text-xs">
-                  <Link
-                    href={`/services/${post.serviceSlug}`}
-                    className="font-semibold text-[#0504aa] hover:underline"
-                  >
-                    {post.serviceLabel}
-                  </Link>
-                  <Link
-                    href={`/blog/${post.slug}`}
-                    className="font-bold text-[#ec7834] hover:underline"
-                  >
-                    Read →
-                  </Link>
-                </div>
-              </article>
-            )
-          })}
+              </div>
+              <div className="flex items-center justify-between p-6 pt-5 text-xs">
+                <Link
+                  href={`/services/${post.serviceSlug}`}
+                  className="font-semibold text-[#0504aa] hover:underline"
+                >
+                  {post.serviceLabel}
+                </Link>
+                <Link
+                  href={`/blog/${post.slug}`}
+                  className="font-bold text-[#ec7834] hover:underline"
+                >
+                  Read →
+                </Link>
+              </div>
+            </article>
+          ))}
         </div>
       </div>
     </section>

@@ -9,6 +9,7 @@ import { diyData } from '@/lib/diy-data'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
+import { GeoPicture } from '@/components/geo-picture'
 
 interface PageProps {
   params: Promise<{ slug: string }>
@@ -278,48 +279,41 @@ export default async function BlogPostPage({ params }: PageProps) {
               </div>
 
               <div className="mt-8 grid gap-6 md:grid-cols-3">
-                {relatedPosts.map((rel) => {
-                  const relImg = getHeroImage(rel.imageKey)
-                  return (
-                    <article
-                      key={rel.slug}
-                      className="lh-card lh-card-hover flex flex-col overflow-hidden"
+                {relatedPosts.map((rel) => (
+                  <article
+                    key={rel.slug}
+                    className="lh-card lh-card-hover flex flex-col overflow-hidden"
+                  >
+                    <Link
+                      href={`/blog/${rel.slug}`}
+                      className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]"
                     >
+                      <GeoPicture
+                        imageKey={rel.imageKey}
+                        sizes="(max-width: 768px) 100vw, 380px"
+                        className="h-full w-full object-cover"
+                      />
+                    </Link>
+                    <div className="flex flex-1 flex-col justify-between p-5">
+                      <div>
+                        <span className="font-mono text-[0.68rem] font-bold uppercase text-[#8c742b]">
+                          {rel.category}
+                        </span>
+                        <h3 className="mt-2 text-base font-bold leading-snug text-[#071a2f]">
+                          <Link href={`/blog/${rel.slug}`} className="hover:text-[#0504aa]">
+                            {rel.title}
+                          </Link>
+                        </h3>
+                      </div>
                       <Link
                         href={`/blog/${rel.slug}`}
-                        className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]"
+                        className="mt-4 text-xs font-bold text-[#ec7834] hover:underline"
                       >
-                        <img
-                          src={relImg.publicPath}
-                          alt={relImg.alt}
-                          width={1280}
-                          height={720}
-                          loading="lazy"
-                          decoding="async"
-                          className="h-full w-full object-cover"
-                        />
+                        Read Guide ({rel.readingTime}) →
                       </Link>
-                      <div className="flex flex-1 flex-col justify-between p-5">
-                        <div>
-                          <span className="font-mono text-[0.68rem] font-bold uppercase text-[#8c742b]">
-                            {rel.category}
-                          </span>
-                          <h3 className="mt-2 text-base font-bold leading-snug text-[#071a2f]">
-                            <Link href={`/blog/${rel.slug}`} className="hover:text-[#0504aa]">
-                              {rel.title}
-                            </Link>
-                          </h3>
-                        </div>
-                        <Link
-                          href={`/blog/${rel.slug}`}
-                          className="mt-4 text-xs font-bold text-[#ec7834] hover:underline"
-                        >
-                          Read Guide ({rel.readingTime}) →
-                        </Link>
-                      </div>
-                    </article>
-                  )
-                })}
+                    </div>
+                  </article>
+                ))}
               </div>
             </div>
           </section>

@@ -240,6 +240,8 @@ const GEO_COORDS: Record<
 }
 
 export function getHeroImage(key: ImageManifestKey): ImageManifestEntry & {
+  webpPath: string
+  smallWebpPath: string
   width: number
   height: number
   geo: { city: string; state: string; zip: string; lat: number; lng: number; corridor: string }
@@ -248,6 +250,8 @@ export function getHeroImage(key: ImageManifestKey): ImageManifestEntry & {
   const geo = GEO_COORDS[entry.geoHub] || GEO_COORDS['atlantic-highlands-nj']
   return {
     ...entry,
+    webpPath: entry.publicPath.replace(/\.jpg$/i, '.webp'),
+    smallWebpPath: entry.publicPath.replace(/\.jpg$/i, '-sm.webp'),
     width: 1280,
     height: 720,
     geo,

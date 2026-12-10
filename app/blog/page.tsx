@@ -49,7 +49,7 @@ export default function BlogIndexPage() {
       serviceLabel: post.serviceLabel,
       dateDisplay: post.dateDisplay,
       readingTime: post.readingTime,
-      imgSrc: img.publicPath,
+      imgSrc: img.smallWebpPath,
       imgAlt: img.alt,
     }
   })
