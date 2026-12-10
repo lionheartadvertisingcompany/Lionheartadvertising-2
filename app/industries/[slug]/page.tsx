@@ -80,13 +80,13 @@ export default async function IndustryDetailPage({ params }: PageProps) {
         offers: [
           {
             '@type': 'Offer',
-            name: `AI Voice & Local Map Pack Rescue — ${ind.shortName}`,
+            name: `AI Voice & Local Map Pack Rescue: ${ind.shortName}`,
             price: '499.00',
             priceCurrency: 'USD',
           },
           {
             '@type': 'Offer',
-            name: `Autonomous SEO + AEO + GEO Growth Engine — ${ind.shortName}`,
+            name: `Autonomous SEO + AEO + GEO Growth Engine: ${ind.shortName}`,
             price: '995.00',
             priceCurrency: 'USD',
           },
@@ -345,7 +345,7 @@ export default async function IndustryDetailPage({ params }: PageProps) {
                 {`Ready to Put AI on the Backend of Your ${ind.shortName} Business?`}
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-white/85 sm:text-base">
-                Book a straight-talking 15-minute review showing your exact Map Pack gaps, ChatGPT citations, and missed-call revenue leaks—month-to-month from $499/mo with zero lock-in.
+                Book a straight-talking 15-minute review showing your exact Map Pack gaps, ChatGPT citations, and missed-call revenue leaks: month-to-month from $499/mo with zero lock-in.
               </p>
             </div>
             <div className="flex flex-wrap gap-3">

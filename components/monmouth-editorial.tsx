@@ -21,7 +21,7 @@ const homeFaqs = [
   {
     question: 'Will a 24/7 AI Voice Receptionist sound natural to local Monmouth County callers?',
     answer:
-      'Yes. We tune your AI receptionist’s voice, pacing, and intake flow specifically to your business—fluent in both English and Spanish. It answers in under two rings when your line is busy or after 5:00 PM, gathers job or appointment details, books straight into your calendar, and triggers an under-60-second missed-call SMS text-back.',
+      'Yes. We tune your AI receptionist’s voice, pacing, and intake flow specifically to your business: fluent in both English and Spanish. It answers in under two rings when your line is busy or after 5:00 PM, gathers job or appointment details, books straight into your calendar, and triggers an under-60-second missed-call SMS text-back.',
   },
   {
     question: 'Do we own our website, domain, and content if we ever decide to stop?',
@@ -50,21 +50,21 @@ export function MonmouthEditorial() {
       <div className="lh-wrap-narrow">
         <article className="lh-prose">
           <p className="lh-eyebrow">
-            08 — LOCAL FIELD GUIDE · ATLANTIC HIGHLANDS, NJ &amp; DELRAY BEACH, FL
+            08: LOCAL FIELD GUIDE · ATLANTIC HIGHLANDS, NJ &amp; DELRAY BEACH, FL
           </p>
           <h2>
             The Straight-Talking Guide to SEO, AEO, GEO, and AIO Around Atlantic Highlands, New Jersey
           </h2>
           <p>
             If you own a business anywhere within twenty miles of our headquarters at{' '}
-            <strong>66 West Washington Ave in Atlantic Highlands, NJ 07716</strong>, you have likely noticed a major shift over the past eighteen months. Even companies that paid a Red Bank or Middletown agency $4,000 a month for &ldquo;traditional SEO&rdquo; are watching clicks flatten—while sharper local competitors show up everywhere at once: top of the Google Map Pack, quoted directly inside Google AI Overviews, recommended by name inside ChatGPT and Perplexity, and answering the phone on ring two at 8:00 PM.
+            <strong>66 West Washington Ave in Atlantic Highlands, NJ 07716</strong>, you have likely noticed a major shift over the past eighteen months. Even companies that paid a Red Bank or Middletown agency $4,000 a month for &ldquo;traditional SEO&rdquo; are watching clicks flatten: while sharper local competitors show up everywhere at once: top of the Google Map Pack, quoted directly inside Google AI Overviews, recommended by name inside ChatGPT and Perplexity, and answering the phone on ring two at 8:00 PM.
           </p>
           <p>
-            After more than fifteen years running direct-response advertising, search engineering, and conversion campaigns across New Jersey and Florida, we rebuilt Lion Heart Advertising around one brutally practical premise: <strong>stop billing business owners manual retainers for technical work software handles cleanly, and unify discovery plus 24/7 phone capture in one fast Next.js machine.</strong>
+            After over 17 years running direct-response advertising, search engineering, and conversion campaigns across New Jersey and Florida, we rebuilt Lion Heart Advertising around one brutally practical premise: <strong>stop billing business owners manual retainers for technical work software handles cleanly, and unify discovery plus 24/7 phone capture in one fast Next.js machine.</strong>
           </p>
 
           <blockquote>
-            <strong>Direct Answer for Busy Owners:</strong> Skip juggling four separate vendors for WordPress maintenance, SEO, a $1,500 AEO audit, and an answering service. Lion Heart unifies fast Next.js architecture, automated SEO/AEO/GEO/AIO, and a 24/7 bilingual AI Voice Receptionist starting at $499 to $995/month—month-to-month, zero lock-in.
+            <strong>Direct Answer for Busy Owners:</strong> Skip juggling four separate vendors for WordPress maintenance, SEO, a $1,500 AEO audit, and an answering service. Lion Heart unifies fast Next.js architecture, automated SEO/AEO/GEO/AIO, and a 24/7 bilingual AI Voice Receptionist starting at $499 to $995/month: month-to-month, zero lock-in.
           </blockquote>
 
           <h3>How Do the Four Search Layers Work Without Agency Jargon?</h3>
@@ -85,7 +85,7 @@ export function MonmouthEditorial() {
 
           <h3>25-Mile NJ/NY &amp; 20-Mile South Florida Circumferences</h3>
           <p>
-            In New Jersey, we anchor at 66 West Washington Ave—spanning <Link href="/locations/highlands-nj">Highlands (07732)</Link>, <Link href="/locations/rumson-fair-haven-nj">Rumson &amp; Fair Haven</Link>, <Link href="/locations/red-bank-nj">Red Bank</Link>, <Link href="/locations/holmdel-hazlet-nj">Holmdel</Link>, <Link href="/locations/freehold-manalapan-nj">Freehold &amp; Manalapan</Link>, <Link href="/locations/woodbridge-edison-nj">Woodbridge &amp; Edison</Link>, and <Link href="/locations/staten-island-ny">Staten Island</Link>. In South Florida, our hub at 2235 Spring Harbor Drive in <Link href="/locations/delray-beach-fl">Delray Beach (33445)</Link> radiates across <Link href="/locations/boca-raton-fl">Boca Raton</Link>, <Link href="/locations/boynton-beach-fl">Boynton Beach</Link>, <Link href="/locations/wellington-royal-palm-beach-fl">Wellington</Link>, and <Link href="/locations/west-palm-beach-palm-beach-fl">West Palm Beach</Link>. Open any regional or industry directory below:
+            In New Jersey, we anchor at 66 West Washington Ave: spanning <Link href="/locations/highlands-nj">Highlands (07732)</Link>, <Link href="/locations/rumson-fair-haven-nj">Rumson &amp; Fair Haven</Link>, <Link href="/locations/red-bank-nj">Red Bank</Link>, <Link href="/locations/holmdel-hazlet-nj">Holmdel</Link>, <Link href="/locations/freehold-manalapan-nj">Freehold &amp; Manalapan</Link>, <Link href="/locations/woodbridge-edison-nj">Woodbridge &amp; Edison</Link>, and <Link href="/locations/staten-island-ny">Staten Island</Link>. In South Florida, our hub at 2235 Spring Harbor Drive in <Link href="/locations/delray-beach-fl">Delray Beach (33445)</Link> radiates across <Link href="/locations/boca-raton-fl">Boca Raton</Link>, <Link href="/locations/boynton-beach-fl">Boynton Beach</Link>, <Link href="/locations/wellington-royal-palm-beach-fl">Wellington</Link>, and <Link href="/locations/west-palm-beach-palm-beach-fl">West Palm Beach</Link>. Open any regional or industry directory below:
           </p>
         </article>
 
@@ -138,7 +138,7 @@ export function MonmouthEditorial() {
           </details>
 
           <details className="lh-faq">
-            <summary>AI Service Industry Blueprints (12 High-ROI Niches)</summary>
+            <summary>AI Service Industry Blueprints ({allIndustries.length} High-ROI Niches)</summary>
             <div className="pb-6">
               <div className="grid grid-cols-1 gap-x-6 border-t border-[#071a2f]/10 sm:grid-cols-2 md:grid-cols-3">
                 {allIndustries.map((ind) => (
@@ -154,7 +154,7 @@ export function MonmouthEditorial() {
               </div>
               <div className="mt-3">
                 <Link href="/industries" className="lh-text-link">
-                  Explore All 12 Industry Blueprints →
+                  Explore All {allIndustries.length} Industry Blueprints →
                 </Link>
               </div>
             </div>

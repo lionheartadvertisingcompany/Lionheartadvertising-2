@@ -35,7 +35,7 @@ const agencyRows = [
   },
   {
     feature: 'Contract Lock-In',
-    lionHeart: 'Zero — strictly month-to-month',
+    lionHeart: 'Zero: strictly month-to-month',
     legacy: '6 to 12-month binding contract',
     wrapper: 'Monthly, but proprietary platform lock-in',
   },
@@ -49,7 +49,7 @@ const agencyRows = [
     feature: 'AEO, GEO & Agent-Web Readiness',
     lionHeart: 'Custom JSON-LD @graph, Speakable, llms.txt & .md endpoints',
     legacy: 'Auto-generated Yoast/RankMath plugin file only',
-    wrapper: 'None — no search or citation architecture',
+    wrapper: 'None: no search or citation architecture',
   },
   {
     feature: '24/7 Bilingual AI Voice + Outbound',
@@ -80,7 +80,7 @@ const compareFaqs = [
   {
     question: 'Do other Monmouth County agencies offer AEO, GEO, and llms.txt now?',
     answer:
-      'Many agencies recently enabled an automated WordPress SEO plugin that outputs a generic llms.txt file—while keeping slow Elementor/Divi DOMs, thin doorway pages, and weak schema underneath. True AEO and GEO require fast Next.js rendering, connected @graph JSON-LD, Speakable markup, native .md Markdown endpoints, authentic corridor-specific copy, and real entity authority.',
+      'Many agencies recently enabled an automated WordPress SEO plugin that outputs a generic llms.txt file: while keeping slow Elementor/Divi DOMs, thin doorway pages, and weak schema underneath. True AEO and GEO require fast Next.js rendering, connected @graph JSON-LD, Speakable markup, native .md Markdown endpoints, authentic corridor-specific copy, and real entity authority.',
   },
   {
     question: 'What if we want a fast Next.js website without signing up for a monthly plan right away?',
@@ -90,7 +90,7 @@ const compareFaqs = [
   {
     question: 'How does Lion Heart handle paid ads (Google, LSA, Microsoft Bing, and Meta) compared to big PPC retainers?',
     answer:
-      'Instead of charging inflated percentage-of-spend retainers while sending clicks to slow pages and unanswered phones, we build fast conversion landing pages first, capture 30–45% cheaper desktop CPCs via Microsoft (Bing) Ads alongside Google Search/LSA, and connect every lead to instant follow-up—lowering Cost Per Acquisition by $50+ per lead in verified client campaigns.',
+      'Instead of charging inflated percentage-of-spend retainers while sending clicks to slow pages and unanswered phones, we build fast conversion landing pages first, capture 30–45% cheaper desktop CPCs via Microsoft (Bing) Ads alongside Google Search/LSA, and connect every lead to instant follow-up: lowering Cost Per Acquisition by $50+ per lead in verified client campaigns.',
   },
 ]
 
@@ -215,7 +215,7 @@ export default function ComparePage() {
                 Walk into almost any growing home-service contractor, medical practice, or law firm from Atlantic Highlands (07716) and Red Bank (07701) out to Freehold, Edison, or Delray Beach, FL and you will see the exact same financial leak: three different monthly invoices that never share data. One shop maintains an aging WordPress template, a second vendor manages Google Ads without fixing mobile load speeds, and a third tool answers phones without knowing which towns or keywords generated the call.
               </p>
               <blockquote>
-                <strong>Bottom-Line Math:</strong> Replacing a $4,500/month legacy agency retainer with Lion Heart’s $995/month Autonomous SEO + AEO + GEO + AI Voice Engine returns over $42,000/year straight to your operating margin—while upgrading you from slow WordPress plugins to sub-second Next.js architecture and 100% asset ownership.
+                <strong>Bottom-Line Math:</strong> Replacing a $4,500/month legacy agency retainer with Lion Heart’s $995/month Autonomous SEO + AEO + GEO + AI Voice Engine returns over $42,000/year straight to your operating margin: while upgrading you from slow WordPress plugins to sub-second Next.js architecture and 100% asset ownership.
               </blockquote>
               <h3>When Should You Choose the $1,995 14-Day Launch Sprint vs. Monthly Growth?</h3>
               <ul>
@@ -226,7 +226,7 @@ export default function ComparePage() {
                   <strong>Choose the $499/mo AI Voice &amp; Map Pack Rescue</strong> if you already get traffic and calls across Monmouth County or South Florida, but after-hours voicemails, slow callbacks, and weak Google Maps visibility are leaking jobs daily.
                 </li>
                 <li>
-                  <strong>Choose the $995/mo Autonomous SEO + AEO + GEO Engine</strong> when you want the entire stack—Next.js site, continuous AEO/GEO entity updates, native <code>.md</code> agent endpoints, Google Business Profile cadence, and 24/7 bilingual call capture—working as one accountable system.
+                  <strong>Choose the $995/mo Autonomous SEO + AEO + GEO Engine</strong> when you want the entire stack: Next.js site, continuous AEO/GEO entity updates, native <code>.md</code> agent endpoints, Google Business Profile cadence, and 24/7 bilingual call capture: working as one accountable system.
                 </li>
               </ul>
               <p>
@@ -272,7 +272,7 @@ export default function ComparePage() {
               href: '/diy',
               tag: '9 Free SOPs',
               title: 'Free DIY Marketing Outsourcing Blueprints',
-              description: 'See every step transparently—zero agency black boxes or hidden markups.',
+              description: 'See every step transparently: zero agency black boxes or hidden markups.',
             },
           ]}
         />

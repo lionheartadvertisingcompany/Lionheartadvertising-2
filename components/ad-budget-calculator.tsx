@@ -29,7 +29,7 @@ const CHANNEL_BENCHMARKS: Record<AdChannel, ChannelBenchmark> = {
     avgCpc: 18, // effective blended cost per engagement/click proxy
     convRatePct: 26,
     closeRatePct: 35,
-    note: 'Google Guaranteed top-of-page pay-per-lead placement—paired with 24/7 AI call answering to protect LSA responsiveness score.',
+    note: 'Google Guaranteed top-of-page pay-per-lead placement: paired with 24/7 AI call answering to protect LSA responsiveness score.',
   },
   'bing-ads': {
     label: 'Microsoft (Bing) Ads & Copilot Search',
@@ -37,7 +37,7 @@ const CHANNEL_BENCHMARKS: Record<AdChannel, ChannelBenchmark> = {
     avgCpc: 6.75,
     convRatePct: 12,
     closeRatePct: 30,
-    note: 'Typically 30–45% lower CPC than Google with affluent desktop homeowners & B2B buyers—directly feeding ChatGPT Search index signals.',
+    note: 'Typically 30–45% lower CPC than Google with affluent desktop homeowners & B2B buyers: directly feeding ChatGPT Search index signals.',
   },
   'meta-social': {
     label: 'Meta (Facebook & Instagram) Lead Ads',
@@ -203,7 +203,7 @@ export function AdBudgetCalculator() {
         <p className="text-xs leading-relaxed text-[#3f5368]">
           <strong className="text-[#071a2f]">Dual-Engine Edge:</strong> Splitting part of this{' '}
           <strong>${monthlySpend.toLocaleString()}</strong> budget into Microsoft (Bing) Ads typically yields up to{' '}
-          <strong className="text-[#0504aa]">{bingLeads} leads/mo</strong> at lower desktop CPCs—plus pairing fast Next.js landing pages with under-60s missed-call follow-up prevents 30%+ ad waste.
+          <strong className="text-[#0504aa]">{bingLeads} leads/mo</strong> at lower desktop CPCs: plus pairing fast Next.js landing pages with under-60s missed-call follow-up prevents 30%+ ad waste.
         </p>
         <Link
           href="/contact"

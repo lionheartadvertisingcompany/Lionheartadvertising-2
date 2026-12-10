@@ -35,17 +35,17 @@ const faqs = [
   {
     question: 'What happens if a caller hangs up before the call connects?',
     answer:
-      'Within 60 seconds, our automated Missed-Call Text-Back sends a warm, personalized SMS from your business line asking how you can help—keeping the prospect engaged via text so they never hit Back on Google Maps and call your competitor.',
+      'Within 60 seconds, our automated Missed-Call Text-Back sends a warm, personalized SMS from your business line asking how you can help: keeping the prospect engaged via text so they never hit Back on Google Maps and call your competitor.',
   },
   {
     question: 'What else is included in the $499/month AI Voice & Local Map Pack Rescue plan?',
     answer:
-      'You get the full 24/7 bilingual AI Voice Receptionist, under-60-second missed-call SMS text-back, complete Google Business Profile optimization across your local service radius, and automated 5-star Google review requests—strictly month-to-month with zero lock-in contracts.',
+      'You get the full 24/7 bilingual AI Voice Receptionist, under-60-second missed-call SMS text-back, complete Google Business Profile optimization across your local service radius, and automated 5-star Google review requests: strictly month-to-month with zero lock-in contracts.',
   },
   {
     question: 'Does Lion Heart also handle outbound AI speed-to-lead calling for website and ad form leads?',
     answer:
-      'Yes. In addition to answering inbound phone calls 24/7, our outbound AI speed-to-lead workflow calls and texts new Google Ads, Meta, and website form leads in under 30 seconds—qualifying scope and booking estimates directly into GoHighLevel, HubSpot, ServiceTitan, Jobber, or Google Calendar before prospects contact a competitor.',
+      'Yes. In addition to answering inbound phone calls 24/7, our outbound AI speed-to-lead workflow calls and texts new Google Ads, Meta, and website form leads in under 30 seconds: qualifying scope and booking estimates directly into GoHighLevel, HubSpot, ServiceTitan, Jobber, or Google Calendar before prospects contact a competitor.',
   },
   {
     question: 'How fast can we launch across Atlantic Highlands, Monmouth County, or Delray Beach?',
@@ -145,22 +145,22 @@ export default function AiVoiceReceptionistPage() {
               </p>
 
               <blockquote>
-                <strong>Simple Economic Comparison:</strong> Hiring one daytime-only front-desk receptionist in Monmouth County or Palm Beach County costs $42,000 to $55,000+/year—and still leaves nights, weekends, and holidays uncovered. Lion Heart’s 24/7 Bilingual AI Voice Receptionist, under-60-second missed-call SMS rescue, Google Business Profile optimization, and 5-star review engine is <strong>$499/month ($5,988/year)</strong> with zero lock-in.
+                <strong>Simple Economic Comparison:</strong> Hiring one daytime-only front-desk receptionist in Monmouth County or Palm Beach County costs $42,000 to $55,000+/year: and still leaves nights, weekends, and holidays uncovered. Lion Heart’s 24/7 Bilingual AI Voice Receptionist, under-60-second missed-call SMS rescue, Google Business Profile optimization, and 5-star review engine is <strong>$499/month ($5,988/year)</strong> with zero lock-in.
               </blockquote>
 
               <h2>How Does Our Three-Layer Call &amp; Speed-to-Lead Capture System Work?</h2>
               <ol>
                 <li>
-                  <strong>Instant Pickup in Under Two Rings (Layer 1 — Inbound AI Voice):</strong> Whenever your existing office line is busy, unanswered after three rings, or after hours, our custom-trained AI Receptionist answers warmly in your brand voice—knowing your exact service radius, scheduling windows, licensing details, and common FAQs.
+                  <strong>Instant Pickup in Under Two Rings (Layer 1: Inbound AI Voice):</strong> Whenever your existing office line is busy, unanswered after three rings, or after hours, our custom-trained AI Receptionist answers warmly in your brand voice: knowing your exact service radius, scheduling windows, licensing details, and common FAQs.
                 </li>
                 <li>
-                  <strong>Under-30-Second Outbound Speed-to-Lead Calling (Layer 2 — Outbound Web &amp; Ad Callback):</strong> Whenever a homeowner or B2B buyer submits a website quote form, Google Ads lead, or Meta Lead Ad, our automated outbound AI agent dials and texts them within 30 seconds—qualifying the project and booking straight into GoHighLevel, HubSpot, ServiceTitan, Jobber, or Google Calendar while intent is peaking.
+                  <strong>Under-30-Second Outbound Speed-to-Lead Calling (Layer 2: Outbound Web &amp; Ad Callback):</strong> Whenever a homeowner or B2B buyer submits a website quote form, Google Ads lead, or Meta Lead Ad, our automated outbound AI agent dials and texts them within 30 seconds: qualifying the project and booking straight into GoHighLevel, HubSpot, ServiceTitan, Jobber, or Google Calendar while intent is peaking.
                 </li>
                 <li>
-                  <strong>Under-60-Second Missed-Call SMS Rescue (Layer 3 — Conversational Text-Back):</strong> If a prospect hangs up mid-ring or prefers texting while commuting on the Garden State Parkway or Seastreak Ferry, our A2P-compliant SMS replies within 60 seconds and locks in the appointment via text.
+                  <strong>Under-60-Second Missed-Call SMS Rescue (Layer 3: Conversational Text-Back):</strong> If a prospect hangs up mid-ring or prefers texting while commuting on the Garden State Parkway or Seastreak Ferry, our A2P-compliant SMS replies within 60 seconds and locks in the appointment via text.
                 </li>
                 <li>
-                  <strong>Native English &amp; Spanish Fluency:</strong> Seamlessly serves diverse communities across <Link href="/locations/long-branch-nj">Long Branch</Link>, <Link href="/locations/asbury-park-ocean-township-nj">Asbury Park</Link>, Keyport, New Brunswick, and South Florida with zero clunky menu trees.
+                  <strong>Native English &amp; Spanish Fluency:</strong> Cleanly serves diverse communities across <Link href="/locations/long-branch-nj">Long Branch</Link>, <Link href="/locations/asbury-park-ocean-township-nj">Asbury Park</Link>, Keyport, New Brunswick, and South Florida with zero clunky menu trees.
                 </li>
               </ol>
 

@@ -22,7 +22,7 @@ export function Shift() {
       <div className="lh-wrap">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-14">
           <div className="lg:col-span-5">
-            <p className="lh-eyebrow">01 — THE HONEST TRUTH</p>
+            <p className="lh-eyebrow">01 · THE HONEST TRUTH</p>
             <h2 className="lh-h2">Most local marketing budgets are quietly set on fire.</h2>
             <p className="mt-4 text-base leading-relaxed text-[#263b50]">
               Legacy agencies bill month after month for repetitive technical maintenance that AI now handles faster and cleaner. Fragmented SaaS tools charge steep subscriptions for dashboards owners barely open.
@@ -57,10 +57,10 @@ export function Shift() {
             <div className="mt-6 border-l-4 border-[#ec7834] bg-[#071a2f] p-6 text-white sm:p-7">
               <p className="lh-eyebrow-gold">THE LION HEART ARCHITECTURE</p>
               <h3 className="mt-2 text-xl font-extrabold tracking-tight text-white">
-                Built Once, Automated Continuously—With 100% Client Ownership.
+                Built Once, Automated Continuously, With 100% Client Ownership.
               </h3>
               <p className="mt-2.5 text-sm leading-relaxed text-white/85">
-                A sub-second Next.js site with connected SEO, AEO, GEO, and AIO structure paired with a 24/7 bilingual AI Voice Receptionist and under-60-second missed-call SMS rescue—starting at $499/month, month-to-month.
+                A sub-second Next.js site with connected SEO, AEO, GEO, and AIO structure paired with a 24/7 bilingual AI Voice Receptionist and under-60-second missed-call SMS rescue, starting at $499/month, month-to-month.
               </p>
             </div>
           </div>

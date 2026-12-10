@@ -149,11 +149,6 @@ const nextConfig = {
         destination: '/blog',
         permanent: true,
       },
-      {
-        source: '/demos/ai-voice',
-        destination: '/services/ai-voice-receptionist#ai-voice-demos',
-        permanent: true,
-      },
       // Dead WordPress / RankMath sitemaps -> clean Next.js sitemap.xml
       {
         source: '/sitemap',

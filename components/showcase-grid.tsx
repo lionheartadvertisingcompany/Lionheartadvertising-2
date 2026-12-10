@@ -74,8 +74,8 @@ export function ShowcaseGrid({ cases }: { cases: ShowcaseCase[] }) {
             </div>
             <div className="flex flex-1 flex-col justify-between p-6">
               <div>
-                <div className="flex items-center justify-between gap-2 font-mono text-[0.66rem] font-bold uppercase">
-                  <span className="truncate text-[#8c742b]">{c.category}</span>
+                <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 font-mono text-[0.66rem] font-bold uppercase">
+                  <span className="text-[#8c742b]">{c.category}</span>
                   <span className="shrink-0 whitespace-nowrap rounded-full bg-[#0504aa]/10 px-2.5 py-0.5 text-[#0504aa]">
                     {c.metric}
                   </span>

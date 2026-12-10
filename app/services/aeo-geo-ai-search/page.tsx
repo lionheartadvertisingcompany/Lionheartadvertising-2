@@ -23,7 +23,7 @@ const faqs = [
   {
     question: 'Why do other agencies charge $1,500 for an AEO audit and $5,000+ for setup while Lion Heart includes it?',
     answer:
-      'Boutique AEO agencies still treat Answer Engine Optimization as a manual consulting project—billing $1,500 for a PDF audit and $4,000–$7,000 for schema implementation. We engineered AEO, GEO, Schema.org entity graphs, and llms.txt directly into our automated Next.js stack so you get the live audit free and the entire ongoing growth engine for $995/month with zero lock-in.',
+      'Boutique AEO agencies still treat Answer Engine Optimization as a manual consulting project: billing $1,500 for a PDF audit and $4,000–$7,000 for schema implementation. We engineered AEO, GEO, Schema.org entity graphs, and llms.txt directly into our automated Next.js stack so you get the live audit free and the entire ongoing growth engine for $995/month with zero lock-in.',
   },
   {
     question: 'Which AI search engines and answer platforms does this optimize for?',
@@ -33,7 +33,7 @@ const faqs = [
   {
     question: 'Does AEO and GEO replace traditional Google SEO and Google Maps?',
     answer:
-      'No—they amplify each other. The exact signals that earn ChatGPT and Perplexity recommendations (clean semantic HTML, strong 15%+ text-to-HTML ratios, fast Core Web Vitals, accurate Google Business Profile citations, and genuine human-written long-form expertise) are the exact same signals that push you to the top of Google Search and the local Map Pack.',
+      'No: they amplify each other. The exact signals that earn ChatGPT and Perplexity recommendations (clean semantic HTML, strong 15%+ text-to-HTML ratios, fast Core Web Vitals, accurate Google Business Profile citations, and genuine human-written long-form expertise) are the exact same signals that push you to the top of Google Search and the local Map Pack.',
   },
   {
     question: 'Why is Bing Webmaster Tools and IndexNow critical for ChatGPT visibility?',
@@ -127,11 +127,11 @@ export default function AeoGeoAiSearchPage() {
                 Watch how your own customers research a contractor, medical specialist, law firm, or B2B agency today. Instead of opening eight browser tabs, they type a detailed question straight into Google AI Overviews, ChatGPT Search, or Perplexity: <em>&ldquo;Who is the most reliable roofing company near Atlantic Highlands with transparent pricing?&rdquo;</em> or <em>&ldquo;Compare top local digital agencies in Monmouth County without $5,000/month contracts.&rdquo;</em>
               </p>
               <p>
-                Within three seconds, the AI synthesizes a concise recommendation naming two or three specific companies—complete with where they operate, what makes them credible, and how to call them. If your brand is missing from that answer, you lose high-intent buyers before they ever scroll to classic blue links.
+                Within three seconds, the AI synthesizes a concise recommendation naming two or three specific companies: complete with where they operate, what makes them credible, and how to call them. If your brand is missing from that answer, you lose high-intent buyers before they ever scroll to classic blue links.
               </p>
 
               <blockquote>
-                <strong>No $1,500 Audit Markups:</strong> While boutique AEO shops charge $1,500 for an audit PDF and $4,000–$7,000 for schema setup, Lion Heart lets you run a live server-side AEO crawl on our homepage for free—and deploys your complete Next.js SEO + AEO + GEO + 24/7 AI Voice Engine for <strong>$995/month</strong>, month-to-month.
+                <strong>No $1,500 Audit Markups:</strong> While boutique AEO shops charge $1,500 for an audit PDF and $4,000–$7,000 for schema setup, Lion Heart lets you run a live server-side AEO crawl on our homepage for free: and deploys your complete Next.js SEO + AEO + GEO + 24/7 AI Voice Engine for <strong>$995/month</strong>, month-to-month.
               </blockquote>
 
               <h2>How Does Our 6-Layer Technical &amp; Editorial AEO / GEO / AIO Architecture Work?</h2>
@@ -164,7 +164,7 @@ export default function AeoGeoAiSearchPage() {
 
               <h2>Free Your Retainer Budget for Earned Human Authority</h2>
               <p>
-                Once this autonomous foundation is live, you stop writing $5,000+ monthly checks for routine technical SEO upkeep—and reinvest your reclaimed margin into{' '}
+                Once this autonomous foundation is live, you stop writing $5,000+ monthly checks for routine technical SEO upkeep: and reinvest your reclaimed margin into{' '}
                 <Link href="/services/public-relations">Digital PR &amp; earned editorial backlinks</Link>, local reviews, and real brand demand. Run our{' '}
                 <Link href="/#ai-audit">Free Live Domain AI Scanner</Link> now or call{' '}
                 <a href="tel:7327574841">(732) 757-4841</a>.

@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { AdBudgetCalculator } from '@/components/ad-budget-calculator'
+import { MissedCallCalculator } from '@/components/missed-call-calculator'
 
 interface CalculatorProps {
   slug: string
@@ -61,7 +62,8 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
   switch (slug) {
     case 'digital-marketing':
     case 'social-media-marketing':
-    case 'bilingual-hispanic-marketing': {
+    case 'bilingual-hispanic-marketing':
+    case 'google-lsa-management': {
       return <AdBudgetCalculator />
     }
 
@@ -644,7 +646,8 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
       )
     }
 
+    case 'ai-omnichannel-inbox':
     default:
-      return null
+      return <MissedCallCalculator />
   }
 }

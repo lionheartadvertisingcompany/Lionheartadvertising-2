@@ -62,10 +62,10 @@ export default function TermsPage() {
 
               <h2>2. Month-to-Month Flexibility &amp; 100% Client Ownership</h2>
               <p>
-                Standard monthly service tiers—including our $499/month AI Voice &amp; Local Map Pack Rescue plan and $995/month Autonomous SEO + AEO + GEO Growth Engine—operate strictly month-to-month unless an enterprise client explicitly requests a custom multi-quarter Digital PR or software build schedule.
+                Standard monthly service tiers: including our $499/month AI Voice &amp; Local Map Pack Rescue plan and $995/month Autonomous SEO + AEO + GEO Growth Engine: operate strictly month-to-month unless an enterprise client explicitly requests a custom multi-quarter Digital PR or software build schedule.
               </p>
               <p>
-                Upon payment in full for completed work, clients retain 100% ownership of their registered domain names, Google Business Profiles, analytics accounts, original creative assets, and bespoke website codebases. We never hold client domains or websites hostage.
+                Upon payment in full for completed work, clients retain 100% ownership of their registered domain names, Google Business Profiles, analytics accounts, original creative assets, and custom-built website codebases. We never hold client domains or websites hostage.
               </p>
 
               <h2>3. Free Diagnostic Tools &amp; Educational DIY Guides</h2>

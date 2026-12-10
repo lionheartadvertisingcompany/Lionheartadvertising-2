@@ -26,10 +26,10 @@ export function Process() {
     <section id="process" className="lh-section-navy">
       <div className="lh-wrap">
         <div className="max-w-2xl">
-          <p className="lh-eyebrow-gold">05 — HOW IT LAUNCHES · 14-DAY ROLLOUT</p>
+          <p className="lh-eyebrow-gold">05 · HOW IT LAUNCHES · 14-DAY ROLLOUT</p>
           <h2 className="lh-h2-light">Perfect once. Automated continuously.</h2>
           <p className="mt-4 text-base leading-relaxed text-white/82">
-            Four clear phases from initial audit to live search visibility and 24/7 phone capture—with zero months-long agency delays.
+            Four clear phases from initial audit to live search visibility and 24/7 phone capture, with zero months-long agency delays.
           </p>
         </div>
 

@@ -14,9 +14,9 @@ const pageUrl = `${SITE_URL}/industries`
 
 export const metadata: Metadata = buildPageMetadata({
   path: '/industries',
-  title: 'AI-Driven Marketing & Automation for Service Industries',
+  title: 'AI-Driven Marketing & Automation for 18 Service Industries',
   description:
-    'Autonomous SEO, AEO, GEO, Next.js web builds & 24/7 bilingual AI Voice built for 12 high-LTV service niches across NJ, South FL & nationwide.',
+    'Autonomous SEO, AEO, GEO, Next.js web builds & 24/7 bilingual AI Voice built for 18 high-LTV service niches across NJ, South FL & nationwide.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
@@ -30,17 +30,17 @@ const industryHubFaqs = [
   {
     question: 'Which specific service industries see the fastest ROI from Lion Heart Advertising?',
     answer:
-      'Emergency and high-ticket home trades (roofing, HVAC, plumbing, electrical/generators/solar, water/fire/mold restoration, remodeling/impact windows/pools), appointment-driven healthcare practices (dental/implants, med-spas, chiropractic, PT, medical, veterinary), legal & professional firms, marine/yacht/auto shops, commercial B2B trades, and coastal hospitality see immediate payback—often from a single recovered call.',
+      'Emergency and high-ticket home trades (roofing, HVAC, plumbing, electrical/generators/solar, water/fire/mold restoration, remodeling/impact windows/pools), appointment-driven healthcare practices (dental/implants, med-spas, chiropractic, PT, medical, veterinary), legal & professional firms, marine/yacht/auto shops, commercial B2B trades, and coastal hospitality see immediate payback: often from a single recovered call.',
   },
   {
     question: 'Does AI replace our team or handle the repetitive backend marketing and call work?',
     answer:
-      'AI handles the repetitive backend heavy lifting 24/7—technical SEO/AEO/GEO hygiene, Schema/llms.txt parity, answering overflow and after-hours calls in English and Spanish, texting back missed calls in under 60 seconds, reactivating stale quotes, and gathering Google reviews—so your human crew focuses strictly on closing estimates and delivering great service.',
+      'AI handles the repetitive backend heavy lifting 24/7: technical SEO/AEO/GEO hygiene, Schema/llms.txt parity, answering overflow and after-hours calls in English and Spanish, texting back missed calls in under 60 seconds, reactivating stale quotes, and gathering Google reviews: so your human crew focuses strictly on closing estimates and delivering great service.',
   },
   {
     question: 'Do niche AI campaigns cover both Monmouth County, NJ and Delray Beach / South Florida?',
     answer:
-      'Yes. Every niche system pairs seamlessly with our dual 20-mile geo-circumferences anchored at 66 West Washington Ave, Atlantic Highlands, NJ 07716 and 2235 Spring Harbor Drive, Delray Beach, FL 33445, as well as multi-location regional and national service territories.',
+      'Yes. Every niche system pairs cleanly with our dual 20-mile geo-circumferences anchored at 66 West Washington Ave, Atlantic Highlands, NJ 07716 and 2235 Spring Harbor Drive, Delray Beach, FL 33445, as well as multi-location regional and national service territories.',
   },
 ]
 
@@ -93,23 +93,23 @@ export default function IndustriesPage() {
           ]}
           eyebrow="AI-DRIVEN SERVICE NICHES // BACKEND AUTOMATION + GEO DOMINANCE"
           title="AI-Driven Growth Systems Built for Service Companies"
-          lead="When AI runs your entire backend—autonomous SEO, AEO, GEO, 100/100 Next.js web speed, 24/7 bilingual AI Voice answering, 60-second SMS rescue, CRM quote follow-up, and 5-star review velocity—high-value service businesses scale without adding agency retainers or office payroll."
+          lead="When AI runs your entire backend: autonomous SEO, AEO, GEO, 100/100 Next.js web speed, 24/7 bilingual AI Voice answering, 60-second SMS rescue, CRM quote follow-up, and 5-star review velocity: high-value service businesses scale without adding agency retainers or office payroll."
           primaryCta={{ label: 'Run Free Niche AI & AEO Scan ↗', href: '/#ai-audit' }}
           secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
         />
 
-        {/* 12 Priority Service Niches Grid */}
+        {/* 18 Priority Service Niches Grid */}
         <section className="lh-section-tint">
           <div className="lh-wrap">
             <div className="max-w-3xl">
-              <p className="lh-eyebrow">12 HIGH-ROI SERVICE VERTICALS // PLAYBOOKS & AI BACKEND WORKFLOWS</p>
+              <p className="lh-eyebrow">18 HIGH-ROI SERVICE VERTICALS // PLAYBOOKS & AI BACKEND WORKFLOWS</p>
               <h2 className="lh-h2">Select Your Service Industry Blueprint</h2>
               <p className="mt-3 text-base text-[#3f5368]">
                 Every vertical below pairs tailored 24/7 AI backend automation with hyper-local Map Pack and ChatGPT authority across our{' '}
                 <Link href="/locations" className="font-semibold text-[#0504aa] hover:underline">
-                  Atlantic Highlands, NJ &amp; Delray Beach, FL 20-mile circumferences
+                  Atlantic Highlands, NJ &amp; Delray Beach, FL 25-mile circumferences
                 </Link>
-                —starting at $499/mo month-to-month.
+                , starting at $499/mo month-to-month.
               </p>
             </div>
 
@@ -167,7 +167,7 @@ export default function IndustriesPage() {
               <p className="lh-eyebrow">WHY AI-DRIVEN SERVICE COMPANIES WIN // BACKEND ARCHITECTURE</p>
               <h2>How Putting AI on the Backend Turns Local Service Companies Into Compounding Machines</h2>
               <p>
-                Most local service companies hit an invisible growth ceiling around one to five million dollars in revenue—not because they lack skill in the field, clinic, or courtroom, but because manual front-office and marketing bottlenecks break down under volume. Phones ring while crews are on jobs or front desks are checking in patients. Unclosed quotes sit forgotten in spreadsheets for ninety days. Websites bloat on old WordPress plugins while Google AI Overviews, ChatGPT, and Perplexity quietly steer high-intent local buyers to newer, machine-readable competitors.
+                Most local service companies hit an invisible growth ceiling around one to five million dollars in revenue: not because they lack skill in the field, clinic, or courtroom, but because manual front-office and marketing bottlenecks break down under volume. Phones ring while crews are on jobs or front desks are checking in patients. Unclosed quotes sit forgotten in spreadsheets for ninety days. Websites bloat on old WordPress plugins while Google AI Overviews, ChatGPT, and Perplexity quietly steer high-intent local buyers to newer, machine-readable competitors.
               </p>
               <p>
                 Lion Heart Advertising was rebuilt from the ground up to flip that operating model for service-based businesses. Instead of billing $5,000 to $15,000 monthly retainers for junior agency account managers to manually tweak meta tags, we deploy an integrated, autonomous AI backend that executes six revenue-critical workflows around the clock:
@@ -177,10 +177,10 @@ export default function IndustriesPage() {
                   <strong>Autonomous Technical SEO, AEO, GEO &amp; AIO:</strong> Sub-second Next.js web architecture scoring near 100/100 on mobile Core Web Vitals, high text-to-HTML ratios, EXIF/XMP geo-tagged WebP photography, connected Schema.org JSON-LD graphs, and 100%-parity <code>llms.txt</code> indexing so Google, Bing, ChatGPT, Perplexity, and Gemini verify and recommend your brand by name.
                 </li>
                 <li>
-                  <strong>24/7 Bilingual AI Voice Reception &amp; Triage:</strong> Natural English and Spanish AI voice reception answering unlimited simultaneous calls in under two rings—eliminating hold music, lunch-hour drop-offs, storm-season chaos, and after-hours voicemail leaks completely.
+                  <strong>24/7 Bilingual AI Voice Reception &amp; Triage:</strong> Natural English and Spanish AI voice reception answering unlimited simultaneous calls in under two rings: eliminating hold music, lunch-hour drop-offs, storm-season chaos, and after-hours voicemail leaks completely.
                 </li>
                 <li>
-                  <strong>Under-60-Second Missed-Call SMS Rescue:</strong> Instant automated two-way texting whenever a caller hangs up or prefers messaging—capturing street addresses, service photos, insurance info, or appointment preferences before they dial competitor #2 on Google Maps.
+                  <strong>Under-60-Second Missed-Call SMS Rescue:</strong> Instant automated two-way texting whenever a caller hangs up or prefers messaging: capturing street addresses, service photos, insurance info, or appointment preferences before they dial competitor #2 on Google Maps.
                 </li>
                 <li>
                   <strong>Direct Live Calendar &amp; Dispatch Booking:</strong> Pre-qualified estimates, patient visits, legal consultations, and emergency dispatches land straight onto your team’s schedule with zero manual phone tag.
@@ -189,15 +189,15 @@ export default function IndustriesPage() {
                   <strong>Automated CRM Quote &amp; Database Reactivation:</strong> Polite, intelligent SMS and email follow-up revives unclosed 30-to-90-day estimates, seasonal tune-ups, dental recalls, and injectable touch-ups automatically from leads you already paid to earn.
                 </li>
                 <li>
-                  <strong>Automated 5-Star Google Review Velocity:</strong> Every completed job or happy visit triggers a frictionless Google review sequence—permanently widening your Map Pack lead across a 20-mile radius around Atlantic Highlands, NJ, Delray Beach, FL, or any target territory.
+                  <strong>Automated 5-Star Google Review Velocity:</strong> Every completed job or happy visit triggers a frictionless Google review sequence: permanently widening your Map Pack lead across a 20-mile radius around Atlantic Highlands, NJ, Delray Beach, FL, or any target territory.
                 </li>
               </ol>
 
               <blockquote>
-                <strong>The Service-Company ROI Math:</strong> In call-driven service niches—roofing, HVAC, plumbing, restoration, impact glass, dental implants, med-spas, law, marine, and commercial B2B—recovering just <strong>one single job or client per month</strong> that would have bounced off voicemail pays for 3x to 25x the entire $499–$995/mo month-to-month investment.
+                <strong>The Service-Company ROI Math:</strong> In call-driven service niches, roofing, HVAC, plumbing, restoration, impact glass, dental implants, med-spas, law, marine, and commercial B2B, recovering just <strong>one single job or client per month</strong> that would have bounced off voicemail pays for 3x to 25x the entire $499–$995/mo month-to-month investment.
               </blockquote>
 
-              <h3>Complete Spectrum of Service Businesses Streamlined by Our AI Backend</h3>
+              <h3>Complete Spectrum of Service Businesses Lean by Our AI Backend</h3>
               <ul>
                 <li>
                   <strong>Emergency &amp; High-Ticket Home Trades:</strong> Roofing, storm restoration, HVAC, plumbing, drain/septic, electrical, standby generators, solar/battery, water/fire/mold mitigation, impact windows, kitchen/bath remodeling, custom pools, tree care, garage doors, pest control, fencing, junk removal, and moving companies.

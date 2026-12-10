@@ -26,7 +26,7 @@ const contactFaqs = [
   {
     question: 'What happens during the free 15-minute Lion Heart strategy audit?',
     answer:
-      'We inspect your live Google Map Pack positions, ChatGPT/Perplexity citations, mobile Core Web Vitals, text-to-HTML ratio, and after-hours phone response before we ever get on the call—so you leave with a concrete, written ROI action plan and zero high-pressure sales pitch.',
+      'We inspect your live Google Map Pack positions, ChatGPT/Perplexity citations, mobile Core Web Vitals, text-to-HTML ratio, and after-hours phone response before we ever get on the call: so you leave with a concrete, written ROI action plan and zero high-pressure sales pitch.',
   },
   {
     question: 'How fast do campaigns launch once we decide to move forward?',
@@ -83,7 +83,7 @@ export default function ContactPage() {
           ]}
           eyebrow="100% GUARANTEED ROI FOCUS • ZERO LOCK-IN CONTRACTS"
           title="Book Your Straight-Talking 15-Minute Strategy Audit"
-          lead="Speak directly with our Atlantic Highlands, NJ and Delray Beach, FL engineers—and leave with exact Google Map Pack, ChatGPT citation, and missed-call revenue fixes."
+          lead="Speak directly with our Atlantic Highlands, NJ and Delray Beach, FL engineers: and leave with exact Google Map Pack, ChatGPT citation, and missed-call revenue fixes."
           primaryCta={{ label: 'Call (732) 757-4841 Now', href: 'tel:7327574841', isTel: true }}
           secondaryCta={{ label: 'Or Run Instant Online AI Scan', href: '/#ai-audit' }}
         />
@@ -96,7 +96,7 @@ export default function ContactPage() {
                   <p className="lh-eyebrow">DIRECT CHANNELS</p>
                   <h2 className="lh-h2">Reach Our Team Directly</h2>
                   <p className="mt-3 text-sm leading-relaxed text-[#3f5368]">
-                    Our Atlantic Highlands and Delray Beach strategists are available Monday through Friday, 9:00 AM to 5:00 PM EST—and our 24/7 AI Voice Receptionist handles inquiries live after hours and weekends.
+                    Our Atlantic Highlands and Delray Beach strategists are available Monday through Friday, 9:00 AM to 5:00 PM EST: and our 24/7 AI Voice Receptionist handles inquiries live after hours and weekends.
                   </p>
                 </div>
 
@@ -179,7 +179,7 @@ export default function ContactPage() {
               </p>
               <ol>
                 <li>
-                  <strong>Live Google Map Pack &amp; 20-Mile Territory Audit:</strong> See exactly where you rank across <Link href="/locations/atlantic-highlands-nj">Atlantic Highlands</Link>, <Link href="/locations/middletown-nj">Middletown</Link>, <Link href="/locations/red-bank-nj">Red Bank</Link>, <Link href="/locations/rumson-fair-haven-nj">Rumson</Link>, <Link href="/locations/holmdel-hazlet-nj">Holmdel</Link>, or Delray Beach—and which competitors are stealing your calls.
+                  <strong>Live Google Map Pack &amp; 20-Mile Territory Audit:</strong> See exactly where you rank across <Link href="/locations/atlantic-highlands-nj">Atlantic Highlands</Link>, <Link href="/locations/middletown-nj">Middletown</Link>, <Link href="/locations/red-bank-nj">Red Bank</Link>, <Link href="/locations/rumson-fair-haven-nj">Rumson</Link>, <Link href="/locations/holmdel-hazlet-nj">Holmdel</Link>, or Delray Beach: and which competitors are stealing your calls.
                 </li>
                 <li>
                   <strong>ChatGPT, Perplexity &amp; Google AI Overview Citation Check:</strong> Inspect real buyer prompt outputs plus your live <code>robots.txt</code>, <code>llms.txt</code>, and JSON-LD schema health.
@@ -188,21 +188,21 @@ export default function ContactPage() {
                   <strong>Speed, Text-to-HTML &amp; Missed-Call Revenue Math:</strong> Pinpoint mobile Core Web Vitals friction, form leaks, and after-hours voicemail losses in plain dollars.
                 </li>
                 <li>
-                  <strong>Transparent Month-to-Month Plan:</strong> Leave with an honest written roadmap—whether that is our $499/mo <Link href="/services/ai-voice-receptionist">AI Voice &amp; Map Pack Rescue</Link>, our $995/mo <Link href="/services/aeo-geo-ai-search">Autonomous SEO + AEO + GEO Engine</Link>, or our free <Link href="/diy">DIY Outsourcing SOPs</Link>.
+                  <strong>Transparent Month-to-Month Plan:</strong> Leave with an honest written roadmap: whether that is our $499/mo <Link href="/services/ai-voice-receptionist">AI Voice &amp; Map Pack Rescue</Link>, our $995/mo <Link href="/services/aeo-geo-ai-search">Autonomous SEO + AEO + GEO Engine</Link>, or our free <Link href="/diy">DIY Outsourcing SOPs</Link>.
                 </li>
               </ol>
 
               <h3>In-Person Consultations Across Monmouth County NJ &amp; South Florida</h3>
               <p>
-                Because our New Jersey headquarters sits right at <strong>66 West Washington Ave in Atlantic Highlands, NJ 07716</strong>—two minutes off Route 36 near First Avenue, the Atlantic Highlands Municipal Harbor, and the Seastreak Ferry—we regularly meet local owners face-to-face across our 20-mile Monmouth County circumference. Whether your storefront or office is in <Link href="/locations/highlands-nj">Highlands</Link>, <Link href="/locations/middletown-nj">Middletown</Link>, <Link href="/locations/rumson-fair-haven-nj">Rumson and Fair Haven</Link>, <Link href="/locations/red-bank-nj">Red Bank</Link>, <Link href="/locations/holmdel-hazlet-nj">Holmdel and Hazlet</Link>, <Link href="/locations/shrewsbury-eatontown-tinton-falls-nj">Shrewsbury and Eatontown</Link>, <Link href="/locations/long-branch-nj">Long Branch</Link>, <Link href="/locations/keyport-aberdeen-matawan-nj">Keyport and Matawan</Link>, <Link href="/locations/colts-neck-marlboro-nj">Colts Neck and Marlboro</Link>, or <Link href="/locations/asbury-park-ocean-township-nj">Asbury Park and Ocean Township</Link>, you work directly with senior strategists who actually know your local roads and buyer demographics.
+                Because our New Jersey headquarters sits right at <strong>66 West Washington Ave in Atlantic Highlands, NJ 07716</strong>, two minutes off Route 36 near First Avenue, the Atlantic Highlands Municipal Harbor, and the Seastreak Ferry, we regularly meet local owners face-to-face across our 20-mile Monmouth County circumference. Whether your storefront or office is in <Link href="/locations/highlands-nj">Highlands</Link>, <Link href="/locations/middletown-nj">Middletown</Link>, <Link href="/locations/rumson-fair-haven-nj">Rumson and Fair Haven</Link>, <Link href="/locations/red-bank-nj">Red Bank</Link>, <Link href="/locations/holmdel-hazlet-nj">Holmdel and Hazlet</Link>, <Link href="/locations/shrewsbury-eatontown-tinton-falls-nj">Shrewsbury and Eatontown</Link>, <Link href="/locations/long-branch-nj">Long Branch</Link>, <Link href="/locations/keyport-aberdeen-matawan-nj">Keyport and Matawan</Link>, <Link href="/locations/colts-neck-marlboro-nj">Colts Neck and Marlboro</Link>, or <Link href="/locations/asbury-park-ocean-township-nj">Asbury Park and Ocean Township</Link>, you work directly with senior strategists who actually know your local roads and buyer demographics.
               </p>
               <p>
-                In South Florida, our Delray Beach hub at <strong>2235 Spring Harbor Drive, Delray Beach, FL 33445</strong> brings the exact same direct-response accountability to Palm Beach County and Broward County businesses—and our Newark metro hub supports greater New York metro and national multi-location teams.
+                In South Florida, our Delray Beach hub at <strong>2235 Spring Harbor Drive, Delray Beach, FL 33445</strong> brings the exact same direct-response accountability to Palm Beach County and Broward County businesses: and our Newark metro hub supports greater New York metro and national multi-location teams.
               </p>
 
               <h3>Three Optional Details That Sharpen Your Free 15-Minute Audit</h3>
               <p>
-                You do not need a formal RFP or lengthy brief to talk with us—your live domain URL or Google Business Profile name is plenty to start. If you want exact dollar-for-dollar ROI projections on our very first call, it helps to share three quick numbers: (1) roughly what you currently pay agencies or paid search platforms each month, (2) your average revenue per new client or completed job, and (3) the three to five surrounding towns or zip codes where you want your phone ringing most. From there, we map out exact break-even math, realistic timelines, and a month-to-month launch schedule where you keep 100% ownership of your domain, Next.js codebase, ad accounts, and customer data from day one.
+                You do not need a formal RFP or lengthy brief to talk with us: your live domain URL or Google Business Profile name is plenty to start. If you want exact dollar-for-dollar ROI projections on our very first call, it helps to share three quick numbers: (1) roughly what you currently pay agencies or paid search platforms each month, (2) your average revenue per new client or completed job, and (3) the three to five surrounding towns or zip codes where you want your phone ringing most. From there, we map out exact break-even math, realistic timelines, and a month-to-month launch schedule where you keep 100% ownership of your domain, Next.js codebase, ad accounts, and customer data from day one.
               </p>
               <p>
                 Prefer to see how our technical engine scores your site before picking up the phone? Run our <Link href="/#ai-audit">Free Instant Live AI &amp; AEO Visibility Scanner</Link> on the homepage, read through our <Link href="/qa">12 Plain-English Agency Q&amp;As</Link>, or browse our <Link href="/blog">20 Strategy Field Guides</Link>.

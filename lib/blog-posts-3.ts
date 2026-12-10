@@ -16,7 +16,7 @@ export const blogPostsPart3: BlogPost[] = [
     datePublished: '2026-11-20',
     dateDisplay: 'November 20, 2026',
     readingTime: '8 min read',
-    author: 'Lion Heart Strategy Team — Atlantic Highlands, NJ',
+    author: 'Lion Heart Strategy Team: Atlantic Highlands, NJ',
     excerpt:
       'Google’s proximity bias traps unprepared businesses inside a 2-mile circle. Here is how Monmouth County operators push top-three Map Pack pins across 15 to 20 miles.',
     directAnswer:
@@ -26,7 +26,7 @@ export const blogPostsPart3: BlogPost[] = [
         heading: 'Why Most Local Businesses Disappear Three Miles From Their Street Address',
         paragraphs: [
           'Run a 9×9 local geogrid scan on almost any contractor, dental clinic, or law firm in Monmouth County and you will see the same frustrating pattern: green #1 or #2 pins right around their own street corner, fading straight to #11 or #19 five minutes down Route 35 or Route 36.',
-          'Google’s local algorithm weighs three core factors—Proximity, Relevance, and Prominence. You cannot move your physical office ten times, so winning a 20-mile circumference stretching from Atlantic Highlands out through Keyport, Aberdeen, Matawan, Middletown, Rumson, Red Bank, Holmdel, Long Branch, and Asbury Park means dominating Relevance and Prominence decisively enough to override closer, lazier competitors.',
+          'Google’s local algorithm weighs three core factors: Proximity, Relevance, and Prominence. You cannot move your physical office ten times, so winning a 20-mile circumference stretching from Atlantic Highlands out through Keyport, Aberdeen, Matawan, Middletown, Rumson, Red Bank, Holmdel, Long Branch, and Asbury Park means dominating Relevance and Prominence decisively enough to override closer, lazier competitors.',
         ],
       },
       {
@@ -36,14 +36,14 @@ export const blogPostsPart3: BlogPost[] = [
         ],
         bullets: [
           'Precision Google Business Profile Architecture: Lock in one razor-sharp primary category, fill out every individual service with plain-English descriptions, publish weekly GBP Updates, and keep hours/holiday schedules spotless.',
-          'Genuine Town & Corridor Service Hubs (Zero Doorway Spam): Build substantive, human-written local pages referencing real roads, zip codes, buyer habits, and distinct local industries—linked cleanly in an inner-ring and outer-ring internal mesh.',
+          'Genuine Town & Corridor Service Hubs (Zero Doorway Spam): Build substantive, human-written local pages referencing real roads, zip codes, buyer habits, and distinct local industries: linked cleanly in an inner-ring and outer-ring internal mesh.',
           'Geo-Optimized Original Photography With Clean EXIF/XMP Metadata: Upload real team, storefront, and completed-project photos carrying accurate WGS-84 GPS coordinates, local corridor descriptions, and page-specific keywords.',
           'Neighborhood-Rich 5-Star Review Velocity: Reviews that naturally say "Fixed our storm leak fast in Keyport 07735" or "Best dentist near Broad Street in Red Bank" supply Google and ChatGPT with undeniable real-world geographic proof.',
-          'Local Entity Consensus & GeoCircle Schema: Match NAP character-for-character across your website, GBP, Bing Places, Apple Maps, Yelp, and local chambers—reinforced by validated GeoCircle JSON-LD specifying your exact 32,187-meter (20-mile) radius.',
+          'Local Entity Consensus & GeoCircle Schema: Match NAP character-for-character across your website, GBP, Bing Places, Apple Maps, Yelp, and local chambers: reinforced by validated GeoCircle JSON-LD specifying your exact 32,187-meter (20-mile) radius.',
         ],
       },
       {
-        heading: 'Why Doorway Pages Fail—And How Real Local Hubs Win Both SEO and GEO',
+        heading: 'Why Doorway Pages Fail: And How Real Local Hubs Win Both SEO and GEO',
         paragraphs: [
           'For years, cheap SEO agencies tried to game radius rankings by cloning one 300-word template forty times and find-and-replacing city names. Google’s Helpful Content classifiers and Ahrefs/Semrush duplicate-content audits crush that tactic today.',
           'Real local hubs treat each community honestly. A marine hospitality business on Bay Avenue in Highlands has completely different search dynamics than a B2B software firm at Bell Works in Holmdel or an estate remodeler in Colts Neck. Writing genuinely tailored regional pages wins organic clicks, pushes Map Pack boundaries outward, and earns named citations inside ChatGPT and Perplexity.',
@@ -56,7 +56,7 @@ export const blogPostsPart3: BlogPost[] = [
       {
         question: 'Can a business really rank in the Google Map Pack 15 miles away from its office?',
         answer:
-          'Yes—especially for specialized trades, high-ticket home services, medical specialists, and B2B agencies where buyers gladly hire top-rated regional experts. Strong review depth, authentic town hubs, clean schema, and consistent local backlinks routinely outrank weaker businesses sitting closer to the searcher.',
+          'Yes: especially for specialized trades, high-ticket home services, medical specialists, and B2B agencies where buyers gladly hire top-rated regional experts. Strong review depth, authentic town hubs, clean schema, and consistent local backlinks routinely outrank weaker businesses sitting closer to the searcher.',
       },
       {
         question: 'Do geo-tagged EXIF photos really help Local SEO and Google Business Profile?',
@@ -84,7 +84,7 @@ export const blogPostsPart3: BlogPost[] = [
     title: 'Earned Backlinks & Digital PR vs. Spammy Link Packages: What Passes Ahrefs & Google',
     metaTitle: 'Earned Backlinks & Digital PR vs Link Spam | Lion Heart',
     metaDesc:
-      'Why cheap PBN link packages fail Ahrefs and Google SpamBrain—and how white-hat Digital PR, local authority links, and tools build Domain Rating.',
+      'Why cheap PBN link packages fail Ahrefs and Google SpamBrain: and how white-hat Digital PR, local authority links, and tools build Domain Rating.',
     category: 'Digital PR & Branding',
     serviceSlug: 'public-relations',
     serviceLabel: 'Public Relations & Digital PR',
@@ -93,17 +93,17 @@ export const blogPostsPart3: BlogPost[] = [
     datePublished: '2026-11-18',
     dateDisplay: 'November 18, 2026',
     readingTime: '8 min read',
-    author: 'Lion Heart Strategy Team — Atlantic Highlands, NJ',
+    author: 'Lion Heart Strategy Team: Atlantic Highlands, NJ',
     excerpt:
-      'Your inbox gets ten cold emails a week selling "DR 70 guest posts for $49." Here is why those link farms destroy domain trust—and what real authority link building looks like.',
+      'Your inbox gets ten cold emails a week selling "DR 70 guest posts for $49." Here is why those link farms destroy domain trust: and what real authority link building looks like.',
     directAnswer:
       'In 2026, Google’s SpamBrain and Ahrefs/Semrush toxicity audits rapidly discount or penalize paid link farms, PBNs, and recycled guest-post networks. Safe, compounding Domain Rating and AI entity authority come from four earned backlink pillars: regional Digital PR & journalist outreach, local community/chamber/association citations, link-worthy interactive tools (calculators & scanners), and original data-backed guides.',
     sections: [
       {
         heading: 'Why $99 "High-DA Backlink Bundles" Are Throwing Fuel on Your Rankings',
         paragraphs: [
-          'Every business owner with a live website receives those spam emails weekly: "500 High-DA Dofollow Backlinks — Only $99!" What those sellers actually do is blast spun gibberish articles onto abandoned domains and obvious paid-post blogs that link out to casinos, crypto schemes, and 4,000 unrelated businesses.',
-          'Ten years ago, raw link volume could temporarily trick Google. Today, Google’s SpamBrain AI neutralizes paid link footprints automatically—and Semrush’s Backlink Audit flags toxic referring domains in bright red, dragging down trust signals and wasting money that could have built real local authority.',
+          'Every business owner with a live website receives those spam emails weekly: "500 High-DA Dofollow Backlinks: Only $99!" What those sellers actually do is blast spun gibberish articles onto abandoned domains and obvious paid-post blogs that link out to casinos, crypto schemes, and 4,000 unrelated businesses.',
+          'Ten years ago, raw link volume could temporarily trick Google. Today, Google’s SpamBrain AI neutralizes paid link footprints automatically: and Semrush’s Backlink Audit flags toxic referring domains in bright red, dragging down trust signals and wasting money that could have built real local authority.',
         ],
       },
       {
@@ -131,13 +131,13 @@ export const blogPostsPart3: BlogPost[] = [
           'Regional & Trade Digital PR Pitching: Comment on local economic developments (like Monmouth County’s Fort Monmouth corridor growth, seasonal storm preparedness, or consumer cost guides) for NJ/FL journalists and trade publications.',
           'Local Sponsorships, Chambers & Associations: Sponsoring a youth league in Colts Neck, a harbor clean-up in Atlantic Highlands, or joining Monmouth County chambers builds genuine community goodwill alongside ultra-clean geographic backlinks.',
           'Linkable Interactive Tools & Free Diagnostics: Useful calculators (such as our Missed-Call Revenue Leak Calculator or Live AI Audit Scanner) attract natural citations from journalists, bloggers, and industry peers for years.',
-          'Partner, Supplier & Client Portfolio Links: Manufacturers, certified installers, and real B2B collaborators gladly link to official partners when asked cleanly—preserving high-trust referral ecosystems.',
+          'Partner, Supplier & Client Portfolio Links: Manufacturers, certified installers, and real B2B collaborators gladly link to official partners when asked cleanly: preserving high-trust referral ecosystems.',
         ],
       },
       {
         heading: 'Protecting Backlinks You Already Earned Over the Years',
         paragraphs: [
-          'One of the easiest quick wins we find in almost every audit is "broken link equity"—dozens or hundreds of strong external backlinks pointing to old URLs that now return HTTP 404 after a past site redesign. Auditing your Ahrefs Best-by-Links and Google Search Console external link reports and wiring clean permanent 301 redirects reclaims years of hard-won authority overnight.',
+          'One of the easiest quick wins we find in almost every audit is "broken link equity": dozens or hundreds of strong external backlinks pointing to old URLs that now return HTTP 404 after a past site redesign. Auditing your Ahrefs Best-by-Links and Google Search Console external link reports and wiring clean permanent 301 redirects reclaims years of hard-won authority overnight.',
         ],
       },
     ],
@@ -145,7 +145,7 @@ export const blogPostsPart3: BlogPost[] = [
       {
         question: 'How many backlinks does a local business need to outrank Monmouth County competitors?',
         answer:
-          'Far fewer than you might think. Fifteen to thirty clean, genuinely local and industry-relevant referring domains—paired with fast Next.js architecture, strong internal linking, and 5-star reviews—routinely outrank competitors carrying 1,000 low-quality spam links.',
+          'Far fewer than you might think. Fifteen to thirty clean, genuinely local and industry-relevant referring domains, paired with fast Next.js architecture, strong internal linking, and 5-star reviews, routinely outrank competitors carrying 1,000 low-quality spam links.',
       },
       {
         question: 'Do nofollow links from news articles or chambers still have value?',
@@ -182,9 +182,9 @@ export const blogPostsPart3: BlogPost[] = [
     datePublished: '2026-11-15',
     dateDisplay: 'November 15, 2026',
     readingTime: '6 min read',
-    author: 'Lion Heart Strategy Team — Atlantic Highlands, NJ',
+    author: 'Lion Heart Strategy Team: Atlantic Highlands, NJ',
     excerpt:
-      'Press releases aren’t about tricking Google with exact-match anchor text anymore—they are about feeding AI engines verifiable third-party entity proof.',
+      'Press releases aren’t about tricking Google with exact-match anchor text anymore: they are about feeding AI engines verifiable third-party entity proof.',
     directAnswer:
       'While outdated SEO agencies misused press releases to stuff keyword links, modern AP-style press releases play a powerful legitimate role in Generative Engine Optimization (GEO): publishing consistent, verifiable third-party announcements containing your exact brand name, location, core services, and milestones across regional news feeds creates independent web corroboration that ChatGPT, Perplexity, and Google AI Overviews rely on to verify local entities.',
     sections: [
@@ -198,11 +198,11 @@ export const blogPostsPart3: BlogPost[] = [
       {
         heading: 'What Separates a Credible AP Release From Ignored Promotional Spam?',
         paragraphs: [
-          'Wire editors reject overt sales pitches immediately—and readers skip them just as fast. Every high-performing company announcement follows strict Associated Press newsroom discipline:',
+          'Wire editors reject overt sales pitches immediately: and readers skip them just as fast. Every high-performing company announcement follows strict Associated Press newsroom discipline:',
         ],
         bullets: [
           'Anchor on Real News Value: Launch of a new local service (e.g., 24/7 bilingual emergency response), an annual local benchmark report, a community partnership, or a measurable client milestone.',
-          'Strict Inverted-Pyramid Lead: Open with the exact AP dateline ("ASBURY PARK, N.J., Nov. 15, 2026 —") and pack Who, What, Where, When, and Why cleanly into the opening two sentences.',
+          'Strict Inverted-Pyramid Lead: Open with the exact AP dateline ("ASBURY PARK, N.J. Nov. 15, 2026: ") and pack Who, What, Where, When, and Why cleanly into the opening two sentences.',
           'Exact NAP & Canonical Consistency: Your boilerplate must reproduce your exact legal name, physical street address, local phone number, and clean HTTPS URL so entity extraction maps 1:1 back to your LocalBusiness schema.',
           'One Clean Grounded Quote + Real Local Data: Include one authentic, jargon-free founder quote paired with concrete numbers rather than vague corporate adjectives.',
         ],
@@ -212,7 +212,7 @@ export const blogPostsPart3: BlogPost[] = [
         paragraphs: [
           'Never syndicate a press release and let it vanish after forty-eight hours. Pair every wire distribution with a dedicated human-voiced commentary post on your own blog, a concise Google Business Profile Update linking back to your newsroom or service page, and targeted outreach to local Jersey Shore and Palm Beach County editors who cover small business and real estate beats.',
           'Also remember to embed clean NewsArticle or Organization structured data pointing back to your canonical site @id and attach crisp geo-EXIF-tagged press photography featuring your real team or office. When regional readers, journalists, Google News crawlers, and ChatGPT retrieval bots all encounter the exact same verifiable facts, third-party entity confidence locks in permanently.',
-          'Want to draft and submit your first announcement directly without paying $3,000 PR markups? Follow our free step-by-step AP Press Release DIY SOP—or partner with our Digital PR team for full journalist pitching and authority backlinks.',
+          'Want to draft and submit your first announcement directly without paying $3,000 PR markups? Follow our free step-by-step AP Press Release DIY SOP: or partner with our Digital PR team for full journalist pitching and authority backlinks.',
         ],
       },
     ],
@@ -220,7 +220,7 @@ export const blogPostsPart3: BlogPost[] = [
       {
         question: 'How often should a local business publish a press release?',
         answer:
-          'Quality beats frequency. One genuinely newsworthy announcement per quarter—tied to real company milestones, local consumer studies, or community initiatives—maintains fresh entity corroboration without looking promotional.',
+          'Quality beats frequency. One genuinely newsworthy announcement per quarter, tied to real company milestones, local consumer studies, or community initiatives, maintains fresh entity corroboration without looking promotional.',
       },
       {
         question: 'Should we include exact-match keyword anchor text inside press releases?',
@@ -257,16 +257,16 @@ export const blogPostsPart3: BlogPost[] = [
     datePublished: '2026-11-12',
     dateDisplay: 'November 12, 2026',
     readingTime: '6 min read',
-    author: 'Lion Heart Strategy Team — Atlantic Highlands, NJ',
+    author: 'Lion Heart Strategy Team: Atlantic Highlands, NJ',
     excerpt:
-      'Design is not decoration—it is instant psychological underwriting. Here is why sharp brand consistency lets local companies charge healthy margins and convert more callers.',
+      'Design is not decoration: it is instant psychological underwriting. Here is why sharp brand consistency lets local companies charge healthy margins and convert more callers.',
     directAnswer:
-      'Prospects judge business credibility visually in under two seconds before reading a single paragraph. A cohesive brand identity—combining crisp vector logos, restrained high-contrast color architecture, consistent typography, authentic geo-relevant photography, and clear direct-response proof across your website, Google Business Profile, proposals, and vehicles—directly lowers Cost Per Acquisition and protects healthy pricing power.',
+      'Prospects judge business credibility visually in under two seconds before reading a single paragraph. A cohesive brand identity: combining crisp vector logos, restrained high-contrast color architecture, consistent typography, authentic geo-relevant photography, and clear direct-response proof across your website, Google Business Profile, proposals, and vehicles: directly lowers Cost Per Acquisition and protects healthy pricing power.',
     sections: [
       {
         heading: 'The Two-Second Trust Filter Every High-Ticket Buyer Runs Automatically',
         paragraphs: [
-          'Picture a homeowner in Rumson, Fair Haven, or Colts Neck looking to hire a $25,000 custom remodeler, or a medical director vetting a B2B partner in Holmdel. They open three websites side by side on their phone. Company A has a pixelated 2009 logo, four clashing fonts, generic stock smiling models, and broken mobile spacing. Company B feels calm, cohesive, unmistakably local, and sharp—from its golden-hour coastal photography down to its clear pricing tiers and instant response.',
+          'Picture a homeowner in Rumson, Fair Haven, or Colts Neck looking to hire a $25,000 custom remodeler, or a medical director vetting a B2B partner in Holmdel. They open three websites side by side on their phone. Company A has a pixelated 2009 logo, four clashing fonts, generic stock smiling models, and broken mobile spacing. Company B feels calm, cohesive, unmistakably local, and sharp: from its golden-hour coastal photography down to its clear pricing tiers and instant response.',
           'Before anyone even dials a phone number, Company B has already won the pricing anchor. Prospects assume a company that sweats the visual details on its own brand brings that exact same craftsmanship to their home, clinic, or business.',
         ],
       },
@@ -278,7 +278,7 @@ export const blogPostsPart3: BlogPost[] = [
         bullets: [
           'Disciplined 3-Color Palette + High Contrast: Anchor on one authoritative dark primary (like deep coastal navy), crisp clean white editorial surfaces, and one unmistakable action color reserved strictly for primary buttons and calls-to-action.',
           'Authentic Local & Brand-Aligned Photography (Zero Cheesy Stock): Replace generic over-lit handshake photos with cohesive editorial photography reflecting your real region, workspace, and craft.',
-          'Typographic Hierarchy That Scans in 3 Seconds: Pair strong, tight-tracked display headings with comfortable 17px body prose and clean monospace metadata labels so mobile visitors absorb key facts effortlessly.',
+          'Typographic Hierarchy That Scans in 3 Seconds: Pair strong, tight-tracked display headings with comfortable 17px body prose and clean monospace metadata labels so mobile visitors absorb key facts smoothly.',
           'Visual Parity From Google Maps to Estimate Folder: Your Google Business Profile cover, favicon, website header, SMS signature, proposals, and work trucks should feel undeniably part of one established brand.',
           'Concrete Local Proof Integrated Into Layout: Pair clean design with real street addresses, verified founding dates, honest pricing anchors, and hard client metrics.',
         ],
@@ -286,8 +286,8 @@ export const blogPostsPart3: BlogPost[] = [
       {
         heading: 'Why Good Branding Multiplies Every Dollar You Spend on SEO and Ads',
         paragraphs: [
-          'Branding and direct-response performance are not opposites—they are force multipliers. When your visual identity commands immediate authority, your Google and Bing Ads earn higher click-through rates, your landing pages convert a larger share of mobile visitors, and fewer prospects grind you down on price during estimate calls.',
-          'Consider how visual consistency plays out across Monmouth County and Palm Beach County every single week: a prospective client sees your clean geo-tagged project photos on Google Maps, clicks through to a lightning-fast Next.js website wearing the exact same coastal navy, gold, and warm editorial photography, hears a natural confident greeting on ring two, and receives a clean branded confirmation text. Every single touchpoint reinforces one unmistakable message—this company is established, organized, and safe to hire.',
+          'Branding and direct-response performance are not opposites: they are force multipliers. When your visual identity commands immediate authority, your Google and Bing Ads earn higher click-through rates, your landing pages convert a larger share of mobile visitors, and fewer prospects grind you down on price during estimate calls.',
+          'Consider how visual consistency plays out across Monmouth County and Palm Beach County every single week: a prospective client sees your clean geo-tagged project photos on Google Maps, clicks through to a lightning-fast Next.js website wearing the exact same coastal navy, gold, and warm editorial photography, hears a natural confident greeting on ring two, and receives a clean branded confirmation text. Every single touchpoint reinforces one unmistakable message: this company is established, organized, and safe to hire.',
         ],
       },
     ],
@@ -295,12 +295,12 @@ export const blogPostsPart3: BlogPost[] = [
       {
         question: 'Does a small local business really need a formal brand style guide?',
         answer:
-          'A concise, practical 10-page brand rulebook (exact HEX/RGB/CMYK codes, light/dark logo usage, font hierarchy, and tone of voice) pays for itself the first time you hire a printer, wrap a truck, or launch a new web campaign—stopping visual drift immediately.',
+          'A concise, practical 10-page brand rulebook (exact HEX/RGB/CMYK codes, light/dark logo usage, font hierarchy, and tone of voice) pays for itself the first time you hire a printer, wrap a truck, or launch a new web campaign: stopping visual drift immediately.',
       },
       {
         question: 'Can we upgrade our visual identity without replacing our existing name or logo completely?',
         answer:
-          'Yes! Often an executive brand refresh—cleaning up vector geometry, modernizing color contrast, tightening typography, and elevating photography—keeps 100% of your existing local recognition while making the company look ten years sharper.',
+          'Yes! Often an executive brand refresh, cleaning up vector geometry, modernizing color contrast, tightening typography, and raising photography, keeps 100% of your existing local recognition while making the company look ten years sharper.',
       },
       {
         question: 'How do we check if our current brand looks fragmented to buyers?',
@@ -332,7 +332,7 @@ export const blogPostsPart3: BlogPost[] = [
     datePublished: '2026-11-09',
     dateDisplay: 'November 9, 2026',
     readingTime: '8 min read',
-    author: 'Lion Heart Strategy Team — Atlantic Highlands, NJ',
+    author: 'Lion Heart Strategy Team: Atlantic Highlands, NJ',
     excerpt:
       'Most website overhauls silently throw away years of Google impressions and backlinks on launch day. Here is the exact zero-drop SEO migration checklist we run before every launch.',
     directAnswer:
@@ -341,7 +341,7 @@ export const blogPostsPart3: BlogPost[] = [
       {
         heading: 'Why Beautiful Website Redesigns Frequently Trigger 60% Traffic Drops',
         paragraphs: [
-          'It happens to great businesses every week across New Jersey and Florida: you invest heavily in a gorgeous modern website overhaul, launch on Friday afternoon, pop champagne—and three weeks later your phone stops ringing.',
+          'It happens to great businesses every week across New Jersey and Florida: you invest heavily in a gorgeous modern website overhaul, launch on Friday afternoon, pop champagne: and three weeks later your phone stops ringing.',
           'When we inspect Google Search Console and Bing Webmaster Tools after a botched redesign, the exact same culprit shows up 95% of the time: the designer changed clean legacy URLs (like /services/website-design/ or old high-impression blog posts) without building permanent 301 redirects, left dead WordPress sitemaps registered in GSC, or accidentally deployed temporary 307 redirects instead of permanent 301/308 rules. Years of earned backlinks and 15,000+ impressions suddenly slam straight into HTTP 404 brick walls.',
         ],
       },
@@ -353,7 +353,7 @@ export const blogPostsPart3: BlogPost[] = [
         bullets: [
           '1. Inventory 100% of Live URLs & Backlinks Pre-Launch: Export all pages with impressions from Google Search Console (last 16 months), Bing Webmaster Tools, and Ahrefs "Best by Links" so zero valuable URLs get overlooked.',
           '2. Rebuild High-Impression Legacy Pages First: If an old guide or service page generated thousands of impressions, either keep its exact slug or upgrade it on a clean new URL with a direct 1-to-1 permanent 301 redirect.',
-          '3. Map Every Changed Path via Permanent 301/308 Redirects: Configure exact server-level permanent redirects (for example, in next.config.mjs redirects()) pointing each legacy path to its closest topical match—never lazy-dumping everything onto the homepage (Google treats that as a Soft 404).',
+          '3. Map Every Changed Path via Permanent 301/308 Redirects: Configure exact server-level permanent redirects (for example, in next.config.mjs redirects()) pointing each legacy path to its closest topical match: never lazy-dumping everything onto the homepage (Google treats that as a Soft 404).',
           '4. Enforce Single Canonical Host & HTTPS Protocol: Ensure http:// and www. variants resolve with permanent 301/308 redirects (never temporary 307s) directly to your single canonical https:// root domain.',
           '5. Clean Out Dead Sitemaps & Submit Fresh /sitemap.xml: Delete obsolete WordPress/RankMath sitemaps (sitemap_index.xml, post-sitemap.xml, etc.) in both GSC and Bing, redirect them cleanly to /sitemap.xml, and submit your fresh sitemap immediately.',
           '6. Push All Live URLs via Bing IndexNow & GSC URL Inspection: Trigger IndexNow on launch day so Bing, Microsoft Copilot, and ChatGPT Search discover your entire rebuilt architecture within hours.',
@@ -376,7 +376,7 @@ export const blogPostsPart3: BlogPost[] = [
       {
         question: 'How long should we keep legacy 301 redirects active after migrating off WordPress?',
         answer:
-          'Keep permanent 301 redirects active indefinitely—or at minimum 24+ months—especially for any legacy URL that carries external backlinks from directories, news sites, or partner websites.',
+          'Keep permanent 301 redirects active indefinitely, or at minimum 24+ months, especially for any legacy URL that carries external backlinks from directories, news sites, or partner websites.',
       },
       {
         question: 'Can Lion Heart rescue a website whose rankings already dropped after a bad redesign?',

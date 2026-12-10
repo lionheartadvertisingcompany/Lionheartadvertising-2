@@ -63,7 +63,7 @@ const diyHubFaqs = [
   {
     question: 'Why does a marketing agency publish free DIY outsourcing SOPs?',
     answer:
-      'Because we despise agency middleman markups. Informed business owners who understand how straightforward foundational tasks like claiming Google Maps or compressing images actually are never get trapped in $4,000/month smoke-and-mirrors retainers—and when they want continuous 24/7 AI Voice capture and automated AEO/GEO engineering, they already trust us.',
+      'Because we despise agency middleman markups. Informed business owners who understand how straightforward foundational tasks like claiming Google Maps or compressing images actually are never get trapped in $4,000/month smoke-and-mirrors retainers: and when they want continuous 24/7 AI Voice capture and automated AEO/GEO engineering, they already trust us.',
   },
   {
     question: 'How can small businesses outsource tactical tasks without getting burned?',
@@ -197,7 +197,7 @@ export default function DiyPage() {
                 <Link href="/locations/keyport-aberdeen-matawan-nj">Keyport</Link>, and Delray Beach knows the routine by heart. Your phone rings twice a day promising exclusive local leads if you press 1, or a slick sales rep pitches a 12-month agency retainer while quietly outsourcing your work for pennies and pocketing a 1,500% margin.
               </p>
               <p>
-                We published these nine complete blueprints so you always hold leverage. Handle one-off cleanup projects—claiming Google Maps, scrubbing Spam Likely caller flags, compressing slow photos, or formatting an AP press release—directly in-house or through vetted specialists with zero long-term contracts.
+                We published these nine complete blueprints so you always hold use. Handle one-off cleanup projects, claiming Google Maps, scrubbing Spam Likely caller flags, compressing slow photos, or formatting an AP press release, directly in-house or through vetted specialists with zero long-term contracts.
               </p>
               <blockquote>
                 <strong>What You Should Never Outsource Cheaply:</strong> Tactical gigs like image compression or citation cleanup work great on freelance marketplaces. Three core revenue pillars still deserve senior accountability: your brand positioning, your Core Web Vitals &amp; AEO/GEO website architecture, and your live 24/7 inbound call answering.
@@ -208,7 +208,7 @@ export default function DiyPage() {
               </p>
               <h3>Ready to Hand Off Ongoing Technical Execution Without Retainer Bloat?</h3>
               <p>
-                Whenever managing freelancers starts eating into your evenings, our done-for-you ecosystem takes over smoothly month-to-month: <Link href="/services/ai-voice-receptionist">$499/mo for 24/7 Bilingual AI Voice, 60-Second SMS Rescue &amp; Google Map Pack Dominance</Link>, or <Link href="/services/aeo-geo-ai-search">$995/mo for the full 100/100 Core Web Vitals Next.js + SEO + AEO + GEO Engine</Link>. Call our Atlantic Highlands headquarters at <a href="tel:7327574841">(732) 757-4841</a> anytime—whether you stay 100% DIY or transition to our autonomous stack, you always retain spotless account ownership, clean Search Console and Bing Webmaster records, and total leverage over every vendor you ever hire.
+                Whenever managing freelancers starts eating into your evenings, our done-for-you ecosystem takes over smoothly month-to-month: <Link href="/services/ai-voice-receptionist">$499/mo for 24/7 Bilingual AI Voice, 60-Second SMS Rescue &amp; Google Map Pack Dominance</Link>, or <Link href="/services/aeo-geo-ai-search">$995/mo for the full 100/100 Core Web Vitals Next.js + SEO + AEO + GEO Engine</Link>. Call our Atlantic Highlands headquarters at <a href="tel:7327574841">(732) 757-4841</a> anytime: whether you stay 100% DIY or transition to our autonomous stack, you always retain spotless account ownership, clean Search Console and Bing Webmaster records, and total use over every vendor you ever hire.
               </p>
             </article>
 

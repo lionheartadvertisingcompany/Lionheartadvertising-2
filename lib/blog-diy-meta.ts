@@ -66,7 +66,7 @@ export const DIY_TRACKS: DiyTrackDefinition[] = [
     shortLabel: 'Ads, Video & ROI',
     title: 'Run Smarter Local Ads & Track True Cost Per Lead',
     whoItsFor: 'Business owners spending on Google, Bing, or video ads who want honest CPL and close-rate numbers.',
-    whyItMatters: 'Measuring cost per booked job—not vanity clicks—stops wasted ad spend and reveals what actually scales.',
+    whyItMatters: 'Measuring cost per booked job, not vanity clicks, stops wasted ad spend and reveals what actually scales.',
     companionDiySlugs: ['local-ads-video', 'clean-phone-number'],
   },
 ]

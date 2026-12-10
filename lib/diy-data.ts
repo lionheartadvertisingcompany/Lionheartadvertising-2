@@ -42,13 +42,13 @@ export const diyData: Record<string, DIYGuideData> = {
       'Step-by-step DIY SOP to claim and verify your Google Business Profile, align exact NAP records, pass video verification, and avoid $1,500 retainers.',
     tagline: 'DIY GOOGLE MAPS SOP // ZERO AGENCY MARKUP',
     h1: 'How to Claim & Verify Your Google Business Profile',
-    lead: 'A plain-English, zero-fluff blueprint to claim, verify, and lock down your Google Map listing yourself—without paying a $1,500 monthly agency markup.',
+    lead: 'A plain-English, zero-fluff blueprint to claim, verify, and lock down your Google Map listing yourself: without paying a $1,500 monthly agency markup.',
     directAnswer:
       'Claiming a Google Business Profile manually takes under an afternoon and costs $0 in software fees: locate or create your listing at google.com/business, match your exact legal Name, Address, and Phone (NAP) to IRS/utility records, complete Google video or postcard verification without editing fields mid-review, and choose one exact primary category plus 2–3 tight secondary categories.',
     burnTitle: 'Why Agencies Charge $1,500/Month for a One-Afternoon Setup',
     burnParagraphs: [
       'One of the easiest markups in local marketing is quoting business owners $1,000 to $1,500 a month just to "claim and babysit" a Google Business Profile. Agencies dress it up as proprietary map engineering, when the truth is straightforward: claiming, verifying, and structuring your profile cleanly takes one focused afternoon and zero recurring license fees.',
-      'Whether you operate a storefront on First Avenue in Atlantic Highlands, run service trucks off Route 35 in Middletown, or manage an office in Delray Beach, you should always own your Google Business Profile directly inside your own Google Workspace account—never under an agency login that holds your listing hostage.',
+      'Whether you operate a storefront on First Avenue in Atlantic Highlands, run service trucks off Route 35 in Middletown, or manage an office in Delray Beach, you should always own your Google Business Profile directly inside your own Google Workspace account: never under an agency login that holds your listing hostage.',
     ],
     steps: [
       {
@@ -61,13 +61,13 @@ export const diyData: Record<string, DIYGuideData> = {
         number: '02',
         title: 'Enter Exact Legal NAP Matching Tax & Utility Records',
         description:
-          'Type your exact registered legal business name—never stuff extra city or service keywords into the title unless they appear on your state registration, or Google’s automated filter will suspend the listing. Match punctuation verbatim (for example, keep "Suite 100" identical everywhere rather than mixing "Ste 100" and "#100").',
+          'Type your exact registered legal business name: never stuff extra city or service keywords into the title unless they appear on your state registration, or Google’s automated filter will suspend the listing. Match punctuation verbatim (for example, keep "Suite 100" identical everywhere rather than mixing "Ste 100" and "#100").',
       },
       {
         number: '03',
         title: 'Pass Google Video or Postcard Verification Cleanly',
         description:
-          'Most new verifications now require a continuous, unedited 60-to-90-second smartphone video. Plan your walk before pressing record: (1) pan across the street sign and building exterior, (2) show permanent business signage or branded work vehicle, and (3) unlock the office door and show tools, workstation, or business paperwork. Never edit your business name, category, or address while verification is pending.',
+          'Most new verifications now require a continuous, unedited 60-to-90-second smartphone video. Plan your walk before pressing record: (1) pan across the street sign and building exterior, (2) show permanent business signage or branded work vehicle, and (3) open up the office door and show tools, workstation, or business paperwork. Never edit your business name, category, or address while verification is pending.',
       },
       {
         number: '04',
@@ -78,10 +78,10 @@ export const diyData: Record<string, DIYGuideData> = {
     ],
     legiitTitle: 'Prefer to Delegate Setup for Under $50 Instead of Doing It Yourself?',
     legiitDesc:
-      'If you would rather skip manual directory cross-checks and initial GBP hygiene, you can hire a vetted local SEO freelancer directly on Legiit for a flat one-time project fee—while keeping 100% owner access in your own Google account.',
+      'If you would rather skip manual directory cross-checks and initial GBP hygiene, you can hire a vetted local SEO freelancer directly on Legiit for a flat one-time project fee: while keeping 100% owner access in your own Google account.',
     legiitLink: 'https://www.legiit.com/services/seo',
     checklist: [
-      'Listing is owned by your company Google account (Primary Owner role—never an agency email).',
+      'Listing is owned by your company Google account (Primary Owner role: never an agency email).',
       'Business name matches official state registration and storefront signage with zero keyword stuffing.',
       'Street address, suite formatting, and local phone number match your website footer character-for-character.',
       'Primary category matches your highest-margin core service; secondary categories limited to 2–3 relevant entries.',
@@ -131,7 +131,7 @@ export const diyData: Record<string, DIYGuideData> = {
       'To remove a "Spam Likely" or "Potential Spam" caller ID flag across T-Mobile, AT&T, and Verizon, register your exact legal business name, EIN, physical address, and phone number for free at FreeCallerRegistry.com (covering First Orion, Hiya, and TNS), then use a clean local Twilio number ($1.15/mo) with whisper prompts to track marketing channels cleanly.',
     burnTitle: 'Why Legitimate Local Businesses Get Labeled "Spam Likely"',
     burnParagraphs: [
-      'If your estimates and callback attempts suddenly go unanswered, dial your own mobile phone from your office line right now. Predatory robocall networks routinely spoof local area codes—poisoning carrier reputation databases like Hiya, First Orion, and TNS until Verizon, AT&T, and T-Mobile slap "Spam Likely" across innocent local contractors and clinics.',
+      'If your estimates and callback attempts suddenly go unanswered, dial your own mobile phone from your office line right now. Predatory robocall networks routinely spoof local area codes: poisoning carrier reputation databases like Hiya, First Orion, and TNS until Verizon, AT&T, and T-Mobile slap "Spam Likely" across innocent local contractors and clinics.',
       'Software vendors try to sell $300/month "reputation protection suites" to fix a problem you can register directly with the three authoritative carrier registries yourself in fifteen minutes for zero dollars.',
     ],
     steps: [
@@ -139,7 +139,7 @@ export const diyData: Record<string, DIYGuideData> = {
         number: '01',
         title: 'Diagnose Active Carrier Flags Across Networks',
         description:
-          'Test outbound calls from your primary office line to three mobile handsets—one on Verizon, one on AT&T, and one on T-Mobile—and note the exact caller ID string displayed. Document every phone number your team dials from so nothing is missed.',
+          'Test outbound calls from your primary office line to three mobile handsets, one on Verizon, one on AT&T, and one on T-Mobile, and note the exact caller ID string displayed. Document every phone number your team dials from so nothing is missed.',
       },
       {
         number: '02',
@@ -157,7 +157,7 @@ export const diyData: Record<string, DIYGuideData> = {
         number: '04',
         title: 'Add a 2-Second Whisper Prompt to Prove Marketing ROI',
         description:
-          'Inside Twilio Studio, insert a "Say/Play" whisper widget directly before the call connects to your phone reading "Incoming lead from Google Maps" or "Website inquiry." Only your staff hears the whisper—giving instant attribution before saying hello.',
+          'Inside Twilio Studio, insert a "Say/Play" whisper widget directly before the call connects to your phone reading "Incoming lead from Google Maps" or "Website inquiry." Only your staff hears the whisper: giving instant attribution before saying hello.',
       },
     ],
     legiitTitle: 'Rather Have a VoIP Technician Configure Twilio Flows for Under $50?',
@@ -191,7 +191,7 @@ export const diyData: Record<string, DIYGuideData> = {
       {
         question: 'What happens when a clean phone number rings after 5:00 PM?',
         answer:
-          'Fixing caller ID gets customers to answer—but 62% of local inquiries still ring while you are busy or closed. Lion Heart’s $499/mo 24/7 Bilingual AI Voice Receptionist and 60-second missed-call text-back catches every single one automatically.',
+          'Fixing caller ID gets customers to answer: but 62% of local inquiries still ring while you are busy or closed. Lion Heart’s $499/mo 24/7 Bilingual AI Voice Receptionist and 60-second missed-call text-back catches every single one automatically.',
       },
     ],
     relatedServiceSlug: 'ai-voice-receptionist',
@@ -210,7 +210,7 @@ export const diyData: Record<string, DIYGuideData> = {
       'Speed up mobile LCP by compressing oversized website photos, adding explicit width/height attributes, descriptive alt tags, and local geo-EXIF data.',
     tagline: 'DIY SITE SPEED // CORE WEB VITALS & GEO EXIF',
     h1: 'How to Outsource Image Speed & Geo-EXIF Optimization',
-    lead: 'Fix the #1 cause of slow mobile load times and failed Core Web Vitals—compressing heavy assets, preventing layout shift, and tagging local photos cleanly for under $50.',
+    lead: 'Fix the #1 cause of slow mobile load times and failed Core Web Vitals: compressing heavy assets, preventing layout shift, and tagging local photos cleanly for under $50.',
     directAnswer:
       'Fixing slow website images requires four concrete steps: resize photos to exact rendered pixel dimensions (typically 1280×720 for heroes), compress files below 150 KB in optimized JPEG or WebP format, declare explicit width and height HTML attributes plus descriptive alt text on every image element, and embed local EXIF GPS/keyword metadata on original local photography.',
     burnTitle: 'Why Agencies Quote $1,200 to Fix Uncompressed 4 MB Photos',
@@ -265,7 +265,7 @@ export const diyData: Record<string, DIYGuideData> = {
       {
         question: 'Why do explicit width and height HTML attributes matter for Google?',
         answer:
-          'Declaring exact pixel dimensions lets browsers reserve the exact aspect-ratio box before the image downloads—preventing layout jumps that trigger Cumulative Layout Shift (CLS) penalties in Google Search Console.',
+          'Declaring exact pixel dimensions lets browsers reserve the exact aspect-ratio box before the image downloads: preventing layout jumps that trigger Cumulative Layout Shift (CLS) penalties in Google Search Console.',
       },
       {
         question: 'Does adding missing alt attributes fix Bing Webmaster and Semrush warnings?',
@@ -275,7 +275,7 @@ export const diyData: Record<string, DIYGuideData> = {
       {
         question: 'Can bloated WordPress themes still fail Core Web Vitals after optimizing images?',
         answer:
-          'Yes—if heavy page-builder JavaScript and render-blocking CSS are the real bottleneck. Upgrading to clean Next.js architecture (included in our $995/mo Growth Engine) solves both image and script speed permanently.',
+          'Yes: if heavy page-builder JavaScript and render-blocking CSS are the real bottleneck. Upgrading to clean Next.js architecture (included in our $995/mo Growth Engine) solves both image and script speed permanently.',
       },
     ],
     relatedServiceSlug: 'web-development',
@@ -294,13 +294,13 @@ export const diyData: Record<string, DIYGuideData> = {
       'Extract high-converting commercial keywords and AI buyer questions using Semrush/Ahrefs exports without paying $1,000 agency research markups.',
     tagline: 'DIY KEYWORD & AEO RESEARCH // COMMERCIAL INTENT',
     h1: 'How to Outsource Commercial Keyword & AI Prompt Research',
-    lead: 'Target the exact searches and ChatGPT buyer prompts that generate phone calls—without paying $1,000 agency "discovery fees" for a 15-minute export.',
+    lead: 'Target the exact searches and ChatGPT buyer prompts that generate phone calls: without paying $1,000 agency "discovery fees" for a 15-minute export.',
     directAnswer:
       'Effective DIY keyword research focuses on buyer intent rather than vanity search volume: list your 5–10 highest-margin core services, identify your top 3 local ranking competitors, export their commercial and question-based keywords from Semrush or Ahrefs (or hire a vetted $40 Legiit researcher to pull the raw CSV), and map each keyword cluster to one dedicated page with zero cannibalization.',
     burnTitle: 'Why Paying $1,000 for a "Keyword Discovery Deck" Is Nonsense',
     burnParagraphs: [
       'When you ask a traditional agency to start SEO, they frequently charge $750 to $1,500 upfront for "Comprehensive Keyword Analysis." In reality, an analyst opens Semrush or Ahrefs, pastes three competitor domains, hits Export CSV, drops the top 50 rows into a branded slide deck, and bills you a grand.',
-      'Even worse, agency decks routinely obsess over broad informational keywords with massive volume and zero local buying intent—sending you traffic from three states away that never turns into a single estimate.',
+      'Even worse, agency decks routinely obsess over broad informational keywords with massive volume and zero local buying intent: sending you traffic from three states away that never turns into a single estimate.',
     ],
     steps: [
       {
@@ -325,12 +325,12 @@ export const diyData: Record<string, DIYGuideData> = {
         number: '04',
         title: 'Assign One Primary Topic Cluster Per URL (Zero Cannibalization)',
         description:
-          'Map each distinct service intent to exactly one pillar service page and assign supporting "how / cost / comparison" questions to interlinked blog posts—ensuring two pages never fight each other for the same keyword.',
+          'Map each distinct service intent to exactly one pillar service page and assign supporting "how / cost / comparison" questions to interlinked blog posts: ensuring two pages never fight each other for the same keyword.',
       },
     ],
     legiitTitle: 'Get Raw Semrush & Ahrefs Competitor Exports for Under $40',
     legiitDesc:
-      'Skip paying $139+/month for enterprise SEO subscriptions—commission a vetted keyword researcher on Legiit to deliver clean, intent-tagged spreadsheets.',
+      'Skip paying $139+/month for enterprise SEO subscriptions: commission a vetted keyword researcher on Legiit to deliver clean, intent-tagged spreadsheets.',
     legiitLink: 'https://www.legiit.com/services/seo',
     checklist: [
       'Deliverable comes directly from Ahrefs, Semrush, or Google Keyword Planner (never empty random word scrapers).',
@@ -353,7 +353,7 @@ export const diyData: Record<string, DIYGuideData> = {
       {
         question: 'What is keyword cannibalization and why does Semrush warn about it?',
         answer:
-          'Cannibalization happens when multiple thin pages on your site target the exact same keyword—splitting backlinks and confusing Google about which page should rank. Clean one-topic-per-URL mapping eliminates it completely.',
+          'Cannibalization happens when multiple thin pages on your site target the exact same keyword: splitting backlinks and confusing Google about which page should rank. Clean one-topic-per-URL mapping eliminates it completely.',
       },
       {
         question: 'Can Lion Heart handle keyword mapping, content, and AEO engineering for us?',
@@ -377,12 +377,12 @@ export const diyData: Record<string, DIYGuideData> = {
       'Protect your primary domain with secondary warmup inboxes, SPF/DKIM/DMARC hygiene, verified B2B prospect lists, and direct appointment setting.',
     tagline: 'DIY B2B OUTBOUND // DOMAIN HYGIENE & VERIFIED LISTS',
     h1: 'How to Outsource B2B Lead Generation & Appointment Setting',
-    lead: 'Protect your main business email from spam blacklists while building a verified, high-deliverability B2B outreach pipeline—without $3,500/month agency retainers.',
+    lead: 'Protect your main business email from spam blacklists while building a verified, high-deliverability B2B outreach pipeline: without $3,500/month agency retainers.',
     directAnswer:
       'To outsource B2B cold outreach safely, never email from your primary company domain: purchase a lookalike secondary domain, verify green SPF/DKIM/DMARC DNS records on MXToolbox, warm the inbox for 14 full days, verify every scraped contact list below a 2% bounce rate with ZeroBounce or NeverBounce, and send short, plain-text value messages.',
     burnTitle: 'Why Cheap "Lead Blast" Agencies Burn Your Company Domain',
     burnParagraphs: [
-      'Countless B2B owners sign $2,500 to $4,000 monthly contracts with outbound lead agencies—only to discover two months later that even invoices to existing clients are landing in Gmail and Outlook spam folders. Why? Sloppy vendors blast unverified, recycled contact lists straight from your primary domain with zero warmup.',
+      'Countless B2B owners sign $2,500 to $4,000 monthly contracts with outbound lead agencies: only to discover two months later that even invoices to existing clients are landing in Gmail and Outlook spam folders. Why? Sloppy vendors blast unverified, recycled contact lists straight from your primary domain with zero warmup.',
       'When you control your own secondary outreach domain, verify every email before a single message sends, and keep copy crisp and human, your deliverability stays pristine and your acquisition cost drops by 70%.',
     ],
     steps: [
@@ -408,7 +408,7 @@ export const diyData: Record<string, DIYGuideData> = {
         number: '04',
         title: 'Send Short, Plain-English Value Emails (Zero HTML Brochures)',
         description:
-          'Skip heavy newsletter graphics and pushy calendar dumps. Write 4-sentence plain-text notes referencing a concrete observation about the prospect’s business and asking a low-friction question—then pair responses with fast phone or SMS follow-up.',
+          'Skip heavy newsletter graphics and pushy calendar dumps. Write 4-sentence plain-text notes referencing a concrete observation about the prospect’s business and asking a low-friction question: then pair responses with fast phone or SMS follow-up.',
       },
     ],
     legiitTitle: 'Hire Vetted DNS Techs & Verified B2B List Researchers Directly',
@@ -427,7 +427,7 @@ export const diyData: Record<string, DIYGuideData> = {
       {
         question: 'Why must I use a secondary domain for B2B cold outreach?',
         answer:
-          'Using a dedicated secondary domain insulates your primary corporate domain from recipient spam complaints or filtering—ensuring your client proposals, support emails, and invoices always land in the primary inbox.',
+          'Using a dedicated secondary domain insulates your primary corporate domain from recipient spam complaints or filtering: ensuring your client proposals, support emails, and invoices always land in the primary inbox.',
       },
       {
         question: 'How do I verify a freelance B2B lead list before accepting the order?',
@@ -463,7 +463,7 @@ export const diyData: Record<string, DIYGuideData> = {
     h1: 'How to Setup Google Local Service Ads & Video Ads Yourself',
     lead: 'Stop paying lead brokers $100 per shared lead. Claim the Google Guaranteed top slot yourself and produce crisp commercial video cuts for a fraction of studio prices.',
     directAnswer:
-      'Google Local Service Ads (LSAs) sit above regular Google Ads and operate on a pay-per-lead basis rather than pay-per-click. Local owners can enroll directly at ads.google.com/local-services-ads using existing liability insurance, state licenses, and Google’s free background check—then pair LSA traffic with fast 24/7 phone response and crisp 30-second vertical/widescreen video ads.',
+      'Google Local Service Ads (LSAs) sit above regular Google Ads and operate on a pay-per-lead basis rather than pay-per-click. Local owners can enroll directly at ads.google.com/local-services-ads using existing liability insurance, state licenses, and Google’s free background check: then pair LSA traffic with fast 24/7 phone response and crisp 30-second vertical/widescreen video ads.',
     burnTitle: 'End Lead-Broker Arbitrage and $5,000 Studio Markups',
     burnParagraphs: [
       'Two silent budget traps drain local trades and professional firms every year: "lead aggregators" selling the exact same homeowner inquiry to five competing companies at once, and agencies charging $4,000 to shoot a basic 30-second spokesperson clip.',
@@ -480,7 +480,7 @@ export const diyData: Record<string, DIYGuideData> = {
         number: '02',
         title: 'Link Your Google Business Profile Reviews & Enable Call Recording',
         description:
-          'Connect your existing Google Business Profile so your 5-star review count displays immediately inside your LSA badge. Google’s LSA ranking algorithm heavily rewards rapid call answer rates—meaning missed calls push your ad down immediately.',
+          'Connect your existing Google Business Profile so your 5-star review count displays immediately inside your LSA badge. Google’s LSA ranking algorithm heavily rewards rapid call answer rates: meaning missed calls push your ad down immediately.',
       },
       {
         number: '03',
@@ -492,7 +492,7 @@ export const diyData: Record<string, DIYGuideData> = {
         number: '04',
         title: 'Commission Clean Presenter & Vertical/Widescreen Edits',
         description:
-          'Hire a vetted video presenter and editor with clean lighting, crisp lapel audio, safe mobile text margins, and burned-in captions so your clip works seamlessly across YouTube, Meta Reels, and your website.',
+          'Hire a vetted video presenter and editor with clean lighting, crisp lapel audio, safe mobile text margins, and burned-in captions so your clip works cleanly across YouTube, Meta Reels, and your website.',
       },
     ],
     legiitTitle: 'Commission Vetted Video Presenters & Commercial Editors Directly',
@@ -511,12 +511,12 @@ export const diyData: Record<string, DIYGuideData> = {
       {
         question: 'How are Google Local Service Ads different from standard Google Ads (PPC)?',
         answer:
-          'Standard Google Ads charge every time someone clicks your link—even competitors or researchers. Local Service Ads display the Google Guaranteed badge at the very top of results and charge only when a customer calls or messages directly.',
+          'Standard Google Ads charge every time someone clicks your link: even competitors or researchers. Local Service Ads display the Google Guaranteed badge at the very top of results and charge only when a customer calls or messages directly.',
       },
       {
         question: 'Why does missing phone calls ruin Google Local Service Ads performance?',
         answer:
-          'Google actively tracks your LSA call answer rate and responsiveness. Businesses that let LSA calls roll to voicemail get throttled in impressions fast—which is why pairing LSA with a 24/7 AI Voice Receptionist pays immediate dividends.',
+          'Google actively tracks your LSA call answer rate and responsiveness. Businesses that let LSA calls roll to voicemail get throttled in impressions fast: which is why pairing LSA with a 24/7 AI Voice Receptionist pays immediate dividends.',
       },
       {
         question: 'What specs should I demand from a freelance commercial video editor?',
@@ -581,7 +581,7 @@ export const diyData: Record<string, DIYGuideData> = {
     ],
     legiitTitle: 'Outsource Citation Cleanup & 50-Directory Submissions Safely',
     legiitDesc:
-      'Commission a top-rated local citation specialist on Legiit using your master NAP brief—demanding full live URL reports and account login ownership.',
+      'Commission a top-rated local citation specialist on Legiit using your master NAP brief: demanding full live URL reports and account login ownership.',
     legiitLink: 'https://www.legiit.com/services/seo',
     checklist: [
       'Master NAP sheet matches Google Business Profile, website footer, and JSON-LD schema character-for-character.',
@@ -595,12 +595,12 @@ export const diyData: Record<string, DIYGuideData> = {
       {
         question: 'What does NAP consistency mean and why does Google care so much?',
         answer:
-          'NAP stands for Name, Address, and Phone number. Google and AI answer engines cross-reference dozens of independent web sources to confirm a local business is real—conflicting suite numbers or old disconnected phone lines erode trust and depress Map Pack rankings.',
+          'NAP stands for Name, Address, and Phone number. Google and AI answer engines cross-reference dozens of independent web sources to confirm a local business is real: conflicting suite numbers or old disconnected phone lines erode trust and depress Map Pack rankings.',
       },
       {
         question: 'Why is Bing Places suddenly essential for local businesses in 2026?',
         answer:
-          'Bing Places feeds Microsoft Bing Maps, Microsoft Copilot, and ChatGPT Search local business retrieval. Syncing your verified Google Business Profile straight into Bing Places takes five minutes and unlocks immediate AI discovery upside.',
+          'Bing Places feeds Microsoft Bing Maps, Microsoft Copilot, and ChatGPT Search local business retrieval. Syncing your verified Google Business Profile straight into Bing Places takes five minutes and opens up immediate AI discovery upside.',
       },
       {
         question: 'How many directory citations does a local business actually need?',
@@ -610,7 +610,7 @@ export const diyData: Record<string, DIYGuideData> = {
       {
         question: 'How do we expand Map Pack rankings across an entire 20-mile Monmouth County radius?',
         answer:
-          'Combine spotless citations with real town-specific authority pages, geo-EXIF photography, consistent reviews, and fast Next.js architecture—all automated inside Lion Heart’s $499–$995/mo growth tiers.',
+          'Combine spotless citations with real town-specific authority pages, geo-EXIF photography, consistent reviews, and fast Next.js architecture: all automated inside Lion Heart’s $499–$995/mo growth tiers.',
       },
     ],
     relatedServiceSlug: 'digital-marketing',
@@ -629,13 +629,13 @@ export const diyData: Record<string, DIYGuideData> = {
       'Audit every on-page SEO signal Semrush, Ahrefs & Google inspect: unique titles, single H1, high text-to-HTML ratio, internal links & JSON-LD.',
     tagline: 'DIY ON-PAGE SEO // TECHNICAL & CONTENT CHECKLIST',
     h1: 'How to Outsource & Audit On-Page SEO Optimization',
-    lead: 'Master the exact on-page signals that make Google Search Console, Bing Webmaster Tools, Semrush, and Ahrefs turn 100% green—without paying $800/page agency markups.',
+    lead: 'Master the exact on-page signals that make Google Search Console, Bing Webmaster Tools, Semrush, and Ahrefs turn 100% green: without paying $800/page agency markups.',
     directAnswer:
       'Spotless on-page SEO requires a unique 45–60 character title tag, a 130–155 character meta description, exactly one H1 heading, logical H2/H3 nesting, a clean self-referencing canonical tag, >=15% text-to-HTML ratio with genuine human-written depth, contextual internal links, explicit image dimensions + alt attributes, and validated Schema.org JSON-LD markup.',
     burnTitle: 'How Legacy Agencies Mark Up $50 On-Page Edits by 1,000%',
     burnParagraphs: [
-      'Many agencies bill $400 to $800 per page to "optimize your on-page SEO"—then spend fifteen minutes tweaking a Yoast title field while leaving broken heading hierarchies, duplicate meta descriptions, zero structured data, and sluggish 8% text-to-HTML page-builder bloat untouched.',
-      'Follow the exact four-stage technical and editorial checklist below to audit your own money pages—or brief an independent specialist with crystal-clear pass/fail standards before paying a single invoice.',
+      'Many agencies bill $400 to $800 per page to "optimize your on-page SEO": then spend fifteen minutes tweaking a Yoast title field while leaving broken heading hierarchies, duplicate meta descriptions, zero structured data, and sluggish 8% text-to-HTML page-builder bloat untouched.',
+      'Follow the exact four-stage technical and editorial checklist below to audit your own money pages: or brief an independent specialist with crystal-clear pass/fail standards before paying a single invoice.',
     ],
     steps: [
       {
@@ -684,12 +684,12 @@ export const diyData: Record<string, DIYGuideData> = {
       {
         question: 'What is semantic entity optimization vs. old-school keyword stuffing?',
         answer:
-          'Keyword stuffing repeats one exact phrase robotically—hurting readability and triggering spam filters. Semantic entity optimization covers the complete web of real concepts, pricing details, local landmarks, and buyer questions naturally expected on an authoritative page.',
+          'Keyword stuffing repeats one exact phrase robotically: hurting readability and triggering spam filters. Semantic entity optimization covers the complete web of real concepts, pricing details, local landmarks, and buyer questions naturally expected on an authoritative page.',
       },
       {
         question: 'How many internal links should a service or blog page include?',
         answer:
-          'Focus on genuine usefulness rather than rigid quotas—typically 4 to 10 contextual internal links pointing naturally to parent services, neighboring location hubs, related blog posts, and your main conversion path.',
+          'Focus on genuine usefulness rather than rigid quotas: typically 4 to 10 contextual internal links pointing naturally to parent services, neighboring location hubs, related blog posts, and your main conversion path.',
       },
       {
         question: 'Can Lion Heart rebuild our site to pass Semrush, Ahrefs & Webmaster Tools at 100%?',
@@ -710,15 +710,15 @@ export const diyData: Record<string, DIYGuideData> = {
     heroImageKey: 'diy-write-press-release',
     metaTitle: 'How to Format an AP-Style Press Release | Lion Heart DIY',
     metaDesc:
-      'Write AP-style press releases that pass editorial wire checks—headline rules, datelines, 5 Ws inverted pyramid, boilerplate, and direct distribution.',
+      'Write AP-style press releases that pass editorial wire checks: headline rules, datelines, 5 Ws inverted pyramid, boilerplate, and direct distribution.',
     tagline: 'DIY DIGITAL PR // AP STYLE & WIRE SYNDICATION SOP',
     h1: 'How to Write & Format an AP-Style Press Release',
-    lead: 'Draft clean, journalist-ready press announcements that pass strict wire editorial reviews and build brand citations—without paying $3,000 PR agency markups.',
+    lead: 'Draft clean, journalist-ready press announcements that pass strict wire editorial reviews and build brand citations: without paying $3,000 PR agency markups.',
     directAnswer:
-      'An AP-style press release that passes editorial wire review follows five non-negotiable rules: an active, non-promotional headline under 80 characters, an exact uppercase AP dateline (e.g., "ATLANTIC HIGHLANDS, N.J., Dec. 9, 2026 —"), a first paragraph answering Who/What/When/Where/Why, one attributed executive quote, and a factual boilerplate ending with a centered "###".',
+      'An AP-style press release that passes editorial wire review follows five non-negotiable rules: an active, non-promotional headline under 80 characters, an exact uppercase AP dateline (e.g. "ATLANTIC HIGHLANDS, N.J. Dec. 9, 2026: "), a first paragraph answering Who/What/When/Where/Why, one attributed executive quote, and a factual boilerplate ending with a centered "###".',
     burnTitle: 'Skip the $3,000 PR Retainer for a 500-Word News Release',
     burnParagraphs: [
-      'Traditional PR firms love treating press release distribution like an exclusive members-only club—charging $2,500 to $4,000 to draft a 500-word announcement and paste it into a wire distribution dashboard that costs a fraction of that fee.',
+      'Traditional PR firms love treating press release distribution like an exclusive members-only club: charging $2,500 to $4,000 to draft a 500-word announcement and paste it into a wire distribution dashboard that costs a fraction of that fee.',
       'Wire editors and regional business journalists are not impressed by hype or exclamation marks; they look for clean Associated Press (AP) structure, verifiable local facts, and zero promotional fluff. Use this exact blueprint to write press-ready announcements that build real third-party citations for Google News and Generative Engine Optimization (GEO).',
     ],
     steps: [
@@ -726,19 +726,19 @@ export const diyData: Record<string, DIYGuideData> = {
         number: '01',
         title: 'Write a Factual, Active Headline Under 80 Characters',
         description:
-          'Lead with your company name, an active verb, and concrete news (e.g., "Atlantic Highlands Contractor Launches Storm-Ready Roof Inspections Across Monmouth County"). Strip all superlatives like "Best," "Amazing," or "World-Class"—editorial desks reject ad copy immediately.',
+          'Lead with your company name, an active verb, and concrete news (e.g. "Atlantic Highlands Contractor Launches Storm-Ready Roof Inspections Across Monmouth County"). Strip all superlatives like "Best," "Amazing," or "World-Class": editorial desks reject ad copy immediately.',
       },
       {
         number: '02',
         title: 'Format the Exact AP Dateline & Inverted-Pyramid Lead',
         description:
-          'Begin paragraph one with the uppercase city, AP state abbreviation, date, and em-dash: "ATLANTIC HIGHLANDS, N.J., Dec. 9, 2026 —". Your very first sentence must answer Who, What, Where, When, and Why in plain English so an editor can grasp the entire story in five seconds.',
+          'Begin paragraph one with the uppercase city, AP state abbreviation, date, and em-dash: "ATLANTIC HIGHLANDS, N.J. Dec. 9, 2026: ". Your very first sentence must answer Who, What, Where, When, and Why in plain English so an editor can grasp the entire story in five seconds.',
       },
       {
         number: '03',
         title: 'Add Supporting Facts, Local Context & One Grounded Quote',
         description:
-          'Use paragraphs two and three for concrete proof (launch dates, local towns served, measurable metrics) followed by one natural executive quote explaining why the milestone matters to customers—not stiff corporate buzzwords. Include 1–2 clean, relevant links back to your canonical site.',
+          'Use paragraphs two and three for concrete proof (launch dates, local towns served, measurable metrics) followed by one natural executive quote explaining why the milestone matters to customers: not stiff corporate buzzwords. Include 1–2 clean, relevant links back to your canonical site.',
       },
       {
         number: '04',
@@ -768,7 +768,7 @@ export const diyData: Record<string, DIYGuideData> = {
       {
         question: 'Do press releases still help SEO and AI citations (GEO) in 2026?',
         answer:
-          'Yes—when used properly. While syndicated wire links are usually nofollow, consistent factual brand mentions across reputable regional business feeds strengthen brand entity consensus inside Google Knowledge Panels, ChatGPT, and Perplexity.',
+          'Yes: when used properly. While syndicated wire links are usually nofollow, consistent factual brand mentions across reputable regional business feeds strengthen brand entity consensus inside Google Knowledge Panels, ChatGPT, and Perplexity.',
       },
       {
         question: 'How long should a business press release be?',

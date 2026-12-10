@@ -5,18 +5,18 @@ export const industriesPart2: IndustryData[] = [
     slug: 'dental-orthodontics',
     name: 'Dental Practices, Implants & Orthodontics',
     shortName: 'Dental & Orthodontics',
-    tier: 'Tier 2 — Healthcare & Wellness',
+    tier: 'Tier 2 · Healthcare & Wellness',
     badge: 'ZERO HOLD-QUEUE AI SCHEDULING',
     heroImageKey: 'ind-dental-orthodontics',
     avgTicketRange: '$1,800 New Patient LTV – $28,000 Full-Arch Implants',
-    missedCallCostNote: 'Over 32% of dental office calls go unanswered during check-ins and lunch—leaking $100K+/yr in new patients.',
+    missedCallCostNote: 'Over 32% of dental office calls go unanswered during check-ins and lunch: leaking $100K+/yr in new patients.',
     metaTitle: 'Dental, Implant & Orthodontic SEO, AEO & AI Booking',
     metaDesc:
       'Eliminate front-desk hold queues and fill implant, Invisalign & family dental chairs with Google Map Pack SEO, ChatGPT GEO & bilingual AI Voice.',
     h1: 'AI-Driven SEO, AEO, GEO & 24/7 Bilingual Patient Booking for Dental & Ortho Practices',
     eyebrow: 'SERVICE NICHE 07 // GENERAL, COSMETIC, IMPLANT & ORTHODONTIC PRACTICES',
     heroLead:
-      'Busy dental front desks juggle check-ins, insurance verification, and checkout all day—leaving one in three new-patient calls ringing to voicemail. Our AI backend ranks your practice first for high-value implants, veneers, and Invisalign while booking every English and Spanish caller live 24/7.',
+      'Busy dental front desks juggle check-ins, insurance verification, and checkout all day: leaving one in three new-patient calls ringing to voicemail. Our AI backend ranks your practice first for high-value implants, veneers, and Invisalign while booking every English and Spanish caller live 24/7.',
     directAnswerSummary:
       'Lion Heart Advertising builds autonomous patient-acquisition systems for general, cosmetic, implant, and orthodontic practices across NJ, South Florida, and nationwide. We combine high-E-E-A-T dental SEO, ChatGPT & Google AI Overview GEO citations, 100/100 Next.js websites, and 24/7 bilingual AI Voice reception + <60-second missed-call text-back starting at $499/month month-to-month.',
     aiBackendAutomations: [
@@ -43,30 +43,30 @@ export const industriesPart2: IndustryData[] = [
       {
         heading: 'Plug the $120,000 Front-Desk Phone Leak Before Spending Another Dollar on Dental Ads',
         paragraphs: [
-          'Industry call-tracking audits consistently show that 30% to 38% of incoming phone calls to busy dental and orthodontic practices go unanswered—either because coordinators are checking out families, verifying PPO benefits, away at lunch, or closed after 5:00 PM. When a patient ready for a $5,500 Invisalign plan or $24,000 implant consultation hits voicemail, they rarely wait until tomorrow morning.',
+          'Industry call-tracking audits consistently show that 30% to 38% of incoming phone calls to busy dental and orthodontic practices go unanswered: either because coordinators are checking out families, verifying PPO benefits, away at lunch, or closed after 5:00 PM. When a patient ready for a $5,500 Invisalign plan or $24,000 implant consultation hits voicemail, they rarely wait until tomorrow morning.',
           'Meanwhile, dental marketing agencies routinely bill $3,500 to $7,500 a month for cookie-cutter WordPress templates full of stock smiles that fail mobile speed checks and disappear inside ChatGPT and Google AI Overviews. Your practice ends up paying twice: inflated agency overhead plus lost high-LTV patients slipping through your front desk.',
-          'Lion Heart fixes both sides with one streamlined AI backend. We engineer high-trust, sub-second Next.js practice websites tuned for high-margin procedures and pair them with a warm, natural bilingual AI Voice Receptionist that catches every overflow, lunch-hour, and evening call on ring two.',
+          'Lion Heart fixes both sides with one lean AI backend. We engineer high-trust, sub-second Next.js practice websites tuned for high-margin procedures and pair them with a warm, natural bilingual AI Voice Receptionist that catches every overflow, lunch-hour, and evening call on ring two.',
         ],
         callout:
-          'Dental Chair Math: Capturing just TWO extra implant or orthodontic starts per month that previously hit voicemail adds $10,000 to $40,000+ in monthly production—on a $499 to $995/mo month-to-month platform.',
+          'Dental Chair Math: Capturing just TWO extra implant or orthodontic starts per month that previously hit voicemail adds $10,000 to $40,000+ in monthly production: on a $499 to $995/mo month-to-month platform.',
       },
       {
         heading: 'Winning High-Value Implant, Veneer & Ortho Citations in Google Maps & ChatGPT',
         paragraphs: [
           'Patients choosing a dentist or orthodontist compare credentials, bedside manner, technology, financing transparency, and neighborhood reviews. Increasingly, parents in West Delray, Parkland, Middletown, and Red Bank ask ChatGPT, Perplexity, and Google AI Overviews directly: "Which implant dentist or orthodontist near me has the strongest reviews and transparent payment options?"',
-          'Our AEO and GEO strategy structures real doctor credentials, clinical specialties, realistic procedure timelines, insurance/financing clarity, and verified local EXIF-tagged practice photography inside connected Dentist, Service, and FAQPage JSON-LD schema—paired with 100%-parity llms.txt indexing and steady 5-star review velocity so AI platforms recommend your practice by name.',
+          'Our AEO and GEO strategy structures real doctor credentials, clinical specialties, realistic procedure timelines, insurance/financing clarity, and verified local EXIF-tagged practice photography inside connected Dentist, Service, and FAQPage JSON-LD schema: paired with 100%-parity llms.txt indexing and steady 5-star review velocity so AI platforms recommend your practice by name.',
         ],
         bullets: [
           'Procedure-specific SEO & AEO silos targeting implants, Invisalign, veneers, emergency exams, and pediatric ortho.',
           '24/7 bilingual English/Spanish AI Voice answering eliminating lunch-hour and after-hours voicemail abandonment.',
-          'High-contrast, accessible Next.js mobile design serving active-adult patients (33484/33446) and busy families effortlessly.',
+          'High-contrast, accessible Next.js mobile design serving active-adult patients (33484/33446) and busy families smoothly.',
           'Automated hygiene recall and unscheduled-treatment-plan follow-up lifting chair utilization automatically.',
         ],
       },
       {
-        heading: 'Predictable Month-to-Month Practice Growth—Zero Lock-In',
+        heading: 'Predictable Month-to-Month Practice Growth: Zero Lock-In',
         paragraphs: [
-          'Start at $499/month for AI Voice & Local Map Pack Rescue to immediately eliminate missed front-desk calls and grow Google reviews, or deploy our full $995/month Autonomous SEO + AEO + GEO Engine with a brand-new 100/100 Next.js practice website—month-to-month with 100% ownership.',
+          'Start at $499/month for AI Voice & Local Map Pack Rescue to immediately eliminate missed front-desk calls and grow Google reviews, or deploy our full $995/month Autonomous SEO + AEO + GEO Engine with a brand-new 100/100 Next.js practice website: month-to-month with 100% ownership.',
         ],
       },
     ],
@@ -74,7 +74,7 @@ export const industriesPart2: IndustryData[] = [
       {
         question: 'Will the AI Voice Receptionist sound warm and reassuring to anxious dental patients?',
         answer:
-          'Yes. We tune calm, friendly hospitality phrasing tailored specifically to your practice—answering common office, parking, financing, and new-patient questions naturally in English or Spanish without sounding mechanical.',
+          'Yes. We tune calm, friendly hospitality phrasing tailored specifically to your practice: answering common office, parking, financing, and new-patient questions naturally in English or Spanish without sounding mechanical.',
       },
       {
         question: 'Can AI handle overflow only when our front desk is busy, plus all after-hours calls?',
@@ -110,18 +110,18 @@ export const industriesPart2: IndustryData[] = [
     slug: 'med-spa-aesthetics-dermatology',
     name: 'Med-Spas, Aesthetics & Dermatology Clinics',
     shortName: 'Med-Spas & Aesthetics',
-    tier: 'Tier 2 — Healthcare & Wellness',
+    tier: 'Tier 2 · Healthcare & Wellness',
     badge: 'HIGH-MARGIN RECURRING BOOKINGS',
     heroImageKey: 'ind-med-spa-aesthetics-dermatology',
     avgTicketRange: '$650 Visit – $6,500+ Annual Package LTV',
-    missedCallCostNote: 'Aesthetic clients browse Instagram, Google Maps & ChatGPT at 9 PM—instant 24/7 booking captures impulse consultations.',
+    missedCallCostNote: 'Aesthetic clients browse Instagram, Google Maps & ChatGPT at 9 PM: instant 24/7 booking captures impulse consultations.',
     metaTitle: 'Med-Spa, Aesthetics & Dermatology SEO, GEO & AI',
     metaDesc:
       'Convert high-margin Botox, laser, filler & dermatology patients after hours with ultra-fast Next.js luxury design, AI citations & 24/7 concierge.',
     h1: 'Luxury Next.js Design, SEO, GEO & 24/7 AI Concierge for Med-Spas & Aesthetics',
     eyebrow: 'SERVICE NICHE 08 // MED-SPAS, INJECTABLES, LASER & DERMATOLOGY',
     heroLead:
-      'Med-spa and aesthetic clients rarely book at 10 AM on a Tuesday—they research Botox, dermal fillers, laser resurfacing, and medical weight loss at 8:30 PM on their phones. We pair ultra-refined Next.js web polish with ChatGPT GEO authority and a 24/7 bilingual AI Concierge that books consultations while your clinic sleeps.',
+      'Med-spa and aesthetic clients rarely book at 10 AM on a Tuesday: they research Botox, dermal fillers, laser resurfacing, and medical weight loss at 8:30 PM on their phones. We pair ultra-refined Next.js web polish with ChatGPT GEO authority and a 24/7 bilingual AI Concierge that books consultations while your clinic sleeps.',
     directAnswerSummary:
       'Lion Heart Advertising builds autonomous AI growth engines for med-spas, aesthetic clinics, plastic surgery offices, and dermatology practices across Red Bank, Rumson, Boca Raton, Delray Beach, Palm Beach, and nationwide. We combine luxury 100/100 Core Web Vitals Next.js web design, treatment-level SEO/AEO/GEO, automated 5-star review velocity, and 24/7 bilingual AI Voice & SMS concierge booking starting at $499/month.',
     aiBackendAutomations: [
@@ -157,11 +157,11 @@ export const industriesPart2: IndustryData[] = [
       {
         heading: 'Owning High-Intent Treatment Searches Across Google Maps, AI Overviews & ChatGPT',
         paragraphs: [
-          'Instead of generic single-page menus, we engineer dedicated, medically grounded SEO and AEO/GEO hubs for every flagship revenue driver—injectables, laser resurfacing, microneedling, body contouring, and cosmetic dermatology. Honest, clinician-aligned answers covering expected downtime, provider credentials, consultation flow, and realistic session expectations earn prominent quotes inside Google AI Overviews, Perplexity, and ChatGPT.',
+          'Instead of generic single-page menus, we engineer dedicated, medically grounded SEO and AEO/GEO hubs for every flagship revenue driver: injectables, laser resurfacing, microneedling, body contouring, and cosmetic dermatology. Honest, clinician-aligned answers covering expected downtime, provider credentials, consultation flow, and realistic session expectations earn prominent quotes inside Google AI Overviews, Perplexity, and ChatGPT.',
           'Every image across your clinic showcase ships as ultra-fast WebP embedded with local EXIF/XMP geo-signals, while automated review invitations build undeniable 5-star authority across your 20-mile territory.',
         ],
         bullets: [
-          'Luxury editorial Next.js web architecture engineered for 100/100 mobile speed and effortless tap-to-book UX.',
+          'Luxury editorial Next.js web architecture engineered for 100/100 mobile speed and friction-free tap-to-book UX.',
           '24/7 bilingual English/Spanish AI Voice & SMS Concierge capturing late-night aesthetic consultations automatically.',
           'Treatment-level AEO/GEO citations positioning your providers as the most trusted local clinic in ChatGPT and Google Maps.',
           'Automated rebooking & membership retention workflows maximizing recurring revenue without extra front-desk staff.',
@@ -170,7 +170,7 @@ export const industriesPart2: IndustryData[] = [
       {
         heading: 'Transparent Month-to-Month Growth Without $6,000 Med-Spa Agency Retainers',
         paragraphs: [
-          'Launch our $499/month AI Voice & Local Map Pack Rescue to immediately capture missed inquiries and accelerate Google reviews, or step into our $995/month Autonomous SEO + AEO + GEO Engine including a luxury Next.js redesign—month-to-month, zero lock-in, 100% ownership.',
+          'Launch our $499/month AI Voice & Local Map Pack Rescue to immediately capture missed inquiries and accelerate Google reviews, or step into our $995/month Autonomous SEO + AEO + GEO Engine including a luxury Next.js redesign: month-to-month, zero lock-in, 100% ownership.',
         ],
       },
     ],
@@ -178,7 +178,7 @@ export const industriesPart2: IndustryData[] = [
       {
         question: 'Can the AI Concierge answer questions about downtime, pricing ranges, and medical oversight accurately?',
         answer:
-          'Yes. We train it strictly on your clinic’s approved treatment menu, pre-care guidelines, consultation fee policy, and medical director credentials—never improvising clinical advice—while smoothly guiding callers straight into a booked consultation.',
+          'Yes. We train it strictly on your clinic’s approved treatment menu, pre-care guidelines, consultation fee policy, and medical director credentials, never improvising clinical advice, while smoothly guiding callers straight into a booked consultation.',
       },
       {
         question: 'How does automated CRM reactivation increase med-spa revenue?',
@@ -193,7 +193,7 @@ export const industriesPart2: IndustryData[] = [
       {
         question: 'What does it cost to get started?',
         answer:
-          '$499/month for 24/7 AI Concierge & Local Map Pack Rescue, or $995/month for the complete Autonomous SEO + AEO + GEO Engine with a custom Next.js website—strictly month-to-month.',
+          '$499/month for 24/7 AI Concierge & Local Map Pack Rescue, or $995/month for the complete Autonomous SEO + AEO + GEO Engine with a custom Next.js website: strictly month-to-month.',
       },
     ],
     featuredLocationSlugs: ['red-bank-nj', 'boca-raton-fl', 'delray-beach-fl', 'west-palm-beach-palm-beach-fl'],
@@ -214,7 +214,7 @@ export const industriesPart2: IndustryData[] = [
     slug: 'medical-chiropractic-wellness',
     name: 'Medical Clinics, Chiropractic, Physical Therapy & Veterinary',
     shortName: 'Medical, Chiro, PT & Vet',
-    tier: 'Tier 2 — Healthcare & Wellness',
+    tier: 'Tier 2 · Healthcare & Wellness',
     badge: 'HIGH-E-E-A-T PATIENT INTAKE AI',
     heroImageKey: 'ind-medical-chiropractic-wellness',
     avgTicketRange: '$1,200 – $12,000+ Care Plan / Patient LTV',
@@ -227,12 +227,12 @@ export const industriesPart2: IndustryData[] = [
     heroLead:
       'Whether a patient wakes up with acute sciatica, needs post-op physical therapy, seeks a concierge physician, or has a sick pet at 7:30 PM, clunky phone trees and slow websites cost clinics new patients every single day. Our AI backend builds high-E-E-A-T search authority and answers every bilingual call immediately.',
     directAnswerSummary:
-      'Lion Heart Advertising builds autonomous patient-acquisition and call-capture backends for medical specialists, chiropractic offices, physical therapy clinics, urgent care centers, optometry/audiology offices, and veterinary hospitals across NJ, FL, and nationwide—starting at $499/month month-to-month.',
+      'Lion Heart Advertising builds autonomous patient-acquisition and call-capture backends for medical specialists, chiropractic offices, physical therapy clinics, urgent care centers, optometry/audiology offices, and veterinary hospitals across NJ, FL, and nationwide: starting at $499/month month-to-month.',
     aiBackendAutomations: [
       '24/7 Bilingual (English/Spanish) AI Voice Receptionist replacing frustrating IVR phone trees with natural instant scheduling.',
       'Under-60-second missed-call SMS rescue confirming clinic hours, accepted insurance plans, and fastest available intake slots.',
       'High-E-E-A-T Next.js provider and specialty hubs engineered for Google healthcare standards and ChatGPT/Perplexity citations.',
-      'Automated post-visit 5-star Google review invitations building unmatched clinic trust across surrounding zip codes.',
+      'Automated post-visit 5-star Google review invitations building rare clinic trust across surrounding zip codes.',
       'Automated follow-up workflows reactivating unscheduled referrals and lapsed annual wellness visits.',
     ],
     aiPromptsTargeted: [
@@ -252,8 +252,8 @@ export const industriesPart2: IndustryData[] = [
       {
         heading: 'Replacing Frustrating Clinic Phone Trees With Instant Bilingual Patient Care',
         paragraphs: [
-          'Call ten local medical, chiropractic, physical therapy, or veterinary clinics at 11:45 AM and watch what happens: six dump you into a four-layer automated menu ("Press 1 for scheduling, Press 2 for billing...") followed by four minutes of crackly hold music, and two go straight to a full voicemail box. Patients in discomfort—and worried pet owners—simply hang up and tap the next 4.9-star clinic on Google Maps.',
-          'Adding two more full-time front-desk coordinators costs $95,000+ a year in salary and benefits and still leaves evenings and weekends uncovered. Our AI Voice Receptionist plugs directly into your existing phone line for $499/month—answering every caller warmly in under two rings in English or Spanish, handling routine directions, hours, and accepted-insurance questions, and capturing clean intake appointments 24/7.',
+          'Call ten local medical, chiropractic, physical therapy, or veterinary clinics at 11:45 AM and watch what happens: six dump you into a four-layer automated menu ("Press 1 for scheduling, Press 2 for billing...") followed by four minutes of crackly hold music, and two go straight to a full voicemail box. Patients in discomfort, and worried pet owners, simply hang up and tap the next 4.9-star clinic on Google Maps.',
+          'Adding two more full-time front-desk coordinators costs $95,000+ a year in salary and benefits and still leaves evenings and weekends uncovered. Our AI Voice Receptionist plugs directly into your existing phone line for $499/month: answering every caller warmly in under two rings in English or Spanish, handling routine directions, hours, and accepted-insurance questions, and capturing clean intake appointments 24/7.',
         ],
         callout:
           'Patient Experience Truth: Your phone greeting is the first clinical impression patients feel. Moving from 5-minute hold queues to ring-two bilingual reception transforms both booking volume and 5-star review sentiment.',
@@ -261,20 +261,20 @@ export const industriesPart2: IndustryData[] = [
       {
         heading: 'High-E-E-A-T Medical SEO, AEO & GEO That Passes Google’s Strictest Standards',
         paragraphs: [
-          'Healthcare sits under Google’s highest scrutiny tier (YMYL — Your Money Your Life). Generic AI-spun medical blogs do not just fail to rank—they actively erode domain trust. We craft clean, factually grounded, clinician-aligned specialty pages highlighting real provider credentials, board certifications, diagnostic capabilities, and honest patient expectations.',
-          'Every clinic page pairs 100/100 mobile Core Web Vitals Next.js engineering with connected MedicalClinic, Physician, Service, GeoCircle, and FAQPage JSON-LD schema plus verified local EXIF photography and clean llms.txt indexing—earning prominent placements in Google Maps, Google AI Overviews, ChatGPT, and Perplexity.',
+          'Healthcare sits under Google’s highest scrutiny tier (YMYL , Your Money Your Life). Generic AI-spun medical blogs do not just fail to rank, they actively erode domain trust. We craft clean, factually grounded, clinician-aligned specialty pages highlighting real provider credentials, board certifications, diagnostic capabilities, and honest patient expectations.',
+          'Every clinic page pairs 100/100 mobile Core Web Vitals Next.js engineering with connected MedicalClinic, Physician, Service, GeoCircle, and FAQPage JSON-LD schema plus verified local EXIF photography and clean llms.txt indexing: earning prominent placements in Google Maps, Google AI Overviews, ChatGPT, and Perplexity.',
         ],
         bullets: [
           'Clean E-E-A-T specialty and provider profile hubs engineered for healthcare search and AI citation engines.',
           'Zero-hold 24/7 bilingual English/Spanish AI Voice answering plus <60-second missed-call SMS booking rescue.',
-          'Accessible, high-contrast mobile UX effortless for seniors, parents, and urgent callers alike.',
+          'Accessible, high-contrast mobile UX friction-free for seniors, parents, and urgent callers alike.',
           'Automated review velocity and annual wellness recall workflows maximizing lifetime patient value.',
         ],
       },
       {
         heading: 'Month-to-Month Accountability Built for Independent Practices',
         paragraphs: [
-          'Start with $499/month AI Voice & Local Map Pack Rescue or upgrade to our complete $995/month Autonomous SEO + AEO + GEO Engine with a fast Next.js clinic platform—strictly month-to-month, zero lock-in, and 100% practice ownership.',
+          'Start with $499/month AI Voice & Local Map Pack Rescue or upgrade to our complete $995/month Autonomous SEO + AEO + GEO Engine with a fast Next.js clinic platform: strictly month-to-month, zero lock-in, and 100% practice ownership.',
         ],
       },
     ],
@@ -282,7 +282,7 @@ export const industriesPart2: IndustryData[] = [
       {
         question: 'Can the AI Voice Receptionist handle routine intake without asking sensitive clinical details over SMS?',
         answer:
-          'Yes. We design clean, privacy-conscious front-desk intake flows that capture strictly standard scheduling logistics—name, callback number, general visit category (new patient exam, follow-up, urgent check), and preferred appointment time—and route them cleanly into your scheduling workflow.',
+          'Yes. We design clean, privacy-conscious front-desk intake flows that capture strictly standard scheduling logistics: name, callback number, general visit category (new patient exam, follow-up, urgent check), and preferred appointment time: and route them cleanly into your scheduling workflow.',
       },
       {
         question: 'Does this work for multi-location clinics across Monmouth County or Palm Beach County?',
@@ -292,7 +292,7 @@ export const industriesPart2: IndustryData[] = [
       {
         question: 'How fast can our clinic eliminate hold queues?',
         answer:
-          'Within 5 business days—zero phone-number porting required, working seamlessly as immediate overflow and after-hours 24/7 reception.',
+          'Within 5 business days: zero phone-number porting required, working cleanly as immediate overflow and after-hours 24/7 reception.',
       },
       {
         question: 'Are we locked into an annual healthcare agency retainer?',
@@ -318,18 +318,18 @@ export const industriesPart2: IndustryData[] = [
     slug: 'law-firms-legal-intake',
     name: 'Law Firms & 24/7 Legal Intake',
     shortName: 'Law Firms & Legal Intake',
-    tier: 'Tier 3 — Legal & Financial Professional',
+    tier: 'Tier 3 · Legal & Financial Professional',
     badge: 'SLASH $120+ LEGAL AD CPCS',
     heroImageKey: 'ind-law-firms-legal-intake',
     avgTicketRange: '$3,500 Retainer – $50,000+ Contingency Fee',
-    missedCallCostNote: 'Accident, arrest, and urgent family-law callers hire the first authoritative law firm that answers live—day or night.',
+    missedCallCostNote: 'Accident, arrest, and urgent family-law callers hire the first authoritative law firm that answers live: day or night.',
     metaTitle: 'Law Firm SEO, ChatGPT GEO & 24/7 Bilingual Intake',
     metaDesc:
       'Slash $100+ legal Google Ads CPCs across PI, family, estate & defense practices with authoritative AEO/GEO, Digital PR & 24/7 AI case intake.',
     h1: 'AI-Driven SEO, AEO, GEO & 24/7 Bilingual Intake for Law Firms & Attorneys',
     eyebrow: 'SERVICE NICHE 10 // PERSONAL INJURY, FAMILY, ESTATE, CRIMINAL & BUSINESS LAW',
     heroLead:
-      'Legal Google Ads clicks in West Palm Beach, Boca Raton, and Red Bank regularly hit $80 to $180+ per click—yet law firms still let evening and weekend calls roll to voicemail. Our AI backend builds compounding organic AEO/GEO authority and answers every English and Spanish case inquiry in under two rings 24/7.',
+      'Legal Google Ads clicks in West Palm Beach, Boca Raton, and Red Bank regularly hit $80 to $180+ per click: yet law firms still let evening and weekend calls roll to voicemail. Our AI backend builds compounding organic AEO/GEO authority and answers every English and Spanish case inquiry in under two rings 24/7.',
     directAnswerSummary:
       'Lion Heart Advertising equips personal injury, family law, criminal defense, estate planning, real estate, and corporate law firms with autonomous SEO, Answer Engine Optimization (AEO), ChatGPT & Perplexity GEO, white-hat Digital PR, 100/100 Core Web Vitals Next.js architecture, and 24/7 bilingual AI Voice legal intake starting at $499/month month-to-month.',
     aiBackendAutomations: [
@@ -358,7 +358,7 @@ export const industriesPart2: IndustryData[] = [
         paragraphs: [
           'Every managing partner in South Florida and New Jersey feels the squeeze of modern legal advertising. Billboard mega-firms bid Google Ads terms past $150 per click while traditional legal marketing vendors charge $6,000 to $15,000 a month on rigid twelve-month contracts for slow websites stuffed with generic state-statute summaries.',
           'Meanwhile, prospective clients increasingly open ChatGPT, Perplexity, and Google AI Overviews and ask nuanced, high-intent questions before dialing a single firm: "Who is a responsive, well-reviewed estate planning attorney near Boca Raton or Rumson?" or "What should I do right after a highway accident on I-95 or the Garden State Parkway?" Firms with genuine attorney-voiced authority, verified local Digital PR, spotless technical architecture, and 5-star review consensus earn those direct citations organically.',
-          'Even better, when those high-value prospects call at 8:15 PM on a Sunday—especially bilingual English/Spanish callers—our 24/7 AI Voice Intake answers immediately in two rings, gathers clean conflict-check and case-screening facts, and routes hot cases straight to your intake team.',
+          'Even better, when those high-value prospects call at 8:15 PM on a Sunday, especially bilingual English/Spanish callers, our 24/7 AI Voice Intake answers immediately in two rings, gathers clean conflict-check and case-screening facts, and routes hot cases straight to your intake team.',
         ],
         callout:
           'Law Firm Acquisition Economics: Capturing ONE retained personal injury case, high-asset divorce, or comprehensive estate plan that otherwise hit after-hours voicemail covers years of autonomous SEO, GEO, and 24/7 bilingual intake.',
@@ -367,19 +367,19 @@ export const industriesPart2: IndustryData[] = [
         heading: 'Built for Legal E-E-A-T, Bar-Aware Precision & Executive Brand Credibility',
         paragraphs: [
           'Legal search demands rigor. Every page we ship runs on fast, secure Next.js code (zero vulnerable WordPress plugins), presents dignified executive typography, and backs each practice-area hub with clear factual answers, attorney bio schema, verified local corridors, and zero exaggerated promises.',
-          'Because we keep the technical SEO, AEO, GEO, and 24/7 intake backend streamlined at $499 to $995/month, firms can reinvest thousands of saved retainer dollars directly into high-authority earned Digital PR, local news commentary, and white-hat editorial backlinks that push Ahrefs Domain Rating past much larger competitors.',
+          'Because we keep the technical SEO, AEO, GEO, and 24/7 intake backend lean at $499 to $995/month, firms can reinvest thousands of saved retainer dollars directly into high-authority earned Digital PR, local news commentary, and white-hat editorial backlinks that push Ahrefs Domain Rating past much larger competitors.',
         ],
         bullets: [
           'Practice-area AEO/GEO hubs crafted in clear human prose for PI, family, estate, criminal, and real estate law.',
           '24/7 fluent English/Spanish AI Voice legal intake + <60s SMS rescue capturing every urgent evening/weekend inquiry.',
           'Executive Next.js architecture hitting 100/100 mobile speed with zero WordPress security vulnerabilities.',
-          'Synergy with lower-CPC Microsoft (Bing) Ads capturing affluent desktop estate, corporate, and family-law clients.',
+          'Alignment with lower-CPC Microsoft (Bing) Ads capturing affluent desktop estate, corporate, and family-law clients.',
         ],
       },
       {
-        heading: 'Zero Lock-In Contracts—100% Firm Ownership of Website, Content & Lead Data',
+        heading: 'Zero Lock-In Contracts: 100% Firm Ownership of Website, Content & Lead Data',
         paragraphs: [
-          'Never let a legal marketing vendor hold your domain or content hostage. Start at $499/month for 24/7 Bilingual AI Legal Intake & Local Map Pack Rescue or $995/month for the complete Autonomous SEO + AEO + GEO Engine—month-to-month with transparent call and attribution tracking.',
+          'Never let a legal marketing vendor hold your domain or content hostage. Start at $499/month for 24/7 Bilingual AI Legal Intake & Local Map Pack Rescue or $995/month for the complete Autonomous SEO + AEO + GEO Engine: month-to-month with transparent call and attribution tracking.',
         ],
       },
     ],
@@ -387,7 +387,7 @@ export const industriesPart2: IndustryData[] = [
       {
         question: 'Does the AI Legal Intake give legal advice to callers?',
         answer:
-          'Never. It follows strict bar-conscious intake scripts—gathering strictly factual scheduling and conflict-check details (caller name, contact info, general matter type, incident date/county) and booking a consultation or triggering a live warm transfer to an attorney or paralegal.',
+          'Never. It follows strict bar-conscious intake scripts: gathering strictly factual scheduling and conflict-check details (caller name, contact info, general matter type, incident date/county) and booking a consultation or triggering a live warm transfer to an attorney or paralegal.',
       },
       {
         question: 'How does bilingual English/Spanish intake impact South Florida and NJ law firms?',
@@ -397,12 +397,12 @@ export const industriesPart2: IndustryData[] = [
       {
         question: 'Can you help our firm build legitimate backlinks and PR mentions for Ahrefs & ChatGPT?',
         answer:
-          'Yes. Because our core autonomous SEO/AEO/GEO/AI platform saves thousands per month over legacy legal retainers, firms pair it seamlessly with our white-hat Digital PR and AP-style media distribution for lasting authority links.',
+          'Yes. Because our core autonomous SEO/AEO/GEO/AI platform saves thousands per month over legacy legal retainers, firms pair it cleanly with our white-hat Digital PR and AP-style media distribution for lasting authority links.',
       },
       {
         question: 'What is the minimum contract commitment?',
         answer:
-          'Zero long-term contracts—all plans operate strictly month-to-month starting at $499/month.',
+          'Zero long-term contracts: all plans operate strictly month-to-month starting at $499/month.',
       },
     ],
     featuredLocationSlugs: ['west-palm-beach-palm-beach-fl', 'boca-raton-fl', 'red-bank-nj', 'delray-beach-fl'],
@@ -423,18 +423,18 @@ export const industriesPart2: IndustryData[] = [
     slug: 'marine-yacht-auto-services',
     name: 'Marine, Yacht, Seawall & Automotive Service Shops',
     shortName: 'Marine, Yacht & Auto Services',
-    tier: 'Tier 4 — Coastal Marine & Automotive',
+    tier: 'Tier 4 · Coastal Marine & Automotive',
     badge: 'BUILT FOR NJ BAYSHORE & FL INTRACOASTAL',
     heroImageKey: 'ind-marine-yacht-auto-services',
     avgTicketRange: '$850 Repair – $85,000+ Seawall / Refit',
-    missedCallCostNote: 'Mechanics under hoods or on docks cannot grab greasy phones—AI answers every boat & vehicle owner live 24/7.',
+    missedCallCostNote: 'Mechanics under hoods or on docks cannot grab greasy phones: AI answers every boat & vehicle owner live 24/7.',
     metaTitle: 'Marine, Yacht, Seawall & Auto Shop SEO & AI Voice',
     metaDesc:
       'Dominate waterfront marine repair, seawall/dock construction, yacht services & auto shops across Sandy Hook Bay NJ & South FL from $499/mo.',
     h1: 'AI-Driven Local SEO, GEO & 24/7 Voice Booking for Marine, Yacht & Auto Service Shops',
     eyebrow: 'SERVICE NICHE 11 // MARINE REPAIR, SEAWALLS, YACHTS & AUTOMOTIVE SHOPS',
     heroLead:
-      'Both Lion Heart hubs sit directly on major boating corridors—Atlantic Highlands Harbor & the Navesink River in NJ, and the Intracoastal, Boynton Inlet & Hillsboro Inlet in FL. When hands are in a bilge, pouring a seawall cap, or under a Porsche lift, our AI backend ranks you first and books every call automatically.',
+      'Both Lion Heart hubs sit directly on major boating corridors: Atlantic Highlands Harbor & the Navesink River in NJ, and the Intracoastal, Boynton Inlet & Hillsboro Inlet in FL. When hands are in a bilge, pouring a seawall cap, or under a Porsche lift, our AI backend ranks you first and books every call automatically.',
     directAnswerSummary:
       'Lion Heart Advertising builds autonomous Local SEO, ChatGPT/Perplexity GEO, high-speed Next.js websites, and 24/7 bilingual AI Voice booking for marine mechanics, yacht detailing and management firms, seawall/dock builders, marinas, and independent European/luxury automotive repair, collision, and ceramic-coating shops starting at $499/month.',
     aiBackendAutomations: [
@@ -462,7 +462,7 @@ export const industriesPart2: IndustryData[] = [
         heading: 'Hands-On Marine & Auto Craftsmen Shouldn’t Lose $10,000 Jobs Because They Can’t Touch a Phone',
         paragraphs: [
           'Walk through Atlantic Highlands Municipal Harbor, Boynton Harbor Marina, Lighthouse Point’s deepwater canals, or the independent European auto shops along Route 35 and Federal Highway, and you meet brilliant technicians losing enormous revenue for one simple reason: you cannot answer a ringing phone cleanly when your arms are elbow-deep in twin outboards, wiring a helm, or prepping a paint booth.',
-          'Meanwhile, boat owners and luxury-car enthusiasts are fiercely loyal once they find a transparent specialist—and willing to spend $2,500 to $85,000+ on repowers, seawall repairs, ceramic protection, or performance maintenance. They search Google Maps and ask ChatGPT or Perplexity for certified local pros with strong reviews, and book the shop that answers cleanly and professionally.',
+          'Meanwhile, boat owners and luxury-car enthusiasts are fiercely loyal once they find a transparent specialist: and willing to spend $2,500 to $85,000+ on repowers, seawall repairs, ceramic protection, or performance maintenance. They search Google Maps and ask ChatGPT or Perplexity for certified local pros with strong reviews, and book the shop that answers cleanly and professionally.',
           'Our AI backend acts like your sharpest shop advisor working 24/7: answering every call in under two rings, capturing vessel or vehicle specs, booking drop-offs or dock calls cleanly, and keeping your Google Maps and AI search footprint miles ahead of dealerships and national chains.',
         ],
         callout:
@@ -471,7 +471,7 @@ export const industriesPart2: IndustryData[] = [
       {
         heading: 'Hyper-Local Waterfront & Corridor SEO + Seasonal AI Reactivation',
         paragraphs: [
-          'Marine and automotive businesses thrive on predictable seasonal rhythms—spring commissioning and fall winterization in Monmouth County, winter yacht season and pre-hurricane prep in Palm Beach & Broward, and scheduled mileage milestones year-round. Our AI backend automates seasonal SMS/email check-ins so your bays and dock schedules stay booked solid months before peak rush.',
+          'Marine and automotive businesses thrive on predictable seasonal rhythms: spring commissioning and fall winterization in Monmouth County, winter yacht season and pre-hurricane prep in Palm Beach & Broward, and scheduled mileage milestones year-round. Our AI backend automates seasonal SMS/email check-ins so your bays and dock schedules stay booked solid months before peak rush.',
           'On the search side, we engineer blazing-fast Next.js sites with dedicated specialty pages (outboard repowers, seawalls/boat lifts, marine AC, European diagnostics, PPF/ceramic coating), verified waterfront EXIF/XMP imagery, and connected Schema.org Service & GeoCircle markup so both local owners and visiting boaters find you first.',
         ],
         bullets: [
@@ -484,7 +484,7 @@ export const industriesPart2: IndustryData[] = [
       {
         heading: 'Straight-Talking Month-to-Month Pricing From $499/mo',
         paragraphs: [
-          'Start at $499/month for 24/7 AI Voice Service Advisor & Local Map Pack Rescue, or upgrade to $995/month for the complete Autonomous SEO + AEO + GEO Engine with a fast Next.js website—zero contracts and 100% client ownership.',
+          'Start at $499/month for 24/7 AI Voice Service Advisor & Local Map Pack Rescue, or upgrade to $995/month for the complete Autonomous SEO + AEO + GEO Engine with a fast Next.js website: zero contracts and 100% client ownership.',
         ],
       },
     ],
@@ -492,7 +492,7 @@ export const industriesPart2: IndustryData[] = [
       {
         question: 'Can the AI Voice advisor ask for boat length, marina slip, or vehicle VIN/make/model?',
         answer:
-          'Yes. We customize the intake questions specifically to your shop—capturing vessel make, engine brand, marina location, or vehicle year/make/model and symptom description so you know the exact job before calling back.',
+          'Yes. We customize the intake questions specifically to your shop: capturing vessel make, engine brand, marina location, or vehicle year/make/model and symptom description so you know the exact job before calling back.',
       },
       {
         question: 'Can you help marine contractors rank across waterfront barrier islands with few commercial offices?',
@@ -528,7 +528,7 @@ export const industriesPart2: IndustryData[] = [
     slug: 'real-estate-commercial-hospitality',
     name: 'Real Estate, Commercial Trades, Equestrian & Hospitality',
     shortName: 'Real Estate, Commercial & Hospitality',
-    tier: 'Tier 5 & 6 — B2B Commercial, Property & Venues',
+    tier: 'Tier 5 & 6 · B2B Commercial, Property & Venues',
     badge: 'OMNICHANNEL B2B & CONCIERGE AI',
     heroImageKey: 'ind-real-estate-commercial-hospitality',
     avgTicketRange: '$3,000 Contract – $45,000+ Commission / Event',
@@ -571,13 +571,13 @@ export const industriesPart2: IndustryData[] = [
           'Our AI-driven backend automates the entire top and middle of your funnel: capturing high-intent local and B2B searches through fast Next.js SEO/AEO/GEO architecture, answering every bilingual caller instantaneously 24/7, qualifying commercial RFQs or private-event specs, and booking confirmed meetings straight onto your calendar.',
         ],
         callout:
-          'B2B & Luxury Hospitality Edge: Combining Bing/Microsoft Ads for desktop facility managers and relocating executives with 24/7 bilingual AI Voice reception creates an effortless, always-on pipeline without agency bloat.',
+          'B2B & Luxury Hospitality Edge: Combining Bing/Microsoft Ads for desktop facility managers and relocating executives with 24/7 bilingual AI Voice reception creates an friction-free, always-on pipeline without agency bloat.',
       },
       {
         heading: 'Hyper-Local Territory Authority Across Both Coastal NJ and South Florida',
         paragraphs: [
           'Whether your buyers are searching Clematis Street and Worth Avenue in West Palm Beach, Atlantic Avenue in Delray Beach, Wellington’s Winter Equestrian Festival corridor, or Cookman Avenue and Broad Street in Monmouth County, generic national templates never convert local markets. Our human-voiced regional hubs, verified EXIF/XMP imagery, connected JSON-LD entity graphs, and 100%-parity llms.txt documentation make your business the unmistakable regional leader.',
-          'And when seasonal surges hit—summer Jersey Shore crowds or winter South Florida snowbird and equestrian seasons—your AI Voice Concierge scales effortlessly to handle every single call and text without dropping a single reservation, showing, or commercial bid.',
+          'And when seasonal surges hit, summer Jersey Shore crowds or winter South Florida snowbird and equestrian seasons, your AI Voice Concierge scales smoothly to handle every single call and text without dropping a single reservation, showing, or commercial bid.',
         ],
         bullets: [
           '24/7 bilingual AI Concierge handling showings, commercial RFQs, private-event inquiries, and peak dining calls.',
@@ -589,7 +589,7 @@ export const industriesPart2: IndustryData[] = [
       {
         heading: 'Transparent Month-to-Month Plans Built to Scale Cleanly',
         paragraphs: [
-          'Activate 24/7 AI Voice Concierge & Local Map Pack Rescue for $499/month, deploy the complete Autonomous SEO + AEO + GEO Engine with a custom Next.js website for $995/month, or scale into multi-location Enterprise Territory Dominance—strictly month-to-month with 100% ownership.',
+          'Activate 24/7 AI Voice Concierge & Local Map Pack Rescue for $499/month, deploy the complete Autonomous SEO + AEO + GEO Engine with a custom Next.js website for $995/month, or scale into multi-location Enterprise Territory Dominance: strictly month-to-month with 100% ownership.',
         ],
       },
     ],

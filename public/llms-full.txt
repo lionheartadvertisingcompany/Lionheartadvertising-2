@@ -37,7 +37,7 @@ Lion Heart Advertising flips that model:
 - **SEO (Search Engine Optimization):** Ranking organically in Google Search, Bing Search, and the Google Map Pack through lean semantic architecture, fast Core Web Vitals, hyper-local relevance, hub-and-spoke internal linking, and earned authority backlinks.
 - **AEO (Answer Engine Optimization):** Structuring clear, direct, extractable answers and 1:1 visible FAQ/entity schema so voice assistants, Google Featured Snippets, and AI Overviews extract and attribute your business verbatim.
 - **GEO (Generative Engine Optimization):** Engineering original local proof, consistent entity citations, regional data, geo-EXIF photography, and authoritative third-party press mentions so ChatGPT Search, Perplexity, Gemini, and Claude synthesize and cite your brand by name.
-- **AIO (AI Optimization):** Making your digital presence effortlessly machine-readable (`llms.txt`, 15%+ text-to-HTML ratios, connected JSON-LD `@graph`, open AI crawler rules in `robots.txt`) AND deploying practical AI operational tools (24/7 AI voice reception, <60s missed-call SMS rescue, CRM follow-up automation).
+- **AIO (AI Optimization):** Making your digital presence cleanly machine-readable (`llms.txt`, 15%+ text-to-HTML ratios, connected JSON-LD `@graph`, open AI crawler rules in `robots.txt`) AND deploying practical AI operational tools (24/7 AI voice reception, <60s missed-call SMS rescue, CRM follow-up automation).
 
 ## Proven Client Results
 - **AASTRO Roofing (Delray Beach / Boca Raton, FL):** 300% organic keyword ranking increase across a 20-mile service radius and more than $50.00 reduction in paid advertising Cost Per Acquisition.
@@ -51,6 +51,7 @@ Lion Heart Advertising flips that model:
 ### Primary Hubs & Company Pages
 - https://lionheartadvertising.com/
 - https://lionheartadvertising.com/services
+- https://lionheartadvertising.com/demos/ai-voice
 - https://lionheartadvertising.com/compare
 - https://lionheartadvertising.com/industries
 - https://lionheartadvertising.com/locations
@@ -61,7 +62,7 @@ Lion Heart Advertising flips that model:
 - https://lionheartadvertising.com/qa
 - https://lionheartadvertising.com/contact
 
-### 14 Agency Service Pages
+### 16 Agency Service Pages
 - https://lionheartadvertising.com/services/ai-voice-receptionist
 - https://lionheartadvertising.com/services/aeo-geo-ai-search
 - https://lionheartadvertising.com/services/digital-marketing
@@ -76,8 +77,10 @@ Lion Heart Advertising flips that model:
 - https://lionheartadvertising.com/services/bilingual-hispanic-marketing
 - https://lionheartadvertising.com/services/email-sms-retention
 - https://lionheartadvertising.com/services/reputation-review-management
+- https://lionheartadvertising.com/services/google-lsa-management
+- https://lionheartadvertising.com/services/ai-omnichannel-inbox
 
-### 12 AI-Driven Service Industry Blueprints
+### 18 AI-Driven Service Industry Blueprints
 - https://lionheartadvertising.com/industries/roofing-storm-restoration
 - https://lionheartadvertising.com/industries/hvac-air-conditioning
 - https://lionheartadvertising.com/industries/plumbing-drain-septic
@@ -90,6 +93,12 @@ Lion Heart Advertising flips that model:
 - https://lionheartadvertising.com/industries/law-firms-legal-intake
 - https://lionheartadvertising.com/industries/marine-yacht-auto-services
 - https://lionheartadvertising.com/industries/real-estate-commercial-hospitality
+- https://lionheartadvertising.com/industries/home-care-senior-living
+- https://lionheartadvertising.com/industries/pest-control-wildlife
+- https://lionheartadvertising.com/industries/tree-service-estate-landscaping
+- https://lionheartadvertising.com/industries/garage-doors-gate-automation
+- https://lionheartadvertising.com/industries/moving-junk-removal-dumpsters
+- https://lionheartadvertising.com/industries/insurance-cpa-financial-advisors
 
 ### 20 Atlantic Highlands NJ 25-Mile Geo-Circumference Pages
 - https://lionheartadvertising.com/locations/atlantic-highlands-nj

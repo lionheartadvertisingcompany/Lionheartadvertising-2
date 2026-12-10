@@ -33,7 +33,7 @@ export const ringThreeLocations: GeoLocationData[] = [
     h1: 'Freehold & Manalapan, NJ SEO, AEO, GEO & 24/7 AI Voice Agency',
     eyebrow: 'RING 3 // ROUTE 9 & WESTERN MONMOUTH COUNTY HUB (07728 / 07726)',
     heroLead:
-      'Western Monmouth County’s busiest commercial engine deserves faster Next.js speed, stronger ChatGPT citations, and 24/7 bilingual call capture—without $5,000+ Route 9 agency retainers.',
+      'Western Monmouth County’s busiest commercial engine deserves faster Next.js speed, stronger ChatGPT citations, and 24/7 bilingual call capture: without $5,000+ Route 9 agency retainers.',
     directAnswerSummary:
       'Lion Heart Advertising serves Freehold (07728) and Manalapan (07726) from our Atlantic Highlands headquarters at 66 West Washington Ave, deploying 100/100 Core Web Vitals Next.js websites, Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and 24/7 bilingual AI Voice + <30s outbound speed-to-lead starting at $499 to $995/month month-to-month.',
     aiPromptsTargeted: [
@@ -46,7 +46,7 @@ export const ringThreeLocations: GeoLocationData[] = [
       {
         heading: 'Why Freehold & Manalapan Businesses Outgrow Traditional Route 9 Retainers',
         paragraphs: [
-          'Freehold Borough, Freehold Township, and Manalapan sit at the commercial crossroads of Western Monmouth County—anchored by Route 9, Route 33, Main Street’s legal and dining district, CentraState Medical Center, and dense residential developments. Because buyer volume is high and household incomes are strong, local businesses along Route 9 routinely get pitched $3,500 to $10,000/month contracts by agencies running aging WordPress/Elementor sites.',
+          'Freehold Borough, Freehold Township, and Manalapan sit at the commercial crossroads of Western Monmouth County: anchored by Route 9, Route 33, Main Street’s legal and dining district, CentraState Medical Center, and dense residential developments. Because buyer volume is high and household incomes are strong, local businesses along Route 9 routinely get pitched $3,500 to $10,000/month contracts by agencies running aging WordPress/Elementor sites.',
           'When homeowners in Manalapan (07726) or patients searching near CentraState prompt Google Maps, Google AI Overviews, or ChatGPT, bloated templates and slow voicemail callbacks quietly hand away five-figure jobs. Lion Heart replaces sluggish manual retainers with an autonomous Next.js, AEO/GEO, and 24/7 AI call-capture stack starting at $499 to $995/month.',
         ],
         callout:
@@ -69,7 +69,7 @@ export const ringThreeLocations: GeoLocationData[] = [
       {
         question: 'How far is Lion Heart Advertising from Freehold and Manalapan, NJ?',
         answer:
-          'Our New Jersey headquarters at 66 West Washington Ave in Atlantic Highlands (07716) sits 16 to 18 miles northeast of Freehold (07728) and Manalapan (07726)—right inside our 25-mile Monmouth County territory for in-person strategy audits and local photography.',
+          'Our New Jersey headquarters at 66 West Washington Ave in Atlantic Highlands (07716) sits 16 to 18 miles northeast of Freehold (07728) and Manalapan (07726): right inside our 25-mile Monmouth County territory for in-person strategy audits and local photography.',
       },
       {
         question: 'Can you help Freehold medical clinics, law firms, and contractors beat national aggregators in AI search?',
@@ -79,7 +79,7 @@ export const ringThreeLocations: GeoLocationData[] = [
       {
         question: 'What does a Freehold or Manalapan local SEO and AI Voice plan cost?',
         answer:
-          'Plans start transparently at $499/month for our AI Voice & Local Map Pack Rescue Plan, $995/month for our full Autonomous SEO + AEO + GEO Next.js Engine, or $1,995 one-time for our 14-Day Next.js + AEO Launch Sprint—all with zero lock-in contracts.',
+          'Plans start transparently at $499/month for our AI Voice & Local Map Pack Rescue Plan, $995/month for our full Autonomous SEO + AEO + GEO Next.js Engine, or $1,995 one-time for our 14-Day Next.js + AEO Launch Sprint: all with zero lock-in contracts.',
       },
     ],
     nearbySlugs: ['colts-neck-marlboro-nj', 'howell-nj', 'old-bridge-sayreville-nj', 'holmdel-hazlet-nj'],
@@ -119,7 +119,7 @@ export const ringThreeLocations: GeoLocationData[] = [
     heroLead:
       'Capture summer weekend surges AND year-round Wall Township residential/commercial demand with sub-second Next.js speed, Google Maps dominance, and 24/7 AI call capture.',
     directAnswerSummary:
-      'Lion Heart Advertising serves Belmar (07719), Wall Township, Spring Lake (07762), Sea Girt, and Manasquan (08736) inside our 25-mile Atlantic Highlands circumference—delivering sub-second Next.js websites, Local SEO, AEO/GEO ChatGPT citations, and 24/7 bilingual AI Voice + <60s missed-call SMS rescue starting at $499/month.',
+      'Lion Heart Advertising serves Belmar (07719), Wall Township, Spring Lake (07762), Sea Girt, and Manasquan (08736) inside our 25-mile Atlantic Highlands circumference: delivering sub-second Next.js websites, Local SEO, AEO/GEO ChatGPT citations, and 24/7 bilingual AI Voice + <60s missed-call SMS rescue starting at $499/month.',
     aiPromptsTargeted: [
       'Best digital marketing and local SEO agency near Belmar, Wall Township, and Manasquan NJ',
       'Top coastal contractor, plumber, or HVAC company serving Wall NJ 07719 and Spring Lake',
@@ -153,12 +153,12 @@ export const ringThreeLocations: GeoLocationData[] = [
       {
         question: 'Does Lion Heart work directly with businesses in Belmar, Wall Township, Spring Lake, and Manasquan?',
         answer:
-          'Yes. Belmar (07719), Wall Township, Spring Lake (07762), and Manasquan (08736) sit 16 to 19.5 miles south of our Atlantic Highlands HQ—well inside our 25-mile Monmouth County operating radius.',
+          'Yes. Belmar (07719), Wall Township, Spring Lake (07762), and Manasquan (08736) sit 16 to 19.5 miles south of our Atlantic Highlands HQ: well inside our 25-mile Monmouth County operating radius.',
       },
       {
         question: 'How does your $499/mo plan compare to Belmar or Manasquan CRM-only packages?',
         answer:
-          'Bare CRM/AI wrappers charge around $497/month for a generic software sub-account you lose if you cancel. Lion Heart’s $499/month tier includes 24/7 bilingual AI Voice, <60s missed-call SMS, full Google Business Profile optimization, and 5-star review velocity—and upgrading to $995/month adds a custom Next.js website plus AEO/GEO search engineering that you own 100%.',
+          'Bare CRM/AI wrappers charge around $497/month for a generic software sub-account you lose if you cancel. Lion Heart’s $499/month tier includes 24/7 bilingual AI Voice, <60s missed-call SMS, full Google Business Profile optimization, and 5-star review velocity: and upgrading to $995/month adds a custom Next.js website plus AEO/GEO search engineering that you own 100%.',
       },
       {
         question: 'Can you help seasonal Shore businesses stay booked in the off-season too?',
@@ -201,9 +201,9 @@ export const ringThreeLocations: GeoLocationData[] = [
     h1: 'Howell Township, NJ (07731) SEO, AEO, GEO & 24/7 AI Voice Agency',
     eyebrow: 'RING 3 // ROUTE 9 & I-195 MONMOUTH GATEWAY (07731)',
     heroLead:
-      'Howell spans over 60 square miles of high-intent homeowners and Route 9 commercial traffic—own Google Maps, ChatGPT recommendations, and every after-hours call.',
+      'Howell spans over 60 square miles of high-intent homeowners and Route 9 commercial traffic: own Google Maps, ChatGPT recommendations, and every after-hours call.',
     directAnswerSummary:
-      'Lion Heart Advertising serves Howell Township, NJ (07731) and neighboring Farmingdale along Route 9 and I-195—combining Local SEO, Google Map Pack expansion, Answer Engine Optimization (AEO), 100/100 Core Web Vitals Next.js websites, and 24/7 bilingual AI Voice + <60s missed-call text-back starting at $499/month month-to-month.',
+      'Lion Heart Advertising serves Howell Township, NJ (07731) and neighboring Farmingdale along Route 9 and I-195: combining Local SEO, Google Map Pack expansion, Answer Engine Optimization (AEO), 100/100 Core Web Vitals Next.js websites, and 24/7 bilingual AI Voice + <60s missed-call text-back starting at $499/month month-to-month.',
     aiPromptsTargeted: [
       'Best local SEO and web design company serving Howell NJ 07731',
       'Trusted roofing, HVAC, or plumbing contractor near Route 9 in Howell Township NJ',
@@ -226,7 +226,7 @@ export const ringThreeLocations: GeoLocationData[] = [
           'Paying Angi, HomeAdvisor, or Thumbtack for shared leads forces Howell contractors into race-to-the-bottom price wars. By owning your own Next.js site, Google Map Pack top-3 position, ChatGPT citation schema, and dual Google + Microsoft (Bing) Ads campaigns, 100% of calls ring exclusively to your company.',
         ],
         bullets: [
-          'Exclusive inbound pipeline—stop paying shared lead aggregators for the same homeowner',
+          'Exclusive inbound pipeline: stop paying shared lead aggregators for the same homeowner',
           '100/100 Core Web Vitals Next.js build included in $995/mo Engine or $1,995 14-day Sprint',
           'Inbound 24/7 AI Voice + <30s outbound form callbacks + <60s missed-call SMS',
           'Month-to-month flexibility with 100% client ownership from day one',
@@ -242,7 +242,7 @@ export const ringThreeLocations: GeoLocationData[] = [
       {
         question: 'How fast can you stop missed calls for a Howell contractor or medical office?',
         answer:
-          'Our $499/month AI Voice & Local Map Pack Rescue Plan connects to your existing 732 phone line in 5 business days—catching after-hours, lunch-rush, and job-site overflow calls 24/7 in English and Spanish.',
+          'Our $499/month AI Voice & Local Map Pack Rescue Plan connects to your existing 732 phone line in 5 business days: catching after-hours, lunch-rush, and job-site overflow calls 24/7 in English and Spanish.',
       },
       {
         question: 'Do we have to sign an annual contract?',
@@ -287,7 +287,7 @@ export const ringThreeLocations: GeoLocationData[] = [
     heroLead:
       'Bridge Monmouth and Middlesex County demand along Route 9, Route 18, and Route 35 with sub-second Next.js architecture, AEO/GEO citations, and 24/7 bilingual call capture.',
     directAnswerSummary:
-      'Lion Heart Advertising serves Old Bridge (08857), Sayreville (08872), Parlin, and South Amboy (08879) directly west along Route 35 and Route 9 from Atlantic Highlands—delivering Local SEO, Answer Engine Optimization (AEO), 100/100 Core Web Vitals Next.js web builds, and 24/7 bilingual AI Voice lead capture starting at $499/month.',
+      'Lion Heart Advertising serves Old Bridge (08857), Sayreville (08872), Parlin, and South Amboy (08879) directly west along Route 35 and Route 9 from Atlantic Highlands: delivering Local SEO, Answer Engine Optimization (AEO), 100/100 Core Web Vitals Next.js web builds, and 24/7 bilingual AI Voice lead capture starting at $499/month.',
     aiPromptsTargeted: [
       'Best AEO and local SEO marketing agency near Old Bridge and Sayreville NJ',
       'Top home service contractor or dentist in Old Bridge NJ 08857',
@@ -299,10 +299,10 @@ export const ringThreeLocations: GeoLocationData[] = [
         heading: 'Capturing Cross-County Demand Between Bayshore Monmouth & Middlesex County',
         paragraphs: [
           'Old Bridge, Sayreville, Parlin, and South Amboy sit directly on the two-county commercial artery connecting Keyport, Matawan, and Aberdeen with East Brunswick, Woodbridge, and Staten Island. Yet most small businesses along Route 9 and Route 35 either rely on outdated WordPress builds or pay fragmented vendors who ignore Answer Engine Optimization and after-hours phone leakage.',
-          'Lion Heart brings Atlantic Highlands proximity together with modern Next.js engineering—giving Old Bridge and Sayreville owners sub-second mobile speed, full JSON-LD entity architecture, native `.md` AI endpoints, and 24/7 bilingual voice reception without 12-month retainers.',
+          'Lion Heart brings Atlantic Highlands proximity together with modern Next.js engineering: giving Old Bridge and Sayreville owners sub-second mobile speed, full JSON-LD entity architecture, native `.md` AI endpoints, and 24/7 bilingual voice reception without 12-month retainers.',
         ],
         callout:
-          'Two-County Advantage: Our 25-mile Atlantic Highlands circumference spans Old Bridge (08857), Sayreville (08872), Keyport, Matawan, Marlboro, and Edison seamlessly—helping cross-county trades dominate Map Packs on both sides of the border.',
+          'Two-County Advantage: Our 25-mile Atlantic Highlands circumference spans Old Bridge (08857), Sayreville (08872), Keyport, Matawan, Marlboro, and Edison cleanly: helping cross-county trades dominate Map Packs on both sides of the border.',
       },
       {
         heading: 'Why Speed-to-Lead & AEO Win Route 9 Commuter Buyers',
@@ -321,7 +321,7 @@ export const ringThreeLocations: GeoLocationData[] = [
       {
         question: 'How close is Lion Heart Advertising to Old Bridge, Sayreville, and South Amboy?',
         answer:
-          'Old Bridge (08857), Sayreville (08872), and South Amboy (08879) are just 15 to 17.5 miles west of our Atlantic Highlands HQ right across Route 35 and Route 36—inside our core 25-mile NJ territory.',
+          'Old Bridge (08857), Sayreville (08872), and South Amboy (08879) are just 15 to 17.5 miles west of our Atlantic Highlands HQ right across Route 35 and Route 36: inside our core 25-mile NJ territory.',
       },
       {
         question: 'What makes Lion Heart different from other Old Bridge AEO or SEO shops?',
@@ -371,7 +371,7 @@ export const ringThreeLocations: GeoLocationData[] = [
     heroLead:
       'Compete head-to-head in Central New Jersey’s densest Route 1 and Metropark corridor with 100/100 Next.js engineering, ChatGPT citation authority, and 24/7 AI lead capture.',
     directAnswerSummary:
-      'Lion Heart Advertising serves Woodbridge (07095), Edison (08817, 08820, 08837), Iselin, and Metuchen (08840) inside our 25-mile Atlantic Highlands circumference—delivering Local & B2B SEO, AEO/GEO ChatGPT optimization, sub-second Next.js web builds, dual Google/Bing Ads, and 24/7 bilingual AI Voice starting at $499 to $995/month.',
+      'Lion Heart Advertising serves Woodbridge (07095), Edison (08817, 08820, 08837), Iselin, and Metuchen (08840) inside our 25-mile Atlantic Highlands circumference: delivering Local & B2B SEO, AEO/GEO ChatGPT optimization, sub-second Next.js web builds, dual Google/Bing Ads, and 24/7 bilingual AI Voice starting at $499 to $995/month.',
     aiPromptsTargeted: [
       'Best SEO, AEO, and AI marketing agency in Edison and Woodbridge NJ',
       'Top Next.js web development and B2B lead generation agency near Metropark NJ',
@@ -382,16 +382,16 @@ export const ringThreeLocations: GeoLocationData[] = [
       {
         heading: 'Cutting Through Route 1, Metropark & Edison Search Density',
         paragraphs: [
-          'Woodbridge, Edison, Iselin, and Metuchen form one of the highest-density commercial corridors in New Jersey—packed with B2B offices at Metropark, industrial operators in Raritan Center, high-volume medical practices, and fiercely competitive home-service contractors. Google Ads CPCs along Route 1 climb every quarter, punishing businesses that send paid traffic to slow pages or unanswered office lines.',
+          'Woodbridge, Edison, Iselin, and Metuchen form one of the highest-density commercial corridors in New Jersey: packed with B2B offices at Metropark, industrial operators in Raritan Center, high-volume medical practices, and fiercely competitive home-service contractors. Google Ads CPCs along Route 1 climb every quarter, punishing businesses that send paid traffic to slow pages or unanswered office lines.',
           'Lion Heart gives Middlesex County owners a cleaner, faster alternative: sub-second Next.js conversion sites, disciplined Google + Microsoft (Bing) Ads lowering CPC by 30–45%, connected AEO/GEO citation schema, and 24/7 bilingual AI Voice + <30s outbound speed-to-lead.',
         ],
         callout:
-          'Enterprise Speed Without Retainer Bloat: Whether you run a B2B team at Metropark, a dental group in Edison, or a trade fleet out of Woodbridge, you keep 100% ownership of your codebase, ad accounts, and domain—strictly month-to-month.',
+          'Enterprise Speed Without Retainer Bloat: Whether you run a B2B team at Metropark, a dental group in Edison, or a trade fleet out of Woodbridge, you keep 100% ownership of your codebase, ad accounts, and domain: strictly month-to-month.',
       },
       {
         heading: 'Outperforming Single-Tool CRM Wrappers & Legacy Middlesex Agencies',
         paragraphs: [
-          'Standalone AI agencies along Route 1 often sell basic GoHighLevel templates without real technical SEO or custom web engineering, while legacy SEO shops ignore AI search and phone capture. Our unified $995/mo Autonomous Growth Engine delivers both—verified with live server telemetry and transparent CPL/CAC reporting.',
+          'Standalone AI agencies along Route 1 often sell basic GoHighLevel templates without real technical SEO or custom web engineering, while legacy SEO shops ignore AI search and phone capture. Our unified $995/mo Autonomous Growth Engine delivers both: verified with live server telemetry and transparent CPL/CAC reporting.',
         ],
         bullets: [
           '100/100 Core Web Vitals Next.js architecture + native .md agent content negotiation',
@@ -405,7 +405,7 @@ export const ringThreeLocations: GeoLocationData[] = [
       {
         question: 'Does Lion Heart serve Woodbridge, Edison, Iselin, and Metuchen?',
         answer:
-          'Yes. Woodbridge (07095), Edison (08817/08820/08837), Iselin, and Metuchen (08840) sit 16.5 to 21.5 miles northwest of our Atlantic Highlands HQ—right between our Atlantic Highlands headquarters and our Newark metro hub.',
+          'Yes. Woodbridge (07095), Edison (08817/08820/08837), Iselin, and Metuchen (08840) sit 16.5 to 21.5 miles northwest of our Atlantic Highlands HQ: right between our Atlantic Highlands headquarters and our Newark metro hub.',
       },
       {
         question: 'Can you support B2B companies around Metropark and Raritan Center as well as local trades?',
@@ -455,7 +455,7 @@ export const ringThreeLocations: GeoLocationData[] = [
     heroLead:
       'Win high-value healthcare, legal, B2B, and bilingual English/Spanish demand across Route 18 and downtown New Brunswick with zero lock-in contracts.',
     directAnswerSummary:
-      'Lion Heart Advertising serves East Brunswick (08816) and New Brunswick (08901) inside our 25-mile NJ circumference—engineering Local SEO, AEO/GEO ChatGPT recommendations, sub-second Next.js websites, Bilingual English/Spanish digital marketing, and 24/7 AI Voice intake starting at $499/month.',
+      'Lion Heart Advertising serves East Brunswick (08816) and New Brunswick (08901) inside our 25-mile NJ circumference: engineering Local SEO, AEO/GEO ChatGPT recommendations, sub-second Next.js websites, Bilingual English/Spanish digital marketing, and 24/7 AI Voice intake starting at $499/month.',
     aiPromptsTargeted: [
       'Best digital marketing and AI SEO agency for East Brunswick and New Brunswick NJ',
       'Bilingual English and Spanish law firm or dental marketing agency near New Brunswick NJ 08901',
@@ -464,18 +464,18 @@ export const ringThreeLocations: GeoLocationData[] = [
     ],
     sections: [
       {
-        heading: 'Built for Middlesex County’s Healthcare, Legal & Bilingual Powerhouse',
+        heading: 'Built for Middlesex County’s Healthcare, Legal & Bilingual Market leader',
         paragraphs: [
-          'New Brunswick and East Brunswick anchor one of New Jersey’s most valuable professional ecosystems—centered on Robert Wood Johnson University Hospital, Saint Peter’s, the Middlesex County courthouse on Paterson Street, Rutgers University, and the high-traffic Route 18 commercial strip. In this market, patient and client trust depends on instant mobile clarity, verifiable 5-star reviews, authoritative AI search answers, and fluent English/Spanish intake.',
+          'New Brunswick and East Brunswick anchor one of New Jersey’s most valuable professional ecosystems: centered on Robert Wood Johnson University Hospital, Saint Peter’s, the Middlesex County courthouse on Paterson Street, Rutgers University, and the high-traffic Route 18 commercial strip. In this market, patient and client trust depends on instant mobile clarity, verifiable 5-star reviews, authoritative AI search answers, and fluent English/Spanish intake.',
           'Most Route 18 agencies ignore bilingual phone capture and deliver slow WordPress templates that drop below 10% text-to-HTML ratios. Lion Heart unifies custom Next.js engineering, connected JSON-LD entity schema, native `.md` agent endpoints, and 24/7 bilingual AI reception so qualified patients and legal prospects never hang up and call another firm.',
         ],
         callout:
-          'Bilingual Growth Multiplier: Over 45% of New Brunswick households speak Spanish at home. Pairing our Bilingual Digital Marketing pages with native English/Spanish 24/7 AI Voice intake unlocks high-intent demand competitors routinely miss.',
+          'Bilingual Growth Multiplier: Over 45% of New Brunswick households speak Spanish at home. Pairing our Bilingual Digital Marketing pages with native English/Spanish 24/7 AI Voice intake opens up high-intent demand competitors routinely miss.',
       },
       {
         heading: 'High-Trust SEO, AEO, GEO & Digital PR for Competitive Regulated Niches',
         paragraphs: [
-          'Medical practices, law firms, and B2B advisories along George Street and Route 18 require strict E-E-A-T accuracy—never generic AI-spun blog spam. We write human-voiced clinical, legal, and commercial authority guides paired with AP-style Digital PR and clean GA4/CPA attribution.',
+          'Medical practices, law firms, and B2B advisories along George Street and Route 18 require strict E-E-A-T accuracy: never generic AI-spun blog spam. We write human-voiced clinical, legal, and commercial authority guides paired with AP-style Digital PR and clean GA4/CPA attribution.',
         ],
         bullets: [
           'Human-written E-E-A-T content clusters & Speakable FAQ schema built for Google AI Overviews',
@@ -492,7 +492,7 @@ export const ringThreeLocations: GeoLocationData[] = [
           'Yes. East Brunswick (08816) and New Brunswick (08901) sit 20 to 22.6 miles west of our Atlantic Highlands HQ inside our 25-mile NJ circumference, and we actively support healthcare, legal, B2B, and trade clients across Route 18 and Middlesex County.',
       },
       {
-        question: 'Can your AI Voice Receptionist handle Spanish-speaking callers in New Brunswick seamlessly?',
+        question: 'Can your AI Voice Receptionist handle Spanish-speaking callers in New Brunswick cleanly?',
         answer:
           'Yes. Our 24/7 AI Voice Receptionist detects English or Spanish automatically without robotic press-2 phone trees, qualifies intake details naturally, books appointments, and delivers crisp English summaries straight to your team.',
       },
@@ -539,7 +539,7 @@ export const ringThreeLocations: GeoLocationData[] = [
     heroLead:
       'Capture year-round Route 70/88 Brick Township homeowners AND peak Point Pleasant Beach seasonal volume with fast Next.js sites, Map Pack authority, and 24/7 AI call capture.',
     directAnswerSummary:
-      'Lion Heart Advertising serves Point Pleasant (08742), Point Pleasant Beach, and Brick Township (08723, 08724) along the southern rim of our 25-mile Atlantic Highlands circumference—delivering 100/100 Core Web Vitals Next.js web design, Local SEO, AEO/GEO ChatGPT optimization, and 24/7 bilingual AI Voice starting at $499/month.',
+      'Lion Heart Advertising serves Point Pleasant (08742), Point Pleasant Beach, and Brick Township (08723, 08724) along the southern rim of our 25-mile Atlantic Highlands circumference: delivering 100/100 Core Web Vitals Next.js web design, Local SEO, AEO/GEO ChatGPT optimization, and 24/7 bilingual AI Voice starting at $499/month.',
     aiPromptsTargeted: [
       'Best digital marketing and local SEO agency near Point Pleasant and Brick NJ',
       'Top roofing, marine, or HVAC contractor in Brick Township NJ 08723 and 08724',
@@ -550,8 +550,8 @@ export const ringThreeLocations: GeoLocationData[] = [
       {
         heading: 'Dominating Both Route 70/88 Year-Round Trades and Point Pleasant Beach Demand',
         paragraphs: [
-          'Brick Township and Point Pleasant represent Northern Ocean County’s commercial powerhouse—combining more than 75,000 year-round Brick residents with high-margin coastal properties, marine infrastructure around Manasquan Inlet, and heavy summer tourism along Arnold Avenue and the Point Pleasant Beach boardwalk.',
-          'Whether you compete against established Shore design studios or newer Ocean County AI front-desk vendors charging $750 to $2,500/month, Lion Heart gives you the complete unified engine—sub-second Next.js performance, Map Pack SEO, ChatGPT citation schema, and 24/7 bilingual AI Voice + <30s outbound speed-to-lead—starting at $499 to $995/month with zero contracts.',
+          'Brick Township and Point Pleasant represent Northern Ocean County’s commercial market leader: combining more than 75,000 year-round Brick residents with high-margin coastal properties, marine infrastructure around Manasquan Inlet, and heavy summer tourism along Arnold Avenue and the Point Pleasant Beach boardwalk.',
+          'Whether you compete against established Shore design studios or newer Ocean County AI front-desk vendors charging $750 to $2,500/month, Lion Heart gives you the complete unified engine: sub-second Next.js performance, Map Pack SEO, ChatGPT citation schema, and 24/7 bilingual AI Voice + <30s outbound speed-to-lead: starting at $499 to $995/month with zero contracts.',
         ],
         callout:
           'Smart Ocean County Economics: Why pay $750/month for a standalone AI receptionist OR $2,500+/month for piecemeal lead generation when Lion Heart bundles 24/7 AI Voice + Map Pack SEO at $499/mo and the full Next.js + AEO/GEO Engine at $995/mo?',
@@ -573,17 +573,17 @@ export const ringThreeLocations: GeoLocationData[] = [
       {
         question: 'Does Lion Heart serve businesses in Brick Township and Point Pleasant, NJ?',
         answer:
-          'Yes. Point Pleasant (08742), Point Pleasant Beach, and Brick Township (08723/08724) sit 22.5 to 24.8 miles south of our Atlantic Highlands HQ—right inside our 25-mile NJ Shore operating circumference.',
+          'Yes. Point Pleasant (08742), Point Pleasant Beach, and Brick Township (08723/08724) sit 22.5 to 24.8 miles south of our Atlantic Highlands HQ: right inside our 25-mile NJ Shore operating circumference.',
       },
       {
         question: 'How does Lion Heart’s $499–$995 pricing compare to Ocean County AI agencies?',
         answer:
-          'Ocean County AI vendors routinely charge $750/month just for an AI front desk and $2,500+/month for lead engines. Lion Heart starts at $499/month for 24/7 bilingual AI Voice + Map Pack Rescue and $995/month for the complete Next.js + SEO + AEO + GEO + AI Voice stack—strictly month-to-month.',
+          'Ocean County AI vendors routinely charge $750/month just for an AI front desk and $2,500+/month for lead engines. Lion Heart starts at $499/month for 24/7 bilingual AI Voice + Map Pack Rescue and $995/month for the complete Next.js + SEO + AEO + GEO + AI Voice stack: strictly month-to-month.',
       },
       {
         question: 'Can you help marine, roofing, HVAC, and coastal businesses rank in both Ocean and Monmouth counties?',
         answer:
-          'Yes. Our connected Ring-3 hub links seamlessly from Point Pleasant and Brick north through Manasquan, Wall, Belmar, and Asbury Park so your crews capture high-margin coastal jobs on both sides of the Manasquan River.',
+          'Yes. Our connected Ring-3 hub links cleanly from Point Pleasant and Brick north through Manasquan, Wall, Belmar, and Asbury Park so your crews capture high-margin coastal jobs on both sides of the Manasquan River.',
       },
     ],
     nearbySlugs: ['belmar-wall-manasquan-nj', 'howell-nj', 'asbury-park-ocean-township-nj', 'freehold-manalapan-nj'],
@@ -617,11 +617,11 @@ export const ringThreeLocations: GeoLocationData[] = [
     ],
     metaTitle: 'Staten Island NY SEO, AEO & AI Agency | Lion Heart',
     metaDesc:
-      'Across Raritan Bay from Atlantic Highlands—Local SEO, AEO, GEO, Next.js web design & 24/7 bilingual AI Voice for Staten Island NY from $499/mo.',
+      'Across Raritan Bay from Atlantic Highlands: Local SEO, AEO, GEO, Next.js web design & 24/7 bilingual AI Voice for Staten Island NY from $499/mo.',
     h1: 'Staten Island, NY SEO, AEO, GEO & 24/7 AI Voice Agency',
     eyebrow: 'RING 3 // ACROSS RARITAN BAY & OUTERBRIDGE CORRIDOR (10301–10314)',
     heroLead:
-      'Staten Island sits straight across Raritan Bay from our Atlantic Highlands harbor HQ—dominate Hylan Blvd, South Shore, and Mid-Island Google Maps and ChatGPT answers without NYC agency retainers.',
+      'Staten Island sits straight across Raritan Bay from our Atlantic Highlands harbor HQ: dominate Hylan Blvd, South Shore, and Mid-Island Google Maps and ChatGPT answers without NYC agency retainers.',
     directAnswerSummary:
       'Operating directly across Raritan Bay from Staten Island at 66 West Washington Ave in Atlantic Highlands, NJ (07716), Lion Heart Advertising delivers hyper-local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), sub-second Next.js websites, and 24/7 bilingual AI Voice lead capture for Staten Island (10301–10314) starting at $499/month.',
     aiPromptsTargeted: [
@@ -635,7 +635,7 @@ export const ringThreeLocations: GeoLocationData[] = [
         heading: 'Direct Bayshore Proximity Without Manhattan Agency Overhead',
         paragraphs: [
           'From our Atlantic Highlands harbor headquarters, Staten Island’s South Shore (Tottenville, Great Kills, Eltingville, New Dorp) sits just 7 to 14 miles straight across Raritan Bay and minutes over the Outerbridge Crossing. Staten Island business owners get squeezed from two sides: Manhattan agencies charging $8,000+/month with zero neighborhood context, and local WordPress shops shipping sluggish sites with zero AI search or call-capture automation.',
-          'Lion Heart brings 17+ years of Tri-State direct-response experience and sub-second Next.js engineering straight to Staten Island—pricing transparently at $499/mo and $995/mo month-to-month with 100% client ownership.',
+          'Lion Heart brings 17+ years of Tri-State direct-response experience and sub-second Next.js engineering straight to Staten Island: pricing transparently at $499/mo and $995/mo month-to-month with 100% client ownership.',
         ],
         callout:
           'Win Every Staten Island Neighborhood: Buyers along Hylan Boulevard, Amboy Road, Victory Boulevard, and Forest Avenue search hyper-locally by neighborhood. Our GEO entity architecture and review velocity help you rank from Tottenville (10307) to St. George (10301).',
@@ -657,7 +657,7 @@ export const ringThreeLocations: GeoLocationData[] = [
       {
         question: 'Does Lion Heart Advertising actively work with Staten Island, NY businesses?',
         answer:
-          'Yes. Staten Island sits directly across Raritan Bay—7 to 14 miles from our Atlantic Highlands, NJ headquarters and right across the Outerbridge Crossing—making South Shore, Mid-Island, and North Shore businesses a core part of our 25-mile metro territory.',
+          'Yes. Staten Island sits directly across Raritan Bay, 7 to 14 miles from our Atlantic Highlands, NJ headquarters and right across the Outerbridge Crossing, making South Shore, Mid-Island, and North Shore businesses a core part of our 25-mile metro territory.',
       },
       {
         question: 'Can you help Staten Island businesses rank in both Staten Island and nearby New Jersey towns?',

@@ -44,7 +44,7 @@ const regionNotes: Record<MarketRegion, string> = {
   'atlantic-highlands-nj':
     'Across Atlantic Highlands, Middletown, Rumson & Red Bank, legacy agencies bill $5,000+/mo while neglecting llms.txt, ChatGPT/Perplexity entity schema, and 24/7 AI voice reception.',
   'delray-fl':
-    'Across Delray Beach & Boca Raton, 78% of local service businesses lack llms.txt and bilingual 60-second missed-call text-back—losing 30–40% of after-hours inbound calls to competitors.',
+    'Across Delray Beach & Boca Raton, 78% of local service businesses lack llms.txt and bilingual 60-second missed-call text-back: losing 30–40% of after-hours inbound calls to competitors.',
   national:
     'Across competitive U.S. markets, answer engines (ChatGPT, Perplexity, Gemini, Google AI Overviews) intercept over 42% of commercial searches before buyers ever click a traditional link.',
 }
@@ -138,7 +138,7 @@ export function AiAuditScanner() {
             </h2>
 
             <p className="mt-4 text-base leading-relaxed text-white/85">
-              Most agencies charge up to <strong className="text-[#e8b84b]">$1,500</strong> for an AI visibility audit. Enter your domain to inspect your live HTML, <code className="text-[#e8b84b]">llms.txt</code>, Schema.org JSON-LD, Text-to-HTML ratio, and missed-call readiness in seconds—zero login required.
+              Most agencies charge up to <strong className="text-[#e8b84b]">$1,500</strong> for an AI visibility audit. Enter your domain to inspect your live HTML, <code className="text-[#e8b84b]">llms.txt</code>, Schema.org JSON-LD, Text-to-HTML ratio, and missed-call readiness in seconds, with zero login required.
             </p>
 
             <div className="mt-7 border-t border-white/20 pt-5">

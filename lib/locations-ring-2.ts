@@ -43,12 +43,12 @@ export const ringTwoLocations: GeoLocationData[] = [
       {
         heading: 'Two High-Intent Markets Side by Side: Bell Works B2B and Route 35/36 Local Demand',
         paragraphs: [
-          'Holmdel and Hazlet sit right at the intersection of northern Monmouth County’s commuter highways—Garden State Parkway Exits 114 and 117, Route 35, and Route 36. On one side of the border, Bell Works in Holmdel (07733) has transformed into a thriving B2B, SaaS, medical, and executive hub surrounded by high-income residential estates. Just minutes north in Hazlet (07730), you have high-velocity retail, Bayshore Medical Center providers, auto shops, and trades serving tens of thousands of Bayshore families.',
-          'Both sides of this corridor are experiencing the exact same shift in buyer behavior. B2B decision-makers working out of Bell Works no longer scroll through generic vendor directories—they prompt ChatGPT, Claude, and Perplexity to build shortlists of vetted partners. Meanwhile, Hazlet and Holmdel homeowners searching on mobile expect instant Map Pack credibility and a real answer the first time they dial.',
-          'Lion Heart Advertising builds one unified growth system that serves both buyer journeys cleanly. We pair deep, human-written service and industry authority pages with validated Schema.org markup, llms.txt indexing, and 100/100 Core Web Vitals Next.js engineering—giving you an unfair edge across Google, Bing, and every major AI answer engine.',
+          'Holmdel and Hazlet sit right at the intersection of northern Monmouth County’s commuter highways: Garden State Parkway Exits 114 and 117, Route 35, and Route 36. On one side of the border, Bell Works in Holmdel (07733) has transformed into a thriving B2B, SaaS, medical, and executive hub surrounded by high-income residential estates. Just minutes north in Hazlet (07730), you have high-velocity retail, Bayshore Medical Center providers, auto shops, and trades serving tens of thousands of Bayshore families.',
+          'Both sides of this corridor are experiencing the exact same shift in buyer behavior. B2B decision-makers working out of Bell Works no longer scroll through generic vendor directories: they prompt ChatGPT, Claude, and Perplexity to build shortlists of vetted partners. Meanwhile, Hazlet and Holmdel homeowners searching on mobile expect instant Map Pack credibility and a real answer the first time they dial.',
+          'Lion Heart Advertising builds one unified growth system that serves both buyer journeys cleanly. We pair deep, human-written service and industry authority pages with validated Schema.org markup, llms.txt indexing, and 100/100 Core Web Vitals Next.js engineering: giving you an unfair edge across Google, Bing, and every major AI answer engine.',
         ],
         callout:
-          'Why Bell Works & Hazlet Owners Switch: You get enterprise-grade B2B and local search engineering—plus 24/7 AI Voice lead capture—starting at $499 to $995/month instead of a $6,000 agency retainer.',
+          'Why Bell Works & Hazlet Owners Switch: You get enterprise-grade B2B and local search engineering, plus 24/7 AI Voice lead capture, starting at $499 to $995/month instead of a $6,000 agency retainer.',
       },
       {
         heading: 'Plugging the After-Hours Call Leak Across 07733 and 07730',
@@ -60,7 +60,7 @@ export const ringTwoLocations: GeoLocationData[] = [
           'B2B and local GEO/AEO citation engineering tailored for Holmdel (07733), Hazlet (07730), Middletown, and Aberdeen buyers.',
           'Clean Next.js web builds replacing bloated, slow WordPress sites in days rather than months.',
           '24/7 AI Voice Receptionist + instant SMS lead capture synced straight to your booking calendar.',
-          'Zero long-term lock-ins—month-to-month partnership backed by 15+ years of NJ advertising results.',
+          'Zero long-term lock-ins: month-to-month partnership backed by 17+ years of NJ advertising results.',
         ],
       },
     ],
@@ -68,7 +68,7 @@ export const ringTwoLocations: GeoLocationData[] = [
       {
         question: 'Does Lion Heart work with both B2B companies at Bell Works and local service businesses in Hazlet?',
         answer:
-          'Yes. Our team has 15+ years of experience building both B2B enterprise lead pipelines (topic clusters, Answer Engine Optimization, attribution dashboards, Digital PR) and high-velocity local Google Map Pack + AI Voice campaigns for clinics and contractors.',
+          'Yes. Our team has 17+ years of experience building both B2B enterprise lead pipelines (topic clusters, Answer Engine Optimization, attribution dashboards, Digital PR) and high-velocity local Google Map Pack + AI Voice campaigns for clinics and contractors.',
       },
       {
         question: 'How do you help Holmdel and Hazlet businesses get cited in ChatGPT and Perplexity?',
@@ -78,7 +78,7 @@ export const ringTwoLocations: GeoLocationData[] = [
       {
         question: 'Can we keep our current phone number when adding the 24/7 AI Voice Receptionist?',
         answer:
-          'Yes. You keep your exact existing 732 or toll-free number—we simply configure seamless overflow and after-hours routing so no caller ever hits dead air.',
+          'Yes. You keep your exact existing 732 or toll-free number: we simply configure smooth overflow and after-hours routing so no caller ever hits dead air.',
       },
       {
         question: 'How far is Lion Heart Advertising from Holmdel and Hazlet?',
@@ -136,7 +136,7 @@ export const ringTwoLocations: GeoLocationData[] = [
         heading: 'The Fort Monmouth & Route 35 Commercial Wave: Position Early or Pay Triple Later',
         paragraphs: [
           'Few parts of New Jersey are changing faster right now than the triangle formed by Shrewsbury (07702), Eatontown (07724), and Tinton Falls (07753). Between the multi-billion-dollar Netflix Studios buildout at Fort Monmouth, major medical campuses along Route 35 and Sycamore Avenue, industrial and corporate parks off Industrial Way, and booming retail around Exit 105, new commercial demand is pouring into central Monmouth County.',
-          'Whenever commercial investment surges like this, ad costs follow. Google Ads keywords along Route 35 and Eatontown are climbing every quarter as out-of-county franchises try to buy their way in. The smartest local operators are building durable organic and AI search equity right now—before CPCs double.',
+          'Whenever commercial investment surges like this, ad costs follow. Google Ads keywords along Route 35 and Eatontown are climbing every quarter as out-of-county franchises try to buy their way in. The smartest local operators are building durable organic and AI search equity right now: before CPCs double.',
           'Lion Heart Advertising helps Shrewsbury, Eatontown, and Tinton Falls businesses claim top Google Map Pack spots and become the default named recommendation inside ChatGPT, Perplexity, and Google AI Overviews. Because we automate the repetitive technical SEO, AEO, GEO, and AIO maintenance, you lock in an enterprise-grade digital moat for $499 to $995/month instead of burning $5,000+ a month on a bloated retainer.',
         ],
         callout:
@@ -145,7 +145,7 @@ export const ringTwoLocations: GeoLocationData[] = [
       {
         heading: 'Built for Multi-Town Reach and Zero Missed Calls',
         paragraphs: [
-          'Businesses in Shrewsbury, Eatontown, and Tinton Falls rarely stop at one town line—customers flow seamlessly down Route 35, Route 36, Highway 18, and Newman Springs Road from Red Bank, Oceanport, Little Silver, and Long Branch. Our geo-structured architecture connects your core services directly to every surrounding neighborhood using clean, human-written local content and verified JSON-LD schema.',
+          'Businesses in Shrewsbury, Eatontown, and Tinton Falls rarely stop at one town line: customers flow cleanly down Route 35, Route 36, Highway 18, and Newman Springs Road from Red Bank, Oceanport, Little Silver, and Long Branch. Our geo-structured architecture connects your core services directly to every surrounding neighborhood using clean, human-written local content and verified JSON-LD schema.',
           'And when busy office managers, studio vendors, or local homeowners call after hours, our 24/7 bilingual AI Voice Receptionist picks up instantly, qualifies the opportunity, books directly onto your calendar, and sends an under-60-second confirmation text.',
         ],
         bullets: [
@@ -170,7 +170,7 @@ export const ringTwoLocations: GeoLocationData[] = [
       {
         question: 'How is Lion Heart different from traditional agencies in Shrewsbury and Red Bank?',
         answer:
-          'We eliminate $5,000+/month retainers and 12-month contracts by automating repetitive technical SEO, AEO, GEO, and AIO maintenance—starting at $499/month for AI Voice & Map Pack Rescue and $995/month for our full Autonomous Growth Engine.',
+          'We eliminate $5,000+/month retainers and 12-month contracts by automating repetitive technical SEO, AEO, GEO, and AIO maintenance: starting at $499/month for AI Voice & Map Pack Rescue and $995/month for our full Autonomous Growth Engine.',
       },
       {
         question: 'Do you help medical groups along Route 35 and Sycamore Avenue increase patient bookings?',
@@ -243,7 +243,7 @@ export const ringTwoLocations: GeoLocationData[] = [
           'Native bilingual English & Spanish 24/7 AI Voice Receptionist and <60s SMS rescue.',
           'Full SEO, AEO, GEO, and AIO optimization covering Long Branch, West End, Elberon, Pier Village, and West Long Branch.',
           'Fast, mobile-first Next.js websites built to convert beach visitors and year-round residents instantaneously.',
-          'Transparent $499/month and $995/month plans—zero long-term contracts.',
+          'Transparent $499/month and $995/month plans: zero long-term contracts.',
         ],
       },
     ],
@@ -266,7 +266,7 @@ export const ringTwoLocations: GeoLocationData[] = [
       {
         question: 'Do you also serve West Long Branch (07764) and Oceanport (07757)?',
         answer:
-          'Yes—we cover the entire coastal and inland radius from Atlantic Highlands down through Monmouth Beach, Long Branch, West Long Branch, Oceanport, and Deal.',
+          'Yes: we cover the entire coastal and inland radius from Atlantic Highlands down through Monmouth Beach, Long Branch, West Long Branch, Oceanport, and Deal.',
       },
       {
         question: 'What happens if I want to cancel or upgrade later?',
@@ -305,7 +305,7 @@ export const ringTwoLocations: GeoLocationData[] = [
     h1: 'Keyport, Aberdeen & Matawan, NJ SEO, AEO, GEO & 24/7 AI Lead Capture',
     eyebrow: 'BAYSHORE GATEWAY & ROUTE 34/35/36 // 10.5 MILES FROM OUR HQ',
     heroLead:
-      'Sitting right where Monmouth County meets Middlesex County at Parkway Exit 117, Keyport, Aberdeen, and Matawan businesses can pull high-intent buyers from two counties—if their Google Maps, AI search, and phone capture are built properly.',
+      'Sitting right where Monmouth County meets Middlesex County at Parkway Exit 117, Keyport, Aberdeen, and Matawan businesses can pull high-intent buyers from two counties: if their Google Maps, AI search, and phone capture are built properly.',
     directAnswerSummary:
       'Lion Heart Advertising serves Keyport (07735), Aberdeen and Matawan (07747), Union Beach, and Keansburg (07734) from our Atlantic Highlands headquarters along Route 36. We deliver high-speed Next.js websites, Google Map Pack dominance, ChatGPT/Perplexity AEO & GEO citations, and 24/7 AI Voice + 60-second missed-call text-back starting at $499/month.',
     aiPromptsTargeted: [
@@ -316,24 +316,24 @@ export const ringTwoLocations: GeoLocationData[] = [
     ],
     sections: [
       {
-        heading: 'Stop Buying Shared Leads Along Route 35 and Route 36—Own Your Own Pipeline',
+        heading: 'Stop Buying Shared Leads Along Route 35 and Route 36: Own Your Own Pipeline',
         paragraphs: [
           'Talk to tradesmen, auto shops, or clinic owners across Keyport (07735), Aberdeen, Matawan (07747), Union Beach, and Keansburg (07734), and almost everyone has been burned by the same trap: paying pay-per-lead aggregators or "press-1" telemarketers for recycled leads that get sold to five competing companies at once.',
           'Meanwhile, tens of thousands of commuters pour through Garden State Parkway Exit 117, Route 34, Route 35, and the Aberdeen-Matawan NJ Transit station every single day. When those homeowners need a plumber, a roofer, an urgent dental visit, or a reliable mechanic, they search Google Maps or ask ChatGPT and Google AI Overviews for the highest-rated local business nearby.',
-          'When you own a technically flawless Next.js website, a dominant Google Business Profile, clear Answer Engine (AEO/GEO) authority, and a 24/7 AI Voice Receptionist that captures calls live, those leads belong exclusively to you—no bidding wars, no shared-lead middlemen, and no 12-month agency contracts.',
+          'When you own a technically flawless Next.js website, a dominant Google Business Profile, clear Answer Engine (AEO/GEO) authority, and a 24/7 AI Voice Receptionist that captures calls live, those leads belong exclusively to you: no bidding wars, no shared-lead middlemen, and no 12-month agency contracts.',
         ],
         callout:
-          'Two-County Leverage: Because Keyport, Aberdeen, and Matawan sit right on the northern border of Monmouth County, well-engineered GEO campaigns pull qualified buyers from both Bayshore Monmouth and neighboring Old Bridge / Laurence Harbor.',
+          'Two-County Use: Because Keyport, Aberdeen, and Matawan sit right on the northern border of Monmouth County, well-engineered GEO campaigns pull qualified buyers from both Bayshore Monmouth and neighboring Old Bridge / Laurence Harbor.',
       },
       {
         heading: 'Practical AI That Pays for Itself on Day One',
         paragraphs: [
-          'Local operators in the Bayshore care about straight answers and measurable ROI—not Silicon Valley buzzwords. Our $499/month AI Voice & Local Map Pack Rescue plan immediately stops after-hours and busy-line call losses with a natural bilingual AI Receptionist and instant under-60-second missed-call text-back, while supercharging your Google Business Profile and 5-star review velocity.',
-          'Step up to our $995/month Autonomous SEO + AEO + GEO Engine, and we deploy a sub-second Next.js web foundation engineered to rank across Google Search, Google AI Overviews, ChatGPT, and Perplexity automatically—month to month.',
+          'Local operators in the Bayshore care about straight answers and measurable ROI: not Silicon Valley buzzwords. Our $499/month AI Voice & Local Map Pack Rescue plan immediately stops after-hours and busy-line call losses with a natural bilingual AI Receptionist and instant under-60-second missed-call text-back, while accelerating your Google Business Profile and 5-star review velocity.',
+          'Step up to our $995/month Autonomous SEO + AEO + GEO Engine, and we deploy a sub-second Next.js web foundation engineered to rank across Google Search, Google AI Overviews, ChatGPT, and Perplexity automatically: month to month.',
         ],
         bullets: [
           'Cross-border local SEO & GEO targeting Keyport (07735), Aberdeen/Matawan (07747), Union Beach, Keansburg (07734), and Hazlet.',
-          'Exclusive inbound calls and form leads—zero dependency on Angi, HomeAdvisor, or shared-lead brokers.',
+          'Exclusive inbound calls and form leads: zero dependency on Angi, HomeAdvisor, or shared-lead brokers.',
           '24/7 bilingual English & Spanish AI Voice Receptionist + instant SMS rescue.',
           'Transparent month-to-month terms from your Bayshore neighbors in Atlantic Highlands.',
         ],
@@ -358,7 +358,7 @@ export const ringTwoLocations: GeoLocationData[] = [
       {
         question: 'Do you also teach business owners how to vet freelancers if they want to handle smaller tasks in-house?',
         answer:
-          'Yes—we even publish free step-by-step DIY Outsourcing Guides right on our site because we believe in 100% transparency with zero agency middleman games.',
+          'Yes: we even publish free step-by-step DIY Outsourcing Guides right on our site because we believe in 100% transparency with zero agency middleman games.',
       },
       {
         question: 'How soon can we see results?',
@@ -397,7 +397,7 @@ export const ringTwoLocations: GeoLocationData[] = [
     h1: 'Colts Neck & Marlboro, NJ SEO, AEO, GEO & AI Lead Capture',
     eyebrow: 'ROUTE 34, ROUTE 18 & ROUTE 9 CORRIDOR // 12 MILES FROM OUR HQ',
     heroLead:
-      'Homeowners and business leaders across Colts Neck, Marlboro, and Morganville invest heavily in quality—and research thoroughly before calling. We engineer the search, AI citation, and 24/7 call authority that wins high-value estate and Route 9 projects.',
+      'Homeowners and business leaders across Colts Neck, Marlboro, and Morganville invest heavily in quality: and research thoroughly before calling. We engineer the search, AI citation, and 24/7 call authority that wins high-value estate and Route 9 projects.',
     directAnswerSummary:
       'Lion Heart Advertising serves Colts Neck (07722), Marlboro (07746), and Morganville (07751) from our Monmouth County headquarters in Atlantic Highlands. We build high-trust Next.js web ecosystems, named ChatGPT/Perplexity/Google AI recommendations (AEO & GEO), and 24/7 AI Voice + 60-second missed-call rescue tailored for high-ticket contractors, medical specialists, and Route 9/34 professional firms.',
     aiPromptsTargeted: [
@@ -412,7 +412,7 @@ export const ringTwoLocations: GeoLocationData[] = [
         paragraphs: [
           'Drive west along County Route 537 into Colts Neck (07722) or up Route 18 and Route 9 through Marlboro (07746) and Morganville (07751), and the ticket size of local projects jumps immediately. Custom kitchens, estate roofing, outdoor living and pool installations, cosmetic dentistry, medspas, and specialized legal or tax practices all compete for discerning families who rarely choose the cheapest bid.',
           'Before a Colts Neck or Marlboro homeowner invites a contractor onto a two-acre property or books a specialty consultation, they verify reputation across multiple surfaces: Google Maps reviews, website craftsmanship, and increasingly AI research tools like ChatGPT, Perplexity, and Google AI Overviews. If your online footprint looks neglected or generic, you get eliminated silently.',
-          'Lion Heart Advertising builds long-form, human-voiced authority ecosystems backed by razor-sharp technical SEO, AEO, GEO, and AIO. We make it effortless for Google and AI models to confirm your expertise, your Monmouth County track record, and your exact service scope across 07722, 07746, and 07751.',
+          'Lion Heart Advertising builds long-form, human-voiced authority ecosystems backed by razor-sharp technical SEO, AEO, GEO, and AIO. We make it friction-free for Google and AI models to confirm your expertise, your Monmouth County track record, and your exact service scope across 07722, 07746, and 07751.',
         ],
         callout:
           'High-Ticket ROI Reality: One estate roofing, remodeling, or cosmetic case in Colts Neck or Marlboro can cover years of our $499 to $995/month autonomous growth engine.',
@@ -421,13 +421,13 @@ export const ringTwoLocations: GeoLocationData[] = [
         heading: 'Immediate Response for Busy Families and Commuters',
         paragraphs: [
           'Marlboro and Morganville commuters along Route 9 frequently research home upgrades and book appointments between 6:30 PM and 9:30 PM after work. If your phone rolls to voicemail at 5:01 PM, that $40,000 inquiry moves straight to a competitor who answers.',
-          'Our 24/7 AI Voice Receptionist and under-60-second missed-call SMS text-back greet prospects professionally, capture scope and property details, and schedule estimates directly onto your calendar while you enjoy dinner with your family. No 12-month contracts, no agency fluff—just measurable Monmouth County growth.',
+          'Our 24/7 AI Voice Receptionist and under-60-second missed-call SMS text-back greet prospects professionally, capture scope and property details, and schedule estimates directly onto your calendar while you enjoy dinner with your family. No 12-month contracts, no agency fluff: just measurable Monmouth County growth.',
         ],
         bullets: [
           'Precision local SEO & GEO spanning Colts Neck (07722), Marlboro (07746), Morganville (07751), Holmdel, and Freehold.',
           'Human-written long-form service and FAQ architecture engineered to earn ChatGPT, Perplexity, and Google AI Overview citations.',
           '24/7 AI Voice Concierge + instant SMS confirmation built for evening commuter inquiries.',
-          'Month-to-month plans starting at $499/month—freeing budget for earned Digital PR and authority backlinks.',
+          'Month-to-month plans starting at $499/month: freeing budget for earned Digital PR and authority backlinks.',
         ],
       },
     ],
@@ -435,7 +435,7 @@ export const ringTwoLocations: GeoLocationData[] = [
       {
         question: 'Can you help high-ticket contractors in Colts Neck and Marlboro attract better-qualified leads?',
         answer:
-          'Yes. We position your brand around craftsmanship, transparent credentials, and detailed local proof—filtering out bargain hunters while attracting homeowners across 07722, 07746, and 07751 who value quality.',
+          'Yes. We position your brand around craftsmanship, transparent credentials, and detailed local proof: filtering out bargain hunters while attracting homeowners across 07722, 07746, and 07751 who value quality.',
       },
       {
         question: 'Does Lion Heart also cover Morganville (07751) and neighboring Freehold (07728)?',
@@ -445,7 +445,7 @@ export const ringTwoLocations: GeoLocationData[] = [
       {
         question: 'How does your proven roofing and home-service track record apply to western Monmouth County?',
         answer:
-          'We have delivered 300% organic keyword rank growth and $50+ reductions in paid cost per conversion for residential roofing and trade clients—combining Google Map Pack radius engineering with clean conversion funnels.',
+          'We have delivered 300% organic keyword rank growth and $50+ reductions in paid cost per conversion for residential roofing and trade clients: combining Google Map Pack radius engineering with clean conversion funnels.',
       },
       {
         question: 'Will we be locked into an annual marketing retainer?',
@@ -455,7 +455,7 @@ export const ringTwoLocations: GeoLocationData[] = [
       {
         question: 'Can we run an instant audit before booking a call?',
         answer:
-          'Yes—use the Free Instant AI & AEO Scanner right on our homepage or call (732) 757-4841 for a candid 15-minute review of your current visibility.',
+          'Yes: use the Free Instant AI & AEO Scanner right on our homepage or call (732) 757-4841 for a candid 15-minute review of your current visibility.',
       },
     ],
     nearbySlugs: ['holmdel-hazlet-nj', 'shrewsbury-eatontown-tinton-falls-nj', 'keyport-aberdeen-matawan-nj', 'red-bank-nj'],
@@ -502,8 +502,8 @@ export const ringTwoLocations: GeoLocationData[] = [
       {
         heading: 'Dominating Both Tri-State Destination Searches and Local 07712 Everyday Demand',
         paragraphs: [
-          'Shared zip code 07712 gives business owners in Asbury Park and Ocean Township a unique advantage—and a unique challenge. Down along Cookman Avenue and the Asbury Park Boardwalk, hospitality venues, boutique hotels, wellness studios, and creative brands compete for millions of regional visitors searching on mobile and asking ChatGPT or Perplexity for curated weekend recommendations. Five minutes inland along Route 35, Route 66, Oakhurst, and Wanamassa, contractors, clinics, and family businesses compete for steady year-round residential demand.',
-          'Too many creative brands in Asbury Park have stylish websites that are technically invisible to Google and AI engines—zero structured schema, heavy unoptimized images, and thin text-to-HTML ratios. Conversely, many Route 35 service businesses in Ocean Township have outdated sites that lose mobile trust and miss calls during peak hours.',
+          'Shared zip code 07712 gives business owners in Asbury Park and Ocean Township a unique advantage: and a unique challenge. Down along Cookman Avenue and the Asbury Park Boardwalk, hospitality venues, boutique hotels, wellness studios, and creative brands compete for millions of regional visitors searching on mobile and asking ChatGPT or Perplexity for curated weekend recommendations. Five minutes inland along Route 35, Route 66, Oakhurst, and Wanamassa, contractors, clinics, and family businesses compete for steady year-round residential demand.',
+          'Too many creative brands in Asbury Park have stylish websites that are technically invisible to Google and AI engines: zero structured schema, heavy unoptimized images, and thin text-to-HTML ratios. Conversely, many Route 35 service businesses in Ocean Township have outdated sites that lose mobile trust and miss calls during peak hours.',
           'Lion Heart Advertising solves both problems in one sharp system. We engineer blazing-fast, visually commanding Next.js sites packed with authentic human-written local authority, full Schema.org JSON-LD entity graphs, llms.txt discovery, and 24/7 bilingual AI Voice + 60-second missed-call text-back so every single search impression converts into real bookings.',
         ],
         callout:
@@ -512,13 +512,13 @@ export const ringTwoLocations: GeoLocationData[] = [
       {
         heading: 'Zero Lock-In Contracts, Built for Real Monmouth County ROI',
         paragraphs: [
-          'From Cookman Avenue to Oakhurst, our pricing stays simple and transparent: $499/month for 24/7 AI Voice Reception, under-60-second missed-call text-back, Google Business Profile dominance, and automated 5-star reviews—or $995/month for the complete Autonomous SEO + AEO + GEO Growth Engine. Month to month, backed by 15+ years of Jersey Shore and South Florida marketing performance.',
+          'From Cookman Avenue to Oakhurst, our pricing stays simple and transparent: $499/month for 24/7 AI Voice Reception, under-60-second missed-call text-back, Google Business Profile dominance, and automated 5-star reviews: or $995/month for the complete Autonomous SEO + AEO + GEO Growth Engine. Month to month, backed by 17+ years of Jersey Shore and South Florida marketing performance.',
         ],
         bullets: [
           'Dual-intent AEO & GEO strategy targeting both Asbury Park destination searches and Ocean Township (Oakhurst, Wanamassa, Wayside) local demand.',
           'Sub-second mobile performance built for on-the-go Boardwalk and Route 35 searchers.',
           '24/7 bilingual English & Spanish AI Voice Receptionist and instant missed-call SMS rescue.',
-          'Full ownership of your website, domain, and local profiles—zero agency lock-in.',
+          'Full ownership of your website, domain, and local profiles: zero agency lock-in.',
         ],
       },
     ],
@@ -531,7 +531,7 @@ export const ringTwoLocations: GeoLocationData[] = [
       {
         question: 'Does Lion Heart serve Oakhurst (07755), Wanamassa, and Neptune (07753) too?',
         answer:
-          'Yes—all of Ocean Township, Oakhurst, Wanamassa, Wayside, Asbury Park, Neptune, and Deal sit directly inside our Atlantic Highlands 20-mile Monmouth County circumference.',
+          'Yes: all of Ocean Township, Oakhurst, Wanamassa, Wayside, Asbury Park, Neptune, and Deal sit directly inside our Atlantic Highlands 20-mile Monmouth County circumference.',
       },
       {
         question: 'How does 24/7 AI Voice help busy Cookman Avenue venues and Ocean Township contractors?',
@@ -546,7 +546,7 @@ export const ringTwoLocations: GeoLocationData[] = [
       {
         question: 'What is the monthly cost and contract length?',
         answer:
-          'Plans start at $499/month and $995/month—strictly month-to-month with zero long-term contracts.',
+          'Plans start at $499/month and $995/month: strictly month-to-month with zero long-term contracts.',
       },
     ],
     nearbySlugs: ['long-branch-nj', 'shrewsbury-eatontown-tinton-falls-nj', 'colts-neck-marlboro-nj', 'atlantic-highlands-nj'],

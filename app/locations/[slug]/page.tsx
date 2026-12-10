@@ -81,13 +81,13 @@ export default async function LocationDetailPage({ params }: PageProps) {
         offers: [
           {
             '@type': 'Offer',
-            name: `AI Voice & Local Map Pack Rescue — ${loc.shortName}`,
+            name: `AI Voice & Local Map Pack Rescue: ${loc.shortName}`,
             price: '499.00',
             priceCurrency: 'USD',
           },
           {
             '@type': 'Offer',
-            name: `Autonomous SEO + AEO + GEO Growth Engine — ${loc.shortName}`,
+            name: `Autonomous SEO + AEO + GEO Growth Engine: ${loc.shortName}`,
             price: '995.00',
             priceCurrency: 'USD',
           },
@@ -197,7 +197,7 @@ export default async function LocationDetailPage({ params }: PageProps) {
 
               <h2>What Do {loc.shortName} Buyers Actually Ask Google, ChatGPT &amp; Perplexity?</h2>
               <p>
-                Real customers living and working around {loc.corridors[0]} and {loc.corridors[1] || loc.name} do not search in robotic two-word fragments anymore—they speak full, specific buyer questions into their phones and AI assistants. Below are real conversational prompts our AEO, GEO, and AIO engineering targets across {loc.zipCodes.join(', ')}:
+                Real customers living and working around {loc.corridors[0]} and {loc.corridors[1] || loc.name} do not search in robotic two-word fragments anymore: they speak full, specific buyer questions into their phones and AI assistants. Below are real conversational prompts our AEO, GEO, and AIO engineering targets across {loc.zipCodes.join(', ')}:
               </p>
               <ul>
                 {loc.aiPromptsTargeted.map((prompt) => (
@@ -217,15 +217,15 @@ export default async function LocationDetailPage({ params }: PageProps) {
               <h3>How Fast Does Our 30-Day Launch Roadmap Deploy in {loc.shortName}?</h3>
               <ol>
                 <li>
-                  <strong>Days 1–5 — Plug Immediate Lead Leaks:</strong> Activate your{' '}
+                  <strong>Days 1–5: Plug Immediate Lead Leaks:</strong> Activate your{' '}
                   <Link href="/services/ai-voice-receptionist">24/7 bilingual AI Voice Receptionist &amp; under-60-second missed-call SMS rescue</Link> on your existing phone line, tune your Google Business Profile across {loc.zipCodes.join(', ')}, and launch automated 5-star review velocity.
                 </li>
                 <li>
-                  <strong>Days 6–14 — Deploy Clean Technical &amp; AI Foundation:</strong> Ship lean 100/100 Core Web Vitals{' '}
+                  <strong>Days 6–14: Deploy Clean Technical &amp; AI Foundation:</strong> Ship lean 100/100 Core Web Vitals{' '}
                   <Link href="/services/web-development">Next.js web architecture</Link>, connected LocalBusiness/GeoCircle/FAQPage JSON-LD schema, geo-EXIF photography, and 100%-parity <code>llms.txt</code> indexing.
                 </li>
                 <li>
-                  <strong>Days 15–30 — Compound Local Authority &amp; Track ROI:</strong> Publish authentic regional guides, align high-intent search campaigns, and review live answered calls, Map Pack grid lifts, and AI citations—strictly month-to-month.
+                  <strong>Days 15–30: Compound Local Authority &amp; Track ROI:</strong> Publish authentic regional guides, align high-intent search campaigns, and review live answered calls, Map Pack grid lifts, and AI citations: strictly month-to-month.
                 </li>
               </ol>
 

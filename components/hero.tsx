@@ -1,7 +1,7 @@
 import { GeoPicture } from '@/components/geo-picture'
 
 const heroProof = [
-  { value: 'From $499/mo', label: 'Month-to-month · Zero lock-in' },
+  { value: 'From $499/mo', label: 'Month\u2011to\u2011month · Zero\u00A0lock\u2011in' },
   { value: '< 60 sec', label: '24/7 bilingual call & SMS rescue' },
   { value: '5.0 ★ Google', label: '17+ yrs NJ & FL proven ROI' },
 ]
@@ -18,16 +18,16 @@ export function Hero() {
             ATLANTIC HIGHLANDS, NJ · DELRAY BEACH, FL · EST. 2009
           </p>
 
-          <h1 className="mt-3 text-balance text-[2.15rem] font-extrabold leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-[3.85rem]">
-            Local SEO, AI Search &amp; 24/7 Phone Answering—
+          <h1 className="mt-2.5 text-balance text-[2rem] font-extrabold leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-[3.85rem]">
+            Local SEO, AI Search &amp; 24/7 Phone Answering,{' '}
             <span className="lh-serif-accent text-[#e8b84b]">Without</span> $5K Retainers.
           </h1>
 
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/92 sm:text-lg">
-            Built for <strong className="text-white">local service businesses, clinics, and firms</strong> tired of slow websites, missed after-hours calls, and bloated agency retainers. We put you on Google Maps, ChatGPT, and a 24/7 bilingual AI phone desk—with <strong className="text-white">100% ownership</strong>.
+          <p className="mt-3.5 max-w-2xl text-base leading-relaxed text-white/92 sm:mt-4 sm:text-lg">
+            Built for <strong className="text-white">local service businesses, clinics, and firms</strong> tired of slow websites, missed after-hours calls, and bloated agency retainers. We put you on Google Maps, ChatGPT, and a 24/7 bilingual AI phone desk with <strong className="text-white">100% ownership</strong>.
           </p>
 
-          <div className="mt-6 flex flex-col gap-2 sm:mt-8 sm:flex-row sm:items-center sm:gap-6">
+          <div className="mt-5 flex flex-col gap-1.5 sm:mt-8 sm:flex-row sm:items-center sm:gap-6">
             <a href="#ai-audit" className="lh-btn-primary w-full sm:w-auto">
               Run Your Free Live Site &amp; AI Audit →
             </a>
@@ -40,16 +40,16 @@ export function Hero() {
           </div>
         </div>
 
-        <dl className="mt-8 grid grid-cols-1 gap-4 border-t border-white/20 pt-5 sm:mt-12 sm:grid-cols-3 sm:gap-8 sm:pt-6">
+        <dl className="mt-6 grid grid-cols-1 gap-2.5 border-t border-white/20 pt-4 sm:mt-11 sm:grid-cols-3 sm:gap-8 sm:pt-6">
           {heroProof.map((stat) => (
             <div
               key={stat.label}
-              className="flex items-baseline justify-between gap-4 border-b border-white/10 pb-3 last:border-b-0 last:pb-0 sm:block sm:border-b-0 sm:pb-0"
+              className="flex items-baseline justify-between gap-3 border-b border-white/10 pb-2 last:border-b-0 last:pb-0 sm:block sm:border-b-0 sm:pb-0"
             >
-              <dt className="text-xl font-extrabold tracking-tight text-white sm:text-2xl">
+              <dt className="shrink-0 whitespace-nowrap text-lg font-extrabold tracking-tight text-white sm:text-2xl">
                 {stat.value}
               </dt>
-              <dd className="font-mono text-xs text-white/78 sm:mt-1">
+              <dd className="text-right font-mono text-[0.72rem] text-white/78 sm:mt-1 sm:text-left sm:text-xs">
                 {stat.label}
               </dd>
             </div>

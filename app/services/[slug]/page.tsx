@@ -164,7 +164,7 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
                   <Link href="/services/ai-voice-receptionist">24/7 Bilingual AI Voice Receptionist &amp; 60-Second SMS Rescue</Link> so high-intent local inquiries book onto your calendar instead of disappearing into voicemail.
                 </li>
                 <li>
-                  <strong>Hyper-Local Monmouth County &amp; South Florida Reach:</strong> Headquartered at 66 West Washington Ave in Atlantic Highlands, NJ 07716 with our Delray Beach, FL hub, we tie every scope strictly to Cost Per Lead and closed revenue—month-to-month with zero lock-in.
+                  <strong>Hyper-Local Monmouth County &amp; South Florida Reach:</strong> Headquartered at 66 West Washington Ave in Atlantic Highlands, NJ 07716 with our Delray Beach, FL hub, we tie every scope strictly to Cost Per Lead and closed revenue: month-to-month with zero lock-in.
                 </li>
               </ul>
 
@@ -248,10 +248,10 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
                       className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]"
                     >
                       <img
-                        src={postImg.publicPath}
+                        src={postImg.smallWebpPath}
                         alt={postImg.alt}
-                        width={1280}
-                        height={720}
+                        width={640}
+                        height={360}
                         loading="lazy"
                         decoding="async"
                         className="h-full w-full object-cover"

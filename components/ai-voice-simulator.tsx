@@ -34,7 +34,7 @@ const SCENARIOS: Record<ScenarioKey, Scenario> = {
       {
         speaker: 'ai',
         time: '00:02',
-        text: 'Thank you for calling Jersey Shore Roofing & Exterior in Monmouth County. This is Maya—how can I help you this evening?',
+        text: 'Thank you for calling Jersey Shore Roofing & Exterior in Monmouth County. This is Maya: how can I help you this evening?',
       },
       {
         speaker: 'caller',
@@ -54,7 +54,7 @@ const SCENARIOS: Record<ScenarioKey, Scenario> = {
       {
         speaker: 'ai',
         time: '00:31',
-        text: 'Got it—I have an 8:30 AM urgent inspection window open tomorrow. I am booking that under your phone number and texting your confirmation link right now.',
+        text: 'Got it: I have an 8:30 AM urgent inspection window open tomorrow. I am booking that under your phone number and texting your confirmation link right now.',
       },
       {
         speaker: 'system',
@@ -67,7 +67,7 @@ const SCENARIOS: Record<ScenarioKey, Scenario> = {
     title: 'Bilingual Spanish Call Intake (No Menu Trees)',
     badge: 'BILINGUAL EN/ES // AUTO-DETECT',
     summary:
-      'A Spanish-speaking caller in Long Branch (07740) or Delray Beach (33445) calls during lunch rush. Zero robotic "Press 2 for Español"—the receptionist switches smoothly to natural Spanish and books the consult.',
+      'A Spanish-speaking caller in Long Branch (07740) or Delray Beach (33445) calls during lunch rush. Zero robotic "Press 2 for Español": the receptionist switches smoothly to natural Spanish and books the consult.',
     metrics: [
       { label: 'Language Switch', value: 'Automatic (< 1 sec)' },
       { label: 'Fluency', value: 'Native EN / ES' },
@@ -120,7 +120,7 @@ const SCENARIOS: Record<ScenarioKey, Scenario> = {
       {
         speaker: 'system',
         time: '00:00',
-        text: 'Website / Google Ads Lead Form Submitted → "HVAC AC Replacement Estimate — Red Bank 07701". Outbound AI workflow triggered automatically.',
+        text: 'Website / Google Ads Lead Form Submitted → "HVAC AC Replacement Estimate: Red Bank 07701". Outbound AI workflow triggered automatically.',
       },
       {
         speaker: 'ai',
@@ -130,7 +130,7 @@ const SCENARIOS: Record<ScenarioKey, Scenario> = {
       {
         speaker: 'caller',
         time: '00:26',
-        text: 'Wow, that was fast—yes, our central air compressor died yesterday and we want two options before the weekend.',
+        text: 'Wow, that was fast: yes, our central air compressor died yesterday and we want two options before the weekend.',
       },
       {
         speaker: 'ai',

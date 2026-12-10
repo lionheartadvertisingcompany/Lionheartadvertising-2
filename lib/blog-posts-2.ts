@@ -16,7 +16,7 @@ export const blogPostsPart2: BlogPost[] = [
     datePublished: '2026-12-01',
     dateDisplay: 'December 1, 2026',
     readingTime: '8 min read',
-    author: 'Lion Heart Strategy Team — Atlantic Highlands, NJ',
+    author: 'Lion Heart Strategy Team: Atlantic Highlands, NJ',
     excerpt:
       'Stop dropping isolated SEO plugin snippets onto your site. Here is how connected JSON-LD entity graphs and clean llms.txt files eliminate AI hallucinations about your business.',
     directAnswer:
@@ -26,7 +26,7 @@ export const blogPostsPart2: BlogPost[] = [
         heading: 'Why Isolated WordPress SEO Plugin Schema Fails Modern AI Engines',
         paragraphs: [
           'Open the raw HTML source of most local business websites built on WordPress plugins and you will find a tangled mess: one plugin injects a half-finished Organization block with an outdated phone number, a second plugin drops a disconnected FAQ block, and nowhere does the markup explain which towns the business actually serves, what services start at, or how its Google Business Profile links back to the domain.',
-          'When Googlebot, Bingbot, OAI-SearchBot, or PerplexityBot crawls ambiguous markup, the model guesses—or quietly recommends a competitor whose entity facts are crystal clear. That is why we see local Monmouth County businesses lose ChatGPT recommendations to agencies twenty miles away purely because their technical entity graph is broken.',
+          'When Googlebot, Bingbot, OAI-SearchBot, or PerplexityBot crawls ambiguous markup, the model guesses: or quietly recommends a competitor whose entity facts are crystal clear. That is why we see local Monmouth County businesses lose ChatGPT recommendations to agencies twenty miles away purely because their technical entity graph is broken.',
         ],
       },
       {
@@ -38,7 +38,7 @@ export const blogPostsPart2: BlogPost[] = [
           'AdvertisingAgency / LocalBusiness + GeoCircle: Declare your exact street address, WGS-84 latitude/longitude, verified phone number, operating hours, Google Maps CID URL inside hasMap and sameAs, and a GeoCircle defining your exact service radius in meters (e.g., 32,187 meters = 20-mile Monmouth County circumference).',
           'Service + Offer Nodes Linked to Provider @id: Spell out exact commercial services and transparent starting prices ($499/mo, $995/mo) with USD currency so Google and AI comparison engines surface accurate pricing instead of hallucinating.',
           'Geo-Anchored ImageObject Schema: Tie every hero and featured JPEG image to explicit width, height, caption, keywords, and contentLocation GeoCoordinates matching the exact EXIF/XMP metadata embedded inside the image file itself.',
-          '1:1 Visible FAQPage & BreadcrumbList Schema: Every Question and Answer inside FAQPage JSON-LD must appear verbatim in visible page HTML—passing Google Search Console Rich Results validation with zero hidden-content violations.',
+          '1:1 Visible FAQPage & BreadcrumbList Schema: Every Question and Answer inside FAQPage JSON-LD must appear verbatim in visible page HTML: passing Google Search Console Rich Results validation with zero hidden-content violations.',
         ],
       },
       {
@@ -61,7 +61,7 @@ export const blogPostsPart2: BlogPost[] = [
       {
         question: 'Does Google officially require llms.txt right now?',
         answer:
-          'Google does not require llms.txt for traditional web search rankings, but OpenAI, Perplexity, Anthropic, and modern developer/AI browsing agents increasingly check /llms.txt for concise, accurate entity summaries—and publishing it takes zero crawl overhead while strengthening AIO hygiene.',
+          'Google does not require llms.txt for traditional web search rankings, but OpenAI, Perplexity, Anthropic, and modern developer/AI browsing agents increasingly check /llms.txt for concise, accurate entity summaries: and publishing it takes zero crawl overhead while strengthening AIO hygiene.',
       },
       {
         question: 'What is GeoCircle schema and why does it help local service areas?',
@@ -98,18 +98,18 @@ export const blogPostsPart2: BlogPost[] = [
     datePublished: '2026-11-29',
     dateDisplay: 'November 29, 2026',
     readingTime: '7 min read',
-    author: 'Lion Heart Strategy Team — Atlantic Highlands, NJ',
+    author: 'Lion Heart Strategy Team: Atlantic Highlands, NJ',
     excerpt:
       'Before spending another dollar on Google Ads, pull your phone carrier logs. Here is the brutally honest revenue math hiding inside your unanswered voicemail box.',
     directAnswer:
-      'Carrier studies consistently show that local service businesses miss 30% to 45% of inbound phone calls during busy job hours, lunch rushes, and evenings—and 85% of first-time callers who reach voicemail never leave a message and immediately call the next business on Google Maps. Even 8 missed calls per week at a $1,800 average job value and 30% close rate leaks over $224,000 in annual revenue, which a $499/month 24/7 AI Voice Receptionist plugs in 5 days.',
+      'Carrier studies consistently show that local service businesses miss 30% to 45% of inbound phone calls during busy job hours, lunch rushes, and evenings: and 85% of first-time callers who reach voicemail never leave a message and immediately call the next business on Google Maps. Even 8 missed calls per week at a $1,800 average job value and 30% close rate leaks over $224,000 in annual revenue, which a $499/month 24/7 AI Voice Receptionist plugs in 5 days.',
     sections: [
       {
         heading: 'The Most Expensive Hole in Your Marketing Funnel Isn’t Your Ad Copy',
         paragraphs: [
-          'Ask a roofing contractor in Middletown, an HVAC owner off Route 36 in Highlands, a dental office director in Red Bank, or a remodeling company in Delray Beach how many customer calls they missed last week. Nearly every owner guesses "maybe two or three." Then we pull the actual carrier call log together—and the real number is almost always between 30% and 45% of every inbound ring.',
+          'Ask a roofing contractor in Middletown, an HVAC owner off Route 36 in Highlands, a dental office director in Red Bank, or a remodeling company in Delray Beach how many customer calls they missed last week. Nearly every owner guesses "maybe two or three." Then we pull the actual carrier call log together: and the real number is almost always between 30% and 45% of every inbound ring.',
           'Think about when real local customers actually have time to pick up the phone. Homeowners notice a leaking roof flashing at 7:15 PM during a coastal storm. Commuters call a contractor or medical office at 6:30 PM walking off the Seastreak Ferry in Atlantic Highlands or sitting at home Saturday morning. Meanwhile, your crew is on a ladder at 11:30 AM or your office manager stepped away for twenty minutes.',
-          'You already paid dearly in SEO, Google Maps reputation, and paid search clicks to earn that ring—only to hand a ready-to-buy customer straight to whichever competitor picks up on ring two.',
+          'You already paid dearly in SEO, Google Maps reputation, and paid search clicks to earn that ring: only to hand a ready-to-buy customer straight to whichever competitor picks up on ring two.',
         ],
       },
       {
@@ -140,10 +140,10 @@ export const blogPostsPart2: BlogPost[] = [
           'Modern conversational AI voice receptionists sound remarkably natural, keep your exact existing 732 or 561 phone number via conditional call forwarding (busy, no-answer after 3 rings, or after-hours), and know your real business inside out:',
         ],
         bullets: [
-          'Answers in Under 2 Rings — 24/7/365: Handles simultaneous overflow calls during storms, lunch rushes, evenings, weekends, and holidays with zero hold music.',
+          'Answers in Under 2 Rings: 24/7/365: Handles simultaneous overflow calls during storms, lunch rushes, evenings, weekends, and holidays with zero hold music.',
           'Qualifies Scope & Books Live Into Your Calendar: Captures full name, address, ZIP code, service urgency, and books estimate windows directly into your calendar while texting you a crisp structured summary.',
           'Paired With Under-60-Second Missed-Call SMS Rescue: Even if a caller hangs up mid-ring, a warm personalized text goes out within 60 seconds so the conversation continues right on their screen.',
-          'Costs $499/Month Total (With GBP & 5-Star Reviews Included): Compare $5,988/year against $48,000+ for a single daytime-only receptionist—month-to-month with zero lock-in.',
+          'Costs $499/Month Total (With GBP & 5-Star Reviews Included): Compare $5,988/year against $48,000+ for a single daytime-only receptionist: month-to-month with zero lock-in.',
         ],
         callout:
           'Test Your Own Numbers Live: Use our interactive Missed-Call Revenue Leak Calculator on the AI Voice Receptionist service page to plug in your real average job value and close rate.',
@@ -153,7 +153,7 @@ export const blogPostsPart2: BlogPost[] = [
       {
         question: 'Do we have to port or change our existing business phone number?',
         answer:
-          'No. You keep your exact existing phone number. We configure clean conditional forwarding (busy / unanswered after 3 rings / after-hours schedule) so your office answers normally whenever available and AI seamlessly catches every call you cannot grab.',
+          'No. You keep your exact existing phone number. We configure clean conditional forwarding (busy / unanswered after 3 rings / after-hours schedule) so your office answers normally whenever available and AI cleanly catches every call you cannot grab.',
       },
       {
         question: 'Can callers tell immediately or get frustrated like old automated phone trees?',
@@ -190,7 +190,7 @@ export const blogPostsPart2: BlogPost[] = [
     datePublished: '2026-11-26',
     dateDisplay: 'November 26, 2026',
     readingTime: '7 min read',
-    author: 'Lion Heart Strategy Team — Atlantic Highlands, NJ',
+    author: 'Lion Heart Strategy Team: Atlantic Highlands, NJ',
     excerpt:
       'Why native English/Spanish voice detection paired with instant under-60-second SMS follow-up is the highest-ROI conversion upgrade across NJ and South Florida.',
     directAnswer:
@@ -200,20 +200,20 @@ export const blogPostsPart2: BlogPost[] = [
         heading: 'Why Speed-to-Lead Under 60 Seconds Changes Everything',
         paragraphs: [
           'Harvard Business Review and MIT lead-response research proved years ago that businesses responding to a new inquiry within five minutes are vastly more likely to qualify that buyer than businesses calling back thirty minutes later. In 2026, five minutes already feels slow to a local consumer holding a smartphone.',
-          'When someone dials your company from Google Maps while standing in a flooded basement in Long Branch, researching dental appointments in Red Bank, or looking for storm repair in Delray Beach, their intent peaks for roughly ninety seconds. Whoever answers warmly—or texts them back within sixty seconds—locks down the appointment and ends their search right there.',
+          'When someone dials your company from Google Maps while standing in a flooded basement in Long Branch, researching dental appointments in Red Bank, or looking for storm repair in Delray Beach, their intent peaks for roughly ninety seconds. Whoever answers warmly, or texts them back within sixty seconds, locks down the appointment and ends their search right there.',
         ],
       },
       {
         heading: 'How Native English & Spanish Fluency Expands Your Market Overnight',
         paragraphs: [
-          'Look closely at vibrant communities throughout Monmouth County—Long Branch, Asbury Park, Red Bank, Keyport, Eatontown, Freehold—and across Palm Beach and Broward Counties in South Florida. Millions of local homeowners, families, and small business buyers speak Spanish comfortably at home and strongly prefer handling medical, legal, home-service, and hospitality bookings in their native language.',
-          'Hiring dedicated bilingual receptionists covering day shifts, evenings, and weekends costs well over $100,000 a year in payroll. Our 24/7 AI Voice Receptionist detects English or Spanish seamlessly from the caller’s very first words—with zero clunky "Oprima dos para español" prompts—qualifies the inquiry naturally, books the slot, and sends your team an instant English summary (plus the original transcript) via SMS and email.',
+          'Look closely at vibrant communities throughout Monmouth County, Long Branch, Asbury Park, Red Bank, Keyport, Eatontown, Freehold, and across Palm Beach and Broward Counties in South Florida. Millions of local homeowners, families, and small business buyers speak Spanish comfortably at home and strongly prefer handling medical, legal, home-service, and hospitality bookings in their native language.',
+          'Hiring dedicated bilingual receptionists covering day shifts, evenings, and weekends costs well over $100,000 a year in payroll. Our 24/7 AI Voice Receptionist detects English or Spanish cleanly from the caller’s very first words, with zero clunky "Oprima dos para español" prompts, qualifies the inquiry naturally, books the slot, and sends your team an instant English summary (plus the original transcript) via SMS and email.',
         ],
       },
       {
         heading: 'What Happens During an Under-60-Second Missed-Call SMS Rescue?',
         paragraphs: [
-          'Even with instant AI call pickup on ring two, roughly 15% to 20% of mobile callers hang up while dialing or prefer texting while commuting on the Garden State Parkway or sitting at work. That is where Layer 2—our A2P 10DLC-compliant Missed-Call Text-Back—turns abandoned rings into booked jobs:',
+          'Even with instant AI call pickup on ring two, roughly 15% to 20% of mobile callers hang up while dialing or prefer texting while commuting on the Garden State Parkway or sitting at work. That is where Layer 2, our A2P 10DLC-compliant Missed-Call Text-Back, turns abandoned rings into booked jobs:',
         ],
         bullets: [
           'Second 0–30: Carrier detects an unanswered or dropped call on your business number.',
@@ -225,7 +225,7 @@ export const blogPostsPart2: BlogPost[] = [
       {
         heading: 'Staying 100% A2P 10DLC & Privacy Compliant Without Headaches',
         paragraphs: [
-          'Carrier SMS filtering has gotten strict—sending unverified automated texts gets numbers blocked fast. Every Lion Heart $499/mo AI Voice & Local Map Pack Rescue deployment handles proper A2P 10DLC campaign registration, clear opt-out ("Reply STOP") support, and clean privacy disclosures on your website so every rescue text lands cleanly in your prospect’s inbox.',
+          'Carrier SMS filtering has gotten strict: sending unverified automated texts gets numbers blocked fast. Every Lion Heart $499/mo AI Voice & Local Map Pack Rescue deployment handles proper A2P 10DLC campaign registration, clear opt-out ("Reply STOP") support, and clean privacy disclosures on your website so every rescue text lands cleanly in your prospect’s inbox.',
         ],
       },
     ],
@@ -233,7 +233,7 @@ export const blogPostsPart2: BlogPost[] = [
       {
         question: 'Does missed-call SMS text-back work if a caller dials from a landline?',
         answer:
-          'Our carrier lookup automatically detects mobile vs. landline numbers—sending instant SMS rescue texts only to mobile handsets while logging landline calls for instant AI voice callback or office follow-up.',
+          'Our carrier lookup automatically detects mobile vs. landline numbers: sending instant SMS rescue texts only to mobile handsets while logging landline calls for instant AI voice callback or office follow-up.',
       },
       {
         question: 'Can we customize the exact SMS wording and booking calendar rules?',
@@ -261,7 +261,7 @@ export const blogPostsPart2: BlogPost[] = [
     title: 'Next.js vs. WordPress in 2026: Core Web Vitals, Security & Text-to-HTML Ratios',
     metaTitle: 'Next.js vs WordPress SEO & Core Web Vitals 2026 | Lion Heart',
     metaDesc:
-      'Why WordPress page builders fail Semrush text-to-HTML audits and mobile Core Web Vitals—and how lean Next.js architecture wins Google & AI search.',
+      'Why WordPress page builders fail Semrush text-to-HTML audits and mobile Core Web Vitals: and how lean Next.js architecture wins Google & AI search.',
     category: 'Web Design & CRO',
     serviceSlug: 'web-development',
     serviceLabel: 'Web Development & CRO',
@@ -270,7 +270,7 @@ export const blogPostsPart2: BlogPost[] = [
     datePublished: '2026-11-24',
     dateDisplay: 'November 24, 2026',
     readingTime: '8 min read',
-    author: 'Lion Heart Strategy Team — Atlantic Highlands, NJ',
+    author: 'Lion Heart Strategy Team: Atlantic Highlands, NJ',
     excerpt:
       'Run Semrush Site Audit on a typical agency WordPress site and watch the warnings light up red. Here is why modern Next.js wins on speed, security, and crawl efficiency.',
     directAnswer:
@@ -279,7 +279,7 @@ export const blogPostsPart2: BlogPost[] = [
       {
         heading: 'What Actually Breaks Under the Hood of Most Agency WordPress Sites',
         paragraphs: [
-          'For fifteen years, WordPress was the default answer for small business websites—and to be fair, raw WordPress paired with disciplined custom themes can still work decently. The problem is that 90% of local agencies do not write custom code; they stack Elementor, Divi, or WPBakery on top of thirty third-party plugins, heavy sliders, pop-up scripts, and bloated CSS bundles on cheap shared hosting.',
+          'For fifteen years, WordPress was the default answer for small business websites: and to be fair, raw WordPress paired with disciplined custom themes can still work decently. The problem is that 90% of local agencies do not write custom code; they stack Elementor, Divi, or WPBakery on top of thirty third-party plugins, heavy sliders, pop-up scripts, and bloated CSS bundles on cheap shared hosting.',
           'The result shows up immediately when you run Google PageSpeed Insights, Semrush Site Audit, or Ahrefs Site Audit: 4.5-second mobile load times, layout shifts jumping while fonts load, hundreds of kilobytes of unused JavaScript, raw text-to-HTML ratios sinking to 6% or 8%, and constant security patching bills just to keep hackers out of wp-admin.',
         ],
       },
@@ -310,7 +310,7 @@ export const blogPostsPart2: BlogPost[] = [
       {
         heading: 'Migrating Off WordPress Without Losing a Single Ranking or Backlink',
         paragraphs: [
-          'The single biggest fear established businesses have about leaving WordPress is losing existing Google traffic. Done carelessly, a migration will tank rankings—look at how many sites launch without 301 redirects for legacy blog slugs and watch thousands of GSC impressions slam into 404 errors.',
+          'The single biggest fear established businesses have about leaving WordPress is losing existing Google traffic. Done carelessly, a migration will tank rankings: look at how many sites launch without 301 redirects for legacy blog slugs and watch thousands of GSC impressions slam into 404 errors.',
           'Our migration checklist exports every live URL from Google Search Console, Bing Webmaster Tools, and Ahrefs first, maps 100% of legacy paths via permanent 301 redirects in next.config.mjs, preserves or upgrades high-impression articles, and pushes the clean XML sitemap immediately via GSC and IndexNow.',
         ],
       },
@@ -319,17 +319,17 @@ export const blogPostsPart2: BlogPost[] = [
       {
         question: 'Can non-technical staff still update content easily on a Next.js website?',
         answer:
-          'Yes. Content can be structured cleanly in modular files or connected to a headless CMS so updates publish globally in under sixty seconds—without risking a single plugin update crashing your site.',
+          'Yes. Content can be structured cleanly in modular files or connected to a headless CMS so updates publish globally in under sixty seconds: without risking a single plugin update crashing your site.',
       },
       {
         question: 'Will switching from WordPress to Next.js immediately improve Google rankings?',
         answer:
-          'Upgrading Core Web Vitals from failing to passing, lifting text-to-HTML ratios cleanly above 15%, fixing broken schema/canonicals, and improving mobile conversion UX removes major technical drag—typically producing faster crawl frequency, stronger rankings, and immediate conversion rate gains.',
+          'Upgrading Core Web Vitals from failing to passing, lifting text-to-HTML ratios cleanly above 15%, fixing broken schema/canonicals, and improving mobile conversion UX removes major technical drag: typically producing faster crawl frequency, stronger rankings, and immediate conversion rate gains.',
       },
       {
         question: 'What is a healthy target text-to-HTML ratio for Semrush and Ahrefs?',
         answer:
-          'Semrush triggers a warning below 10%. Aiming for 15% to 35% on service, location, and blog pages ensures zero warnings and effortless parsing for both Googlebot and AI search models.',
+          'Semrush triggers a warning below 10%. Aiming for 15% to 35% on service, location, and blog pages ensures zero warnings and friction-free parsing for both Googlebot and AI search models.',
       },
     ],
     relatedBlogSlugs: [
@@ -356,17 +356,17 @@ export const blogPostsPart2: BlogPost[] = [
     datePublished: '2026-11-22',
     dateDisplay: 'November 22, 2026',
     readingTime: '7 min read',
-    author: 'Lion Heart Strategy Team — Atlantic Highlands, NJ',
+    author: 'Lion Heart Strategy Team: Atlantic Highlands, NJ',
     excerpt:
-      'Desktop wireframes fool agencies every day. Here is how real homeowners and buyers experience your website on a 390px phone screen—and 12 fixes that lift conversions immediately.',
+      'Desktop wireframes fool agencies every day. Here is how real homeowners and buyers experience your website on a 390px phone screen: and 12 fixes that lift conversions immediately.',
     directAnswer:
       'Because over 74% of local service searches occur on smartphones, high-converting landing pages prioritize instant mobile clarity: sub-1.5-second LCP hero loading, a crystal-clear service + local town H1 visible without scrolling, a thumb-reachable sticky Call + Audit dock with 48px+ tap targets, transparent starting pricing, verifiable local proof, scannable native FAQ accordions, and a short 3-to-4-field quote form.',
     sections: [
       {
         heading: 'Why Designing on a 27-Inch Studio Monitor Ruins Local Mobile Conversions',
         paragraphs: [
-          'Sit in a creative review at almost any traditional agency and everyone stares admiringly at a giant 27-inch desktop display filled with full-screen stock video loops, microscopic gray typography, and clever abstract headlines like "Reimagining Coastal Excellence."',
-          'Meanwhile, three out of four real buyers across Shrewsbury, Eatontown, Middletown, Red Bank, and Delray Beach are viewing that exact site on a 6-inch iPhone screen with one thumb while standing in a driveway or waiting in line for coffee. If your headline does not confirm what you do and where you operate in three seconds—and make tapping your phone number effortless—they bounce straight back to Google.',
+          'Sit in a creative review at almost any traditional agency and everyone stares admiringly at a giant 27-inch desktop display filled with full-screen stock video loops, microscopic gray typography, and clever abstract headlines like "Rebuilding Coastal Excellence."',
+          'Meanwhile, three out of four real buyers across Shrewsbury, Eatontown, Middletown, Red Bank, and Delray Beach are viewing that exact site on a 6-inch iPhone screen with one thumb while standing in a driveway or waiting in line for coffee. If your headline does not confirm what you do and where you operate in three seconds, and make tapping your phone number friction-free, they bounce straight back to Google.',
         ],
       },
       {
@@ -392,7 +392,7 @@ export const blogPostsPart2: BlogPost[] = [
       {
         heading: 'Small UX Refinements Compound Dramatically Across Paid & Organic Traffic',
         paragraphs: [
-          'Think about the simple math of Conversion Rate Optimization (CRO): lifting a landing page from a 2.5% visitor-to-lead rate to 5.0% produces the exact same revenue gain as doubling your entire Google Ads and SEO traffic—at zero extra media cost. And because cleaner mobile UX directly lowers bounce rates and satisfies Core Web Vitals, Google rewards those pages with stronger organic visibility too.',
+          'Think about the simple math of Conversion Rate Optimization (CRO): lifting a landing page from a 2.5% visitor-to-lead rate to 5.0% produces the exact same revenue gain as doubling your entire Google Ads and SEO traffic: at zero extra media cost. And because cleaner mobile UX directly lowers bounce rates and satisfies Core Web Vitals, Google rewards those pages with stronger organic visibility too.',
         ],
       },
     ],
@@ -405,7 +405,7 @@ export const blogPostsPart2: BlogPost[] = [
       {
         question: 'Should local landing pages include a sticky click-to-call button on mobile?',
         answer:
-          'Yes—provided it is sleek, compact, respects bottom footer clearance, and pairs Call with a secondary low-pressure option (like Free Audit or Request Quote) for buyers who are currently at work and cannot talk aloud.',
+          'Yes: provided it is sleek, compact, respects bottom footer clearance, and pairs Call with a secondary low-pressure option (like Free Audit or Request Quote) for buyers who are currently at work and cannot talk aloud.',
       },
       {
         question: 'Why do native HTML5 <details> FAQs beat heavy JavaScript accordions?',

@@ -23,7 +23,7 @@ const steps = [
   {
     num: '03',
     title: 'Hard Commercial KPIs (CPL, CAC & Call Capture)',
-    desc: 'We anchor accountability strictly on Cost Per Qualified Lead, booked phone calls, Customer Acquisition Cost, and verified AI citations—never empty vanity impressions.',
+    desc: 'We anchor accountability strictly on Cost Per Qualified Lead, booked phone calls, Customer Acquisition Cost, and verified AI citations: never empty vanity impressions.',
   },
   {
     num: '04',
@@ -38,7 +38,7 @@ const steps = [
   {
     num: '06',
     title: 'Closed-Loop 30-Day ROI Reviews',
-    desc: 'Every month we inspect live call logs, Map Pack geogrids, GSC/Bing indexing, and closed revenue—earning your renewal month-to-month with zero lock-in contracts.',
+    desc: 'Every month we inspect live call logs, Map Pack geogrids, GSC/Bing indexing, and closed revenue: earning your renewal month-to-month with zero lock-in contracts.',
   },
 ]
 
@@ -46,7 +46,7 @@ const agencyFaqs = [
   {
     question: 'How long has Lion Heart Advertising been in business?',
     answer:
-      'Lion Heart Advertising was founded on July 18, 2009—bringing over 17 years of proven agency execution and 50+ years of collective senior marketing, direct-response, and engineering experience across New Jersey and Florida.',
+      'Lion Heart Advertising was founded on July 18, 2009: bringing over 17 years of proven agency execution and 50+ years of collective senior marketing, direct-response, and engineering experience across New Jersey and Florida.',
   },
   {
     question: 'Where are your physical offices located?',
@@ -64,7 +64,7 @@ export const metadata = buildPageMetadata({
   path: '/agency',
   title: 'About Lion Heart Advertising | Atlantic Highlands NJ',
   description:
-    'Founded in 2009—Lion Heart Advertising in Atlantic Highlands, NJ & Delray Beach, FL delivers SEO, AEO, GEO & 24/7 AI Voice with zero lock-in.',
+    'Founded in 2009: Lion Heart Advertising in Atlantic Highlands, NJ & Delray Beach, FL delivers SEO, AEO, GEO & 24/7 AI Voice with zero lock-in.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
@@ -117,7 +117,7 @@ export default function AgencyPage() {
           ]}
           eyebrow="FOUNDED 2009 // ATLANTIC HIGHLANDS, NJ & DELRAY BEACH, FL"
           title="17+ Years of Direct-Response Discipline Meets Autonomous AI"
-          lead="We built Lion Heart Advertising across kitchen tables, job-site trailers, clinics, and boardrooms—and tore up the bloated $5,000/month retainer model for good."
+          lead="We built Lion Heart Advertising across kitchen tables, job-site trailers, clinics, and boardrooms: and tore up the bloated $5,000/month retainer model for good."
           primaryCta={{ label: 'Book a 15-Min Strategy Call ↗', href: '/contact' }}
           secondaryCta={{ label: 'Inspect Client Case Studies', href: '/showcase' }}
         />
@@ -132,7 +132,7 @@ export default function AgencyPage() {
                   We operate our New Jersey headquarters at <strong>66 West Washington Ave in Atlantic Highlands, NJ 07716</strong>, right off Route 36 near First Avenue and the Seastreak Ferry, alongside our Florida hub at <strong>2235 Spring Harbor Drive in Delray Beach, FL 33445</strong> and our Newark metro office. Over 17+ years in business and 50+ years of collective senior experience, watching traditional agencies lock local owners into $5,000 to $15,000 monthly contracts for repetitive busywork convinced us to engineer a far cleaner model.
                 </p>
                 <p>
-                  Today, we automate 100% of the repetitive technical stack—On-Page SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AI Optimization (AIO), 100/100 Core Web Vitals Next.js builds, and 24/7 bilingual AI Voice + under-60-second missed-call text-back—keeping monthly pricing transparent at $499 to $995/mo with zero lock-in contracts and 100% client ownership.
+                  Today, we automate 100% of the repetitive technical stack: On-Page SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AI Optimization (AIO), 100/100 Core Web Vitals Next.js builds, and 24/7 bilingual AI Voice + under-60-second missed-call text-back: keeping monthly pricing transparent at $499 to $995/mo with zero lock-in contracts and 100% client ownership.
                 </p>
                 <p>
                   Whether you serve neighbors in{' '}
@@ -146,7 +146,7 @@ export default function AgencyPage() {
                 </p>
                 <h3>Why Human Senior Accountability Still Matters in an AI-First Era</h3>
                 <p>
-                  Automation is extraordinary at speed, consistency, structured data hygiene, 24/7 call pickup, and instant SMS rescue—and terrible at genuine local judgment, positioning courage, and real relationships. Every Lion Heart client gets both halves working in lockstep: clean Next.js and AI engineering that passes Google Search Console, Bing Webmaster Tools, Semrush, and Ahrefs cleanly, guided by experienced New Jersey and Florida marketing veterans who explain every single KPI in plain English, protect your margins, and hand you 100% ownership of every domain, codebase, and customer record we build. Ready to compare your current marketing spend against real month-to-month accountability? Call <a href="tel:7327574841">(732) 757-4841</a> or stop by our Atlantic Highlands headquarters anytime.
+                  Automation is extraordinary at speed, consistency, structured data hygiene, 24/7 call pickup, and instant SMS rescue: and terrible at genuine local judgment, positioning courage, and real relationships. Every Lion Heart client gets both halves working in lockstep: clean Next.js and AI engineering that passes Google Search Console, Bing Webmaster Tools, Semrush, and Ahrefs cleanly, guided by experienced New Jersey and Florida marketing veterans who explain every single KPI in plain English, protect your margins, and hand you 100% ownership of every domain, codebase, and customer record we build. Ready to compare your current marketing spend against real month-to-month accountability? Call <a href="tel:7327574841">(732) 757-4841</a> or stop by our Atlantic Highlands headquarters anytime.
                 </p>
               </article>
 

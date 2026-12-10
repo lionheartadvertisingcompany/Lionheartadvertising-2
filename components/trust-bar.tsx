@@ -1,10 +1,10 @@
 const engines = [
-  'Google Search & Maps',
-  'Google AI Overviews',
-  'ChatGPT Search',
-  'Perplexity AI',
-  'Google Gemini',
-  '24/7 Bilingual AI Voice',
+  'Google Maps',
+  'AI Overviews',
+  'ChatGPT',
+  'Perplexity',
+  'Gemini',
+  '24/7 AI Voice',
 ]
 
 export function TrustBar() {
@@ -18,11 +18,11 @@ export function TrustBar() {
           <p className="shrink-0 font-mono text-xs font-bold uppercase tracking-widest text-[#7a631f]">
             Engineered to rank &amp; answer across
           </p>
-          <p className="text-sm font-semibold leading-relaxed text-[#071a2f]">
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm font-semibold leading-relaxed text-[#071a2f]">
             {engines.map((engine, idx) => (
-              <span key={engine}>
+              <span key={engine} className="inline-flex items-center gap-2 whitespace-nowrap">
                 {idx > 0 && (
-                  <span aria-hidden="true" className="mx-2 text-[#8c742b]">
+                  <span aria-hidden="true" className="text-[#8c742b]">
                     ·
                   </span>
                 )}

@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/services`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.95 },
     { url: `${baseUrl}/services/ai-voice-receptionist`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.95 },
     { url: `${baseUrl}/services/aeo-geo-ai-search`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.95 },
+    { url: `${baseUrl}/demos/ai-voice`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.92 },
     { url: `${baseUrl}/compare`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.92 },
     { url: `${baseUrl}/blog`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${baseUrl}/agency`, lastModified: lastMod, changeFrequency: 'monthly', priority: 0.85 },

@@ -174,7 +174,7 @@ export default function ShowcasePage() {
           ]}
           eyebrow="VERIFIED CLIENT PORTFOLIO // NEW JERSEY & FLORIDA"
           title="Real Turnarounds, Lower CPA & Measurable ROI"
-          lead="Vanity impression decks don’t pay payroll. Filter verified client engagements by channel—plus inspect our live 100/100 SEO, AEO, GEO & Next.js technical benchmarks."
+          lead="Vanity impression decks don’t pay payroll. Filter verified client engagements by channel: plus inspect our live 100/100 SEO, AEO, GEO & Next.js technical benchmarks."
           primaryCta={{ label: 'Run Your Own Live AI Audit ↗', href: '/#ai-audit' }}
           secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
         />
@@ -243,7 +243,7 @@ export default function ShowcasePage() {
               </p>
               <h3>1. Breaking Out of the 2-Mile Local Map Pack Trap (AASTRO Roofing)</h3>
               <p>
-                Home-service contractors—whether roofing crews in Palm Beach County or HVAC, remodeling, and plumbing companies radiating out from <Link href="/locations/atlantic-highlands-nj">Atlantic Highlands</Link> and <Link href="/locations/middletown-nj">Middletown, NJ</Link>—routinely get stuck ranking only within two miles of their office street address. By rebuilding local geo-radius signals, aligning landing pages tightly to commercial buyer intent, and eliminating wasteful paid-search keyword bleed, we expanded organic rankings by 300% while cutting paid Cost Per Acquisition by more than $50 per conversion.
+                Home-service contractors: whether roofing crews in Palm Beach County or HVAC, remodeling, and plumbing companies radiating out from <Link href="/locations/atlantic-highlands-nj">Atlantic Highlands</Link> and <Link href="/locations/middletown-nj">Middletown, NJ</Link>—routinely get stuck ranking only within two miles of their office street address. By rebuilding local geo-radius signals, aligning landing pages tightly to commercial buyer intent, and eliminating wasteful paid-search keyword bleed, we expanded organic rankings by 300% while cutting paid Cost Per Acquisition by more than $50 per conversion.
               </p>
               <h3>2. Auditing Silent Conversion &amp; Form Routing Leaks (Diversified Roofing)</h3>
               <p>
@@ -251,11 +251,11 @@ export default function ShowcasePage() {
               </p>
               <h3>3. Lowering Acquisition Costs With Dual-Engine Bing &amp; Google SEM (Big Apple Shopping Bazaar)</h3>
               <p>
-                While local competitors fought tooth and nail over expensive Google clicks, we paired localized Google Search campaigns with disciplined Microsoft Advertising (Bing Ads) targeting affluent desktop searchers—capturing regional foot traffic and merchant leads at dramatically lower Cost Per Click. Today, that exact Bing Webmaster + IndexNow discipline also accelerates brand visibility inside Microsoft Copilot and ChatGPT Search.
+                While local competitors fought tooth and nail over expensive Google clicks, we paired localized Google Search campaigns with disciplined Microsoft Advertising (Bing Ads) targeting affluent desktop searchers: capturing regional foot traffic and merchant leads at dramatically lower Cost Per Click. Today, that exact Bing Webmaster + IndexNow discipline also accelerates brand visibility inside Microsoft Copilot and ChatGPT Search.
               </p>
               <p>
                 Today, we combine those proven direct-response frameworks with modern Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), lean 100/100 Core Web Vitals Next.js engineering, and our <Link href="/services/ai-voice-receptionist">24/7 Bilingual AI Voice Receptionist</Link> across{' '}
-                <Link href="/locations">our 25-mile Atlantic Highlands NJ hub</Link> as well as South Florida—starting at $499 to $995/mo month-to-month with zero lock-in contracts. Ready to benchmark your own numbers? Call <a href="tel:7327574841">(732) 757-4841</a>, inspect our <Link href="/compare">Agency Comparison Matrix</Link>, or run our <Link href="/#ai-audit">Free Live Domain AI Scanner</Link>.
+                <Link href="/locations">our 25-mile Atlantic Highlands NJ hub</Link> as well as South Florida: starting at $499 to $995/mo month-to-month with zero lock-in contracts. Ready to benchmark your own numbers? Call <a href="tel:7327574841">(732) 757-4841</a>, inspect our <Link href="/compare">Agency Comparison Matrix</Link>, or run our <Link href="/#ai-audit">Free Live Domain AI Scanner</Link>.
               </p>
             </article>
 

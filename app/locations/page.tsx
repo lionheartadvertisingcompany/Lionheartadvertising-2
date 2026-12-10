@@ -180,7 +180,7 @@ export default function LocationsPage() {
           ]}
           eyebrow="25-MILE NJ/NY & 20-MILE SOUTH FLORIDA GEO CIRCUMFERENCES"
           title="Atlantic Highlands, NJ & Delray Beach, FL Service Areas"
-          lead="Operating from two verified coastal hubs—66 West Washington Ave in Atlantic Highlands, NJ (07716) and 2235 Spring Harbor Drive in Delray Beach, FL (33445)—we engineer Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and 24/7 bilingual AI Voice across 32 regional town hubs."
+          lead="Operating from two verified coastal hubs, 66 West Washington Ave in Atlantic Highlands, NJ (07716) and 2235 Spring Harbor Drive in Delray Beach, FL (33445), we engineer Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and 24/7 bilingual AI Voice across 32 regional town hubs."
           primaryCta={{ label: 'Atlantic Highlands NJ HQ (07716) ↗', href: '/locations/atlantic-highlands-nj' }}
           secondaryCta={{ label: 'Delray Beach FL Hub (33445) ↗', href: '/locations/delray-beach-fl' }}
         />
@@ -192,7 +192,7 @@ export default function LocationsPage() {
               <p className="lh-eyebrow">NEW JERSEY HEADQUARTERS // 20 TOWN HUBS (25-MILE RADIUS)</p>
               <h2 className="mt-2 text-2xl font-bold text-[#071a2f]">Atlantic Highlands, NJ 25-Mile Circumference</h2>
               <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">
-                66 West Washington Ave, Atlantic Highlands, NJ 07716 — covering Monmouth County, Middlesex County, Northern Ocean County, and Staten Island from Red Bank &amp; Holmdel to Freehold, Belmar, Edison, Brick, and Staten Island.
+                66 West Washington Ave, Atlantic Highlands, NJ 07716: covering Monmouth County, Middlesex County, Northern Ocean County, and Staten Island from Red Bank &amp; Holmdel to Freehold, Belmar, Edison, Brick, and Staten Island.
               </p>
               <div className="mt-4 flex flex-wrap gap-3">
                 <a href="#atlantic-highlands-nj" className="lh-btn-primary">
@@ -208,7 +208,7 @@ export default function LocationsPage() {
               <p className="lh-eyebrow">SOUTH FLORIDA REGIONAL HUB // 12 TOWN HUBS</p>
               <h2 className="mt-2 text-2xl font-bold text-[#071a2f]">Delray Beach, FL 20-Mile Circumference</h2>
               <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">
-                2235 Spring Harbor Drive, Delray Beach, FL 33445 — covering Palm Beach &amp; North Broward County from West Palm Beach &amp; Wellington down through Boca Raton, Parkland, and Pompano Beach.
+                2235 Spring Harbor Drive, Delray Beach, FL 33445: covering Palm Beach &amp; North Broward County from West Palm Beach &amp; Wellington down through Boca Raton, Parkland, and Pompano Beach.
               </p>
               <div className="mt-4 flex flex-wrap gap-3">
                 <a href="#delray-beach-fl" className="lh-btn-primary">
@@ -278,7 +278,7 @@ export default function LocationsPage() {
               <p className="lh-eyebrow">NEW JERSEY RING 01 // 0 TO 6 MILES FROM 66 WEST WASHINGTON AVE, 07716</p>
               <h2 className="lh-h2">Atlantic Highlands, Bayshore &amp; Two River Circumference</h2>
               <p className="mt-3 text-base text-[#3f5368]">
-                Our closest Monmouth County neighbors along Route 36, First Avenue, the Navesink River, Oceanic Bridge, and Broad Street—within 12 minutes of our New Jersey headquarters.
+                Our closest Monmouth County neighbors along Route 36, First Avenue, the Navesink River, Oceanic Bridge, and Broad Street: within 12 minutes of our New Jersey headquarters.
               </p>
             </div>
             <div className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
@@ -324,7 +324,7 @@ export default function LocationsPage() {
                 Additional Communities Inside Our 25-Mile Atlantic Highlands, NJ Circumference
               </h3>
               <p className="mt-2 text-sm text-[#3f5368]">
-                We also build hyper-local Google Map Pack, AEO, GEO, and 24/7 AI Voice campaigns across these neighboring Monmouth County and Jersey Shore zip codes—plus our metro office in <strong>Newark, NJ (07104)</strong>:
+                We also build hyper-local Google Map Pack, AEO, GEO, and 24/7 AI Voice campaigns across these neighboring Monmouth County and Jersey Shore zip codes: plus our metro office in <strong>Newark, NJ (07104)</strong>:
               </p>
               <div className="mt-4 flex flex-wrap gap-2">
                 {extendedNjTowns.map((town) => (
@@ -342,16 +342,16 @@ export default function LocationsPage() {
               <p className="lh-eyebrow">DUAL-COAST GEO-CIRCUMFERENCE PLAYBOOK</p>
               <h2>How 20-Mile Geo-Circumference SEO, AEO, GEO &amp; AIO Work Across New Jersey and South Florida</h2>
               <p>
-                Whether you run a roofing crew out of Delray Beach serving Boca Raton and Boynton Beach, a medical practice off Glades Road, a waterfront restaurant in Highlands, or a B2B studio near Bell Works in Holmdel, local search obeys the same unforgiving law: buyers search town by town, corridor by corridor, and expect immediate answers. Yet most agencies treat an entire county like a single generic keyword list—leaving profitable neighboring zip codes wide open to national franchises.
+                Whether you run a roofing crew out of Delray Beach serving Boca Raton and Boynton Beach, a medical practice off Glades Road, a waterfront restaurant in Highlands, or a B2B studio near Bell Works in Holmdel, local search obeys the same unforgiving law: buyers search town by town, corridor by corridor, and expect immediate answers. Yet most agencies treat an entire county like a single generic keyword list: leaving profitable neighboring zip codes wide open to national franchises.
               </p>
               <p>
-                In South Florida, buyer behavior adds two crucial twists: massive winter seasonal population shifts across Palm Beach and North Broward counties, and relentless multilingual demand where fluent English and Spanish communication makes or breaks conversion rates. In Monmouth County, tight-knit bridge crossings separate very different markets—from Two River luxury estates in Rumson to high-velocity Route 35 commercial corridors in Middletown and Eatontown.
+                In South Florida, buyer behavior adds two crucial twists: massive winter seasonal population shifts across Palm Beach and North Broward counties, and relentless multilingual demand where fluent English and Spanish communication makes or breaks conversion rates. In Monmouth County, tight-knit bridge crossings separate very different markets: from Two River luxury estates in Rumson to high-velocity Route 35 commercial corridors in Middletown and Eatontown.
               </p>
               <p>
                 When a homeowner in Highland Beach, an executive near Flagler Drive in West Palm Beach, or a family in Red Bank asks Google Maps, Google AI Overviews, ChatGPT, or Perplexity who to hire nearby, the algorithm evaluates verified geographic entities, real corridor context, consistent Google Business Profile data, geo-EXIF/XMP photography, review depth, sub-second Next.js performance, and authentic long-form expertise written by people who genuinely know the territory.
               </p>
               <blockquote>
-                <strong>The Honest Benchmark:</strong> Legacy Boca Raton, West Palm Beach, and Red Bank agencies routinely demand $5,000 to $15,000/month on 12-month contracts plus $20,000+ for slow WordPress rebuilds. Lion Heart automates technical SEO, AEO, GEO, and AIO inside fast Next.js architecture—paired with a 24/7 bilingual AI Voice Receptionist—starting at $499 to $995/month with zero lock-in.
+                <strong>The Honest Benchmark:</strong> Legacy Boca Raton, West Palm Beach, and Red Bank agencies routinely demand $5,000 to $15,000/month on 12-month contracts plus $20,000+ for slow WordPress rebuilds. Lion Heart automates technical SEO, AEO, GEO, and AIO inside fast Next.js architecture, paired with a 24/7 bilingual AI Voice Receptionist, starting at $499 to $995/month with zero lock-in.
               </blockquote>
               <h3>Why Four Synchronized Layers Outperform Legacy Single-Channel Retainers</h3>
               <ul>

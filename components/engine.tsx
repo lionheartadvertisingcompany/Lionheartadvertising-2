@@ -34,7 +34,7 @@ export function Engine() {
     <section id="engine" className="lh-section">
       <div className="lh-wrap">
         <div className="max-w-2xl">
-          <p className="lh-eyebrow">02 — THE 4-LAYER ENGINE</p>
+          <p className="lh-eyebrow">02 · THE 4-LAYER ENGINE</p>
           <h2 className="lh-h2">One clean foundation across every search and answer surface.</h2>
           <p className="mt-4 text-base leading-relaxed text-[#263b50]">
             Search splintered across Google Maps, AI Overviews, ChatGPT, and instant phone expectations. Instead of four disconnected vendors, one structured system covers all four layers together.

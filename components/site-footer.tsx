@@ -1,3 +1,5 @@
+'use client'
+
 import { Logo } from '@/components/logo'
 import { SocialLinks } from '@/components/social-links'
 import Link from 'next/link'
@@ -8,9 +10,9 @@ const columns = [
     links: [
       { label: '24/7 AI Voice Receptionist', href: '/services/ai-voice-receptionist' },
       { label: 'AEO, GEO & ChatGPT Search', href: '/services/aeo-geo-ai-search' },
-      { label: '12 AI Service Industries', href: '/industries' },
+      { label: '18 AI Service Industries', href: '/industries' },
       { label: 'Next.js Web Development', href: '/services/web-development' },
-      { label: 'All 14 Agency Services', href: '/services' },
+      { label: 'All 16 Agency Services', href: '/services' },
     ],
   },
   {
@@ -49,7 +51,7 @@ export function SiteFooter() {
               <Logo variant="dark" className="h-12 w-auto" />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/82">
-              Local SEO, ChatGPT &amp; AI search optimization, fast Next.js websites, and 24/7 bilingual AI phone answering—month-to-month with 100% client ownership.
+              Local SEO, ChatGPT &amp; AI search optimization, fast Next.js websites, and 24/7 bilingual AI phone answering, month-to-month with 100% client ownership.
             </p>
             <address className="mt-5 space-y-1.5 text-sm not-italic text-white/82">
               <p>
@@ -97,25 +99,25 @@ export function SiteFooter() {
             © 2026 Lion Heart Advertising · Founded 2009 · Atlantic Highlands, NJ &amp; Delray Beach, FL
           </p>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-1 font-mono text-xs">
-            <Link href="/agency" className="lh-footer-link">
+            <Link href="/agency" className="lh-footer-link min-w-11 whitespace-nowrap">
               Agency
             </Link>
-            <Link href="/qa" className="lh-footer-link">
+            <Link href="/qa" className="lh-footer-link min-w-11 whitespace-nowrap">
               Q&amp;A
             </Link>
-            <Link href="/contact" className="lh-footer-link">
+            <Link href="/contact" className="lh-footer-link min-w-11 whitespace-nowrap">
               Contact
             </Link>
-            <Link href="/privacy-policy" className="lh-footer-link">
+            <Link href="/privacy-policy" className="lh-footer-link min-w-11 whitespace-nowrap">
               Privacy
             </Link>
-            <Link href="/terms" className="lh-footer-link">
+            <Link href="/terms" className="lh-footer-link min-w-11 whitespace-nowrap">
               Terms
             </Link>
-            <a href="/llms.txt" className="lh-footer-link">
+            <a href="/llms.txt" className="lh-footer-link min-w-11 whitespace-nowrap">
               llms.txt
             </a>
-            <a href="/sitemap.xml" className="lh-footer-link">
+            <a href="/sitemap.xml" className="lh-footer-link min-w-11 whitespace-nowrap">
               sitemap.xml
             </a>
           </div>

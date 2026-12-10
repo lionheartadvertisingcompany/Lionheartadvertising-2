@@ -4,12 +4,12 @@ import type { Metadata } from 'next'
 import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { allBlogPosts, blogPostsBySlug } from '@/lib/blog-data'
+import { getBlogDiyMeta, getDiyTrack } from '@/lib/blog-diy-meta'
 import { locationsBySlug } from '@/lib/locations-data'
 import { diyData } from '@/lib/diy-data'
 import { buildArticleAuthorSchema, PRIMARY_EDITORIAL_AUTHOR } from '@/lib/authors'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
-import { PageHero } from '@/components/page-hero'
 import { GeoPicture } from '@/components/geo-picture'
 
 interface PageProps {
@@ -45,6 +45,9 @@ export default async function BlogPostPage({ params }: PageProps) {
 
   const pageUrl = `${SITE_URL}/blog/${post.slug}`
   const hero = getHeroImage(post.imageKey)
+  const diyMeta = getBlogDiyMeta(post.slug)
+  const track = getDiyTrack(diyMeta.trackId)
+
   const relatedPosts = post.relatedBlogSlugs
     .map((s) => blogPostsBySlug[s])
     .filter(Boolean)
@@ -62,7 +65,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
         headline: post.title,
         description: post.metaDesc,
-        articleSection: post.category,
+        articleSection: track.title,
         datePublished: post.datePublished,
         dateModified: '2026-12-09',
         inLanguage: 'en-US',
@@ -81,7 +84,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-          { '@type': 'ListItem', position: 2, name: 'Strategy Blog', item: `${SITE_URL}/blog` },
+          { '@type': 'ListItem', position: 2, name: 'DIY Learning Library', item: `${SITE_URL}/blog` },
           { '@type': 'ListItem', position: 3, name: post.title, item: pageUrl },
         ],
       },
@@ -104,41 +107,100 @@ export default async function BlogPostPage({ params }: PageProps) {
       />
       <SiteHeader />
       <main id="main-content">
-        <PageHero
-          imageKey={post.imageKey}
-          breadcrumbs={[
-            { label: 'Home', href: '/' },
-            { label: 'Blog', href: '/blog' },
-            { label: post.category },
-          ]}
-          eyebrow={`${post.category} // ${post.readingTime}`}
-          title={post.title}
-          lead={post.excerpt}
-          metaLine={`Published ${post.dateDisplay} • ${post.author} • Geo Hub: ${hero.geo.city}, ${hero.geo.state} (${hero.geo.zip})`}
-          primaryCta={{
-            label: `Explore ${post.serviceLabel} ↗`,
-            href: `/services/${post.serviceSlug}`,
-          }}
-          secondaryCta={{ label: 'Run Free AI Audit', href: '/#ai-audit' }}
-        />
+        {/* Clean Warm-Paper Editorial Header — Article Begins Immediately Above the Fold */}
+        <header className="lh-editorial-hero">
+          <div className="lh-wrap-narrow">
+            <nav aria-label="Breadcrumb" className="lh-crumb-ink">
+              <Link href="/">Home</Link>
+              <span aria-hidden="true">/</span>
+              <Link href="/blog">DIY Learning Library</Link>
+              <span aria-hidden="true">/</span>
+              <span className="text-[#7a631f]">
+                Track {track.number}: {track.shortLabel}
+              </span>
+            </nav>
+
+            <p className="lh-eyebrow">
+              {diyMeta.diyLevel} · {diyMeta.diyTime} · {post.readingTime}
+            </p>
+
+            <h1 className="lh-h1-ink">{post.title}</h1>
+
+            <p className="mt-4 text-base leading-relaxed text-[#263b50] sm:text-lg">
+              <strong className="text-[#071a2f]">What you&apos;ll be able to do yourself:</strong>{' '}
+              {diyMeta.diyOutcome}
+            </p>
+
+            <p className="mt-4 border-t border-[#071a2f]/14 pt-3 font-mono text-xs text-[#4a6075]">
+              Updated {post.dateDisplay} · By {post.author}
+              {!post.author.includes(hero.geo.city) ? ` · ${hero.geo.city}, ${hero.geo.state}` : ''} ({hero.geo.zip})
+            </p>
+          </div>
+        </header>
 
         <section className="lh-section">
           <div className="lh-wrap-narrow">
-            {/* AEO Direct Answer Extractable Block */}
+            {/* AEO Direct Answer & DIY Action Box — Immediately Readable */}
             <aside
-              aria-label="Executive Direct Answer"
-              className="mb-10 rounded-2xl border-l-4 border-[#0504aa] bg-[#f5f7fb] p-6 sm:p-7"
+              aria-label="Direct Answer and DIY Summary"
+              className="mb-8 border-l-4 border-[#0504aa] bg-[#faf8f4] p-5 sm:p-6"
             >
-              <p className="lh-eyebrow">DIRECT ANSWER // KEY TAKEAWAY</p>
-              <p className="mt-2.5 text-base font-medium leading-relaxed text-[#071a2f]">
+              <p className="lh-eyebrow">QUICK SUMMARY · DIRECT ANSWER</p>
+              <p className="mt-2 text-base leading-relaxed text-[#071a2f]">
                 {post.directAnswer}
               </p>
+              {relatedDiy && (
+                <div className="mt-4 border-t border-[#071a2f]/14 pt-3">
+                  <Link href={`/diy/${relatedDiy.slug}`} className="lh-text-link">
+                    Open Companion Step-by-Step SOP: {relatedDiy.h1} →
+                  </Link>
+                </div>
+              )}
             </aside>
 
+            {/* Jump-to-Section Table of Contents (44px+ Mobile Touch Targets) */}
+            {post.sections.length > 1 && (
+              <nav
+                aria-label="In this guide"
+                className="mb-9 border-y border-[#071a2f]/18 py-5"
+              >
+                <p className="lh-eyebrow">IN THIS GUIDE · JUMP TO ANY SECTION</p>
+                <ol className="mt-2 divide-y divide-[#071a2f]/10">
+                  {post.sections.map((section, idx) => (
+                    <li key={section.heading}>
+                      <a
+                        href={`#section-${idx + 1}`}
+                        className="flex min-h-11 items-baseline gap-3 py-2 text-sm font-semibold text-[#071a2f] hover:text-[#0504aa]"
+                      >
+                        <span className="font-mono text-xs font-bold text-[#7a631f]">
+                          {String(idx + 1).padStart(2, '0')}
+                        </span>
+                        <span>{section.heading}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            )}
+
+            {/* Editorial Figure Inside Reading Column */}
+            <figure className="mb-9 overflow-hidden rounded-md border border-[#071a2f]/15 bg-[#faf8f4]">
+              <GeoPicture
+                imageKey={post.imageKey}
+                priority
+                sizes="(max-width: 768px) 100vw, 768px"
+                className="aspect-[16/9] w-full object-cover"
+              />
+              <figcaption className="border-t border-[#071a2f]/10 px-4 py-2.5 font-mono text-xs text-[#4a6075]">
+                {hero.alt}
+              </figcaption>
+            </figure>
+
+            {/* Long-Form Human-Voiced Guide Body */}
             <article className="lh-prose">
-              {post.sections.map((section) => (
+              {post.sections.map((section, sIdx) => (
                 <div key={section.heading}>
-                  <h2>{section.heading}</h2>
+                  <h2 id={`section-${sIdx + 1}`}>{section.heading}</h2>
                   {section.paragraphs.map((p, idx) => (
                     <p key={idx}>{p}</p>
                   ))}
@@ -176,96 +238,82 @@ export default async function BlogPostPage({ params }: PageProps) {
               ))}
             </article>
 
-            {/* E-E-A-T Editorial Attribution & Verification Card */}
+            {/* E-E-A-T Editorial Attribution Hairline Box */}
             <aside
-              aria-label="Editorial Authorship and Technical Review"
-              className="mt-12 rounded-2xl border border-[#071a2f]/12 bg-white p-6 shadow-sm"
+              aria-label="Editorial Author Attribution"
+              className="mt-10 border-t border-[#071a2f]/18 pt-6"
             >
-              <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
-                <div>
-                  <p className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#8c742b]">
-                    E-E-A-T EDITORIAL VERIFICATION // UPDATED DEC 2026
-                  </p>
-                  <p className="mt-1 text-lg font-extrabold text-[#071a2f]">
-                    {PRIMARY_EDITORIAL_AUTHOR.name}
-                  </p>
-                  <p className="text-xs font-semibold text-[#0504aa]">
-                    {PRIMARY_EDITORIAL_AUTHOR.role} · {PRIMARY_EDITORIAL_AUTHOR.credentials}
-                  </p>
-                </div>
-                <Link
-                  href="/agency"
-                  className="inline-flex min-h-[40px] shrink-0 items-center rounded-full border border-[#071a2f]/15 px-4 py-1.5 text-xs font-bold text-[#071a2f] hover:border-[#0504aa] hover:text-[#0504aa]"
-                >
-                  About Our Team →
-                </Link>
-              </div>
-              <p className="mt-3 text-sm leading-relaxed text-[#3f5368]">
+              <p className="lh-eyebrow">TECHNICAL REVIEW · E-E-A-T ATTRIBUTION</p>
+              <p className="mt-1.5 text-base font-extrabold text-[#071a2f]">
+                {PRIMARY_EDITORIAL_AUTHOR.name}
+              </p>
+              <p className="font-mono text-xs text-[#7a631f]">
+                {PRIMARY_EDITORIAL_AUTHOR.role} · {PRIMARY_EDITORIAL_AUTHOR.credentials}
+              </p>
+              <p className="mt-2 text-sm leading-relaxed text-[#33485c]">
                 {PRIMARY_EDITORIAL_AUTHOR.bio}
               </p>
+              <Link href="/agency" className="lh-text-link mt-1 text-sm">
+                About Our Atlantic Highlands &amp; Delray Beach Team →
+              </Link>
             </aside>
 
-            {/* Hub-and-Spoke Contextual Service & Territory Bridge */}
-            <div className="mt-14 rounded-2xl border border-[#0504aa]/20 bg-[#f5f7fb] p-6 sm:p-8">
-              <p className="lh-eyebrow">APPLY THIS PLAYBOOK TO YOUR BUSINESS</p>
+            {/* Two Honest Paths Next: Keep DIYing vs. Done-For-You */}
+            <div className="mt-10 border-y-2 border-[#071a2f] bg-[#faf8f4] p-6 sm:p-8">
+              <p className="lh-eyebrow">YOUR NEXT STEP · CHOOSE WHAT FITS YOUR SCHEDULE</p>
               <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-[#071a2f]">
-                Related Lion Heart Services &amp; Monmouth County Resources
+                Keep Building It Yourself, or Let Our Team Automate It.
               </h2>
-              <p className="mt-2.5 text-sm leading-relaxed text-[#3f5368]">
-                Want our Atlantic Highlands, NJ and Delray Beach, FL engineers to deploy this system cleanly month-to-month starting at $499 to $995/mo? Inspect the exact connected service hubs, DIY SOPs, and local area guides below:
-              </p>
 
-              <div className="mt-5 grid gap-3 sm:grid-cols-2">
-                <Link
-                  href={`/services/${post.serviceSlug}`}
-                  className="lh-card lh-card-hover p-4"
-                >
-                  <span className="font-mono text-[0.68rem] font-bold uppercase text-[#8c742b]">
-                    Primary Service Hub
-                  </span>
-                  <span className="mt-1 block text-base font-bold text-[#0504aa]">
-                    {post.serviceLabel} ↗
-                  </span>
-                </Link>
+              <div className="mt-6 grid grid-cols-1 gap-8 border-t border-[#071a2f]/14 pt-6 md:grid-cols-2">
+                <div>
+                  <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#7a631f]">
+                    Option 01 · Keep Doing It Yourself (Free)
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-[#263b50]">
+                    Put this guide into practice today using our step-by-step checklist and free live site scanner.
+                  </p>
+                  <div className="mt-3 flex flex-col items-start gap-1">
+                    {relatedDiy && (
+                      <Link href={`/diy/${relatedDiy.slug}`} className="lh-text-link">
+                        Open DIY SOP: {relatedDiy.h1} →
+                      </Link>
+                    )}
+                    <Link href="/#ai-audit" className="lh-text-link">
+                      Test Your Live Website Free →
+                    </Link>
+                  </div>
+                </div>
 
-                <Link
-                  href={`/services/${post.secondaryServiceSlug}`}
-                  className="lh-card lh-card-hover p-4"
-                >
-                  <span className="font-mono text-[0.68rem] font-bold uppercase text-[#8c742b]">
-                    Complementary Channel
-                  </span>
-                  <span className="mt-1 block text-base font-bold text-[#0504aa]">
-                    {post.secondaryServiceLabel} ↗
-                  </span>
-                </Link>
-
-                {relatedDiy && (
-                  <Link
-                    href={`/diy/${relatedDiy.slug}`}
-                    className="lh-card lh-card-hover p-4 sm:col-span-2"
-                  >
-                    <span className="font-mono text-[0.68rem] font-bold uppercase text-[#ec7834]">
-                      Free DIY Outsourcing SOP
-                    </span>
-                    <span className="mt-1 block text-base font-bold text-[#071a2f]">
-                      {relatedDiy.h1} →
-                    </span>
-                  </Link>
-                )}
+                <div className="border-t border-[#071a2f]/14 pt-6 md:border-l md:border-t-0 md:pl-8 md:pt-0">
+                  <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#0504aa]">
+                    Option 02 · Prefer We Build &amp; Run It?
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-[#263b50]">
+                    Our Atlantic Highlands, NJ &amp; Delray Beach, FL engineers deploy this month-to-month starting at $499/mo, with zero lock-in.
+                  </p>
+                  <div className="mt-3 flex flex-col items-start gap-1">
+                    <Link href={`/services/${post.serviceSlug}`} className="lh-text-link">
+                      Explore {post.serviceLabel} →
+                    </Link>
+                    <Link href={`/services/${post.secondaryServiceSlug}`} className="lh-text-link">
+                      Also see: {post.secondaryServiceLabel} →
+                    </Link>
+                  </div>
+                </div>
               </div>
 
               {relatedLocations.length > 0 && (
-                <div className="mt-5 border-t border-[#071a2f]/10 pt-4">
-                  <p className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#3f5368]">
-                    Featured NJ Geo-Circumference Guides:
+                <div className="mt-6 border-t border-[#071a2f]/14 pt-5">
+                  <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#33485c]">
+                    Local Market Guides Referenced:
                   </p>
                   <div className="mt-2.5 flex flex-wrap gap-2">
                     {relatedLocations.map((loc) => (
                       <Link
                         key={loc.slug}
                         href={`/locations/${loc.slug}`}
-                        className="lh-pill hover:border-[#0504aa] hover:text-[#0504aa]"
+                        className="lh-pill"
                       >
                         {loc.name} ({loc.zipCodes[0]})
                       </Link>
@@ -276,8 +324,8 @@ export default async function BlogPostPage({ params }: PageProps) {
             </div>
 
             {/* Visible Semantic FAQ Accordion */}
-            <div className="mt-14 border-t border-[#071a2f]/10 pt-12">
-              <p className="lh-eyebrow">FREQUENTLY ASKED QUESTIONS // AEO</p>
+            <div className="mt-14 pt-4">
+              <p className="lh-eyebrow">FREQUENTLY ASKED QUESTIONS</p>
               <h2 className="lh-h2">Common Questions on This Topic</h2>
               <div className="lh-faq-list mt-6">
                 {post.faqs.map((faq, idx) => (
@@ -291,81 +339,66 @@ export default async function BlogPostPage({ params }: PageProps) {
           </div>
         </section>
 
-        {/* Related Blog Spoke Cluster */}
+        {/* Clean Hairline Related Reading List (No Stock-Photo Card Wall) */}
         {relatedPosts.length > 0 && (
           <section className="lh-section-tint">
-            <div className="lh-wrap">
-              <div className="flex flex-wrap items-end justify-between gap-4">
+            <div className="lh-wrap-narrow">
+              <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
                 <div>
-                  <p className="lh-eyebrow">KEEP READING // CONNECTED TOPIC CLUSTER</p>
-                  <h2 className="lh-h2">Related Strategy Guides</h2>
+                  <p className="lh-eyebrow">KEEP LEARNING · NEXT DIY GUIDES</p>
+                  <h2 className="lh-h2">Recommended Next Reading</h2>
                 </div>
-                <Link href="/blog" className="text-sm font-bold text-[#0504aa] hover:underline">
-                  View All 20 Guides →
+                <Link href="/blog" className="lh-text-link">
+                  Browse All 20 DIY Guides →
                 </Link>
               </div>
 
-              <div className="mt-8 grid gap-6 md:grid-cols-3">
-                {relatedPosts.map((rel) => (
-                  <article
-                    key={rel.slug}
-                    className="lh-card lh-card-hover flex flex-col overflow-hidden"
-                  >
-                    <Link
-                      href={`/blog/${rel.slug}`}
-                      className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]"
-                    >
-                      <GeoPicture
-                        imageKey={rel.imageKey}
-                        sizes="(max-width: 768px) 100vw, 380px"
-                        className="h-full w-full object-cover"
-                      />
-                    </Link>
-                    <div className="flex flex-1 flex-col justify-between p-5">
-                      <div>
-                        <span className="font-mono text-[0.68rem] font-bold uppercase text-[#8c742b]">
-                          {rel.category}
-                        </span>
-                        <h3 className="mt-2 text-base font-bold leading-snug text-[#071a2f]">
-                          <Link href={`/blog/${rel.slug}`} className="hover:text-[#0504aa]">
-                            {rel.title}
-                          </Link>
-                        </h3>
-                      </div>
+              <ol className="mt-6 divide-y divide-[#071a2f]/14 border-y border-[#071a2f]/18">
+                {relatedPosts.map((rel) => {
+                  const relMeta = getBlogDiyMeta(rel.slug)
+                  return (
+                    <li key={rel.slug}>
                       <Link
                         href={`/blog/${rel.slug}`}
-                        className="mt-4 text-xs font-bold text-[#ec7834] hover:underline"
+                        className="group block py-5 transition-colors hover:bg-white sm:px-3"
                       >
-                        Read Guide ({rel.readingTime}) →
+                        <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#7a631f]">
+                          {relMeta.diyLevel} · {relMeta.diyTime} · {rel.readingTime}
+                        </p>
+                        <h3 className="mt-1.5 text-lg font-extrabold text-[#071a2f] group-hover:text-[#0504aa]">
+                          {rel.title}
+                        </h3>
+                        <p className="mt-1 text-sm text-[#33485c]">{relMeta.diyOutcome}</p>
                       </Link>
-                    </div>
-                  </article>
-                ))}
-              </div>
+                    </li>
+                  )
+                })}
+              </ol>
             </div>
           </section>
         )}
 
-        {/* Conversion CTA */}
+        {/* Calm Single-CTA Conversion Footer */}
         <section className="lh-section-navy">
-          <div className="lh-wrap flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
-            <div className="max-w-2xl">
-              <p className="lh-eyebrow-gold">
-                66 WEST WASHINGTON AVE, ATLANTIC HIGHLANDS, NJ 07716 • DELRAY BEACH, FL
-              </p>
-              <h2 className="lh-h2-light">
-                Want Us to Build &amp; Automate This Across Your Business?
-              </h2>
-              <p className="mt-3 text-sm leading-relaxed text-white/85 sm:text-base">
-                Start month-to-month at $499/mo for 24/7 AI Voice &amp; Local Map Pack Rescue or $995/mo for the full Next.js SEO + AEO + GEO Engine—with zero long-term lock-in.
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-3">
-              <Link href="/contact" className="lh-btn-primary">
-                Book Free 15-Min Audit ↗
+          <div className="lh-wrap-narrow">
+            <p className="lh-eyebrow-gold">
+              ATLANTIC HIGHLANDS, NJ · DELRAY BEACH, FL · MONTH-TO-MONTH
+            </p>
+            <h2 className="lh-h2-light">
+              Want Us to Audit Your Site &amp; Show What to Fix First?
+            </h2>
+            <p className="mt-3 text-base leading-relaxed text-white/85">
+              Book a free 15-minute live walkthrough, whether you end up fixing it in-house or having our team deploy it from $499/month.
+            </p>
+            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
+              <Link href="/contact" className="lh-btn-primary w-full sm:w-auto">
+                Book Free 15-Min Walkthrough →
               </Link>
-              <a href="tel:7327574841" className="lh-btn-outline-light">
-                Call (732) 757-4841
+              <a
+                href="tel:7327574841"
+                className="lh-text-link-light justify-center sm:justify-start"
+              >
+                Or call (732) 757-4841
               </a>
             </div>
           </div>

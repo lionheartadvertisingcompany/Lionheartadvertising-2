@@ -21,7 +21,7 @@ export function HomeBlogStrip() {
       <div className="lh-wrap">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div className="max-w-2xl">
-            <p className="lh-eyebrow">07 — FREE DIY LEARNING LIBRARY · 20 GUIDES + 9 SOPS</p>
+            <p className="lh-eyebrow">07 · FREE DIY LEARNING LIBRARY · 20 GUIDES + 9 SOPS</p>
             <h2 className="lh-h2">
               Want to Fix It Yourself First? Start With Our Plain-English Guides.
             </h2>

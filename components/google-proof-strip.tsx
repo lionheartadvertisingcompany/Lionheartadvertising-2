@@ -34,19 +34,19 @@ const proofMetrics = [
 const trustHighlights = [
   {
     tag: 'SEO & SEM',
-    source: 'AASTRO Roofing — Local SEO & Paid Search Turnaround',
+    source: 'AASTRO Roofing: Local SEO & Paid Search Turnaround',
     quote:
       'Organic search rankings climbed 300% across our target service radius while paid Cost Per Acquisition dropped by more than $50 per lead.',
   },
   {
     tag: 'Funnel Rescue',
-    source: 'Diversified Roofing — Conversion Leak Audit & Recovery',
+    source: 'Diversified Roofing: Conversion Leak Audit & Recovery',
     quote:
       'Audited hidden form routing leaks sending homeowner calls to third-party directories, restored 100% direct ownership, and lifted immediate inbound calls.',
   },
   {
     tag: 'Dual-Engine SEM',
-    source: 'The Big Apple Shopping Bazaar — Google & Bing Ads',
+    source: 'The Big Apple Shopping Bazaar: Google & Bing Ads',
     quote:
       'Engineered dual Google + Microsoft (Bing) Ads campaigns that lowered CPCs while increasing regional foot traffic and merchant leads.',
   },

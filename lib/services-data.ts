@@ -39,14 +39,14 @@ export const servicesData: Record<string, ServiceData> = {
       'Lower Cost Per Lead across Monmouth County NJ & Delray Beach FL with Local SEO, Google Map Pack, Bing Ads, and 24/7 AI lead capture from $499/mo.',
     tagline: 'FULL-FUNNEL ACQUISITION // SEO • SEM • MAP PACK',
     h1: 'Digital Marketing & Local Growth',
-    lead: 'Predictable inbound calls and lower Cost Per Acquisition across Google Search, Google Maps, Bing Ads, and modern AI discovery—without 12-month agency lock-in.',
+    lead: 'Predictable inbound calls and lower Cost Per Acquisition across Google Search, Google Maps, Bing Ads, and modern AI discovery: without 12-month agency lock-in.',
     directAnswer:
       'Lion Heart Advertising unifies Local SEO, Google Map Pack dominance, high-intent Google and Microsoft (Bing) Ads, and 24/7 AI call capture for Atlantic Highlands, Monmouth County NJ, and Delray Beach FL businesses starting at $499 to $995/month month-to-month.',
     startingPrice: 'From $499/mo',
     paragraphs: [
       'Most business owners we talk with along Route 35, Route 36, Broad Street in Red Bank, or down in Delray Beach are tired of paying two separate agencies to point fingers at each other. Your SEO vendor blames the landing page, your Google Ads manager blames the sales desk, and nobody owns the single number that actually pays payroll: Cost Per Qualified Acquisition.',
-      'We built our Digital Marketing & Local Growth practice around closed-loop accountability. Every click you earn—whether organic from Google Maps, cited by ChatGPT Search, or paid via high-intent Google and Microsoft (Bing) Ads—lands on fast, mobile-first Next.js pages engineered to turn local visitors into booked phone calls and calendar appointments.',
-      'Over 15+ years serving contractors, medical clinics, attorneys, hospitality venues, and B2B firms across New Jersey and Florida, we have proven this discipline repeatedly—lifting residential roofing organic rankings by 300% while cutting paid cost per conversion by more than $50 per lead.',
+      'We built our Digital Marketing & Local Growth practice around closed-loop accountability. Every click you earn, whether organic from Google Maps, cited by ChatGPT Search, or paid via high-intent Google and Microsoft (Bing) Ads, lands on fast, mobile-first Next.js pages engineered to turn local visitors into booked phone calls and calendar appointments.',
+      'Over 17+ years serving contractors, medical clinics, attorneys, hospitality venues, and B2B firms across New Jersey and Florida, we have proven this discipline repeatedly: lifting residential roofing organic rankings by 300% while cutting paid cost per conversion by more than $50 per lead.',
       'Instead of burying your budget inside manual monthly busywork, we automate the technical On-Page SEO, AEO, GEO, schema markup, and Google Business Profile cadence so your monthly spend stays focused on real revenue capture and compounding local authority.',
     ],
     subServices: [
@@ -91,7 +91,7 @@ export const servicesData: Record<string, ServiceData> = {
       {
         question: 'How does Lion Heart Advertising lower our Cost Per Acquisition (CPA)?',
         answer:
-          'We fix the conversion bucket before scaling ad spend. By pairing fast Next.js landing pages, strict negative keyword filtering on Google and Bing Ads, local Map Pack authority, and 24/7 AI call answering with 60-second missed-call text-back, more of your existing clicks turn into booked jobs—driving CPA down immediately.',
+          'We fix the conversion bucket before scaling ad spend. By pairing fast Next.js landing pages, strict negative keyword filtering on Google and Bing Ads, local Map Pack authority, and 24/7 AI call answering with 60-second missed-call text-back, more of your existing clicks turn into booked jobs: driving CPA down immediately.',
       },
       {
         question: 'Should we run Google Ads, Microsoft (Bing) Ads, or Local SEO first?',
@@ -127,15 +127,15 @@ export const servicesData: Record<string, ServiceData> = {
       'Replace sluggish WordPress bloat with 100/100 Core Web Vitals Next.js web design, high text-to-HTML ratios, and mobile CRO in Monmouth County NJ.',
     tagline: 'NEXT.JS ARCHITECTURE // 100/100 CORE WEB VITALS',
     h1: 'Web Development & Conversion Engineering',
-    lead: 'Sub-second Next.js websites built to pass Semrush, Ahrefs, and Google Core Web Vitals at 100/100—while turning mobile visitors into immediate calls.',
+    lead: 'Sub-second Next.js websites built to pass Semrush, Ahrefs, and Google Core Web Vitals at 100/100: while turning mobile visitors into immediate calls.',
     directAnswer:
-      'Lion Heart Advertising replaces slow, plugin-heavy WordPress sites with lean semantic Next.js websites targeting 100/100 Core Web Vitals, 15%+ text-to-HTML ratios, validated JSON-LD entity graphs, and mobile-first conversion architecture—included inside our $995/mo Autonomous Growth Engine with 100% client ownership.',
+      'Lion Heart Advertising replaces slow, plugin-heavy WordPress sites with lean semantic Next.js websites targeting 100/100 Core Web Vitals, 15%+ text-to-HTML ratios, validated JSON-LD entity graphs, and mobile-first conversion architecture: included inside our $995/mo Autonomous Growth Engine with 100% client ownership.',
     startingPrice: 'Included in $995/mo Engine',
     paragraphs: [
-      'Your website is not a digital brochure sitting in a waiting room—it is the core engine determining whether Google ranks you, whether ChatGPT cites you, and whether a homeowner on an iPhone near Sandy Hook Bay calls you or hits Back in three seconds.',
+      'Your website is not a digital brochure sitting in a waiting room: it is the core engine determining whether Google ranks you, whether ChatGPT cites you, and whether a homeowner on an iPhone near Sandy Hook Bay calls you or hits Back in three seconds.',
       'Traditional agencies around Red Bank, Shrewsbury, and Boca Raton still charge $15,000 to $30,000 and take four months to hand you a bloated WordPress theme stuffed with forty plugins. Under the hood, those builds collapse on mobile Core Web Vitals, drop below a 10% text-to-HTML ratio in Semrush Site Audit, and break every time a plugin updates.',
       'We engineer modern Next.js websites with crisp editorial UX, lean semantic HTML5, explicit image dimensions (zero Cumulative Layout Shift), geo-EXIF-optimized photography, and frictionless thumb-zone mobile CTAs. Every single page ships with connected Schema.org JSON-LD, clean canonicals, and machine-readable llms.txt discovery baked in from commit one.',
-      'Best of all, you own your domain, your repository, and every creative asset outright—with zero proprietary hosting lock-in.',
+      'Best of all, you own your domain, your repository, and every creative asset outright: with zero proprietary hosting lock-in.',
     ],
     subServices: [
       {
@@ -154,7 +154,7 @@ export const servicesData: Record<string, ServiceData> = {
         badge: 'SEO & AIO CODE',
         title: 'High Text-to-HTML Semantic Architecture',
         description:
-          'Eliminate div soup and bloated page builders so Semrush, Ahrefs, Bing Webmaster Tools, and LLM crawlers extract clean meaning effortlessly.',
+          'Eliminate div soup and bloated page builders so Semrush, Ahrefs, Bing Webmaster Tools, and LLM crawlers extract clean meaning smoothly.',
       },
       {
         badge: 'ZERO-DROP',
@@ -184,12 +184,12 @@ export const servicesData: Record<string, ServiceData> = {
       {
         question: 'Will redesigning our site hurt our current Google rankings or backlinks?',
         answer:
-          'Not when migrated properly. Before launching any rebuild, we export every indexed URL and backlink target from Google Search Console, Bing Webmaster Tools, and Ahrefs, map 1-to-1 permanent 301 redirects, and submit the new XML sitemap immediately so equity transfers seamlessly.',
+          'Not when migrated properly. Before launching any rebuild, we export every indexed URL and backlink target from Google Search Console, Bing Webmaster Tools, and Ahrefs, map 1-to-1 permanent 301 redirects, and submit the new XML sitemap immediately so equity transfers cleanly.',
       },
       {
         question: 'How fast can a new high-conversion website go live?',
         answer:
-          'Most local service and B2B websites launch in 1 to 2 weeks instead of four months—because our technical SEO, AEO, GEO, schema, and Core Web Vitals architecture is cleanly systematized while all copy and imagery are crafted fresh for your brand.',
+          'Most local service and B2B websites launch in 1 to 2 weeks instead of four months: because our technical SEO, AEO, GEO, schema, and Core Web Vitals architecture is cleanly systematized while all copy and imagery are crafted fresh for your brand.',
       },
       {
         question: 'Do we own the website code and domain when we work with you?',
@@ -217,13 +217,13 @@ export const servicesData: Record<string, ServiceData> = {
     h1: 'Branding & Creative Design',
     lead: 'Cohesive visual identity, executive brand rulebooks, and crisp messaging that make buyers choose you before comparing quotes.',
     directAnswer:
-      'Lion Heart Advertising creates corporate visual identities, logo systems, color and typography style guides, packaging, and direct-response brand messaging for Monmouth County NJ and South Florida businesses—building immediate buyer trust that lifts conversion rates and pricing power.',
+      'Lion Heart Advertising creates corporate visual identities, logo systems, color and typography style guides, packaging, and direct-response brand messaging for Monmouth County NJ and South Florida businesses: building immediate buyer trust that lifts conversion rates and pricing power.',
     startingPrice: 'Custom Brand Packages',
     paragraphs: [
       'When a homeowner in Rumson, Colts Neck, or Delray Beach pulls up three local companies on their phone, they make a gut trust judgment in under two seconds. If your logo looks stretched, your website feels disjointed from your service trucks, and your messaging reads like every generic competitor on Route 35, you get forced to compete on the lowest price.',
-      'Great branding is not decorative fluff—it is commercial leverage. We translate your real operational strengths into an unmistakable visual identity system: crisp vector logos, disciplined color architecture, executive typography, and sharp positioning copy that commands immediate respect.',
+      'Great branding is not decorative fluff: it is commercial use. We translate your real operational strengths into an unmistakable visual identity system: crisp vector logos, disciplined color architecture, executive typography, and sharp positioning copy that commands immediate respect.',
       'From launching startup beverage concepts like Dragon Drops Coffee (pitched directly to Shannon Lee) and neighborhood restaurant grand openings to modernizing established family trades and B2B advisories across New Jersey and Florida, our design studio builds brands that scale smoothly from mobile screens to fleet wraps and physical signage.',
-      'And when an established business rebrands, we protect every ounce of historical Google equity—coordinating NAP updates, Schema.org sameAs entities, and 301 redirect architecture so your brand upgrade lifts both perception and search traffic simultaneously.',
+      'And when an established business rebrands, we protect every ounce of historical Google equity: coordinating NAP updates, Schema.org sameAs entities, and 301 redirect architecture so your brand upgrade lifts both perception and search traffic simultaneously.',
     ],
     subServices: [
       {
@@ -309,7 +309,7 @@ export const servicesData: Record<string, ServiceData> = {
     startingPrice: 'Custom / Enterprise Tier',
     paragraphs: [
       'Once our autonomous engine handles your technical SEO, AEO, GEO, schema, and 24/7 AI Voice reception, you stop burning $5,000 a month on routine site maintenance. That frees up capital for the single competitive moat software still cannot counterfeit: third-party earned reputation.',
-      'Both Google’s core ranking algorithms and modern Large Language Models like ChatGPT, Perplexity, and Gemini cross-reference what independent publications, local news outlets, industry associations, and reputable directories say about your business. Spammy $99 PBN backlink packages get ignored—or trigger manual penalties. Authentic earned media compounds authority for years.',
+      'Both Google’s core ranking algorithms and modern Large Language Models like ChatGPT, Perplexity, and Gemini cross-reference what independent publications, local news outlets, industry associations, and reputable directories say about your business. Spammy $99 PBN backlink packages get ignored: or trigger manual penalties. Authentic earned media compounds authority for years.',
       'Our PR team writes crisp, journalist-ready AP-style announcements, packages original local data stories, pitches Monmouth County, New Jersey metro, South Florida, and national trade editors, and turns real company milestones into durable editorial backlinks and verified brand mentions.',
       'Every campaign is built with clean NewsArticle and Organization structured data so press wins immediately reinforce your Search Engine Optimization and Generative Engine Optimization entity footprint.',
     ],
@@ -360,7 +360,7 @@ export const servicesData: Record<string, ServiceData> = {
       {
         question: 'Why do you warn against cheap bulk backlink packages?',
         answer:
-          'Automated link farms and private blog networks leave obvious footprints that Google’s SpamBrain discounts or penalizes—and tools like Semrush and Ahrefs flag them as toxic backlinks. Real PR and local authority links are safe, durable, and actually bring referral customers.',
+          'Automated link farms and private blog networks leave obvious footprints that Google’s SpamBrain discounts or penalizes: and tools like Semrush and Ahrefs flag them as toxic backlinks. Real PR and local authority links are safe, durable, and actually bring referral customers.',
       },
       {
         question: 'What makes a small or mid-sized local business genuinely newsworthy?',
@@ -370,7 +370,7 @@ export const servicesData: Record<string, ServiceData> = {
       {
         question: 'Can we learn to write and submit basic AP press releases ourselves?',
         answer:
-          'Absolutely—check out our free step-by-step DIY Press Release Guide right on this site. When you are ready for sustained journalist outreach and high-authority link campaigns, our senior PR strategists handle everything.',
+          'Absolutely: check out our free step-by-step DIY Press Release Guide right on this site. When you are ready for sustained journalist outreach and high-authority link campaigns, our senior PR strategists handle everything.',
       },
     ],
     relatedBlogSlugs: [
@@ -391,23 +391,23 @@ export const servicesData: Record<string, ServiceData> = {
       'Replace vanity PDF reports with closed-loop GA4 tracking, CPL/CAC formulas, competitor search intelligence, and funnel leak audits in Monmouth County NJ.',
     tagline: 'DATA INTELLIGENCE // GA4 • CPL • CAC ATTRIBUTION',
     h1: 'Strategy & Closed-Loop Analytics',
-    lead: 'Know down to the dollar which keywords, AI citations, and phone calls generate signed invoices—so you cut waste and double down on what prints ROI.',
+    lead: 'Know down to the dollar which keywords, AI citations, and phone calls generate signed invoices: so you cut waste and invest more in what prints ROI.',
     directAnswer:
       'Lion Heart Advertising builds clean GA4 event tracking, call-and-form closed-loop attribution, competitor keyword/AI gap audits, and plain-English ROI scorecards tied directly to Cost Per Lead (CPL), Customer Acquisition Cost (CAC), and closed revenue.',
     startingPrice: 'Included in Growth Plans',
     paragraphs: [
-      'Nothing makes a business owner distrust marketing agencies faster than a 40-page automated PDF filled with "impressions," "reach," and colorful pie charts—while your bank account has no idea which campaign paid for itself.',
+      'Nothing makes a business owner distrust marketing agencies faster than a 40-page automated PDF filled with "impressions," "reach," and colorful pie charts: while your bank account has no idea which campaign paid for itself.',
       'We strip analytics down to commercial reality. Before you spend another dollar scaling traffic, our strategists instrument clean GA4 tracking, call-recording and SMS attribution, Search Console + Bing Webmaster telemetry, and local competitor reconnaissance across your exact Monmouth County or South Florida zip codes.',
       'When we audited Diversified Roofing, our funnel diagnostics caught legacy website routing silently leaking warm homeowner inquiries away from the client. Fixing tracking and routing leaks regularly produces bigger profit jumps in week two than doubling an ad budget ever could.',
       'Every 30 days, you see four plain-English numbers: where you rank across your 20-mile Map Pack grid, where ChatGPT and Google AI cite your name, how many live phone calls and forms converted, and your exact net Cost Per Acquisition.',
-      'We also cross-check Google Search Console, Bing Webmaster Tools, Semrush Site Audit, and Ahrefs technical telemetry every month so silent regressions—such as broken canonicals, unindexed landing pages, slow mobile scripts, or dropped 301 redirects—get caught and repaired before they ever cost you a single inbound inquiry.',
+      'We also cross-check Google Search Console, Bing Webmaster Tools, Semrush Site Audit, and Ahrefs technical telemetry every month so silent regressions, such as broken canonicals, unindexed landing pages, slow mobile scripts, or dropped 301 redirects, get caught and repaired before they ever cost you a single inbound inquiry.',
     ],
     subServices: [
       {
         badge: 'GA4 & GTM',
         title: 'Clean GA4 & Server-Side Event Tracking',
         description:
-          'Track real commercial actions—click-to-call taps, quote form submissions, booked appointments, and live chat leads—without slowing down page speed.',
+          'Track real commercial actions, click-to-call taps, quote form submissions, booked appointments, and live chat leads, without slowing down page speed.',
       },
       {
         badge: 'ATTRIBUTION',
@@ -480,13 +480,13 @@ export const servicesData: Record<string, ServiceData> = {
       'Build custom Next.js web apps, client portals, API bridges, and autonomous CRM AI employees for lead reactivation in Holmdel & Monmouth County NJ.',
     tagline: 'CUSTOM ENGINEERING // SAAS • APIS • AI AGENTS',
     h1: 'Custom App Development & AI Automation',
-    lead: 'Practical custom web applications, CRM API bridges, and autonomous AI workflow agents that eliminate manual follow-up and unlock dormant revenue.',
+    lead: 'Practical custom web applications, CRM API bridges, and autonomous AI workflow agents that eliminate manual follow-up and open up dormant revenue.',
     directAnswer:
       'Lion Heart Advertising engineers custom Next.js and Node.js web applications, interactive ROI calculators, secure CRM API integrations, and autonomous AI workflow employees (quote follow-up, database reactivation, review automation) for New Jersey and Florida growth companies.',
     startingPrice: 'Custom Scoped Builds',
     paragraphs: [
       'Growing companies hit an expensive wall when they try to glue six rigid SaaS subscriptions together with spreadsheets and manual copy-pasting. Quotes sit unfollowed for weeks, dormant customer lists collect dust, and your staff wastes ten hours a week retyping the same intake details across disconnected tools.',
-      'We build focused, pragmatic custom software and autonomous AI employees designed around clear operational ROI—never bloated six-figure science projects. Whether you need a custom interactive estimator that qualifies leads on your website, a clean client portal, a secure API integration tying your phone system directly to HubSpot, ServiceTitan, or Jobber, or an AI follow-up agent that revives old quotes via SMS, our engineers ship clean production code fast.',
+      'We build focused, pragmatic custom software and autonomous AI employees designed around clear operational ROI: never bloated six-figure science projects. Whether you need a custom interactive estimator that qualifies leads on your website, a clean client portal, a secure API integration tying your phone system directly to HubSpot, ServiceTitan, or Jobber, or an AI follow-up agent that revives old quotes via SMS, our engineers ship clean production code fast.',
       'Every application is built on modern, maintainable stacks (Next.js, TypeScript, Node.js, PostgreSQL, and vetted LLM/Voice APIs) with strict security hygiene, documented endpoints, and 100% client source-code ownership.',
     ],
     subServices: [
@@ -498,7 +498,7 @@ export const servicesData: Record<string, ServiceData> = {
       },
       {
         badge: 'WEB APPS',
-        title: 'Bespoke Next.js Portals & B2B SaaS Tools',
+        title: 'Custom-built Next.js Portals & B2B SaaS Tools',
         description:
           'Fast, secure web applications with role-based authentication, Stripe billing, custom dashboards, and mobile-responsive UX.',
       },
@@ -518,7 +518,7 @@ export const servicesData: Record<string, ServiceData> = {
         badge: 'CHAT & INTAKE',
         title: 'Knowledge-Grounded AI Intake Assistants',
         description:
-          'Custom web and SMS assistants trained strictly on your verified pricing ranges, service zones, and scheduling rules—zero hallucinated promises.',
+          'Custom web and SMS assistants trained strictly on your verified pricing ranges, service zones, and scheduling rules: zero hallucinated promises.',
       },
       {
         badge: 'MAINTENANCE',
@@ -536,7 +536,7 @@ export const servicesData: Record<string, ServiceData> = {
       {
         question: 'How does CRM database reactivation pay for itself so quickly?',
         answer:
-          'Almost every contractor, clinic, or B2B company has hundreds of past quotes and former clients sitting untouched in their CRM. An autonomous AI SMS workflow re-engages those warm contacts politely in natural language—often generating five-figure booked jobs within the first 14 days with zero ad spend.',
+          'Almost every contractor, clinic, or B2B company has hundreds of past quotes and former clients sitting untouched in their CRM. An autonomous AI SMS workflow re-engages those warm contacts politely in natural language: often generating five-figure booked jobs within the first 14 days with zero ad spend.',
       },
       {
         question: 'Can you integrate with our existing CRM and dispatch software?',
@@ -569,11 +569,11 @@ export const servicesData: Record<string, ServiceData> = {
     h1: 'Commercial Video Production & Video SEO',
     lead: 'Direct-response brand films, customer testimonials, and vertical ad creatives engineered to hook buyers in 3 seconds and rank across Google & YouTube.',
     directAnswer:
-      'Lion Heart Advertising scripts, shoots, edits, and search-optimizes commercial video ads, B2B explainers, local client testimonials, and vertical social reels—complete with VideoObject JSON-LD schema and semantic transcripts so every video generates leads across Google, YouTube, and social feeds.',
+      'Lion Heart Advertising scripts, shoots, edits, and search-optimizes commercial video ads, B2B explainers, local client testimonials, and vertical social reels: complete with VideoObject JSON-LD schema and semantic transcripts so every video generates leads across Google, YouTube, and social feeds.',
     startingPrice: 'Project & Retainer Packages',
     paragraphs: [
       'Pretty drone footage set to generic stock music feels nice at a company holiday party, and it almost never makes your phone ring. Effective commercial video obeys the exact same direct-response laws as great sales copy: hook the right local buyer in the first three seconds, show undeniable real-world proof, and give them one clear next step.',
-      'We handle the complete pipeline—direct-response scripting, storyboarding, on-location coastal New Jersey and South Florida shoots or crisp studio animation, broadcast audio mastering, vertical cuts for Reels/Shorts/TikTok, and full Video SEO indexing.',
+      'We handle the complete pipeline: direct-response scripting, storyboarding, on-location coastal New Jersey and South Florida shoots or crisp studio animation, broadcast audio mastering, vertical cuts for Reels/Shorts/TikTok, and full Video SEO indexing.',
       'Even better, we never dump a finished video file onto a dead page and walk away. Every video deploys with keyword-aligned titles, chapter timestamps, closed-caption transcripts, and validated Schema.org VideoObject markup so Google Search and YouTube index your expertise for high-intent local buyers.',
     ],
     subServices: [
@@ -618,7 +618,7 @@ export const servicesData: Record<string, ServiceData> = {
       {
         question: 'How does Video SEO and VideoObject schema help our Google rankings?',
         answer:
-          'Embedding VideoObject JSON-LD schema along with clean full transcripts and chapter markers tells Google and AI search engines exactly what questions your video answers—earning eye-catching video thumbnails directly inside search results and increasing time on page.',
+          'Embedding VideoObject JSON-LD schema along with clean full transcripts and chapter markers tells Google and AI search engines exactly what questions your video answers: earning eye-catching video thumbnails directly inside search results and increasing time on page.',
       },
       {
         question: 'Will embedding video slow down our website Core Web Vitals?',
@@ -633,7 +633,7 @@ export const servicesData: Record<string, ServiceData> = {
       {
         question: 'What if we just need a fast budget-friendly spokesperson clip right now?',
         answer:
-          'Check out our free DIY Local Ads & Video Outsourcing Guide—we show small businesses how to commission crisp spokesperson clips on a lean budget, and when you want full creative direction and on-location NJ/FL production, our crew steps in.',
+          'Check out our free DIY Local Ads & Video Outsourcing Guide: we show small businesses how to commission crisp spokesperson clips on a lean budget, and when you want full creative direction and on-location NJ/FL production, our crew steps in.',
       },
     ],
     relatedBlogSlugs: [
@@ -656,12 +656,12 @@ export const servicesData: Record<string, ServiceData> = {
     h1: 'Human-Voice Content Creation',
     lead: 'Original, straight-talking long-form guides and hub-and-spoke topic clusters engineered to earn buyer trust, high text-to-HTML ratios, and AI citations.',
     directAnswer:
-      'Lion Heart Advertising writes original, human-voiced service pages, local corridor hubs, and interlinked blog topic clusters built specifically to satisfy Google E-E-A-T, win Answer Engine (AEO) direct quotes, and earn named ChatGPT and Perplexity citations—with zero generic AI filler.',
+      'Lion Heart Advertising writes original, human-voiced service pages, local corridor hubs, and interlinked blog topic clusters built specifically to satisfy Google E-E-A-T, win Answer Engine (AEO) direct quotes, and earn named ChatGPT and Perplexity citations: with zero generic AI filler.',
     startingPrice: 'Included in Growth Plans',
     paragraphs: [
-      'Take five minutes to read ten competing marketing blogs in your industry and you will spot the exact same robotic opening line: "In today’s fast-paced digital landscape..." Both human homeowners across Monmouth County and modern search algorithms tune out synthetic filler immediately.',
+      'Take five minutes to read ten competing marketing blogs in your industry and you will spot the exact same robotic opening line: "In a crowded digital market..." Both human homeowners across Monmouth County and modern search algorithms tune out synthetic filler immediately.',
       'Google’s Helpful Content signals and Generative Engine Optimization (GEO) models heavily reward information gain: concrete local experience, candid pricing math, real corridor details, honest trade-offs, and clear answers you cannot get from a generic prompt.',
-      'Our editorial team writes in a genuine human voice—anchoring every core service page inside a deliberate hub-and-spoke internal linking architecture. Each spoke article answers a real commercial buyer question thoroughly, passes authority straight back to your money pages and local NJ service hubs, and lifts your site-wide text-to-HTML ratio cleanly above Semrush and Ahrefs benchmarks.',
+      'Our editorial team writes in a genuine human voice: anchoring every core service page inside a deliberate hub-and-spoke internal linking architecture. Each spoke article answers a real commercial buyer question thoroughly, passes authority straight back to your money pages and local NJ service hubs, and lifts your site-wide text-to-HTML ratio cleanly above Semrush and Ahrefs benchmarks.',
       'One strong pillar asset never sits idle either: we repurpose core authority guides into Google Business Profile updates, client email sequences, sales objection handlers, and short-form video scripts.',
     ],
     subServices: [
@@ -681,7 +681,7 @@ export const servicesData: Record<string, ServiceData> = {
         badge: 'LOCAL AUTHORITY',
         title: 'Hyper-Local Geo-Circumference Service Guides',
         description:
-          'Authentic town and corridor pages grounded in real Monmouth County and South Florida neighborhoods—never thin doorway templates with swapped city names.',
+          'Authentic town and corridor pages grounded in real Monmouth County and South Florida neighborhoods: never thin doorway templates with swapped city names.',
       },
       {
         badge: 'CONVERSION COPY',
@@ -711,7 +711,7 @@ export const servicesData: Record<string, ServiceData> = {
       {
         question: 'How does a hub-and-spoke internal linking structure boost our rankings?',
         answer:
-          'Instead of publishing isolated blog posts that sit orphaned in an archive, every spoke article links contextually to its parent service page, complementary services, nearby location hubs, and sibling articles—passing PageRank cleanly across your entire site.',
+          'Instead of publishing isolated blog posts that sit orphaned in an archive, every spoke article links contextually to its parent service page, complementary services, nearby location hubs, and sibling articles: passing PageRank cleanly across your entire site.',
       },
       {
         question: 'How long should authoritative SEO and AEO articles be?',
@@ -742,14 +742,14 @@ export const servicesData: Record<string, ServiceData> = {
       'Done-for-you social media management, Meta & LinkedIn Paid Social, and short-form Reels engineered for local leads across Monmouth NJ & South FL.',
     tagline: 'PAID & ORGANIC SOCIAL // META • LINKEDIN • REELS',
     h1: 'Social Media Management, Paid Social & Short-Form Reels',
-    lead: 'Turn scroll-stopping local Reels, targeted Meta Lead Ads, and LinkedIn B2B campaigns into booked appointments—not vanity likes that never pay payroll.',
+    lead: 'Turn scroll-stopping local Reels, targeted Meta Lead Ads, and LinkedIn B2B campaigns into booked appointments: not vanity likes that never pay payroll.',
     directAnswer:
-      'Lion Heart Advertising delivers ROI-tracked social media management, Meta (Facebook & Instagram) Paid Social, LinkedIn B2B acquisition, and vertical short-form video Reels across Atlantic Highlands, Monmouth County NJ, and Delray Beach FL—integrated directly with fast Next.js landing pages and <30-second AI speed-to-lead follow-up.',
+      'Lion Heart Advertising delivers ROI-tracked social media management, Meta (Facebook & Instagram) Paid Social, LinkedIn B2B acquisition, and vertical short-form video Reels across Atlantic Highlands, Monmouth County NJ, and Delray Beach FL: integrated directly with fast Next.js landing pages and <30-second AI speed-to-lead follow-up.',
     startingPrice: 'Custom & Bundled Plans',
     paragraphs: [
       'Across Red Bank, Asbury Park, Holmdel, Middletown, Freehold, and Delray Beach, local restaurants, med-spas, contractors, dental clinics, and B2B brands often start their marketing journey with social media. Yet most social media retainers burn $2,000 to $4,500/month publishing generic stock Canva templates that generate zero tracked phone calls or calendar bookings.',
       'We treat social media as a direct-response customer acquisition and local trust channel. Every short-form vertical video, before-and-after project showcase, community spotlight, and paid Meta or LinkedIn ad connects cleanly to fast Next.js conversion pages, GA4 event tracking, and instant automated follow-up.',
-      'Better yet, when a prospect taps a Facebook or Instagram Lead Ad at 8:00 PM, our outbound AI Speed-to-Lead and under-60-second SMS workflows engage them immediately—multiplying paid social close rates without bloating your payroll.',
+      'Better yet, when a prospect taps a Facebook or Instagram Lead Ad at 8:00 PM, our outbound AI Speed-to-Lead and under-60-second SMS workflows engage them immediately: multiplying paid social close rates without bloating your payroll.',
     ],
     subServices: [
       {
@@ -826,10 +826,10 @@ export const servicesData: Record<string, ServiceData> = {
     h1: 'Bilingual & Hispanic Digital Marketing (English / Spanish)',
     lead: 'Capture underserved Spanish-speaking and bilingual homeowners, patients, and B2B buyers across Central NJ and South Florida with culturally fluent SEO, paid ads, and 24/7 EN/ES AI voice intake.',
     directAnswer:
-      'Lion Heart Advertising delivers complete English and Spanish digital marketing—bilingual Local SEO, Google/Meta Ads, culturally authentic Spanish landing pages, and native bilingual 24/7 AI Voice & SMS intake—for businesses across Long Branch, Asbury Park, New Brunswick, Freehold, Newark NJ, and Delray Beach / Palm Beach FL.',
+      'Lion Heart Advertising delivers complete English and Spanish digital marketing: bilingual Local SEO, Google/Meta Ads, culturally authentic Spanish landing pages, and native bilingual 24/7 AI Voice & SMS intake: for businesses across Long Branch, Asbury Park, New Brunswick, Freehold, Newark NJ, and Delray Beach / Palm Beach FL.',
     startingPrice: 'From $499/mo (Voice) • Custom Campaigns',
     paragraphs: [
-      'Across Long Branch, Asbury Park, Red Bank, Keyport, Freehold, Perth Amboy, New Brunswick, Elizabeth, Newark, and our entire South Florida Delray Beach / Lake Worth / Boynton Beach corridor, bilingual and Spanish-speaking households represent one of the fastest-growing, highest-loyalty buyer segments—yet 90% of local businesses ignore them completely or rely on awkward machine-translated pages.',
+      'Across Long Branch, Asbury Park, Red Bank, Keyport, Freehold, Perth Amboy, New Brunswick, Elizabeth, Newark, and our entire South Florida Delray Beach / Lake Worth / Boynton Beach corridor, bilingual and Spanish-speaking households represent one of the fastest-growing, highest-loyalty buyer segments: yet 90% of local businesses ignore them completely or rely on awkward machine-translated pages.',
       'Even when a company runs Spanish ads, the funnel breaks the moment a prospect calls the front desk and hits an English-only voicemail. Lion Heart solves both halves simultaneously: authentic English/Spanish search and ad visibility paired with our native bilingual 24/7 AI Voice Receptionist and <60-second SMS text-back.',
       'Because Spanish commercial keywords across Google Search, Google Maps, and Meta Ads typically carry 25–45% lower Cost Per Click than English-only terms, early movers lock in dominant local market share at dramatically lower Cost Per Acquisition.',
     ],
@@ -838,7 +838,7 @@ export const servicesData: Record<string, ServiceData> = {
         badge: 'BILINGUAL VOICE',
         title: '24/7 Native English & Spanish AI Receptionist',
         description:
-          'Automatically detects English or Spanish mid-call without clunky phone trees—qualifying leads in Spanish and delivering clean English CRM summaries to your team.',
+          'Automatically detects English or Spanish mid-call without clunky phone trees: qualifying leads in Spanish and delivering clean English CRM summaries to your team.',
       },
       {
         badge: 'SPANISH SEO',
@@ -868,7 +868,7 @@ export const servicesData: Record<string, ServiceData> = {
         badge: 'REVIEWS',
         title: 'Bilingual 5-Star Review Generation',
         description:
-          'Invite satisfied Spanish-speaking customers to leave authentic Google reviews in their own voice—expanding Map Pack relevance across both languages.',
+          'Invite satisfied Spanish-speaking customers to leave authentic Google reviews in their own voice: expanding Map Pack relevance across both languages.',
       },
     ],
     faqs: [
@@ -911,9 +911,10 @@ export const servicesData: Record<string, ServiceData> = {
       'Lion Heart Advertising builds automated email newsletters, Klaviyo and GoHighLevel lifecycle flows, A2P-compliant SMS follow-ups, and conversational AI database reactivation campaigns that revive unclosed quotes and past customers across Monmouth County NJ and South Florida.',
     startingPrice: 'Bundled & Custom Automation Plans',
     paragraphs: [
-      'Most local service companies, medical practices, and B2B firms spend thousands every month chasing brand-new strangers on Google while sitting on 1,000 to 15,000 past customers and unclosed estimates collecting dust inside a spreadsheet or CRM. Every seasonal shift—spring AC tune-ups, fall roof checks, year-end dental benefits, or quarterly retainers—is predictable repeat revenue left on the table.',
+      'Most local service companies, medical practices, and B2B firms spend thousands every month chasing brand-new strangers on Google while sitting on 1,000 to 15,000 past customers and unclosed estimates collecting dust inside a spreadsheet or CRM. Every seasonal shift, spring AC tune-ups, fall roof checks, year-end dental benefits, or quarterly retainers, is predictable repeat revenue left on the table.',
       'We engineer clean, high-deliverability email and A2P-10DLC-compliant SMS lifecycle engines that chase open estimates automatically, re-engage dormant past buyers with conversational check-ins, and nurture long-cycle prospects until they book.',
       'Unlike spammy blast tools that wreck sender reputation, every sequence is properly authenticated (SPF, DKIM, DMARC, and A2P 10DLC compliance), written in a natural human voice, and tracked directly to recovered pipeline revenue.',
+      'Across roofing, HVAC, dental, med-spa, legal, and B2B service accounts in Monmouth County and Palm Beach County, database reactivation is routinely the single fastest cash-flow lever we deploy. Because these homeowners and executives already know your business name, reply rates routinely exceed cold ads by four to six times while costing zero media spend.',
     ],
     subServices: [
       {
@@ -957,7 +958,7 @@ export const servicesData: Record<string, ServiceData> = {
       {
         question: 'How fast can a database reactivation campaign generate booked appointments?',
         answer:
-          'Most established Monmouth County and South Florida businesses with 500+ past estimates or inactive clients see warm replies within the first 48 hours of launching a clean conversational reactivation sequence—with zero additional ad spend.',
+          'Most established Monmouth County and South Florida businesses with 500+ past estimates or inactive clients see warm replies within the first 48 hours of launching a clean conversational reactivation sequence: with zero additional ad spend.',
       },
       {
         question: 'Are your SMS follow-ups fully A2P 10DLC and opt-out compliant?',
@@ -967,7 +968,7 @@ export const servicesData: Record<string, ServiceData> = {
       {
         question: 'Which email and CRM platforms do you work with?',
         answer:
-          'We build directly inside GoHighLevel, HubSpot, Klaviyo, Mailchimp, ActiveCampaign, ServiceTitan, Jobber, and custom Next.js/API pipelines—always under your direct account ownership.',
+          'We build directly inside GoHighLevel, HubSpot, Klaviyo, Mailchimp, ActiveCampaign, ServiceTitan, Jobber, and custom Next.js/API pipelines: always under your direct account ownership.',
       },
     ],
     relatedBlogSlugs: [
@@ -990,19 +991,20 @@ export const servicesData: Record<string, ServiceData> = {
     h1: 'Online Reputation & Automated 5-Star Review Engine',
     lead: 'Reviews are the #1 conversion tie-breaker on Google Maps and a primary consensus signal inside ChatGPT, Perplexity, and Google AI Overviews. Build an unbeatable 5-star moat on autopilot.',
     directAnswer:
-      'Lion Heart Advertising automates post-job 5-star Google review generation, keyword-natural town-tagged owner replies, multi-directory citation hygiene, and brand sentiment protection for Monmouth County NJ and South Florida businesses—included inside our $499/month Rescue Plan or standalone ORM engagements.',
+      'Lion Heart Advertising automates post-job 5-star Google review generation, keyword-natural town-tagged owner replies, multi-directory citation hygiene, and brand sentiment protection for Monmouth County NJ and South Florida businesses: included inside our $499/month Rescue Plan or standalone ORM engagements.',
     startingPrice: 'Included in $499/mo Rescue Plan',
     paragraphs: [
       'Look at any local search across Atlantic Highlands, Red Bank, Middletown, Keyport, Freehold, or Delray Beach: the business with 80+ recent, detailed 5-star reviews consistently steals clicks and phone calls from equally skilled competitors stuck at 8 stale reviews from three years ago. Worse, AI answer engines like ChatGPT and Perplexity cross-check review volume, recency, and third-party directory sentiment before recommending your company by name.',
-      'Most owners mean to ask happy clients for reviews—and forget in the rush of daily work. Our automated post-job SMS and email review velocity engine reaches every satisfied customer at the exact moment satisfaction peaks, guiding them straight to your Google Business Profile with one tap.',
+      'Most owners mean to ask happy clients for reviews: and forget in the rush of daily work. Our automated post-job SMS and email review velocity engine reaches every satisfied customer at the exact moment satisfaction peaks, guiding them straight to your Google Business Profile with one tap.',
       'We pair automated review collection with disciplined, policy-compliant review responses mentioning your service and town naturally, dispute guidance for fraudulent spam reviews, and synchronized citation monitoring across Google, Bing, Apple Maps, Yelp, BBB, and industry directories.',
+      'Over 90 days, steady neighborhood review velocity compounds both Map Pack grid visibility and direct-call conversion rates. When buyers compare three contractors or clinics side by side on mobile, the company with fresh 5-star reviews mentioning exact nearby towns wins the tap before anyone checks price.',
     ],
     subServices: [
       {
         badge: 'VELOCITY ENGINE',
         title: 'Automated Post-Job SMS & Email Review Requests',
         description:
-          'Trigger 1-tap Google review invitations automatically the moment an invoice closes or appointment completes—without awkward manual chasing.',
+          'Trigger 1-tap Google review invitations automatically the moment an invoice closes or appointment completes: without awkward manual chasing.',
       },
       {
         badge: 'GEO SIGNALS',
@@ -1039,12 +1041,12 @@ export const servicesData: Record<string, ServiceData> = {
       {
         question: 'How do Google reviews impact both Google Map Pack rankings and ChatGPT recommendations?',
         answer:
-          'Review quantity, recency (velocity), star rating, and natural mentions of specific services and towns are top-tier Local Pack ranking factors—and generative AI engines explicitly cite strong third-party review consensus when choosing which local business to recommend.',
+          'Review quantity, recency (velocity), star rating, and natural mentions of specific services and towns are top-tier Local Pack ranking factors: and generative AI engines explicitly cite strong third-party review consensus when choosing which local business to recommend.',
       },
       {
         question: 'Is automated review generation compliant with Google and FTC guidelines?',
         answer:
-          'Yes. We strictly follow Google and FTC policies: we never gate reviews, never buy fake reviews, and never offer prohibited incentives—we simply make it effortless for every real, happy customer to share honest feedback.',
+          'Yes. We strictly follow Google and FTC policies: we never gate reviews, never buy fake reviews, and never offer prohibited incentives: we simply make it friction-free for every real, happy customer to share honest feedback.',
       },
       {
         question: 'Is the 5-star review automation engine already included in the $499/mo plan?',
@@ -1165,7 +1167,7 @@ export const servicesData: Record<string, ServiceData> = {
     paragraphs: [
       'Walk into almost any busy service office in Red Bank, Freehold, or Boca Raton and ask where incoming customer messages live. Website forms sit buried in Gmail. Instagram DMs wait on the owner’s personal phone for four days. Facebook ad leads pile up untouched inside Meta Lead Center. Meanwhile, missed callers wait for someone to listen to voicemail tomorrow morning.',
       'Industry speed-to-lead research is blunt: responding within 60 seconds converts up to 391% more local inquiries than waiting even thirty minutes. When a homeowner messages three tree services, med-spas, or remodeling contractors on Tuesday night, the business that answers clearly in twenty seconds wins the appointment almost every time.',
-      'Our Unified AI Omnichannel Inbox collapses every scattered messaging channel into one clean dashboard backed by a trained conversational AI assistant. Whether a buyer replies to a Meta Reel, starts a website chat widget, texts your office line, or requests a quote through Google, your AI responds instantly in plain human language—English or Spanish—asks the exact two or three qualifying questions your team needs, and drops a confirmed booking onto your calendar.',
+      'Our Unified AI Omnichannel Inbox collapses every scattered messaging channel into one clean dashboard backed by a trained conversational AI assistant. Whether a buyer replies to a Meta Reel, starts a website chat widget, texts your office line, or requests a quote through Google, your AI responds instantly in plain human language, English or Spanish, asks the exact two or three qualifying questions your team needs, and drops a confirmed booking onto your calendar.',
       'Your human staff never loses control. Any team member can read the live thread in one mobile app, jump in with one tap for VIP quotes, and see full CRM history tied directly to call recordings, estimate follow-ups, and closed revenue.',
     ],
     subServices: [
@@ -1210,7 +1212,7 @@ export const servicesData: Record<string, ServiceData> = {
       {
         question: 'Does the AI Omnichannel Inbox sound robotic or spammy to customers?',
         answer:
-          'No. We train the assistant strictly on your company’s real FAQs, service radius, tone, and common objections. Messages stay concise, conversational, and helpful like a sharp local office coordinator—never rigid menu trees.',
+          'No. We train the assistant strictly on your company’s real FAQs, service radius, tone, and common objections. Messages stay concise, conversational, and helpful like a sharp local office coordinator: never rigid menu trees.',
       },
       {
         question: 'Can my team take over any SMS or Instagram conversation manually?',
@@ -1270,7 +1272,7 @@ export const allServicesSummary = [
     badge: '100/100 CWV',
     title: 'Web Development & CRO',
     description:
-      'Sub-second Next.js web builds replacing sluggish WordPress bloat—engineered for 15%+ text-to-HTML ratios, mobile thumb-zone UX, and higher conversions.',
+      'Sub-second Next.js web builds replacing sluggish WordPress bloat: engineered for 15%+ text-to-HTML ratios, mobile thumb-zone UX, and higher conversions.',
   },
   {
     slug: 'branding-design',
@@ -1302,7 +1304,7 @@ export const allServicesSummary = [
     badge: 'AI WORKFLOWS',
     title: 'Custom Apps & AI Employees',
     description:
-      'Bespoke Next.js portals, CRM API bridges, interactive ROI scanners, and autonomous AI follow-up agents that revive dormant customer estimates.',
+      'Custom-built Next.js portals, CRM API bridges, interactive ROI scanners, and autonomous AI follow-up agents that revive dormant customer estimates.',
   },
   {
     slug: 'video-production',

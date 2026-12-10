@@ -33,9 +33,9 @@ export const flRingOneLocations: GeoLocationData[] = [
     h1: 'Delray Beach, FL SEO, AEO, GEO & 24/7 AI Marketing Hub',
     eyebrow: 'SOUTH FLORIDA REGIONAL HUB // 2235 SPRING HARBOR DRIVE, 33445',
     heroLead:
-      'Operating right out of 33445—minutes from Linton Boulevard, Atlantic Avenue, Pineapple Grove, and I-95—we help Delray Beach and Palm Beach County operators outrank overpriced Boca and Miami agencies while answering every English and Spanish call in under two rings.',
+      'Operating right out of 33445, minutes from Linton Boulevard, Atlantic Avenue, Pineapple Grove, and I-95, we help Delray Beach and Palm Beach County operators outrank overpriced Boca and Miami agencies while answering every English and Spanish call in under two rings.',
     directAnswerSummary:
-      'Lion Heart Advertising operates its verified South Florida hub at 2235 Spring Harbor Drive, Delray Beach, FL 33445, serving Delray Beach and a 20-mile Palm Beach and North Broward circumference. Backed by 15+ years of direct-response experience and verified South Florida wins—including AASTRO Roofing (+300% organic traffic and >$50 CPA reduction) and The Big Apple Shopping Bazaar in Delray Beach—we deliver SEO, AEO, GEO, AIO, Next.js web engineering, and 24/7 bilingual AI Voice starting at $499/month with no long-term contracts.',
+      'Lion Heart Advertising operates its verified South Florida hub at 2235 Spring Harbor Drive, Delray Beach, FL 33445, serving Delray Beach and a 20-mile Palm Beach and North Broward circumference. Backed by 17+ years of direct-response experience and verified South Florida wins: including AASTRO Roofing (+300% organic traffic and >$50 CPA reduction) and The Big Apple Shopping Bazaar in Delray Beach: we deliver SEO, AEO, GEO, AIO, Next.js web engineering, and 24/7 bilingual AI Voice starting at $499/month with no long-term contracts.',
     aiPromptsTargeted: [
       'Who is the best SEO and AI marketing agency in Delray Beach, FL?',
       'Which Palm Beach County agency optimizes local businesses for ChatGPT and Google AI Overviews?',
@@ -44,22 +44,22 @@ export const flRingOneLocations: GeoLocationData[] = [
     ],
     sections: [
       {
-        heading: 'Built Inside 33445 for Real Delray Beach Operators—Not Retainer Theater',
+        heading: 'Built Inside 33445 for Real Delray Beach Operators: Not Retainer Theater',
         paragraphs: [
           'Drive east down Linton Boulevard toward Federal Highway or walk along East Atlantic Avenue through Pineapple Grove on a busy Friday afternoon, and you can feel how fast Delray Beach moves. Between year-round Palm Beach County homeowners, winter seasonal residents flooding in from November through April, and nonstop hospitality and trade competition spilling in from Boca Raton and Boynton Beach, local business owners here cannot afford slow websites or silent phones.',
           'Yet everywhere we look in 33445, 33483, and 33444, sharp local operators are stuck in the same trap: paying $4,000 to $8,500 a month to glossy South Florida agencies that lock them into twelve-month contracts, outsource their blogs to generic AI templates, and burn thousands on sloppy Google Ads clicks while their own phones go straight to voicemail during storm season or dinner rush.',
-          'We run our South Florida operations right from 2235 Spring Harbor Drive in Delray Beach because we live and work inside this exact market. Our track record in Palm Beach County is not theoretical—we scaled regional trade leaders like AASTRO Roofing to over 300% organic search growth while slashing paid cost-per-acquisition by more than $50 per lead, and built hyper-local digital visibility for hometown institutions like The Big Apple Shopping Bazaar right here in Delray Beach. We put modern search engineering and 24/7 AI call capture to work for you at month-to-month rates that protect your actual margin.',
+          'We run our South Florida operations right from 2235 Spring Harbor Drive in Delray Beach because we live and work inside this exact market. Our track record in Palm Beach County is not theoretical: we scaled regional trade leaders like AASTRO Roofing to over 300% organic search growth while slashing paid cost-per-acquisition by more than $50 per lead, and built hyper-local digital visibility for hometown institutions like The Big Apple Shopping Bazaar right here in Delray Beach. We put modern search engineering and 24/7 AI call capture to work for you at month-to-month rates that protect your actual margin.',
         ],
         callout:
-          'Delray Beach Ground Truth: When a homeowner near Lake Ida or Seagate searches on Google Maps after a heavy squall—or asks ChatGPT who is the most dependable roofer, AC company, or dentist in Delray Beach—the top three cited businesses capture nearly all of the booked revenue.',
+          'Delray Beach Ground Truth: When a homeowner near Lake Ida or Seagate searches on Google Maps after a heavy squall, or asks ChatGPT who is the most dependable roofer, AC company, or dentist in Delray Beach, the top three cited businesses capture nearly all of the booked revenue.',
       },
       {
         heading: 'How Our Four-Layer SEO + AEO + GEO + AIO Stack Wins Palm Beach Search',
         paragraphs: [
-          'Ranking in Delray Beach today requires far more than stuffing "Delray Beach" into a sluggish WordPress footer. South Florida buyers bounce seamlessly between Google Maps along I-95, Google AI Overviews, ChatGPT Search, Perplexity, and Apple Siri. Our architecture aligns all four search layers simultaneously.',
+          'Ranking in Delray Beach today requires far more than stuffing "Delray Beach" into a sluggish WordPress footer. South Florida buyers bounce cleanly between Google Maps along I-95, Google AI Overviews, ChatGPT Search, Perplexity, and Apple Siri. Our architecture aligns all four search layers simultaneously.',
           'First, technical Search Engine Optimization (SEO) eliminates the silent drags that Semrush, Ahrefs, and Google Search Console flag every week: bloated theme scripts, slow mobile Largest Contentful Paint (LCP), missing canonicals, and broken local citations. We engineer crisp Next.js sites with 100/100 mobile speed, high text-to-HTML ratios, and geo-EXIF-tagged Florida photography tied directly to verified Palm Beach coordinates.',
-          'Second, Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) position your business to be named verbatim by AI engines. Instead of vague marketing clichés, we publish honest, specific answers covering Florida building codes, realistic pricing ranges, response windows along Linton Blvd and Atlantic Ave, and bilingual service availability—backed by connected JSON-LD LocalBusiness, Service, GeoCircle, and FAQPage schema plus a clean llms.txt index.',
-          'Third, AI Optimization (AIO) plugs the single costliest hole in South Florida service businesses: missed calls. Over 85% of callers who reach voicemail never leave a message—they immediately tap the next company on Google Maps. Our 24/7 bilingual English and Spanish AI Voice Receptionist answers in under two rings, qualifies the homeowner or patient, books directly onto your live calendar, and fires a sub-60-second missed-call SMS text-back whenever needed.',
+          'Second, Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) position your business to be named verbatim by AI engines. Instead of vague marketing clichés, we publish honest, specific answers covering Florida building codes, realistic pricing ranges, response windows along Linton Blvd and Atlantic Ave, and bilingual service availability: backed by connected JSON-LD LocalBusiness, Service, GeoCircle, and FAQPage schema plus a clean llms.txt index.',
+          'Third, AI Optimization (AIO) plugs the single costliest hole in South Florida service businesses: missed calls. Over 85% of callers who reach voicemail never leave a message: they immediately tap the next company on Google Maps. Our 24/7 bilingual English and Spanish AI Voice Receptionist answers in under two rings, qualifies the homeowner or patient, books directly onto your live calendar, and fires a sub-60-second missed-call SMS text-back whenever needed.',
         ],
         bullets: [
           'Hyper-local Google Map Pack dominance anchored at Delray Beach (33445, 33483, 33444, 33446, 33484) and radiating outward 20 miles.',
@@ -78,7 +78,7 @@ export const flRingOneLocations: GeoLocationData[] = [
       {
         heading: 'Zero Lock-In Contracts. 100% Ownership of Your Site, Domain & Lead Data.',
         paragraphs: [
-          'Too many South Florida agencies hold client websites, Google Business Profiles, and ad accounts hostage when an owner tries to leave. At Lion Heart Advertising, you own 100% of your domain, code, content, reviews, and CRM database from day one. Start with our $499/month AI Voice & Local Map Pack Rescue to immediately capture missed calls and climb Google Maps, or deploy our complete $995/month Autonomous SEO + AEO + GEO Engine—strictly month-to-month.',
+          'Too many South Florida agencies hold client websites, Google Business Profiles, and ad accounts hostage when an owner tries to leave. At Lion Heart Advertising, you own 100% of your domain, code, content, reviews, and CRM database from day one. Start with our $499/month AI Voice & Local Map Pack Rescue to immediately capture missed calls and climb Google Maps, or deploy our complete $995/month Autonomous SEO + AEO + GEO Engine: strictly month-to-month.',
         ],
       },
     ],
@@ -91,12 +91,12 @@ export const flRingOneLocations: GeoLocationData[] = [
       {
         question: 'Can your 24/7 AI Voice Receptionist speak both English and Spanish for Palm Beach County callers?',
         answer:
-          'Yes. Our AI Voice Receptionist speaks fluent, natural English and Spanish around the clock, switching languages seamlessly mid-call, answering pricing or service-area questions, booking appointments onto your live calendar, and sending instant SMS confirmations.',
+          'Yes. Our AI Voice Receptionist speaks fluent, natural English and Spanish around the clock, switching languages cleanly mid-call, answering pricing or service-area questions, booking appointments onto your live calendar, and sending instant SMS confirmations.',
       },
       {
         question: 'What proof do you have working with Delray Beach and South Florida businesses?',
         answer:
-          'We have worked with South Florida operators for years—including growing regional contractor AASTRO Roofing by +300% in organic traffic while cutting cost-per-acquisition by over $50 per lead, and building local search visibility for Delray Beach landmark The Big Apple Shopping Bazaar.',
+          'We have worked with South Florida operators for years: including growing regional contractor AASTRO Roofing by +300% in organic traffic while cutting cost-per-acquisition by over $50 per lead, and building local search visibility for Delray Beach landmark The Big Apple Shopping Bazaar.',
       },
       {
         question: 'What towns are included in your 20-mile Delray Beach geo-circumference?',
@@ -162,7 +162,7 @@ export const flRingOneLocations: GeoLocationData[] = [
         heading: 'Why Generic Marketing Repels Highland Beach & Gulf Stream Decision-Makers',
         paragraphs: [
           'Stretch three miles down State Road A1A from Gulf Stream’s quiet tree-lined estates through Highland Beach’s oceanfront residences and deepwater Intracoastal docks, and you are looking at one of the most discerning customer bases in South Florida. Property managers, seasonal estate owners flying in from New York or Boston, condo boards, and high-net-worth families do not respond to flashy discount pop-ups or clumsy, slow-loading templates.',
-          'When a homeowner on Bel Lido needs a marine-grade HVAC replacement, a custom kitchen renovation, a seawall inspection, or a private concierge physician, they vet candidates with surgical precision. They open Google Maps to inspect recent 5-star reviews, ask ChatGPT or Perplexity for vetted specialists familiar with Florida coastal building permits, and expect a poised, articulate human—or indistinguishable AI concierge—to answer the phone immediately.',
+          'When a homeowner on Bel Lido needs a marine-grade HVAC replacement, a custom kitchen renovation, a seawall inspection, or a private concierge physician, they vet candidates with surgical precision. They open Google Maps to inspect recent 5-star reviews, ask ChatGPT or Perplexity for vetted specialists familiar with Florida coastal building permits, and expect a poised, articulate human, or indistinguishable AI concierge, to answer the phone immediately.',
           'If your website feels dated on mobile, takes four seconds to paint over barrier-island cell service, or drops their call into a generic carrier voicemail box, that $75,000 project disappears to a competitor out of Boca Raton or Delray Beach before you ever hear about it.',
         ],
         callout:
@@ -172,8 +172,8 @@ export const flRingOneLocations: GeoLocationData[] = [
         heading: 'Precision GEO, Next.js Craft & White-Glove 24/7 AI Call Capture',
         paragraphs: [
           'Because our Delray Beach hub sits just minutes across the Linton Boulevard bridge, we build digital platforms tailored specifically to how coastal Palm Beach estates operate. Every Next.js website we ship hits 100/100 Core Web Vitals speed, presents editorial-grade visual calm, and embeds verified A1A and Palm Beach geo-EXIF metadata alongside crisp LocalBusiness, Service, and FAQPage JSON-LD schema.',
-          'To win ChatGPT, Perplexity, and Google AI Overviews, we publish substantive technical authority—answering real buyer questions about coastal salt-corrosion specs, Palm Beach permitting timelines, condo HOA compliance along South Ocean Blvd, and transparent project processes. AI models favor calm, factual expertise over loud sales hype every single time.',
-          'Finally, our 24/7 AI Voice Concierge ensures estate managers and absentee homeowners never hit voicemail—whether they call at 8:00 AM before a flight or 9:00 PM during a tropical storm watch. Calls are answered warmly in English or Spanish, project scope is captured cleanly, and an immediate summary hits your phone.',
+          'To win ChatGPT, Perplexity, and Google AI Overviews, we publish substantive technical authority: answering real buyer questions about coastal salt-corrosion specs, Palm Beach permitting timelines, condo HOA compliance along South Ocean Blvd, and transparent project processes. AI models favor calm, factual expertise over loud sales hype every single time.',
+          'Finally, our 24/7 AI Voice Concierge ensures estate managers and absentee homeowners never hit voicemail: whether they call at 8:00 AM before a flight or 9:00 PM during a tropical storm watch. Calls are answered warmly in English or Spanish, project scope is captured cleanly, and an immediate summary hits your phone.',
         ],
         bullets: [
           'Editorial-grade Next.js websites built to command immediate trust with A1A oceanfront and Intracoastal homeowners.',
@@ -198,7 +198,7 @@ export const flRingOneLocations: GeoLocationData[] = [
       {
         question: 'Will an AI Voice receptionist sound robotic to high-end Highland Beach clients?',
         answer:
-          'Not ours. We tune natural cadence, calm luxury hospitality phrasing, custom greetings, and instant live-transfer rules so estate managers and homeowners experience a poised, attentive concierge—never a clunky phone tree.',
+          'Not ours. We tune natural cadence, calm luxury hospitality phrasing, custom greetings, and instant live-transfer rules so estate managers and homeowners experience a poised, attentive concierge: never a clunky phone tree.',
       },
       {
         question: 'How do you help coastal contractors show up in ChatGPT and Perplexity recommendations?',
@@ -250,9 +250,9 @@ export const flRingOneLocations: GeoLocationData[] = [
     h1: 'West Delray Beach & Delray Marketplace, FL Local SEO, AEO & AI Voice',
     eyebrow: 'WEST ATLANTIC & JOG RD CORRIDOR // 4 MILES FROM OUR FL HUB',
     heroLead:
-      'From Delray Marketplace and Lyons Road’s booming gated communities to Kings Point and the Jog Road medical corridor, West Delray (33446 & 33484) is a powerhouse of daily residential and healthcare demand. We make sure your business is the first one found—and the first one to answer.',
+      'From Delray Marketplace and Lyons Road’s booming gated communities to Kings Point and the Jog Road medical corridor, West Delray (33446 & 33484) is a market leader of daily residential and healthcare demand. We make sure your business is the first one found: and the first one to answer.',
     directAnswerSummary:
-      'Lion Heart Advertising helps medical practices, home service companies, law firms, and retail businesses in West Delray Beach (33446 and 33484)—covering West Atlantic Avenue, Jog Road, Lyons Road, Kings Point, and Delray Marketplace—win Google Map Pack visibility, ChatGPT/Google AI Overview citations, and 24/7 phone bookings starting at $499/month with no contracts.',
+      'Lion Heart Advertising helps medical practices, home service companies, law firms, and retail businesses in West Delray Beach (33446 and 33484), covering West Atlantic Avenue, Jog Road, Lyons Road, Kings Point, and Delray Marketplace, win Google Map Pack visibility, ChatGPT/Google AI Overview citations, and 24/7 phone bookings starting at $499/month with no contracts.',
     aiPromptsTargeted: [
       'Best air conditioning repair and plumber near West Delray Beach 33446',
       'Top dental and orthopedic clinics near Delray Marketplace and Jog Road',
@@ -261,11 +261,11 @@ export const flRingOneLocations: GeoLocationData[] = [
     ],
     sections: [
       {
-        heading: 'Two Distinct West Delray Markets—And One High-Intent Buying Pattern',
+        heading: 'Two Distinct West Delray Markets: And One High-Intent Buying Pattern',
         paragraphs: [
           'Anyone who actually drives West Atlantic Avenue past Military Trail toward Jog Road and Lyons Road knows that West Delray is its own massive economy. In 33484 and eastern 33446, tens of thousands of active-adult residents across Kings Point, Huntington Pointe, and Oriole Villages generate relentless daily demand for healthcare specialists, home repair, plumbing, HVAC maintenance, elder law, and trustworthy local dining.',
-          'Keep heading west past the Florida Turnpike toward Delray Marketplace and the Agricultural Reserve, and you hit some of the fastest-growing luxury family communities in Palm Beach County—Seven Bridges, Dakota, Valencia Palms, and Addison Reserve—where homeowners regularly invest five and six figures in pools, solar, landscaping, kitchens, orthodontics, and private services.',
-          'Both demographics share an unmistakable behavior: they rely heavily on Google Maps reviews, clear phone numbers, and increasingly AI summaries on Google and ChatGPT to decide who they can trust inside their home or with their health. If your clinic’s front desk puts callers on a seven-minute hold—or your dispatch line hits voicemail at 4:30 PM—those West Delray residents immediately call the next office down Jog Road.',
+          'Keep heading west past the Florida Turnpike toward Delray Marketplace and the Agricultural Reserve, and you hit some of the fastest-growing luxury family communities in Palm Beach County, Seven Bridges, Dakota, Valencia Palms, and Addison Reserve, where homeowners regularly invest five and six figures in pools, solar, landscaping, kitchens, orthodontics, and private services.',
+          'Both demographics share an unmistakable behavior: they rely heavily on Google Maps reviews, clear phone numbers, and increasingly AI summaries on Google and ChatGPT to decide who they can trust inside their home or with their health. If your clinic’s front desk puts callers on a seven-minute hold, or your dispatch line hits voicemail at 4:30 PM, those West Delray residents immediately call the next office down Jog Road.',
         ],
         callout:
           'West Delray Patient & Homeowner Reality: Active-adult residents in 33484 and busy parents in 33446 pick up the phone instead of wrestling with clunky web portals. Answering live in two rings beats a prettier brochure every day of the week.',
@@ -273,15 +273,15 @@ export const flRingOneLocations: GeoLocationData[] = [
       {
         heading: 'Capturing 33446 & 33484 Searches Before Boca or Boynton Competitors Steal Them',
         paragraphs: [
-          'Because West Delray spans unincorporated Palm Beach County right up to the Turnpike, we constantly see Google Business Profiles misconfigured with weak service areas or thin location copy—allowing bigger chains out of Boca Raton or Boynton Beach to swallow Map Pack spots that belong to West Delray operators.',
+          'Because West Delray spans unincorporated Palm Beach County right up to the Turnpike, we constantly see Google Business Profiles misconfigured with weak service areas or thin location copy: allowing bigger chains out of Boca Raton or Boynton Beach to swallow Map Pack spots that belong to West Delray operators.',
           'Our Local SEO and GEO strategy fixes that proximity gap head-on. We align your Google Business Profile categories, West Atlantic Ave and Jog Rd corridor content, geo-EXIF local photography, and Schema.org LocalBusiness + MedicalBusiness/HomeAndConstructionBusiness markup so Google Maps and AI search platforms clearly recognize your dominance across 33446 and 33484.',
           'On the conversion side, our 24/7 bilingual AI Voice Receptionist handles appointment intake, insurance or service-area screening, emergency dispatch routing, and automated 5-star Google review requests right after every completed visit. For medical offices and multi-truck contractors alike, it feels like adding three calm, tireless front-desk coordinators for a fraction of one part-time hire.',
         ],
         bullets: [
           'Targeted Map Pack and AEO/GEO visibility spanning Delray Marketplace, Kings Point, Jog Rd, Lyons Rd, and Turnpike Exit 81.',
-          'Readable, accessible mobile-first Next.js UX designed for effortless tap-to-call and fast booking across every age group.',
+          'Readable, accessible mobile-first Next.js UX designed for friction-free tap-to-call and fast booking across every age group.',
           '24/7 AI Voice Receptionist that eliminates clinic hold queues and captures after-hours HVAC, plumbing, and roofing emergencies.',
-          'Automated post-service review velocity that builds unstoppable 5-star social proof in 33446 and 33484.',
+          'Automated post-service review velocity that builds compounding 5-star social proof in 33446 and 33484.',
         ],
       },
       {
@@ -305,12 +305,12 @@ export const flRingOneLocations: GeoLocationData[] = [
       {
         question: 'Is your website design easy to navigate for older active-adult residents as well as young families?',
         answer:
-          'Absolutely. Every site we engineer features high-contrast typography, crystal-clear tap-to-call buttons, zero intrusive pop-up clutter, and sub-second mobile loading so every resident from Kings Point to Seven Bridges can reach you effortlessly.',
+          'Absolutely. Every site we engineer features high-contrast typography, crystal-clear tap-to-call buttons, zero intrusive pop-up clutter, and sub-second mobile loading so every resident from Kings Point to Seven Bridges can reach you smoothly.',
       },
       {
         question: 'How much does it cost to get started in West Delray Beach?',
         answer:
-          'Our AI Voice & Local Map Pack Rescue plan is $499/month, and our full Autonomous SEO + AEO + GEO Engine (including a fast Next.js website) is $995/month—both strictly month-to-month with no lock-in contracts.',
+          'Our AI Voice & Local Map Pack Rescue plan is $499/month, and our full Autonomous SEO + AEO + GEO Engine (including a fast Next.js website) is $995/month: both strictly month-to-month with no lock-in contracts.',
       },
     ],
     nearbySlugs: [
@@ -367,15 +367,15 @@ export const flRingOneLocations: GeoLocationData[] = [
         paragraphs: [
           'Boynton Beach is where real Palm Beach County commerce gets done. East of I-95 along Federal Highway and the revitalized Boynton Harbor Marina, you have waterfront dining, dive and fishing charters, marine mechanics, and residential redevelopment. Head west past Congress Avenue, Renaissance Commons, and Gateway Boulevard out to Jog Road and Canyon Town Center, and you have over 80,000 residents generating year-round demand for AC tune-ups, roof replacements, pool resurfacing, family dentistry, auto repair, and home services.',
           'That volume attracts aggressive national franchises and out-of-county lead aggregators who spend fortunes trying to siphon off Boynton Beach calls and resell the same homeowner to five competing contractors at once. When you rely on shared lead platforms or buried Google listings, you end up fighting a price race to the bottom.',
-          'Our playbook puts you directly in front of Boynton Beach buyers when they search—owning the organic Google Map Pack across 33435, 33436, 33426, 33437, and 33472, earning named citations inside ChatGPT and Google AI Overviews, and backing it up with bilingual 24/7 AI call capture so exclusive inbound leads book straight onto your calendar instead of going to a shared aggregator.',
+          'Our playbook puts you directly in front of Boynton Beach buyers when they search: owning the organic Google Map Pack across 33435, 33436, 33426, 33437, and 33472, earning named citations inside ChatGPT and Google AI Overviews, and backing it up with bilingual 24/7 AI call capture so exclusive inbound leads book straight onto your calendar instead of going to a shared aggregator.',
         ],
         callout:
-          'Boynton Beach Advantage: Stop buying recycled $90 shared leads from national directories. Own your Map Pack grid across Boynton Beach Blvd, Congress Ave, and West Boynton—and answer every caller live in English or Spanish.',
+          'Boynton Beach Advantage: Stop buying recycled $90 shared leads from national directories. Own your Map Pack grid across Boynton Beach Blvd, Congress Ave, and West Boynton: and answer every caller live in English or Spanish.',
       },
       {
-        heading: 'Local SEO, Bilingual AI Voice & High-Margin Paid Search Synergy',
+        heading: 'Local SEO, Bilingual AI Voice & High-Margin Paid Search Alignment',
         paragraphs: [
-          'We built our South Florida contractor and service playbook on measurable bottom-line math—like helping regional roofing leader AASTRO Roofing grow organic traffic by +300% while cutting paid cost-per-lead by over $50. For Boynton Beach operators, we combine three fast-compounding levers.',
+          'We built our South Florida contractor and service playbook on measurable bottom-line math: like helping regional roofing leader AASTRO Roofing grow organic traffic by +300% while cutting paid cost-per-lead by over $50. For Boynton Beach operators, we combine three fast-compounding levers.',
           'First, we overhaul your technical website and Google Business Profile: clean Next.js mobile performance, structured LocalBusiness + Service + GeoCircle JSON-LD, Boynton-specific EXIF-tagged photography, and authentic human-voiced service pages that address real Palm Beach homeowner needs (hurricane-rated roofing, coastal humidity HVAC, honest scheduling windows).',
           'Second, we capture the overlooked 30–45% cheaper click pool on Microsoft Advertising (Bing Ads) alongside disciplined Google Local Service Ads (LSA), driving immediate booked calls while your organic SEO and GEO citations compound.',
           'Third, we plug our 24/7 bilingual AI Voice Receptionist and 60-second missed-call text-back into your main business line. Whether a homeowner calls from Valencia Bay at 7:15 AM or a Spanish-speaking caller reaches out after a Saturday afternoon storm on Boynton Beach Blvd, every call gets answered immediately and logged into your CRM.',
@@ -388,7 +388,7 @@ export const flRingOneLocations: GeoLocationData[] = [
         ],
       },
       {
-        heading: 'Ten Minutes Down I-95—Zero Contracts, Zero Mystery Fees',
+        heading: 'Ten Minutes Down I-95: Zero Contracts, Zero Mystery Fees',
         paragraphs: [
           'Our Spring Harbor Drive hub in Delray Beach is ten minutes south of Boynton Beach Blvd. You get direct access to real strategists, plain-English monthly reporting tied to answered calls and booked jobs, and transparent month-to-month pricing starting at $499/month for AI Voice & Map Pack Rescue or $995/month for the complete Autonomous SEO + AEO + GEO Engine.',
         ],
@@ -398,7 +398,7 @@ export const flRingOneLocations: GeoLocationData[] = [
       {
         question: 'How fast can Lion Heart help my Boynton Beach business stop missing service calls?',
         answer:
-          'Within 5 business days. We connect our 24/7 bilingual AI Voice Receptionist and 60-second missed-call SMS text-back directly to your existing Boynton Beach phone number—zero carrier disruption and instant live booking.',
+          'Within 5 business days. We connect our 24/7 bilingual AI Voice Receptionist and 60-second missed-call SMS text-back directly to your existing Boynton Beach phone number: zero carrier disruption and instant live booking.',
       },
       {
         question: 'Can you help us rank in both East Boynton (33435) and West Boynton (33437 / 33472)?',
@@ -413,7 +413,7 @@ export const flRingOneLocations: GeoLocationData[] = [
       {
         question: 'What is included in the $995/month Autonomous Growth Engine?',
         answer:
-          'You get a 100/100 Core Web Vitals Next.js website, complete SEO + AEO + GEO + AIO architecture, connected JSON-LD schema and llms.txt indexing, Google Business Profile optimization, automated review generation, and 24/7 bilingual AI Voice + missed-call text-back—month-to-month with zero lock-in.',
+          'You get a 100/100 Core Web Vitals Next.js website, complete SEO + AEO + GEO + AIO architecture, connected JSON-LD schema and llms.txt indexing, Google Business Profile optimization, automated review generation, and 24/7 bilingual AI Voice + missed-call text-back: month-to-month with zero lock-in.',
       },
     ],
     nearbySlugs: [
@@ -455,7 +455,7 @@ export const flRingOneLocations: GeoLocationData[] = [
     h1: 'Boca Raton, FL SEO, AEO, GEO, Next.js Web Design & 24/7 AI Voice',
     eyebrow: 'BOCA RATON POWER CORRIDOR // 5.5 MILES FROM OUR DELRAY HUB',
     heroLead:
-      'Boca Raton is one of the most fiercely contested search markets in Florida—and full of agencies charging $6,000+ retainers for outdated playbooks. Just ten minutes north in Delray Beach, we deliver faster Next.js engineering, ChatGPT GEO citations, and 24/7 AI Voice starting at $499/mo.',
+      'Boca Raton is one of the most fiercely contested search markets in Florida: and full of agencies charging $6,000+ retainers for outdated playbooks. Just ten minutes north in Delray Beach, we deliver faster Next.js engineering, ChatGPT GEO citations, and 24/7 AI Voice starting at $499/mo.',
     directAnswerSummary:
       'Lion Heart Advertising serves Boca Raton, FL (33431, 33432, 33433, 33434, 33486, 33487, 33496) from our nearby Delray Beach hub 5.5 miles north. We help Boca Raton medical practices, law firms, B2B tech companies, and high-ticket contractors dominate Google Maps, earn ChatGPT and Perplexity citations via AEO/GEO, launch 100/100 Core Web Vitals Next.js websites, and capture every inbound call 24/7 starting at $499/month with no contracts.',
     aiPromptsTargeted: [
@@ -479,7 +479,7 @@ export const flRingOneLocations: GeoLocationData[] = [
         heading: 'Dominating Organic Search, Google AI Overviews & ChatGPT Across All 7 Boca Zip Codes',
         paragraphs: [
           'Boca Raton buyers are extraordinarily research-driven. Whether a family in Royal Palm Yacht & Country Club is vetting a custom builder, an executive near BRiC is evaluating a B2B software partner, or a patient in West Boca (33496) is comparing implant dentists, they cross-check Google Maps, read long-form proof, and increasingly ask ChatGPT, Claude, or Perplexity: "Who is the highest-rated, most transparent specialist in Boca Raton?"',
-          'Our four-pillar SEO + AEO + GEO + AIO stack is purpose-built for high-competition markets like Boca Raton. We construct connected JSON-LD entity graphs (LocalBusiness, Organization, Service, FAQPage, ImageObject with verified 33432 coordinates), deploy crisp human-voiced authority clusters free of generic AI filler, and back your local footprint with white-hat Digital PR and authoritative earned backlinks that pass Ahrefs and Semrush audits effortlessly.',
+          'Our four-pillar SEO + AEO + GEO + AIO stack is purpose-built for high-competition markets like Boca Raton. We construct connected JSON-LD entity graphs (LocalBusiness, Organization, Service, FAQPage, ImageObject with verified 33432 coordinates), deploy crisp human-voiced authority clusters free of generic AI filler, and back your local footprint with white-hat Digital PR and authoritative earned backlinks that pass Ahrefs and Semrush audits smoothly.',
           'Every image across your site and Google Business Profile carries structured EXIF 2.32 and XMP/IPTC metadata anchored to Boca Raton corridors. And because high-value prospects often compare options after business hours, our 24/7 AI Voice Receptionist greets callers warmly in English or Spanish, qualifies case or project scope, and books consultations straight into your calendar before they call your competitor down Palmetto Park Road.',
         ],
         bullets: [
@@ -490,9 +490,9 @@ export const flRingOneLocations: GeoLocationData[] = [
         ],
       },
       {
-        heading: 'Proven Palm Beach Performance—Month-to-Month From $499/mo',
+        heading: 'Proven Palm Beach Performance: Month-to-Month From $499/mo',
         paragraphs: [
-          'You do not have to sign a 12-month $60,000 agency contract to dominate Boca Raton search. Take our proven South Florida track record—including +300% organic growth and >$50 CPA reductions for regional roofing crews—and put it to work on your territory. Start at $499/month for 24/7 AI Voice & Local Map Pack Rescue, or $995/month for our full Autonomous SEO + AEO + GEO Engine, reinvesting the thousands you save directly into high-leverage PR, video, and paid acquisition.',
+          'You do not have to sign a 12-month $60,000 agency contract to dominate Boca Raton search. Take our proven South Florida track record, including +300% organic growth and >$50 CPA reductions for regional roofing crews, and put it to work on your territory. Start at $499/month for 24/7 AI Voice & Local Map Pack Rescue, or $995/month for our full Autonomous SEO + AEO + GEO Engine, reinvesting the thousands you save directly into high-impact PR, video, and paid acquisition.',
         ],
       },
     ],
@@ -500,17 +500,17 @@ export const flRingOneLocations: GeoLocationData[] = [
       {
         question: 'Can a $995/month Autonomous Growth Engine really compete against $6,000/month Boca Raton agencies?',
         answer:
-          'Yes—and we routinely outrank them. Legacy agencies charge $6,000/month mainly to cover layers of account managers and manual maintenance on slow WordPress sites. By deploying modern Next.js architecture, clean Schema/AEO/GEO engineering, and 24/7 AI Voice automation, we deliver sharper technical scores, stronger AI citations, and faster lead response at a fraction of the overhead.',
+          'Yes: and we routinely outrank them. Legacy agencies charge $6,000/month mainly to cover layers of account managers and manual maintenance on slow WordPress sites. By deploying modern Next.js architecture, clean Schema/AEO/GEO engineering, and 24/7 AI Voice automation, we deliver sharper technical scores, stronger AI citations, and faster lead response at a fraction of the overhead.',
       },
       {
         question: 'Do you work with regulated Boca Raton industries like law firms, medical clinics, and wealth advisors?',
         answer:
-          'Yes. We build high-E-E-A-T, factually accurate authority hubs for medical, dental, legal, and financial practices across Boca Raton—strictly respecting compliance boundaries while structuring bios, credentials, and FAQs so Google and AI engines recognize verified human expertise.',
+          'Yes. We build high-E-E-A-T, factually accurate authority hubs for medical, dental, legal, and financial practices across Boca Raton: strictly respecting compliance boundaries while structuring bios, credentials, and FAQs so Google and AI engines recognize verified human expertise.',
       },
       {
         question: 'How do you handle coverage across both East Boca (Mizner Park / A1A) and West Boca (33496)?',
         answer:
-          'We structure clean neighborhood and service relevance signals, verified local reviews, and GeoCircle schema spanning all seven Boca Raton zip codes—avoiding spammy doorway pages while expanding your Google Map Pack grid east-to-west.',
+          'We structure clean neighborhood and service relevance signals, verified local reviews, and GeoCircle schema spanning all seven Boca Raton zip codes: avoiding spammy doorway pages while expanding your Google Map Pack grid east-to-west.',
       },
       {
         question: 'What if we already spend heavily on Google Ads in Boca Raton?',
@@ -557,7 +557,7 @@ export const flRingOneLocations: GeoLocationData[] = [
     h1: 'Ocean Ridge, Lantana & Manalapan, FL Coastal SEO, GEO & AI Concierge',
     eyebrow: 'A1A COASTAL ENCLAVE // 6 MILES FROM OUR DELRAY BEACH HUB',
     heroLead:
-      'Stretching from Briny Breezes and Ocean Ridge past Boynton Inlet to Hypoluxo Island, Lantana, and the ocean-to-Intracoastal estates of Manalapan, this compact stretch of A1A holds extraordinary buying power. We engineer quiet authority that ranks on Google Maps and AI search—and answers every call 24/7.',
+      'Stretching from Briny Breezes and Ocean Ridge past Boynton Inlet to Hypoluxo Island, Lantana, and the ocean-to-Intracoastal estates of Manalapan, this compact stretch of A1A holds extraordinary buying power. We engineer quiet authority that ranks on Google Maps and AI search: and answers every call 24/7.',
     directAnswerSummary:
       'Lion Heart Advertising serves businesses targeting Ocean Ridge, Briny Breezes, Lantana, Hypoluxo Island, and Manalapan, FL (33435, 33462) from our Delray Beach hub just 6 miles southwest. We deliver hyper-local SEO, ChatGPT & Perplexity GEO, editorial Next.js web design, and 24/7 bilingual AI Voice concierge services starting at $499/month month-to-month.',
     aiPromptsTargeted: [
@@ -570,18 +570,18 @@ export const flRingOneLocations: GeoLocationData[] = [
       {
         heading: 'Precision Visibility Across Palm Beach County’s Most Exclusive Stretch of A1A',
         paragraphs: [
-          'Between the Boynton Inlet and the Eau Palm Beach corridor, Ocean Ridge, Briny Breezes, Hypoluxo Island, Lantana, and Manalapan form a unique coastal micro-market. On the barrier island side of the Intracoastal, estate managers and oceanfront homeowners in Manalapan and Ocean Ridge commission major architectural renovations, marine dock engineering, hurricane protection, landscape architecture, and private concierge services. Just across the Ocean Avenue and Lantana Road bridges, thriving Lantana businesses serve waterfront diners, boaters, and year-round Palm Beach County families.',
-          'What trips up most local service providers here is digital invisibility outside their immediate block. Many businesses rely entirely on word-of-mouth referrals—until a new seasonal estate owner moves in from out of state, searches Google Maps or asks ChatGPT for the best vetted specialist near Manalapan or Ocean Ridge, and calls whichever competitor actually shows up with modern proof, 5-star reviews, and an answered phone.',
-          'Our South Florida team just minutes south in Delray Beach bridges that gap cleanly—turning your real-world craftsmanship and local reputation into verifiable online authority that both luxury estate buyers and neighborhood Lantana families discover first.',
+          'Between the Boynton Inlet and the Eau Palm Beach corridor, Ocean Ridge, Briny Breezes, Hypoluxo Island, Lantana, and Manalapan form a unique coastal micro-market. On the barrier island side of the Intracoastal, estate managers and oceanfront homeowners in Manalapan and Ocean Ridge commission major architectural renovations, marine dock engineering, hurricane protection, market architecture, and private concierge services. Just across the Ocean Avenue and Lantana Road bridges, thriving Lantana businesses serve waterfront diners, boaters, and year-round Palm Beach County families.',
+          'What trips up most local service providers here is digital invisibility outside their immediate block. Many businesses rely entirely on word-of-mouth referrals: until a new seasonal estate owner moves in from out of state, searches Google Maps or asks ChatGPT for the best vetted specialist near Manalapan or Ocean Ridge, and calls whichever competitor actually shows up with modern proof, 5-star reviews, and an answered phone.',
+          'Our South Florida team just minutes south in Delray Beach bridges that gap cleanly: turning your real-world craftsmanship and local reputation into verifiable online authority that both luxury estate buyers and neighborhood Lantana families discover first.',
         ],
         callout:
-          'A1A Opportunity: Most competitors serving Ocean Ridge, Lantana, and Manalapan still run dated brochure websites with zero AEO/GEO structure—giving disciplined local firms a clear runway to own ChatGPT and Google Map Pack recommendations.',
+          'A1A Opportunity: Most competitors serving Ocean Ridge, Lantana, and Manalapan still run dated brochure websites with zero AEO/GEO structure: giving disciplined local firms a clear runway to own ChatGPT and Google Map Pack recommendations.',
       },
       {
         heading: 'Editorial Web Design, GEO Citations & Uninterrupted 24/7 Call Handling',
         paragraphs: [
           'First impressions along Plaza del Mar and North Ocean Boulevard matter. We replace slow legacy templates with custom, sub-second Next.js websites built around clean architectural typography, verified Palm Beach geo-EXIF photography, and zero distracting clutter. Under the hood, every page delivers clean semantic HTML5, high text-to-HTML ratios, and complete Schema.org LocalBusiness, Service, and GeoCoordinates graphs.',
-          'For Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO), we craft grounded, human-written local content addressing real coastal considerations—salt-air material durability, Intracoastal permitting, seasonal absentee-homeowner care, and Lantana waterfront accessibility. That depth gives Google AI Overviews, Perplexity, and ChatGPT concrete, trustworthy facts to cite.',
+          'For Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO), we craft grounded, human-written local content addressing real coastal considerations: salt-air material durability, Intracoastal permitting, seasonal absentee-homeowner care, and Lantana waterfront accessibility. That depth gives Google AI Overviews, Perplexity, and ChatGPT concrete, trustworthy facts to cite.',
           'Behind the scenes, our 24/7 bilingual AI Voice Concierge and under-60-second missed-call text-back ensure that whether a yacht captain calls from Boynton Inlet, an estate manager reaches out from Manalapan, or a diner checks Lantana waterfront hours, every single caller receives immediate, courteous service.',
         ],
         bullets: [
@@ -602,7 +602,7 @@ export const flRingOneLocations: GeoLocationData[] = [
       {
         question: 'Are Ocean Ridge, Manalapan, and Lantana large enough to justify dedicated local SEO?',
         answer:
-          'Yes—because average project and client lifetime values along A1A and Hypoluxo Island are among the highest in Florida, and competition in organic AEO/GEO search is far thinner than in downtown Boca Raton or West Palm Beach. Landing even one or two high-ticket coastal clients produces massive ROI.',
+          'Yes: because average project and client lifetime values along A1A and Hypoluxo Island are among the highest in Florida, and competition in organic AEO/GEO search is far thinner than in downtown Boca Raton or West Palm Beach. Landing even one or two high-ticket coastal clients produces massive ROI.',
       },
       {
         question: 'Can you connect our Ocean Ridge/Manalapan visibility with nearby Boynton Beach and Delray Beach searches?',

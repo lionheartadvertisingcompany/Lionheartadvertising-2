@@ -446,7 +446,12 @@
   color: #33485c;
   white-space: nowrap;
   cursor: pointer;
+  outline: none;
   transition: color 0.15s ease, border-color 0.15s ease;
+}
+.lh-track-tab:focus-visible {
+  outline: 2px solid #0504aa;
+  outline-offset: 2px;
 }
 .lh-track-tab:hover {
   color: #071a2f;
@@ -472,6 +477,7 @@
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
+  min-width: 2.75rem;
 }
 .lh-crumb a:hover {
   color: #e8b84b;
@@ -490,6 +496,7 @@
   display: inline-flex;
   align-items: center;
   min-height: 2.75rem;
+  min-width: 2.75rem;
   color: #071a2f;
   font-weight: 600;
 }

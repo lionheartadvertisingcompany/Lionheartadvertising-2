@@ -28,7 +28,7 @@ const unifiedCapabilities = [
     summary:
       'Follows up on unclosed estimates via conversational SMS, revives dormant past customers, and requests verified 5-star Google Business Profile reviews right after each finished job.',
     proof: 'Open-quote follow-up · Google Map Pack review velocity · Cuts manual admin overhead',
-    href: '/services/crm-ai-automation',
+    href: '/services/email-sms-retention',
     linkLabel: 'Inspect CRM Automation →',
   },
   {
@@ -36,7 +36,7 @@ const unifiedCapabilities = [
     kicker: 'NEXT.JS ARCHITECTURE',
     title: 'Sub-Second Conversion Websites Without $20K+ Agency Markup',
     summary:
-      'Replaces slow WordPress templates with custom, conversion-focused Next.js sites targeting 100/100 Core Web Vitals, launched in days—with full domain and codebase ownership.',
+      'Replaces slow WordPress templates with custom, conversion-focused Next.js sites targeting 100/100 Core Web Vitals, launched in days with full domain and codebase ownership.',
     proof: 'Sub-second loads · Built for mobile inquiries · Zero platform hostage fees',
     href: '/services/web-development',
     linkLabel: 'Inspect Web Development →',
@@ -55,9 +55,9 @@ export function CompetitorIntel() {
     <section id="max-arsenal" className="lh-section-tint">
       <div className="lh-wrap">
         <div className="max-w-3xl">
-          <p className="lh-eyebrow">03 — UNIFIED EXECUTION · NJ &amp; FL RECONNAISSANCE</p>
+          <p className="lh-eyebrow">03 · UNIFIED EXECUTION · NJ &amp; FL RECONNAISSANCE</p>
           <h2 className="lh-h2">
-            What Four Separate Vendors Charge Extra For—Built Under One Roof.
+            What Four Separate Vendors Charge Extra For, Built Under One Roof.
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[#263b50]">
             We audited digital and AI agencies across{' '}

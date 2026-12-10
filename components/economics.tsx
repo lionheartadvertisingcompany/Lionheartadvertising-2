@@ -53,6 +53,7 @@ const tiers = [
       'Automated 5-Star Review Generation Workflow',
       'Month-to-Month · Cancel Anytime',
     ],
+    ctaLabel: 'Start $499/mo Plan →',
     featured: false,
   },
   {
@@ -60,7 +61,7 @@ const tiers = [
     price: '$995',
     period: '/mo',
     tag: 'MOST POPULAR · FULL STACK',
-    desc: 'Complete technical perfection across Google, ChatGPT, Perplexity, Gemini, and AI Overviews—plus 24/7 AI call capture.',
+    desc: 'Complete technical perfection across Google, ChatGPT, Perplexity, Gemini, and AI Overviews, plus 24/7 AI call capture.',
     features: [
       'Everything in the $499 AI Voice & Local Rescue tier',
       '100/100 Core Web Vitals Next.js Web Architecture',
@@ -68,6 +69,7 @@ const tiers = [
       'Automated On-Page SEO, AEO, GEO & llms.txt Parity',
       '100% Client Code & Domain Ownership · Zero Lock-In',
     ],
+    ctaLabel: 'Start $995/mo Engine →',
     featured: true,
   },
   {
@@ -83,6 +85,7 @@ const tiers = [
       'Custom CRM AI Workflows & API Integrations',
       'Dedicated Senior NJ & FL Growth Strategists',
     ],
+    ctaLabel: 'Request Custom Plan →',
     featured: false,
   },
 ]
@@ -92,9 +95,9 @@ export function Economics() {
     <section id="economics" className="lh-section">
       <div className="lh-wrap">
         <div className="max-w-3xl">
-          <p className="lh-eyebrow">04 — TRANSPARENT PRICING &amp; MARKET COMPARISON</p>
+          <p className="lh-eyebrow">04 · TRANSPARENT PRICING &amp; MARKET COMPARISON</p>
           <h2 className="lh-h2">
-            What Local Competitors Charge—And Why Smart Owners Switch.
+            What Local Competitors Charge, and Why Smart Owners Switch.
           </h2>
           <p className="mt-4 text-base leading-relaxed text-[#263b50]">
             Benchmarked across <strong className="text-[#071a2f]">Monmouth County, NJ</strong> and{' '}
@@ -214,7 +217,7 @@ export function Economics() {
                       tier.featured ? 'lh-btn-primary w-full' : 'lh-btn-outline w-full'
                     }
                   >
-                    Start {tier.name.split(' ')[0]} Plan →
+                    {tier.ctaLabel}
                   </Link>
                 </div>
               </div>
@@ -226,10 +229,10 @@ export function Economics() {
               <div className="max-w-3xl">
                 <p className="lh-eyebrow">ONE-TIME BUILD OPTION · 14-DAY LAUNCH SPRINT</p>
                 <h4 className="mt-1.5 text-xl font-extrabold tracking-tight text-[#071a2f] sm:text-2xl">
-                  14-Day Next.js + AEO/GEO Foundation Sprint — $1,995 One-Time
+                  14-Day Next.js + AEO/GEO Foundation Sprint: $1,995 One-Time
                 </h4>
                 <p className="mt-2 text-sm leading-relaxed text-[#263b50]">
-                  Not ready for a monthly plan yet? Launch a custom 100/100 Core Web Vitals Next.js website with full LocalBusiness/FAQPage/Speakable JSON-LD schema, <code>llms.txt</code>, clean NAP alignment, and Google Business Profile overhaul in 14 days flat—with <strong>100% codebase &amp; domain ownership</strong> and zero ongoing obligation.
+                  Not ready for a monthly plan yet? Launch a custom 100/100 Core Web Vitals Next.js website with full LocalBusiness/FAQPage/Speakable JSON-LD schema, <code>llms.txt</code>, clean NAP alignment, and Google Business Profile overhaul in 14 days flat: with <strong>100% codebase &amp; domain ownership</strong> and zero ongoing obligation.
                 </p>
               </div>
               <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-5 lg:shrink-0">

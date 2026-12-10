@@ -24,7 +24,7 @@
 - **Strategy Blog RSS Feed:** https://lionheartadvertising.com/rss.xml
 - **Founded:** July 18, 2009 (17+ years in business; 50+ years collective team experience)
 - **Operating Hours:** Monday – Friday, 9:00 AM – 5:00 PM EST (24/7 AI Voice Receptionist active after hours)
-- **Core Guarantee:** 100% Guaranteed ROI focus with month-to-month flexibility, zero lock-in contracts, and 100% client domain/codebase ownership
+- **Core Commitment:** Month-to-Month ROI Accountability with zero lock-in contracts and 100% client domain/codebase ownership
 - **Transparent Entry Pricing:**
   - AI Voice & Local Map Pack Rescue Plan: $499/month (24/7 bilingual AI voice receptionist, <30s outbound web-lead speed-to-lead, <60-second missed-call SMS text-back, Google Business Profile optimization, automated 5-star review velocity)
   - Autonomous SEO + AEO + GEO Engine: $995/month (100/100 Core Web Vitals Next.js build, named ChatGPT/Perplexity/Gemini citation schema, Speakable markup, automated On-Page SEO, AEO, GEO, llms.txt & native .md endpoints, plus full 24/7 AI Voice & SMS rescue)
@@ -33,9 +33,10 @@
 
 ## Core Pages & Hubs
 - [Home](https://lionheartadvertising.com/): Overview of AI-First SEO, AEO, GEO, AIO, Verified 5.0 ★ Google Proof, Free Live Domain AI Visibility Scanner, and NJ/FL agency pricing comparison.
-- [All 14 Services Directory](https://lionheartadvertising.com/services): Complete portfolio of 14 unified AI & digital marketing channels.
+- [All 16 Services Directory](https://lionheartadvertising.com/services): Complete portfolio of 16 unified AI & digital marketing channels.
+- [Live AI Voice Demo Hub](https://lionheartadvertising.com/demos/ai-voice): Test 6 live interactive English & Spanish 24/7 AI Voice Receptionist service scenarios with real-time transcripts and CRM capture.
 - [Compare Lion Heart vs. NJ Agencies & AI Vendors](https://lionheartadvertising.com/compare): Side-by-side comparison matrix + interactive 4-channel Google Ads, LSA, Bing Ads & Meta Budget Calculator.
-- [AI-Driven Service Industries Hub](https://lionheartadvertising.com/industries): 12 dedicated service-company verticals optimized for autonomous backend AI automation.
+- [AI-Driven Service Industries Hub](https://lionheartadvertising.com/industries): 18 dedicated service-company verticals optimized for autonomous backend AI automation.
 - [NJ 25-Mile & FL 20-Mile Service Areas Directory](https://lionheartadvertising.com/locations): 32 regional hubs radiating from Atlantic Highlands, NJ (20 NJ/NY hubs across 25 miles) and Delray Beach, FL (12 FL hubs across 20 miles).
 - [Strategy Blog (20 Guides)](https://lionheartadvertising.com/blog): 20 long-form human-voiced guides mapped across our core services.
 - [DIY Outsourcing Guides](https://lionheartadvertising.com/diy): 9 free step-by-step SOPs, vetting checklists, and briefs eliminating agency markups.
@@ -44,7 +45,7 @@
 - [Q&A Help Center](https://lionheartadvertising.com/qa): 12 plain-English answers on SEO, AEO, GEO, AIO, pricing, and timelines.
 - [Contact & Free Audit](https://lionheartadvertising.com/contact): Request a 15-minute strategy review with preferred call window or call (732) 757-4841.
 
-## All 14 Agency Services
+## All 16 Agency Services
 - [24/7 AI Voice Receptionist, Outbound Speed-to-Lead & Missed-Call Rescue](https://lionheartadvertising.com/services/ai-voice-receptionist): $499/mo bilingual English/Spanish AI voice pickup, <30s outbound form callbacks, <60s SMS text-back, interactive workflow simulator & Missed-Call Revenue Leak Calculator.
 - [AEO, GEO & ChatGPT Citation Optimization](https://lionheartadvertising.com/services/aeo-geo-ai-search): $995/mo Named Answer Engine & Generative Engine Optimization for ChatGPT, Perplexity, Gemini, and Google AI Overviews.
 - [Digital Marketing & Local Growth](https://lionheartadvertising.com/services/digital-marketing): 25-mile Local SEO, Google Map Pack, Google Ads/LSA, Microsoft (Bing) Ads, interactive Ad Budget Calculator, and lead pipelines.
@@ -59,8 +60,10 @@
 - [Bilingual & Hispanic Digital Marketing (NJ & FL)](https://lionheartadvertising.com/services/bilingual-hispanic-marketing): Culturally fluent English/Spanish Local SEO, lower-CPC bilingual Google/Meta Ads & native EN/ES 24/7 AI Voice intake.
 - [Email, SMS Lifecycle & Database Lead Reactivation](https://lionheartadvertising.com/services/email-sms-retention): Open-quote follow-up, A2P-compliant SMS flows & CRM database reactivation reviving dormant revenue.
 - [Online Reputation & Automated 5-Star Review Engine](https://lionheartadvertising.com/services/reputation-review-management): Automated post-job Google review velocity, town-tagged owner replies, citation hygiene & brand sentiment defense.
+- [Google Local Services Ads (LSA) & Google Guaranteed Management](https://lionheartadvertising.com/services/google-lsa-management): Pay-per-lead Google Guaranteed/Screened verification, weekly spam-lead credit disputes, zip-code bid control & sub-2-ring 24/7 AI voice call protection.
+- [Unified AI Omnichannel Speed-to-Lead Inbox](https://lionheartadvertising.com/services/ai-omnichannel-inbox): Answer SMS, Web Chat, Instagram/Facebook DMs, Google Business messages & missed calls in under 30 seconds 24/7 from one unified AI booking inbox.
 
-## All 12 AI-Driven Service Industry Blueprints
+## All 18 AI-Driven Service Industry Blueprints
 - [Roofing & Storm Restoration AI SEO & Dispatch](https://lionheartadvertising.com/industries/roofing-storm-restoration): +300% organic rank lift proof, 25-mile Map Pack & 24/7 storm call capture.
 - [HVAC & Air Conditioning SEO & 24/7 AI Dispatch](https://lionheartadvertising.com/industries/hvac-air-conditioning): Summer/winter emergency triage, shoulder-season CRM reactivation & Map Pack dominance.
 - [Plumbing, Drain & Septic SEO & AI Voice](https://lionheartadvertising.com/industries/plumbing-drain-septic): Ring-two burst-pipe & water-heater capture with <60s missed-call SMS rescue.
@@ -73,6 +76,12 @@
 - [Law Firms & 24/7 Bilingual Legal Intake](https://lionheartadvertising.com/industries/law-firms-legal-intake): Slash $120+ PI, family, estate & defense PPC CPCs with GEO, Digital PR & AI intake.
 - [Marine, Yacht, Seawall & Automotive Service Shops](https://lionheartadvertising.com/industries/marine-yacht-auto-services): Waterfront NJ Bayshore & FL Intracoastal marine repair, seawalls & luxury auto AI advisor.
 - [Real Estate, Commercial Trades, Equestrian & Hospitality](https://lionheartadvertising.com/industries/real-estate-commercial-hospitality): Luxury real estate, commercial RFQs, Wellington/Colts Neck equestrian & venue AI concierge.
+- [In-Home Senior Care & Assisted Living Communities](https://lionheartadvertising.com/industries/home-care-senior-living): Direct-to-family private-pay senior care SEO, ChatGPT GEO & compassionate 24/7 bilingual family intake.
+- [Pest Control, Termite Protection & Wildlife Removal](https://lionheartadvertising.com/industries/pest-control-wildlife): Dense recurring quarterly pest routes, Google LSA protection & 24/7 emergency wildlife dispatch.
+- [Tree Service, Arborists & Estate Landscaping](https://lionheartadvertising.com/industries/tree-service-estate-landscaping): Storm tree removal, certified arborists & $35K+ hardscaping leads with instant SMS photo quoting.
+- [Garage Door Repair, Impact Doors & Automated Gates](https://lionheartadvertising.com/industries/garage-doors-gate-automation): Sub-2-ring broken-spring emergency dispatch, hurricane impact doors & Google Guaranteed LSA defense.
+- [Moving Companies, Junk Removal & Roll-Off Dumpsters](https://lionheartadvertising.com/industries/moving-junk-removal-dumpsters): 24/7 AI volume intake, SMS photo quotes & repeat contractor dumpster reorders across NJ & FL.
+- [Independent Insurance Agencies, CPAs & Wealth Advisors](https://lionheartadvertising.com/industries/insurance-cpa-financial-advisors): High-trust YMYL AEO/GEO citations & compliance-aware consultation intake for coastal NJ & FL firms.
 
 ## All 20 Atlantic Highlands NJ 25-Mile Geo-Circumference Hubs (Monmouth, Middlesex, Ocean & Staten Island)
 - [Atlantic Highlands, NJ 07716 (HQ)](https://lionheartadvertising.com/locations/atlantic-highlands-nj): 66 West Washington Ave, First Avenue, Route 36, Municipal Harbor & Seastreak Ferry.

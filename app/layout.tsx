@@ -8,7 +8,6 @@ const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
   variable: '--font-jakarta',
   display: 'swap',
-  weight: ['400', '600', '700', '800'],
 })
 
 const instrumentSerif = Instrument_Serif({
@@ -83,7 +82,7 @@ export const metadata: Metadata = {
         url: '/assets/og-share.jpg',
         width: 1200,
         height: 630,
-        alt: 'Lion Heart Advertising — Atlantic Highlands NJ & Delray Beach FL SEO, AEO, GEO & AI Voice Agency',
+        alt: 'Lion Heart Advertising: Atlantic Highlands NJ & Delray Beach FL SEO, AEO, GEO & AI Voice Agency',
       },
     ],
   },
@@ -129,7 +128,7 @@ const structuredData = {
         width: 1200,
         height: 630,
         caption:
-          'Lion Heart Advertising — Atlantic Highlands, NJ (07716) AI SEO, AEO, GEO & 24/7 Voice Agency',
+          'Lion Heart Advertising: Atlantic Highlands, NJ (07716) AI SEO, AEO, GEO & 24/7 Voice Agency',
         creator: { '@id': `${siteUrl}/#agency` },
         creditText: 'Lion Heart Advertising',
         copyrightNotice: '© Lion Heart Advertising',

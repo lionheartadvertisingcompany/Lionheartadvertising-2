@@ -61,19 +61,19 @@ const faqs = [
     category: 'Local SEO & Timelines',
     question: 'What geographic areas around Atlantic Highlands, NJ do you serve?',
     answer:
-      'From our New Jersey headquarters at 66 West Washington Ave, Atlantic Highlands, NJ 07716, we actively serve a 25-mile Monmouth, Middlesex, Ocean & Staten Island circumference—including Highlands, Middletown, Rumson, Fair Haven, Sea Bright, Red Bank, Holmdel, Hazlet, Keyport, Eatontown, Long Branch, Colts Neck, Marlboro, Asbury Park, Freehold, Manalapan, Belmar, Wall, Manasquan, Howell, Old Bridge, Woodbridge, Edison, East Brunswick, New Brunswick, Point Pleasant, Brick, and Staten Island—plus our Delray Beach, FL hub and nationwide clients.',
+      'From our New Jersey headquarters at 66 West Washington Ave, Atlantic Highlands, NJ 07716, we actively serve a 25-mile Monmouth, Middlesex, Ocean & Staten Island circumference: including Highlands, Middletown, Rumson, Fair Haven, Sea Bright, Red Bank, Holmdel, Hazlet, Keyport, Eatontown, Long Branch, Colts Neck, Marlboro, Asbury Park, Freehold, Manalapan, Belmar, Wall, Manasquan, Howell, Old Bridge, Woodbridge, Edison, East Brunswick, New Brunswick, Point Pleasant, Brick, and Staten Island: plus our Delray Beach, FL hub and nationwide clients.',
   },
   {
     category: 'Technical SEO',
     question: 'Why does text-to-HTML ratio and Next.js page speed matter for Semrush, Ahrefs & AIO?',
     answer:
-      'Bloated drag-and-drop website builders wrap thin snippets of copy inside massive piles of nested divs, scripts, and heavy plugins—dropping text-to-HTML ratios below 10% and triggering Semrush and Core Web Vitals warnings. Lean Next.js architecture with semantic HTML5 delivers sub-second mobile speed and 15%–35%+ text-to-HTML density that search engines and LLMs parse effortlessly.',
+      'Bloated drag-and-drop website builders wrap thin snippets of copy inside massive piles of nested divs, scripts, and heavy plugins: dropping text-to-HTML ratios below 10% and triggering Semrush and Core Web Vitals warnings. Lean Next.js architecture with semantic HTML5 delivers sub-second mobile speed and 15%–35%+ text-to-HTML density that search engines and LLMs parse smoothly.',
   },
   {
     category: 'Paid vs. Organic',
     question: 'What is the difference between SEO and SEM (Google Ads / Bing Ads)?',
     answer:
-      'SEO earns unpaid organic visibility across Google Search, Google Maps, and AI Answer Engines—building long-term digital equity without paying per click. SEM bids on commercial keywords and Local Service Ads for immediate top placement. Pairing fast landing pages with targeted Google/Bing Ads delivers immediate cash flow while SEO, AEO, and GEO compound permanently underneath.',
+      'SEO earns unpaid organic visibility across Google Search, Google Maps, and AI Answer Engines: building long-term digital equity without paying per click. SEM bids on commercial keywords and Local Service Ads for immediate top placement. Pairing fast landing pages with targeted Google/Bing Ads delivers immediate cash flow while SEO, AEO, and GEO compound permanently underneath.',
   },
   {
     category: 'Lead Generation',
@@ -91,7 +91,7 @@ const faqs = [
     category: 'DIY Option',
     question: 'Why does an advertising agency publish free DIY Outsourcing Guides?',
     answer:
-      'Because we hate middleman arbitrage. Too many small businesses get overcharged for straightforward tasks like claiming a Google Map listing, clearing a Spam Likely phone flag, or auditing on-page headings. Our free DIY SOPs show you exactly how to tackle one-off tasks cleanly—and when you want an automated full-stack growth engine, you already know we shoot straight.',
+      'Because we hate middleman arbitrage. Too many small businesses get overcharged for straightforward tasks like claiming a Google Map listing, clearing a Spam Likely phone flag, or auditing on-page headings. Our free DIY SOPs show you exactly how to tackle one-off tasks cleanly: and when you want an automated full-stack growth engine, you already know we shoot straight.',
   },
 ]
 
@@ -149,7 +149,7 @@ export default function QaPage() {
             <div className="lh-prose mb-10">
               <h2>12 Plain-English Answers for Local &amp; B2B Business Owners</h2>
               <p>
-                Every question below is fully visible in clean semantic HTML—backed 1:1 by <code>FAQPage</code> structured data for Google Rich Results and AI answer extraction.
+                Every question below is fully visible in clean semantic HTML: backed 1:1 by <code>FAQPage</code> structured data for Google Rich Results and AI answer extraction.
               </p>
             </div>
 

@@ -1,45 +1,50 @@
 import Link from 'next/link'
 import { buildPageMetadata, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
-import { allBlogPosts, blogCategories } from '@/lib/blog-data'
+import { allBlogPosts } from '@/lib/blog-data'
+import { getBlogDiyMeta } from '@/lib/blog-diy-meta'
+import { diyData } from '@/lib/diy-data'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
-import { PageHero } from '@/components/page-hero'
-import { BlogDirectory } from '@/components/blog-directory'
+import { BlogDirectory, type BlogDiyItem, type DiySopSummary } from '@/components/blog-directory'
 
 const hero = getHeroImage('hero-blog')
 const pageUrl = `${SITE_URL}/blog`
 
 export const metadata = buildPageMetadata({
   path: '/blog',
-  title: 'SEO, AEO, GEO & Lead Gen Strategy Blog (20 Guides)',
+  title: 'DIY Marketing Library: 20 SEO, AEO & Lead Gen Guides',
   description:
-    'Read 20 human-voiced guides on SEO, AEO, GEO, ChatGPT search, Bing Ads, 24/7 AI Voice, Next.js Core Web Vitals, Digital PR, and Monmouth County growth.',
+    'Free DIY marketing library with 20 plain-English guides and 9 step-by-step SOPs to improve Google Maps, site speed, ChatGPT search, and missed calls.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
 
 const blogFaqs = [
   {
-    question: 'What topics are covered across the 20 Lion Heart Advertising strategy guides?',
+    question: 'Can I really follow these guides and fix my Google Maps, website, and calls myself?',
     answer:
-      'Our 20-guide library maps directly across all 10 core growth disciplines: Local SEO & Lead Generation, Microsoft (Bing) Ads, Answer Engine & Generative Engine Optimization (AEO/GEO), llms.txt & Schema Markup, 24/7 Bilingual AI Voice & 60-second SMS Rescue, Next.js Core Web Vitals & Mobile UX, Digital PR & Earned Backlinks, Branding & Zero-Drop Redesign Migrations, Custom CRM AI Employees, Video SEO, and Human-Voice Content Clusters.',
+      'Yes. Every guide is organized into 5 clear DIY tracks, Site & Speed, Google & Maps, ChatGPT & AI, Calls & Follow-Up, and Ads & Tracking, paired directly with our 9 free step-by-step SOP checklists. You can implement the beginner fixes in 30 to 60 minutes without buying an agency retainer.',
   },
   {
-    question: 'Are these articles written in a genuine human voice or mass-generated AI filler?',
+    question: 'Where should a local business owner start first if they feel overwhelmed?',
     answer:
-      'Every guide is written in straight-talking, candid human prose anchored in 15+ years running real campaigns across Atlantic Highlands, Monmouth County NJ, and Delray Beach FL—complete with honest cost breakdowns, comparison tables, and verifiable technical checklists.',
+      'Start with Track 01 (fix your mobile landing page clarity and speed) and Track 02 (verify and expand your Google Business Profile across a 20-mile radius). If your phone already rings but calls go to voicemail after 5:00 PM, jump straight to Track 04 to calculate your missed-call leak and turn on 60-second text-back.',
   },
   {
-    question: 'How does this blog structure support SEO, AEO, and GEO rankings?',
+    question: 'Why does an advertising agency publish free DIY guides instead of gating everything?',
     answer:
-      'Each article follows a disciplined hub-and-spoke internal linking architecture connecting directly to its parent service page, complementary services, local Monmouth County town guides, DIY SOPs, and sibling posts—backed by BlogPosting, FAQPage, BreadcrumbList, and geo-anchored ImageObject JSON-LD.',
+      'Because informed business owners make our best long-term clients. Some owners want to learn and execute these systems themselves: and we genuinely want to help them stop overpaying for slow legacy retainers. Others read our checklists, see the depth of technical work required, and hire us month-to-month from $499/mo to build and run it for them.',
   },
 ]
 
 export default function BlogIndexPage() {
-  const cards = allBlogPosts.map((post) => {
-    const img = getHeroImage(post.imageKey)
+  const diySopsBySlug: Record<string, DiySopSummary> = Object.fromEntries(
+    Object.values(diyData).map((d) => [d.slug, { slug: d.slug, h1: d.h1 }]),
+  )
+
+  const items: BlogDiyItem[] = allBlogPosts.map((post) => {
+    const meta = getBlogDiyMeta(post.slug)
     return {
       slug: post.slug,
       title: post.title,
@@ -49,8 +54,13 @@ export default function BlogIndexPage() {
       serviceLabel: post.serviceLabel,
       dateDisplay: post.dateDisplay,
       readingTime: post.readingTime,
-      imgSrc: img.smallWebpPath,
-      imgAlt: img.alt,
+      trackId: meta.trackId,
+      diyOutcome: meta.diyOutcome,
+      diyLevel: meta.diyLevel,
+      diyTime: meta.diyTime,
+      startHere: meta.startHere,
+      relatedDiySlug: post.relatedDiySlug,
+      relatedDiyTitle: diySopsBySlug[post.relatedDiySlug]?.h1,
     }
   })
 
@@ -61,9 +71,9 @@ export default function BlogIndexPage() {
         '@type': ['CollectionPage', 'Blog'],
         '@id': `${pageUrl}#blog`,
         url: pageUrl,
-        name: 'Lion Heart Advertising SEO, AEO, GEO & AI Voice Strategy Blog',
+        name: 'Lion Heart Advertising DIY Marketing Learning Library',
         description:
-          '20 human-voiced field guides covering lead generation, AI search citations, 24/7 voice capture, Next.js Core Web Vitals, and Monmouth County NJ local growth.',
+          '20 plain-English DIY guides and 9 step-by-step SOPs covering local SEO, Google Maps, ChatGPT AI visibility, 24/7 missed-call recovery, and website speed.',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         publisher: { '@id': `${SITE_URL}/#agency` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
@@ -79,7 +89,7 @@ export default function BlogIndexPage() {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-          { '@type': 'ListItem', position: 2, name: 'Strategy Blog', item: pageUrl },
+          { '@type': 'ListItem', position: 2, name: 'DIY Learning Library', item: pageUrl },
         ],
       },
       {
@@ -101,48 +111,85 @@ export default function BlogIndexPage() {
       />
       <SiteHeader />
       <main id="main-content">
-        <PageHero
-          imageKey="hero-blog"
-          breadcrumbs={[
-            { label: 'Home', href: '/' },
-            { label: 'Strategy Blog' },
-          ]}
-          eyebrow="20 SERVICE-MAPPED FIELD GUIDES // ZERO FLUFF"
-          title="SEO, AEO, GEO & Lead Generation Strategy Blog"
-          lead="Twenty candid, human-written playbooks mapped directly across our ten growth disciplines—built to help Monmouth County NJ, South Florida, and nationwide owners win Google Search, ChatGPT citations, and every inbound phone call."
-          primaryCta={{ label: 'Run Free Live AI Audit ↗', href: '/#ai-audit' }}
-          secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
-        />
-
-        <section className="lh-section-tint">
+        {/* Calm Warm-Paper Editorial Masthead — Guides Immediately Accessible */}
+        <section className="lh-editorial-hero">
           <div className="lh-wrap">
-            <BlogDirectory posts={cards} categories={blogCategories} />
+            <nav aria-label="Breadcrumb" className="lh-crumb-ink">
+              <Link href="/">Home</Link>
+              <span aria-hidden="true">/</span>
+              <span className="text-[#7a631f]">DIY Learning Library</span>
+            </nav>
+
+            <p className="lh-eyebrow">
+              FREE DIY LEARNING LIBRARY · 20 PLAIN-ENGLISH GUIDES + 9 STEP-BY-STEP SOPS
+            </p>
+            <h1 className="lh-h1-ink max-w-3xl">
+              Learn &amp; Build Your Own Local Growth System.
+            </h1>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-[#263b50] sm:text-lg">
+              Written for business owners who want to understand, and fix, their own website speed, Google Maps ranking, ChatGPT visibility, and missed calls first. Follow any track below at your own pace, completely free.
+            </p>
+
+            <div className="mt-6 grid grid-cols-1 gap-4 border-t border-[#071a2f]/18 pt-5 sm:grid-cols-3 sm:gap-6">
+              <div>
+                <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#ec7834]">
+                  Step 01 · Diagnose Free
+                </p>
+                <p className="mt-1 text-sm text-[#263b50]">
+                  Spot your biggest speed, schema, or call-capture leak first.
+                </p>
+                <Link href="/#ai-audit" className="lh-text-link mt-1 text-sm">
+                  Open free live site scanner →
+                </Link>
+              </div>
+              <div>
+                <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#7a631f]">
+                  Step 02 · Fix It Yourself
+                </p>
+                <p className="mt-1 text-sm text-[#263b50]">
+                  Pick the matching DIY track below and follow the step-by-step checklist.
+                </p>
+              </div>
+              <div>
+                <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#071a2f]">
+                  Step 03 · Outsource Only If Needed
+                </p>
+                <p className="mt-1 text-sm text-[#263b50]">
+                  Prefer to stay on jobs? We automate the whole stack from $499/mo.
+                </p>
+              </div>
+            </div>
           </div>
         </section>
 
+        {/* Categorized DIY Learning Tracks */}
         <section className="lh-section">
+          <div className="lh-wrap">
+            <BlogDirectory posts={items} diySopsBySlug={diySopsBySlug} />
+          </div>
+        </section>
+
+        {/* Honest Editorial Note & FAQ */}
+        <section className="lh-section-tint">
           <div className="lh-wrap-narrow">
             <article className="lh-prose">
-              <p className="lh-eyebrow">EDITORIAL PHILOSOPHY // REAL ANSWERS OVER AI FILLER</p>
-              <h2>Why Every Guide Here Connects Strategy Straight to Measurable ROI</h2>
+              <p className="lh-eyebrow">OUR SERVICE PHILOSOPHY · HELP FIRST, ZERO PRESSURE</p>
+              <h2>Why We Share Our Exact Playbooks Openly for Local Business Owners</h2>
               <p>
-                Most agency blogs exist solely to check a monthly retainer box—publishing hollow 400-word essays that repeat obvious definitions while never giving you a formula, a realistic price benchmark, or a step you can execute on Monday morning. We publish the opposite. Every single one of the twenty guides above draws from fifteen-plus years running live campaigns out of our headquarters at <strong>66 West Washington Ave in Atlantic Highlands, NJ 07716</strong> and our hub in <strong>Delray Beach, FL</strong>.
+                Most agency blogs exist solely to check a monthly retainer box, publishing hollow 400-word essays that repeat obvious definitions while never giving you a formula, a realistic price benchmark, or a single step you can actually execute on Monday morning. We publish the opposite. Every guide in this library draws from 17+ years running live local campaigns out of our headquarters at <strong>66 West Washington Ave in Atlantic Highlands, NJ 07716</strong> and our hub in <strong>Delray Beach, FL</strong>.
               </p>
               <p>
-                Whether you are diagnosing why an older WordPress website is failing Semrush text-to-HTML audits, mapping a zero-drop 301 redirect migration, launching lower-CPC Microsoft (Bing) Ads, or plugging a $100,000+ after-hours voicemail leak with a <Link href="/services/ai-voice-receptionist">24/7 bilingual AI Voice Receptionist</Link>, every guide connects directly to our core <Link href="/services">10 Agency Services</Link>, our <Link href="/locations">12 Monmouth County NJ Geo-Circumference Guides</Link>, and our free <Link href="/diy">DIY Outsourcing SOPs</Link>.
+                Whether you are fixing a slow WordPress website, verifying your <Link href="/diy/claim-google-map">Google Business Profile yourself</Link>, cleaning a <Link href="/diy/clean-phone-number">&ldquo;Spam Likely&rdquo; phone number</Link>, writing an <Link href="/diy/write-press-release">AP-style local press release</Link>, or checking if ChatGPT cites your services, our goal is simple: give you clear, jargon-free documentation you can actually use, paired with our free <Link href="/diy">9 DIY Step-by-Step SOPs</Link> and <Link href="/locations">32 NJ &amp; FL local market guides</Link>.
               </p>
-              <h3>How to Use This 20-Guide Library Based on Your Biggest Bottleneck Today</h3>
+              <h3>DIY vs. Done-For-You: How to Decide What Fits Your Schedule</h3>
               <p>
-                If your phone is ringing less than competitors down Route 35 or Broad Street, start with our <Link href="/blog/local-seo-google-map-pack-20-mile-radius-monmouth-county">20-Mile Google Map Pack Guide</Link> and <Link href="/blog/how-to-rank-in-chatgpt-perplexity-google-ai-overviews">ChatGPT &amp; Google AI Overviews Playbook</Link>. If you already generate traffic and calls but feel revenue slipping away after 5:00 PM, read our <Link href="/blog/why-missed-calls-cost-local-businesses-thousands-ai-voice-fix">Missed-Call Cost Breakdown</Link> and <Link href="/blog/bilingual-ai-receptionist-60-second-missed-call-text-back">60-Second Missed-Call SMS Guide</Link>. And if you are planning a major site rebuild or rebrand, check our <Link href="/blog/rebranding-without-losing-google-rankings-or-local-equity">Zero-Drop 301 Migration SOP</Link> before changing a single URL.
-              </p>
-              <p>
-                Every single guide in this library is structured cleanly for both human decision-makers and modern search crawlers—combining a 50-word AEO direct-answer summary at the top, real cost and ROI comparison tables, connected Schema.org JSON-LD entity graphs, geo-EXIF-optimized original photography, and deliberate hub-and-spoke internal links into our service channels and Monmouth County NJ location guides. Have a specific marketing challenge in Atlantic Highlands, Red Bank, Middletown, Holmdel, or Delray Beach you want us to dissect next? Call our editorial and engineering team directly at <a href="tel:7327574841">(732) 757-4841</a>.
+                If you have a few hours each week and enjoy owning every detail, use these twenty guides and nine checklists 100% free. If your calendar is already packed running crews, seeing patients, or quoting jobs, and you want the technical SEO, AEO/GEO schema, fast Next.js website, and <Link href="/services/ai-voice-receptionist">24/7 bilingual AI Voice Receptionist</Link> built and automated for you month-to-month, reach out whenever you&apos;re ready.
               </p>
             </article>
 
-            <div className="mt-14 border-t border-[#071a2f]/10 pt-12">
-              <p className="lh-eyebrow">BLOG FAQ // QUICK ANSWERS</p>
-              <h2 className="lh-h2">Frequently Asked Questions About Our Strategy Guides</h2>
+            <div className="mt-12 border-t border-[#071a2f]/18 pt-10">
+              <p className="lh-eyebrow">DIY LIBRARY FAQ · QUICK ANSWERS</p>
+              <h2 className="lh-h2">Common Questions About Using These Guides</h2>
               <div className="lh-faq-list mt-6">
                 {blogFaqs.map((faq, idx) => (
                   <details key={faq.question} className="lh-faq" open={idx === 0}>
@@ -150,6 +197,32 @@ export default function BlogIndexPage() {
                     <p>{faq.answer}</p>
                   </details>
                 ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Single Clear Non-Pushy Closing Action */}
+        <section className="lh-section-navy">
+          <div className="lh-wrap">
+            <div className="max-w-2xl">
+              <p className="lh-eyebrow-gold">WANT A SECOND PAIR OF EYES ON YOUR SITE?</p>
+              <h2 className="lh-h2-light">
+                Run Your Free Live Site Scan, Then Fix It Yourself or Hand It Off.
+              </h2>
+              <p className="mt-3 text-base leading-relaxed text-white/85">
+                Get an instant report showing your live speed, schema, llms.txt, and call-capture gaps in seconds, with zero email gate required.
+              </p>
+              <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
+                <Link href="/#ai-audit" className="lh-btn-primary w-full sm:w-auto">
+                  Run Your Free Live Site Audit →
+                </Link>
+                <a
+                  href="tel:7327574841"
+                  className="lh-text-link-light justify-center sm:justify-start"
+                >
+                  Or call (732) 757-4841
+                </a>
               </div>
             </div>
           </div>

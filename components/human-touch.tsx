@@ -2,7 +2,7 @@ const services = [
   {
     num: '01',
     title: 'Authority Link Building & Digital PR',
-    body: 'Genuine local media relationships, AP-style press syndication, and earned backlinks—the trust signals AI still cannot fake. This is where your reclaimed retainer budget compounds.',
+    body: 'Genuine local media relationships, AP-style press syndication, and earned backlinks: the trust signals AI still cannot fake. This is where your reclaimed retainer budget compounds.',
   },
   {
     num: '02',
@@ -17,12 +17,12 @@ export function HumanTouch() {
       <div className="lh-wrap">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start lg:gap-14">
           <div className="lg:col-span-5">
-            <p className="lh-eyebrow">06 — WHERE HUMANS STILL WIN</p>
+            <p className="lh-eyebrow">06 · WHERE HUMANS STILL WIN</p>
             <h2 className="lh-h2">
               Automate the machine work. Invest in the human work.
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#263b50]">
-              Clean code and fast response are table stakes now. Lasting market advantage still comes from local reputation and real relationships—the two things worth paying humans for.
+              Clean code and fast response are table stakes now. Lasting market advantage still comes from local reputation and real relationships, the two things worth paying humans for.
             </p>
           </div>
 
