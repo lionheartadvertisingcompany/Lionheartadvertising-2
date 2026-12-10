@@ -1,6 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Plus_Jakarta_Sans, Instrument_Serif, Geist_Mono } from 'next/font/google'
+import { ENTITY_SAME_AS } from '@/lib/social'
 import './globals.css'
 
 const jakarta = Plus_Jakarta_Sans({
@@ -129,11 +130,7 @@ const structuredData = {
       telephone: '+1-732-757-4841',
       priceRange: '$$',
       hasMap: 'https://www.google.com/maps?cid=16598263531711260387',
-      sameAs: [
-        'https://www.google.com/maps?cid=16598263531711260387',
-        'https://www.google.com/maps/place/Lion+Heart+Advertising/data=!4m2!3m1!1s0x0:0xe658e0bd9ff866e3',
-        'https://www.facebook.com/profile.php?id=61582604911477',
-      ],
+      sameAs: ENTITY_SAME_AS,
       address: {
         '@type': 'PostalAddress',
         streetAddress: '66 West Washington Ave',

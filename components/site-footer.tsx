@@ -1,4 +1,7 @@
+'use client'
+
 import { Logo } from '@/components/logo'
+import { SocialLinks } from '@/components/social-links'
 import Link from 'next/link'
 
 const columns = [
@@ -55,6 +58,7 @@ export function SiteFooter() {
                 • Mon–Fri 9:00 AM–5:00 PM EST • 24/7 AI Voice
               </p>
             </address>
+            <SocialLinks variant="dark" />
           </div>
 
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:col-span-7">
@@ -75,7 +79,7 @@ export function SiteFooter() {
 
         <div className="lh-footer-bar">
           <p className="font-mono text-xs text-white/70">
-            {`© ${new Date().getFullYear()} Lion Heart Advertising • Founded 2009 • Atlantic Highlands, NJ & Delray Beach, FL`}
+            © 2026 Lion Heart Advertising • Founded 2009 • Atlantic Highlands, NJ &amp; Delray Beach, FL
           </p>
           <div className="flex flex-wrap items-center gap-4 font-mono text-xs">
             <Link href="/agency" className="lh-footer-link">Agency</Link>

@@ -6,6 +6,7 @@ import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { ContactForm } from './contact-form'
+import { SocialLinks } from '@/components/social-links'
 import { Phone, MapPin, Clock } from 'lucide-react'
 
 const siteUrl = SITE_URL
@@ -152,6 +153,11 @@ export default function ContactPage() {
                         After-Hours AI Voice &amp; SMS Rescue: 24/7
                       </p>
                     </div>
+                  </div>
+
+                  <div className="border-t border-[#071a2f]/10 pt-5">
+                    <h3 className="text-sm font-bold text-[#071a2f]">Official Social &amp; Entity Profiles</h3>
+                    <SocialLinks variant="light" />
                   </div>
                 </div>
               </div>

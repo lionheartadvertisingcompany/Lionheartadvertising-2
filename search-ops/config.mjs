@@ -46,6 +46,15 @@ export const SITE_CONFIG = {
     flHubLng: -80.0956,
     gbpCidUrl: 'https://www.google.com/maps?cid=16598263531711260387',
     facebookUrl: 'https://www.facebook.com/profile.php?id=61582604911477',
+    socialProfiles: [
+      'https://www.linkedin.com/company/lion-heart-advertising',
+      'https://www.youtube.com/@LionHeartAdvertising',
+      'https://www.facebook.com/profile.php?id=61582604911477',
+      'https://bsky.app/profile/lionheartadvertisi.bsky.social',
+      'https://www.reddit.com/user/No_Bumblebee8492/',
+      'https://www.tumblr.com/lionheartadvertising',
+      'https://lionheartadvertising.blogspot.com/',
+    ],
     targetGeoTowns: [
       'Atlantic Highlands',
       'Highlands',

@@ -693,6 +693,29 @@
 .lh-footer-link:hover {
   color: #dd9933;
 }
+.lh-social-row {
+  margin-top: 1.15rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.lh-social-pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.06);
+  padding: 0.3rem 0.72rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.88);
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+.lh-social-pill:hover {
+  border-color: #dd9933;
+  background: rgba(221, 153, 51, 0.14);
+  color: #dd9933;
+}
 .lh-mobile-dock {
   position: fixed;
   inset-inline: 0;
