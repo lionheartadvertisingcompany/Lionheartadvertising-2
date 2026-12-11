@@ -17,5 +17,8 @@ export const SOCIAL_PROFILES: SocialProfile[] = [
 export const ENTITY_SAME_AS: string[] = [
   'https://www.google.com/maps?cid=16598263531711260387',
   'https://www.google.com/maps/place/Lion+Heart+Advertising/data=!4m2!3m1!1s0x0:0xe658e0bd9ff866e3',
+  'https://www.google.com/maps?cid=10573428901201471003',
+  'https://www.google.com/maps/place/Lion+Heart+Advertising/data=!4m2!3m1!1s0x0:0x92bc5d90b1f6661b',
+  'https://www.pinterest.com/lionheartadvertisingcompany/',
   ...SOCIAL_PROFILES.map((p) => p.href),
 ]
