@@ -129,7 +129,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
                 type="number"
                 value={traffic}
                 onChange={(e) => setTraffic(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               />
             </div>
             <div>
@@ -138,7 +138,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
                 type="number"
                 value={targetConv}
                 onChange={(e) => setTargetConv(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               />
             </div>
             <div>
@@ -148,7 +148,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
                 step="0.5"
                 value={loadTime}
                 onChange={(e) => setLoadTime(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               />
             </div>
           </div>
@@ -194,7 +194,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
                 type="number"
                 value={prLocal}
                 onChange={(e) => setPrLocal(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               />
             </div>
             <div>
@@ -203,7 +203,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
                 type="number"
                 value={prNational}
                 onChange={(e) => setPrNational(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               />
             </div>
             <div>
@@ -212,7 +212,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
                 type="number"
                 value={prPodcasts}
                 onChange={(e) => setPrPodcasts(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               />
             </div>
           </div>
@@ -249,7 +249,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
                 type="number"
                 value={imps}
                 onChange={(e) => setImps(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               />
             </div>
             <div>
@@ -259,7 +259,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
                 step="0.1"
                 value={ctr}
                 onChange={(e) => setCtr(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               />
             </div>
             <div>
@@ -269,7 +269,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
                 step="0.1"
                 value={conv}
                 onChange={(e) => setConv(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               />
             </div>
             <div>
@@ -278,7 +278,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
                 type="number"
                 value={ltv}
                 onChange={(e) => setLtv(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               />
             </div>
           </div>
@@ -341,7 +341,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
               <select
                 value={appType}
                 onChange={(e) => setAppType(e.target.value)}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               >
                 <option value="chatbot">AI Chatbot Integration</option>
                 <option value="saas">Custom B2B SaaS Platform</option>
@@ -353,7 +353,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
               <select
                 value={dbScale}
                 onChange={(e) => setDbScale(e.target.value)}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               >
                 <option value="small">Small (&lt;10k users)</option>
                 <option value="medium">Medium (&lt;100k users)</option>
@@ -425,7 +425,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
               <select
                 value={videoType}
                 onChange={(e) => setVideoType(e.target.value)}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               >
                 <option value="ad">Short Social Commercial Ad</option>
                 <option value="explainer">Animated Explainer Video</option>
@@ -437,7 +437,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
               <select
                 value={videoScale}
                 onChange={(e) => setVideoScale(e.target.value)}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               >
                 <option value="studio">Fully Digitally Produced</option>
                 <option value="onlocation">On-Location Shoot Needed</option>
@@ -498,7 +498,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
             <select
               value={assetInput}
               onChange={(e) => setAssetInput(e.target.value)}
-              className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+              className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
             >
               <option value="blog">Single Long-Form Blog Post</option>
               <option value="casestudy">Client Case Study Document</option>
@@ -546,7 +546,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
                 min={100}
                 value={dormantContacts}
                 onChange={(e) => setDormantContacts(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               />
             </div>
             <div>
@@ -558,7 +558,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
                 min={100}
                 value={reactivationJobVal}
                 onChange={(e) => setReactivationJobVal(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               />
             </div>
           </div>
@@ -606,7 +606,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
                 min={5}
                 value={monthlyCompletedJobs}
                 onChange={(e) => setMonthlyCompletedJobs(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               />
             </div>
             <div>
@@ -618,7 +618,7 @@ export function ServiceCalculator({ slug }: CalculatorProps) {
                 min={0}
                 value={currentReviews}
                 onChange={(e) => setCurrentReviews(Number(e.target.value))}
-                className="w-full rounded-lg border border-border bg-background px-3 py-2 text-sm text-foreground focus:outline-none focus:border-primary"
+                className="h-12 w-full rounded-lg border border-border bg-background px-3.5 text-base text-foreground focus:border-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
               />
             </div>
           </div>

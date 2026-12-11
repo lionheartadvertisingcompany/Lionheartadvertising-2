@@ -7,6 +7,7 @@ import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { GeoPicture } from '@/components/geo-picture'
+import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { allLocations, locationsBySlug } from '@/lib/locations-data'
 import { getBlogPostsByLocation } from '@/lib/blog-data'
 
@@ -131,7 +132,7 @@ export default async function LocationDetailPage({ params }: PageProps) {
           title={loc.h1}
           lead={loc.heroLead}
           metaLine={`${loc.distanceFromHQ} • ZIP ${loc.zipCodes.join(', ')} • Coordinates: ${loc.lat.toFixed(4)}, ${loc.lng.toFixed(4)}`}
-          primaryCta={{ label: `Run Free ${loc.shortName} AI & AEO Scan ↗`, href: '/#ai-audit' }}
+          primaryCta={{ label: `Get My Free ${loc.shortName} Audit\u00A0↓`, href: '#inline-audit' }}
           secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
         />
 
@@ -317,32 +318,13 @@ export default async function LocationDetailPage({ params }: PageProps) {
           </div>
         </section>
 
-        {/* Local Conversion CTA */}
-        <section className="lh-section-navy">
-          <div className="lh-wrap flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
-            <div className="max-w-2xl">
-              <p className="lh-eyebrow-gold">
-                {isFl
-                  ? '2235 SPRING HARBOR DRIVE, DELRAY BEACH, FL 33445'
-                  : '66 WEST WASHINGTON AVE, ATLANTIC HIGHLANDS, NJ 07716'}
-              </p>
-              <h2 className="lh-h2-light">
-                Ready to Outrank Competitors in {loc.name}?
-              </h2>
-              <p className="mt-3 text-sm leading-relaxed text-white/85 sm:text-base">
-                Get a straight-talking 15-minute audit showing your exact Google Map Pack gaps, ChatGPT &amp; Google AI Overview citations, and missed-call revenue leaks across {loc.zipCodes.join(', ')}. Month-to-month starting at $499/mo.
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-3">
-              <Link href="/contact" className="lh-btn-primary">
-                Request {loc.shortName} Blueprint ↗
-              </Link>
-              <a href="tel:7327574841" className="lh-btn-outline-light">
-                Call (732) 757-4841
-              </a>
-            </div>
-          </div>
-        </section>
+        {/* Inline 2-Step Contextual Local Audit Capture */}
+        <InlineAuditCapture
+          contextLabel={loc.shortName}
+          defaultTown={`${loc.name} (${loc.zipCodes[0]})`}
+          defaultPlan="Autonomous SEO + AEO + GEO ($995/mo)"
+          sourceTag={`location-${loc.slug}`}
+        />
       </main>
       <SiteFooter />
     </>

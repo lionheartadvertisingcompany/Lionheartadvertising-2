@@ -74,7 +74,7 @@ export function AdBudgetCalculator() {
     <div className="rounded-3xl border border-[#0504aa]/20 bg-white p-6 shadow-md sm:p-8">
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#071a2f]/10 pb-4">
         <div>
-          <p className="font-mono text-[0.7rem] font-bold uppercase tracking-widest text-[#8c742b]">
+          <p className="font-mono text-[0.7rem] font-bold uppercase tracking-widest text-[#7a631f]">
             MULTI-CHANNEL PAID MEDIA MODELER // NJ &amp; FL BENCHMARKS
           </p>
           <h3 className="mt-1 text-2xl font-extrabold tracking-tight text-[#071a2f]">
@@ -98,7 +98,7 @@ export function AdBudgetCalculator() {
               aria-selected={active}
               onClick={() => setChannel(key)}
               className={
-                'rounded-xl border px-3 py-2.5 text-xs font-bold transition-colors ' +
+                'min-h-[44px] rounded-xl border px-3 py-2.5 text-xs font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa] ' +
                 (active
                   ? 'border-[#0504aa] bg-[#0504aa] text-white shadow-sm'
                   : 'border-[#071a2f]/15 bg-[#f6f7f9] text-[#071a2f] hover:border-[#0504aa]/50')
@@ -131,7 +131,7 @@ export function AdBudgetCalculator() {
             step={500}
             value={monthlySpend}
             onChange={(e) => setMonthlySpend(Number(e.target.value))}
-            className="mt-2 w-full accent-[#ec7834]"
+            className="lh-range accent-[#c24e10]"
           />
           <div className="mt-1 flex justify-between font-mono text-[0.65rem] text-[#3f5368]">
             <span>$1,000</span>
@@ -155,7 +155,7 @@ export function AdBudgetCalculator() {
             step={100}
             value={avgTicket}
             onChange={(e) => setAvgTicket(Number(e.target.value))}
-            className="mt-2 w-full accent-[#0504aa]"
+            className="lh-range accent-[#0504aa]"
           />
           <div className="mt-1 flex justify-between font-mono text-[0.65rem] text-[#3f5368]">
             <span>$300</span>

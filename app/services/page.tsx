@@ -49,7 +49,7 @@ export default function ServicesPage() {
         name: 'Lion Heart Advertising Full-Stack AI & Digital Marketing Services',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
-        speakable: buildSpeakableSchema(['h1', '.lh-prose p:first-of-type', '.lh-prose blockquote']),
+        speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose blockquote']),
       },
       buildImageObjectSchema('hero-services', pageUrl),
       {
@@ -93,6 +93,19 @@ export default function ServicesPage() {
 
         <section className="lh-section-tint">
           <div className="lh-wrap">
+            <aside
+              id="direct-answer"
+              aria-label="Direct Answer Services Overview"
+              className="mb-10 rounded-xl border border-[#071a2f]/14 border-l-4 border-l-[#0504aa] bg-white p-6"
+            >
+              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#7a631f]">
+                DIRECT ANSWER · ALL 16 UNIFIED MARKETING &amp; AI CHANNELS
+              </p>
+              <p className="mt-2 text-sm leading-relaxed text-[#1c3145] sm:text-base">
+                <strong className="text-[#071a2f]">Lion Heart Advertising</strong> unifies 16 core channels across Monmouth County NJ, Delray Beach FL, and nationwide clients, pairing 24/7 bilingual AI Voice Reception, Google Local Services Ads (LSA), unified omnichannel speed-to-lead, Next.js 100/100 web development, Local Map Pack SEO, ChatGPT/Perplexity AEO &amp; GEO, Digital PR, and CRM database reactivation starting at <strong className="text-[#071a2f]">$499 to $995/month</strong>, month-to-month with 100% ownership.
+              </p>
+            </aside>
+
             <div className="max-w-3xl">
               <p className="lh-eyebrow">CAPABILITIES PORTFOLIO</p>
               <h2 className="lh-h2">Sixteen Specialized Channels. One Revenue Engine.</h2>
@@ -119,11 +132,14 @@ export default function ServicesPage() {
                       />
                     </Link>
                     <div className="p-6 pb-0">
-                      <span className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#8c742b]">
+                      <span className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#7a631f]">
                         {service.badge}
                       </span>
-                      <h3 className="mt-2 text-xl font-bold tracking-tight text-[#071a2f]">
-                        <Link href={`/services/${service.slug}`} className="hover:text-[#0504aa]">
+                      <h3 className="mt-1 text-xl font-bold tracking-tight text-[#071a2f]">
+                        <Link
+                          href={`/services/${service.slug}`}
+                          className="inline-flex min-h-[44px] items-center hover:text-[#0504aa]"
+                        >
                           {service.title}
                         </Link>
                       </h3>

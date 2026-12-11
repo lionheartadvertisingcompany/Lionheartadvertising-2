@@ -1,3 +1,4 @@
+import { Suspense } from 'react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { buildPageMetadata, SITE_URL } from '@/lib/seo'
@@ -32,6 +33,11 @@ const contactFaqs = [
     question: 'How fast do campaigns launch once we decide to move forward?',
     answer:
       'Our $499/mo AI Voice & Local Map Pack Rescue plan goes live in 5 business days on your existing phone number with zero downtime. Full $995/mo Autonomous SEO + AEO + GEO Next.js builds launch in 1 to 2 weeks.',
+  },
+  {
+    question: 'Do we keep ownership of our website, domain, phone number, and Google Business Profile?',
+    answer:
+      'Yes, 100% from day one. Every engagement is strictly month-to-month with zero annual lock-in contracts and zero proprietary platform hostage fees. Your domain registrar, Next.js codebase repository, Google Business Profile, Google Search Console, Bing Webmaster Tools, and call logs remain directly under your business accounts.',
   },
 ]
 
@@ -81,15 +87,29 @@ export default function ContactPage() {
             { label: 'Home', href: '/' },
             { label: 'Contact' },
           ]}
-          eyebrow="100% GUARANTEED ROI FOCUS • ZERO LOCK-IN CONTRACTS"
+          eyebrow="MONTH-TO-MONTH · LIVE IN 5 DAYS · 100% ASSET OWNERSHIP"
           title="Book Your Straight-Talking 15-Minute Strategy Audit"
           lead="Speak directly with our Atlantic Highlands, NJ and Delray Beach, FL engineers: and leave with exact Google Map Pack, ChatGPT citation, and missed-call revenue fixes."
-          primaryCta={{ label: 'Call (732) 757-4841 Now', href: 'tel:7327574841', isTel: true }}
-          secondaryCta={{ label: 'Or Run Instant Online AI Scan', href: '/#ai-audit' }}
+          primaryCta={{ label: 'Start 30-Second Audit Request ↓', href: '#audit-request' }}
+          secondaryCta={{ label: 'Or Call (732) 757-4841 Now', href: 'tel:7327574841', isTel: true }}
         />
 
         <section className="lh-section-tint">
           <div className="lh-wrap">
+            <aside
+              id="direct-answer"
+              aria-label="Direct Answer Consultation Overview"
+              className="mb-8 rounded-xl border border-[#071a2f]/14 border-l-4 border-l-[#0504aa] bg-white p-5 sm:p-6"
+            >
+              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#7a631f]">
+                DIRECT ANSWER · WHAT YOU GET FROM THIS 15-MINUTE AUDIT
+              </p>
+              <p className="mt-2 text-sm leading-relaxed text-[#1c3145] sm:text-base">
+                Contact <strong className="text-[#071a2f]">Lion Heart Advertising</strong> at{' '}
+                <strong className="text-[#071a2f]">(732) 757-4841</strong> or submit the 30-second 2-step form below to receive a live Google Map Pack, ChatGPT/Perplexity AEO, Core Web Vitals, and missed-call revenue teardown for your NJ, South FL, or national business. Plans start at <strong className="text-[#071a2f]">$499/mo</strong> (live in 5 business days) or <strong className="text-[#071a2f]">$995/mo</strong>, strictly month-to-month with 100% client code and domain ownership.
+              </p>
+            </aside>
+
             <div className="grid items-start gap-10 lg:grid-cols-12">
               <div className="space-y-6 lg:col-span-5">
                 <div>
@@ -108,7 +128,10 @@ export default function ContactPage() {
                     <div>
                       <h3 className="text-sm font-bold text-[#071a2f]">Direct Phone &amp; SMS Line</h3>
                       <p className="mt-0.5 text-sm text-[#3f5368]">
-                        <a href="tel:7327574841" className="font-bold text-[#0504aa] hover:underline">
+                        <a
+                          href="tel:7327574841"
+                          className="inline-flex min-h-[44px] items-center font-bold text-[#0504aa] hover:underline"
+                        >
                           (732) 757-4841
                         </a>
                       </p>
@@ -163,7 +186,9 @@ export default function ContactPage() {
               </div>
 
               <div className="lg:col-span-7">
-                <ContactForm />
+                <Suspense fallback={<div className="lh-card p-8 text-sm text-[#33485c]">Loading 2-step audit form...</div>}>
+                  <ContactForm />
+                </Suspense>
               </div>
             </div>
           </div>
@@ -206,6 +231,11 @@ export default function ContactPage() {
               </p>
               <p>
                 Prefer to see how our technical engine scores your site before picking up the phone? Run our <Link href="/#ai-audit">Free Instant Live AI &amp; AEO Visibility Scanner</Link> on the homepage, read through our <Link href="/qa">12 Plain-English Agency Q&amp;As</Link>, or browse our <Link href="/blog">20 Strategy Field Guides</Link>.
+              </p>
+
+              <h3>Direct Accountability From Our Senior Engineering Desk</h3>
+              <p>
+                When you call (732) 757-4841 or submit the two-step request above, your inquiry goes straight to the senior team building your search architecture and AI phone workflows, never an overseas ticket queue or rotating junior account rep. Every client receives direct written deliverables: exact before-and-after Core Web Vitals telemetry, Google Map Pack grid positions across target zip codes, verified JSON-LD entity graph checks, live bilingual call-answering transcripts, and plain-English monthly cost-per-lead reporting tied directly to booked appointments and revenue.
               </p>
             </article>
 

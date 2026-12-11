@@ -1067,7 +1067,7 @@ export const servicesData: Record<string, ServiceData> = {
   'google-lsa-management': {
     slug: 'google-lsa-management',
     heroImageKey: 'hero-lsa-management',
-    metaTitle: 'Google Local Services Ads (LSA) Management NJ & FL | Lion Heart',
+    metaTitle: 'Google Local Services Ads (LSA) Agency NJ & FL | Lion Heart',
     metaDesc:
       'Win the Google Guaranteed badge above paid search & Maps. Pay-per-lead LSA verification, dispute recovery & 2-ring AI voice dispatch across NJ & FL.',
     tagline: 'PAY-PER-LEAD // GOOGLE GUARANTEED & LSA AUTOMATION',

@@ -159,14 +159,14 @@ export function AiVoiceSimulator() {
     <div className="rounded-3xl border border-[#0504aa]/20 bg-white p-6 shadow-md sm:p-8">
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#071a2f]/10 pb-4">
         <div>
-          <p className="font-mono text-[0.7rem] font-bold uppercase tracking-widest text-[#8c742b]">
+          <p className="font-mono text-[0.7rem] font-bold uppercase tracking-widest text-[#7a631f]">
             INTERACTIVE WORKFLOW WALKTHROUGH // INBOUND + OUTBOUND SPEED-TO-LEAD
           </p>
           <h2 className="mt-1 text-2xl font-extrabold tracking-tight text-[#071a2f]">
             Inspect Exactly How Our 24/7 AI Voice &amp; SMS Stack Captures Leads
           </h2>
         </div>
-        <span className="rounded-full bg-[#ec7834]/15 px-3 py-1 font-mono text-xs font-bold text-[#d4621f]">
+        <span className="rounded-full bg-[#c24e10]/12 px-3 py-1 font-mono text-xs font-bold text-[#a8410b]">
           {scenario.badge}
         </span>
       </div>
@@ -189,7 +189,7 @@ export function AiVoiceSimulator() {
               aria-selected={isSelected}
               onClick={() => setActive(key)}
               className={
-                'rounded-xl border px-4 py-3 text-left text-xs font-bold transition-colors ' +
+                'min-h-[46px] rounded-xl border px-4 py-3 text-left text-xs font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa] ' +
                 (isSelected
                   ? 'border-[#0504aa] bg-[#071a2f] text-white shadow'
                   : 'border-[#071a2f]/15 bg-[#f6f7f9] text-[#071a2f] hover:border-[#0504aa]/50')
@@ -207,7 +207,7 @@ export function AiVoiceSimulator() {
       <div className="mt-4 grid gap-3 sm:grid-cols-3">
         {scenario.metrics.map((m) => (
           <div key={m.label} className="rounded-xl border border-[#071a2f]/10 bg-[#f5f7fb] px-4 py-3">
-            <p className="font-mono text-[0.65rem] font-bold uppercase tracking-wider text-[#8c742b]">
+            <p className="font-mono text-[0.65rem] font-bold uppercase tracking-wider text-[#7a631f]">
               {m.label}
             </p>
             <p className="mt-0.5 text-sm font-bold text-[#071a2f]">{m.value}</p>
@@ -261,8 +261,8 @@ export function AiVoiceSimulator() {
           Integrates cleanly with <strong>GoHighLevel, HubSpot, ServiceTitan, Jobber, Housecall Pro, Dentrix, and Google Calendar</strong>—zero proprietary lock-in.
         </p>
         <Link
-          href="/contact"
-          className="shrink-0 rounded-full bg-[#ec7834] px-5 py-2.5 text-xs font-bold text-white shadow hover:bg-[#d4621f]"
+          href="/contact?plan=ai-voice-499"
+          className="inline-flex min-h-[44px] shrink-0 items-center justify-center rounded-full bg-[#c24e10] px-5 py-2.5 text-xs font-bold text-white shadow hover:bg-[#a8410b] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
         >
           Map This for Your Phone Line ↗
         </Link>

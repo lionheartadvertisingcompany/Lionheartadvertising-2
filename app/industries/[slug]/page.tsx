@@ -10,6 +10,7 @@ import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { GeoPicture } from '@/components/geo-picture'
+import { InlineAuditCapture } from '@/components/inline-audit-capture'
 
 const siteUrl = SITE_URL
 
@@ -130,7 +131,7 @@ export default async function IndustryDetailPage({ params }: PageProps) {
           title={ind.h1}
           lead={ind.heroLead}
           metaLine={`${ind.tier} • Avg Value: ${ind.avgTicketRange} • Month-to-Month From $499/mo`}
-          primaryCta={{ label: `Run Free ${ind.shortName} AI Audit ↗`, href: '/#ai-audit' }}
+          primaryCta={{ label: `Get My Free ${ind.shortName} Audit\u00A0↓`, href: '#inline-audit' }}
           secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
         />
 
@@ -334,30 +335,13 @@ export default async function IndustryDetailPage({ params }: PageProps) {
           </section>
         )}
 
-        {/* Dual-Hub Conversion CTA */}
-        <section className="lh-section-navy">
-          <div className="lh-wrap flex flex-col items-start justify-between gap-6 md:flex-row md:items-center">
-            <div className="max-w-2xl">
-              <p className="lh-eyebrow-gold">
-                ATLANTIC HIGHLANDS, NJ 07716 • DELRAY BEACH, FL 33445
-              </p>
-              <h2 className="lh-h2-light">
-                {`Ready to Put AI on the Backend of Your ${ind.shortName} Business?`}
-              </h2>
-              <p className="mt-3 text-sm leading-relaxed text-white/85 sm:text-base">
-                Book a straight-talking 15-minute review showing your exact Map Pack gaps, ChatGPT citations, and missed-call revenue leaks: month-to-month from $499/mo with zero lock-in.
-              </p>
-            </div>
-            <div className="flex flex-wrap gap-3">
-              <Link href="/contact" className="lh-btn-primary">
-                Request Niche AI Blueprint ↗
-              </Link>
-              <a href="tel:7327574841" className="lh-btn-outline-light">
-                Call (732) 757-4841
-              </a>
-            </div>
-          </div>
-        </section>
+        {/* Inline 2-Step Contextual Niche Audit Capture */}
+        <InlineAuditCapture
+          contextLabel={ind.shortName}
+          defaultIndustry={ind.name}
+          defaultPlan="AI Voice & Map Pack Rescue ($499/mo)"
+          sourceTag={`industry-${ind.slug}`}
+        />
       </main>
       <SiteFooter />
     </>

@@ -31,24 +31,27 @@ const proofMetrics = [
   },
 ]
 
-const trustHighlights = [
+const caseOutcomes = [
   {
-    tag: 'SEO & SEM',
-    source: 'AASTRO Roofing: Local SEO & Paid Search Turnaround',
-    quote:
-      'Organic search rankings climbed 300% across our target service radius while paid Cost Per Acquisition dropped by more than $50 per lead.',
+    tag: 'SEO & SEM TURNAROUND',
+    client: 'AASTRO Roofing · Delray Beach, FL',
+    metric: '+300% Organic · -$50+ CPA',
+    summary:
+      'Expanded local organic search visibility 300% across the target service radius while reducing paid Cost Per Acquisition by more than $50 per conversion.',
   },
   {
-    tag: 'Funnel Rescue',
-    source: 'Diversified Roofing: Conversion Leak Audit & Recovery',
-    quote:
-      'Audited hidden form routing leaks sending homeowner calls to third-party directories, restored 100% direct ownership, and lifted immediate inbound calls.',
+    tag: 'CONVERSION LEAK RESCUE',
+    client: 'Diversified Roofing · South Florida',
+    metric: '100% Direct Lead Recovery',
+    summary:
+      'Diagnosed legacy form-routing leaks siphoning homeowner inquiries to third-party directories, restored direct lead ownership, and lifted inbound phone volume.',
   },
   {
-    tag: 'Dual-Engine SEM',
-    source: 'The Big Apple Shopping Bazaar: Google & Bing Ads',
-    quote:
-      'Engineered dual Google + Microsoft (Bing) Ads campaigns that lowered CPCs while increasing regional foot traffic and merchant leads.',
+    tag: 'DUAL-ENGINE PAID SEARCH',
+    client: 'The Big Apple Shopping Bazaar · FL',
+    metric: 'Lower CPC · Higher Foot Traffic',
+    summary:
+      'Combined localized Google Ads with lower-CPC Microsoft Advertising (Bing Ads) and directory hygiene to raise seasonal foot traffic and vendor leads.',
   },
 ]
 
@@ -60,7 +63,7 @@ export function GoogleProofStrip() {
           <div className="max-w-2xl">
             <p className="lh-eyebrow">VERIFIED TRACK RECORD · EST. JULY 18, 2009</p>
             <h2 className="lh-h2">
-              5.0 ★ on Google Maps. Real Turnarounds Across NJ &amp; South Florida.
+              5.0 ★ on Google Maps. Verified Turnarounds Across NJ &amp; South Florida.
             </h2>
           </div>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-1">
@@ -70,7 +73,7 @@ export function GoogleProofStrip() {
               rel="noopener noreferrer"
               className="lh-text-link"
             >
-              Read Google Reviews ↗
+              Inspect 7 Verified Google Reviews ↗
             </a>
             <Link href="/compare" className="lh-text-link">
               Compare Us vs. Local Agencies →
@@ -103,22 +106,19 @@ export function GoogleProofStrip() {
           })}
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3">
-          {trustHighlights.map((item) => (
-            <blockquote
-              key={item.source}
-              className="border-l-2 border-[#8c742b] pl-5"
+        <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3">
+          {caseOutcomes.map((item) => (
+            <article
+              key={item.client}
+              className="rounded-md border border-[#071a2f]/14 border-l-4 border-l-[#7a631f] bg-[#faf8f4] p-5"
             >
-              <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#7a631f]">
-                {item.tag}
-              </p>
-              <p className="mt-2 text-base leading-relaxed text-[#071a2f]">
-                &ldquo;{item.quote}&rdquo;
-              </p>
-              <footer className="mt-3 text-xs font-semibold text-[#33485c]">
-                {item.source}
-              </footer>
-            </blockquote>
+              <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-xs font-bold uppercase">
+                <span className="text-[#7a631f]">{item.tag}</span>
+                <span className="text-[#0504aa]">{item.metric}</span>
+              </div>
+              <h3 className="mt-2.5 text-base font-extrabold text-[#071a2f]">{item.client}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-[#263b50]">{item.summary}</p>
+            </article>
           ))}
         </div>
       </div>

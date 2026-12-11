@@ -5,6 +5,7 @@ import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
+import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
 
 const pageUrl = `${SITE_URL}/services/aeo-geo-ai-search`
@@ -59,7 +60,7 @@ export default function AeoGeoAiSearchPage() {
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@id': `${pageUrl}#service` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
-        speakable: buildSpeakableSchema(['h1', '.lh-prose p:first-of-type', '.lh-prose blockquote']),
+        speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose blockquote']),
       },
       {
         '@type': 'Service',
@@ -114,12 +115,24 @@ export default function AeoGeoAiSearchPage() {
           eyebrow="NAMED AI CITATION ENGINE // $995/MO • ALL-IN-ONE STACK • ZERO LOCK-IN"
           title="Answer Engine (AEO) & Generative Engine (GEO) Optimization"
           lead="Make your company the #1 named recommendation when buyers ask ChatGPT, Perplexity, Gemini, Claude, and Google AI Overviews who to hire in Atlantic Highlands, Monmouth County, South Florida, or nationwide."
-          primaryCta={{ label: 'Run Free Live Domain AEO Scan ↗', href: '/#ai-audit' }}
-          secondaryCta={{ label: 'Deploy Full Engine ($995/mo)', href: '/contact' }}
+          primaryCta={{ label: 'Get My Free AEO & GEO Audit\u00A0↓', href: '#inline-audit' }}
+          secondaryCta={{ label: 'Deploy Full Engine ($995/mo)', href: '/contact?plan=growth-engine-995' }}
         />
 
         <section className="lh-section">
           <div className="lh-wrap-narrow">
+            <aside
+              id="direct-answer"
+              aria-label="Direct Answer Executive Overview"
+              className="mb-10 rounded-xl border border-[#071a2f]/14 border-l-4 border-l-[#0504aa] bg-[#faf8f4] p-6"
+            >
+              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#7a631f]">
+                DIRECT ANSWER · AEO &amp; GEO AI CITATION ENGINE
+              </p>
+              <p className="mt-2 text-base leading-relaxed text-[#071a2f]">
+                Lion Heart Advertising engineers complete Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) for NJ, South FL, and national businesses starting at <strong>$995/month</strong>, uniting sub-second Next.js architecture, connected JSON-LD entity graphs, 100%-parity <code>llms.txt</code>, native <code>.md</code> agent endpoints, and 24/7 bilingual AI Voice capture so ChatGPT, Perplexity, Gemini, and Google AI Overviews cite your company first.
+              </p>
+            </aside>
             <article className="lh-prose">
               <p className="lh-eyebrow">WHY TRADITIONAL SEO ALONE NO LONGER WINS THE SHORTLIST</p>
               <h2>Buyers Stop Scrolling Once an AI Gives Them Three Names</h2>
@@ -185,6 +198,12 @@ export default function AeoGeoAiSearchPage() {
             </div>
           </div>
         </section>
+
+        <InlineAuditCapture
+          contextLabel="AEO & GEO AI Search"
+          defaultPlan="Autonomous SEO + AEO + GEO ($995/mo)"
+          sourceTag="service-aeo-geo-ai-search"
+        />
 
         <InterlinkMesh
           eyebrow="AEO & GEO FIELD GUIDES"

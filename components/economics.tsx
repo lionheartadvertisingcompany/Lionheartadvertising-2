@@ -54,6 +54,7 @@ const tiers = [
       'Month-to-Month · Cancel Anytime',
     ],
     ctaLabel: 'Start $499/mo Plan →',
+    ctaHref: '/contact?plan=ai-voice-499',
     featured: false,
   },
   {
@@ -70,6 +71,7 @@ const tiers = [
       '100% Client Code & Domain Ownership · Zero Lock-In',
     ],
     ctaLabel: 'Start $995/mo Engine →',
+    ctaHref: '/contact?plan=growth-engine-995',
     featured: true,
   },
   {
@@ -86,6 +88,7 @@ const tiers = [
       'Dedicated Senior NJ & FL Growth Strategists',
     ],
     ctaLabel: 'Request Custom Plan →',
+    ctaHref: '/contact?plan=enterprise',
     featured: false,
   },
 ]
@@ -182,7 +185,7 @@ export function Economics() {
                   <p
                     className={
                       'font-mono text-xs font-bold uppercase tracking-widest ' +
-                      (tier.featured ? 'text-[#ec7834]' : 'text-[#7a631f]')
+                      (tier.featured ? 'text-[#b5470d]' : 'text-[#7a631f]')
                     }
                   >
                     {tier.tag}
@@ -212,7 +215,7 @@ export function Economics() {
 
                 <div className="mt-7">
                   <Link
-                    href="/contact"
+                    href={tier.ctaHref}
                     className={
                       tier.featured ? 'lh-btn-primary w-full' : 'lh-btn-outline w-full'
                     }
@@ -222,6 +225,33 @@ export function Economics() {
                 </div>
               </div>
             ))}
+          </div>
+
+          <div className="mt-6 grid grid-cols-1 gap-4 rounded-md border border-[#071a2f]/18 bg-white p-5 sm:grid-cols-3 sm:p-6">
+            <div>
+              <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#7a631f]">
+                01 · TEST BEFORE LAUNCH
+              </p>
+              <p className="mt-1 text-sm font-semibold text-[#071a2f]">
+                Call your custom AI receptionist on a private test line before going live on your main number.
+              </p>
+            </div>
+            <div>
+              <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#7a631f]">
+                02 · 5-DAY GO-LIVE SPEED
+              </p>
+              <p className="mt-1 text-sm font-semibold text-[#071a2f]">
+                AI call capture, missed-call SMS, and Google Business Profile upgrades launch in 5 business days.
+              </p>
+            </div>
+            <div>
+              <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#7a631f]">
+                03 · DAY-1 ASSET OWNERSHIP
+              </p>
+              <p className="mt-1 text-sm font-semibold text-[#071a2f]">
+                Domain, Next.js source code, ad accounts, and GBP stay strictly in your name, cancel anytime.
+              </p>
+            </div>
           </div>
 
           <div className="mt-8 border-y border-[#071a2f]/18 bg-[#faf8f4] p-6 sm:p-7">
@@ -236,7 +266,7 @@ export function Economics() {
                 </p>
               </div>
               <div className="flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-5 lg:shrink-0">
-                <Link href="/contact" className="lh-btn-navy w-full sm:w-auto">
+                <Link href="/contact?plan=sprint-1995" className="lh-btn-navy w-full sm:w-auto">
                   Book 14-Day Sprint →
                 </Link>
                 <Link href="/compare" className="lh-text-link justify-center sm:justify-start">

@@ -558,7 +558,7 @@ export function AiVoiceDemoPlayer() {
             <button
               type="button"
               onClick={handleTogglePlay}
-              className="inline-flex min-h-[48px] items-center gap-2 rounded-lg bg-[#ec7834] px-5 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-[#d96724]"
+              className="inline-flex min-h-[48px] items-center gap-2 rounded-lg bg-[#c24e10] px-5 py-2.5 text-sm font-bold text-white shadow-sm hover:bg-[#a8410b] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e8b84b]"
             >
               {isPlaying ? <Pause className="size-4" aria-hidden="true" /> : <Play className="size-4" aria-hidden="true" />}
               {isPlaying ? 'Pause Simulation' : completed ? 'Replay Call Demo' : 'Play Live Call Demo'}

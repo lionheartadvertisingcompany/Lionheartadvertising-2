@@ -32,16 +32,20 @@ export async function POST(request: Request) {
     const website = String(body.website || '').trim().slice(0, 200)
     const plan = String(body.plan || '').trim().slice(0, 100)
     const callWindow = String(body.callWindow || '').trim().slice(0, 120)
-    const message = String(body.message || '').trim().slice(0, 3000)
+    const messageRaw = String(body.message || '').trim().slice(0, 3000)
     const smsConsent = Boolean(body.smsConsent)
     const source = String(body.source || 'contact-page').trim().slice(0, 60)
 
-    if (!name || !email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !message) {
+    if (!name || !email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       return NextResponse.json(
-        { error: 'Please provide your name, a valid email address, and brief project details.' },
+        { error: 'Please provide your name and a valid email address.' },
         { status: 400 },
       )
     }
+
+    const message =
+      messageRaw ||
+      `Requested ${plan || 'Free Strategy Audit'} for ${website || town || 'local business'} (${source}).`
 
     const leadRecord = {
       timestamp: new Date().toISOString(),

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { buildPageMetadata, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
+import { buildFounderPersonSchema } from '@/lib/authors'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
@@ -70,6 +71,7 @@ export const metadata = buildPageMetadata({
 })
 
 export default function AgencyPage() {
+  const founderSchema = buildFounderPersonSchema()
   const structuredData = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -82,6 +84,7 @@ export default function AgencyPage() {
         mainEntity: { '@id': `${SITE_URL}/#agency` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
       },
+      ...(founderSchema ? [founderSchema] : []),
       buildImageObjectSchema('hero-agency', pageUrl),
       {
         '@type': 'BreadcrumbList',

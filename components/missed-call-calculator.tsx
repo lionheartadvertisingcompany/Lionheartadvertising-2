@@ -66,23 +66,21 @@ export function MissedCallCalculator() {
       <div className="mt-6 grid gap-6 md:grid-cols-3">
         <div>
           <label htmlFor="calc-missed" className="block text-xs font-bold uppercase tracking-wider text-[#071a2f]">
-            Missed Calls / Week: <span className="text-[#ec7834]">{missedPerWeek}</span>
+            Missed Calls / Week: <span className="text-[#b5470d]">{missedPerWeek}</span>
           </label>
-          <div className="flex min-h-[44px] items-center">
-            <input
-              id="calc-missed"
-              type="range"
-              min={2}
-              max={40}
-              step={1}
-              value={missedPerWeek}
-              onChange={(e) => {
-                setActivePreset(null)
-                setMissedPerWeek(Number(e.target.value))
-              }}
-              className="h-2.5 w-full cursor-pointer accent-[#ec7834]"
-            />
-          </div>
+          <input
+            id="calc-missed"
+            type="range"
+            min={2}
+            max={40}
+            step={1}
+            value={missedPerWeek}
+            onChange={(e) => {
+              setActivePreset(null)
+              setMissedPerWeek(Number(e.target.value))
+            }}
+            className="lh-range accent-[#c24e10]"
+          />
           <p className="text-[0.75rem] text-[#3f5368]">
             {`(~${monthlyMissed} missed calls/month)`}
           </p>
@@ -92,21 +90,19 @@ export function MissedCallCalculator() {
           <label htmlFor="calc-job" className="block text-xs font-bold uppercase tracking-wider text-[#071a2f]">
             Avg. Client / Job Value: <span className="text-[#0504aa]">${avgJobValue.toLocaleString()}</span>
           </label>
-          <div className="flex min-h-[44px] items-center">
-            <input
-              id="calc-job"
-              type="range"
-              min={250}
-              max={45000}
-              step={250}
-              value={avgJobValue}
-              onChange={(e) => {
-                setActivePreset(null)
-                setAvgJobValue(Number(e.target.value))
-              }}
-              className="h-2.5 w-full cursor-pointer accent-[#0504aa]"
-            />
-          </div>
+          <input
+            id="calc-job"
+            type="range"
+            min={250}
+            max={45000}
+            step={250}
+            value={avgJobValue}
+            onChange={(e) => {
+              setActivePreset(null)
+              setAvgJobValue(Number(e.target.value))
+            }}
+            className="lh-range accent-[#0504aa]"
+          />
           <p className="text-[0.75rem] text-[#3f5368]">
             Home trades, dental, med-spa, legal &amp; senior care
           </p>
@@ -114,23 +110,21 @@ export function MissedCallCalculator() {
 
         <div>
           <label htmlFor="calc-close" className="block text-xs font-bold uppercase tracking-wider text-[#071a2f]">
-            Close Rate When Answered: <span className="text-[#8c742b]">{closeRate}%</span>
+            Close Rate When Answered: <span className="text-[#7a631f]">{closeRate}%</span>
           </label>
-          <div className="flex min-h-[44px] items-center">
-            <input
-              id="calc-close"
-              type="range"
-              min={10}
-              max={70}
-              step={5}
-              value={closeRate}
-              onChange={(e) => {
-                setActivePreset(null)
-                setCloseRate(Number(e.target.value))
-              }}
-              className="h-2.5 w-full cursor-pointer accent-[#8c742b]"
-            />
-          </div>
+          <input
+            id="calc-close"
+            type="range"
+            min={10}
+            max={70}
+            step={5}
+            value={closeRate}
+            onChange={(e) => {
+              setActivePreset(null)
+              setCloseRate(Number(e.target.value))
+            }}
+            className="lh-range accent-[#7a631f]"
+          />
           <p className="text-[0.75rem] text-[#3f5368]">
             Typical local inbound call close rate: 25–40%
           </p>
@@ -170,8 +164,8 @@ export function MissedCallCalculator() {
             <p className="mt-1 text-3xl font-extrabold text-white">{roiMultiple}x Return</p>
           </div>
           <Link
-            href="/contact"
-            className="inline-flex min-h-[48px] w-full items-center justify-center rounded-full bg-[#ec7834] px-5 py-3 text-center text-sm font-bold text-white shadow hover:bg-[#d4621f]"
+            href="/contact?plan=ai-voice-499"
+            className="inline-flex min-h-[48px] w-full items-center justify-center rounded-full bg-[#c24e10] px-5 py-3 text-center text-sm font-bold text-white shadow hover:bg-[#a8410b] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e8b84b]"
           >
             {'Plug This Leak in 5 Days\u00A0↗'}
           </Link>

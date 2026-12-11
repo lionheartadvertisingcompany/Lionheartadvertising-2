@@ -206,13 +206,13 @@ export default function ShowcasePage() {
               <div className="flex flex-wrap gap-2.5">
                 <a
                   href="/llms.txt"
-                  className="rounded-full border border-white/25 px-4 py-2 font-mono text-xs font-bold text-[#dd9933] hover:bg-white/10"
+                  className="inline-flex min-h-[44px] items-center rounded-full border border-white/25 px-4 py-2 font-mono text-xs font-bold text-[#e8b84b] hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e8b84b]"
                 >
                   Inspect /llms.txt ↗
                 </a>
                 <a
                   href="/showcase.md"
-                  className="rounded-full border border-white/25 px-4 py-2 font-mono text-xs font-bold text-white hover:bg-white/10"
+                  className="inline-flex min-h-[44px] items-center rounded-full border border-white/25 px-4 py-2 font-mono text-xs font-bold text-white hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#e8b84b]"
                 >
                   View This Page as .md ↗
                 </a>

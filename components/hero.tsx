@@ -18,18 +18,18 @@ export function Hero() {
             ATLANTIC HIGHLANDS, NJ · DELRAY BEACH, FL · EST. 2009
           </p>
 
-          <h1 className="mt-2.5 text-balance text-[2rem] font-extrabold leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-[3.85rem]">
-            Local SEO, AI Search &amp; 24/7 Phone Answering,{' '}
+          <h1 className="mt-2.5 text-balance text-[1.95rem] font-extrabold leading-[1.06] tracking-tight text-white sm:text-5xl lg:text-[3.75rem]">
+            Book More Jobs From Google, ChatGPT &amp; 24/7 Calls,{' '}
             <span className="lh-serif-accent text-[#e8b84b]">Without</span> $5K Retainers.
           </h1>
 
           <p className="mt-3.5 max-w-2xl text-base leading-relaxed text-white/92 sm:mt-4 sm:text-lg">
-            Built for <strong className="text-white">local service businesses, clinics, and firms</strong> tired of slow websites, missed after-hours calls, and bloated agency retainers. We put you on Google Maps, ChatGPT, and a 24/7 bilingual AI phone desk with <strong className="text-white">100% ownership</strong>.
+            Built for <strong className="text-white">local service businesses, clinics, and firms</strong> tired of slow websites, missed after-hours calls, and bloated agency lock-ins. We put you on Google Maps, ChatGPT, and a 24/7 bilingual AI phone desk with <strong className="text-white">100% ownership</strong>.
           </p>
 
-          <div className="mt-5 flex flex-col gap-1.5 sm:mt-8 sm:flex-row sm:items-center sm:gap-6">
+          <div className="mt-5 flex flex-col gap-2 sm:mt-7 sm:flex-row sm:items-center sm:gap-6">
             <a href="#ai-audit" className="lh-btn-primary w-full sm:w-auto">
-              Run Your Free Live Site &amp; AI Audit →
+              Get My Free Site &amp; AI Audit{'\u00A0'}→
             </a>
             <a
               href="tel:7327574841"
@@ -38,9 +38,12 @@ export function Hero() {
               Or call (732) 757-4841
             </a>
           </div>
+          <p className="mt-2.5 font-mono text-xs text-white/80">
+            Free 60-sec live crawl · Live in 5 business days · Month-to-month, zero lock-in
+          </p>
         </div>
 
-        <dl className="mt-6 grid grid-cols-1 gap-2.5 border-t border-white/20 pt-4 sm:mt-11 sm:grid-cols-3 sm:gap-8 sm:pt-6">
+        <dl className="mt-6 grid grid-cols-1 gap-2.5 border-t border-white/20 pt-4 sm:mt-10 sm:grid-cols-3 sm:gap-8 sm:pt-6">
           {heroProof.map((stat) => (
             <div
               key={stat.label}

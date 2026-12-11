@@ -7,6 +7,7 @@ import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { MissedCallCalculator } from '@/components/missed-call-calculator'
 import { AiVoiceSimulator } from '@/components/ai-voice-simulator'
+import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
 
 const pageUrl = `${SITE_URL}/services/ai-voice-receptionist`
@@ -66,7 +67,7 @@ export default function AiVoiceReceptionistPage() {
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@id': `${pageUrl}#service` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
-        speakable: buildSpeakableSchema(['h1', '.lh-prose p:first-of-type', '.lh-prose blockquote']),
+        speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose blockquote']),
       },
       {
         '@type': 'Service',
@@ -121,12 +122,24 @@ export default function AiVoiceReceptionistPage() {
           eyebrow="REVENUE RECOVERY // $499/MO • MONTH-TO-MONTH • ZERO LOCK-IN"
           title="24/7 Bilingual AI Voice Receptionist & 60-Second Missed-Call Rescue"
           lead="You already paid to earn the click and climb Google Maps. Stop letting 35% of your inbound phone calls vanish into voicemail after 5:00 PM or while your crew is on another line."
-          primaryCta={{ label: 'Launch in 5 Days ($499/mo) ↗', href: '/contact' }}
-          secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
+          primaryCta={{ label: 'Launch in 5 Days ($499/mo)\u00A0↗', href: '/contact?plan=ai-voice-499' }}
+          secondaryCta={{ label: 'Test Live Voice Demos', href: '/demos/ai-voice' }}
         />
 
         <section id="ai-voice-demos" className="lh-section-tint">
           <div className="lh-wrap space-y-10">
+            <aside
+              id="direct-answer"
+              aria-label="Direct Answer Executive Overview"
+              className="rounded-xl border border-[#071a2f]/14 border-l-4 border-l-[#0504aa] bg-white p-6"
+            >
+              <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#7a631f]">
+                DIRECT ANSWER · 24/7 AI VOICE &amp; MISSED-CALL RESCUE
+              </p>
+              <p className="mt-2 text-base leading-relaxed text-[#071a2f]">
+                Lion Heart Advertising deploys a custom 24/7 bilingual (English &amp; Spanish) AI Voice Receptionist, under-30-second outbound web-lead callback, and under-60-second missed-call SMS text-back on your existing phone number in 5 business days for <strong>$499/month</strong>, strictly month-to-month with Google Business Profile optimization and 5-star review automation included.
+              </p>
+            </aside>
             <AiVoiceSimulator />
             <MissedCallCalculator />
           </div>
@@ -187,6 +200,12 @@ export default function AiVoiceReceptionistPage() {
             </div>
           </div>
         </section>
+
+        <InlineAuditCapture
+          contextLabel="24/7 AI Voice"
+          defaultPlan="AI Voice & Map Pack Rescue ($499/mo)"
+          sourceTag="service-ai-voice-receptionist"
+        />
 
         <InterlinkMesh
           eyebrow="RELATED GUIDES & CHANNELS"

@@ -1,5 +1,7 @@
 'use client'
 
+import { useEffect, useState } from 'react'
+import { usePathname } from 'next/navigation'
 import { Logo } from '@/components/logo'
 import { SocialLinks } from '@/components/social-links'
 import Link from 'next/link'
@@ -38,94 +40,116 @@ const columns = [
 ]
 
 export function SiteFooter() {
+  const pathname = usePathname()
+  const [showDock, setShowDock] = useState(false)
+
+  useEffect(() => {
+    const onScroll = () => setShowDock(window.scrollY > 440)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
+
+  const hideDockOnPage = pathname === '/contact'
+
   return (
-    <footer className="lh-footer">
-      <div className="lh-wrap py-12 lg:py-16">
-        <div className="lh-footer-grid">
-          <div className="lg:col-span-5">
-            <Link
-              href="/"
-              className="inline-flex min-h-11 items-center"
-              aria-label="Lion Heart Advertising Home"
-            >
-              <Logo variant="dark" className="h-12 w-auto" />
-            </Link>
-            <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/82">
-              Local SEO, ChatGPT &amp; AI search optimization, fast Next.js websites, and 24/7 bilingual AI phone answering, month-to-month with 100% client ownership.
+    <>
+      <footer className="lh-footer pb-20 lg:pb-0">
+        <div className="lh-wrap py-12 lg:py-16">
+          <div className="lh-footer-grid">
+            <div className="lg:col-span-5">
+              <Link
+                href="/"
+                className="inline-flex min-h-11 items-center"
+                aria-label="Lion Heart Advertising Home"
+              >
+                <Logo variant="dark" className="h-12 w-auto" />
+              </Link>
+              <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/82">
+                Local SEO, ChatGPT &amp; AI search optimization, fast Next.js websites, and 24/7 bilingual AI phone answering: month-to-month with 100% client ownership.
+              </p>
+              <address className="mt-5 space-y-1.5 text-sm not-italic text-white/82">
+                <p>
+                  <strong className="text-white">NJ HQ:</strong> 66 West Washington Ave, Atlantic Highlands, NJ 07716
+                </p>
+                <p>
+                  <strong className="text-white">FL Hub:</strong> 2235 Spring Harbor Drive, Delray Beach, FL 33445
+                </p>
+                <p>
+                  <strong className="text-white">Metro Office:</strong> 86 Bloomfield Ave, Newark, NJ 07104
+                </p>
+                <p className="pt-1">
+                  <a
+                    href="tel:7327574841"
+                    className="inline-flex min-h-11 items-center font-bold text-[#e8b84b] underline decoration-[#e8b84b]/60 underline-offset-4 hover:text-white"
+                  >
+                    (732) 757-4841
+                  </a>{' '}
+                  <span className="text-xs text-white/75">· Mon–Fri 9–5 EST · 24/7 AI Voice</span>
+                </p>
+              </address>
+              <SocialLinks variant="dark" />
+            </div>
+
+            <div className="grid grid-cols-1 gap-8 sm:grid-cols-3 lg:col-span-7">
+              {columns.map((col) => (
+                <div key={col.heading}>
+                  <h3 className="lh-eyebrow-gold">{col.heading}</h3>
+                  <ul className="mt-3 space-y-0.5">
+                    {col.links.map((link) => (
+                      <li key={link.href}>
+                        <Link href={link.href} className="lh-footer-link">
+                          {link.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="lh-footer-bar">
+            <p className="font-mono text-xs text-white/75">
+              © 2026 Lion Heart Advertising · Founded 2009 · Atlantic Highlands, NJ &amp; Delray Beach, FL
             </p>
-            <address className="mt-5 space-y-1.5 text-sm not-italic text-white/82">
-              <p>
-                <strong className="text-white">NJ HQ:</strong> 66 West Washington Ave, Atlantic Highlands, NJ 07716
-              </p>
-              <p>
-                <strong className="text-white">FL Hub:</strong> 2235 Spring Harbor Drive, Delray Beach, FL 33445
-              </p>
-              <p>
-                <strong className="text-white">Metro Office:</strong> 86 Bloomfield Ave, Newark, NJ 07104
-              </p>
-              <p className="pt-1">
-                <a
-                  href="tel:7327574841"
-                  className="inline-flex min-h-11 items-center font-bold text-[#e8b84b] underline decoration-[#e8b84b]/60 underline-offset-4 hover:text-white"
-                >
-                  (732) 757-4841
-                </a>{' '}
-                <span className="text-xs text-white/75">· Mon–Fri 9–5 EST · 24/7 AI Voice</span>
-              </p>
-            </address>
-            <SocialLinks variant="dark" />
-          </div>
-
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-3 lg:col-span-7">
-            {columns.map((col) => (
-              <div key={col.heading}>
-                <h3 className="lh-eyebrow-gold">{col.heading}</h3>
-                <ul className="mt-3 space-y-0.5">
-                  {col.links.map((link) => (
-                    <li key={link.href}>
-                      <Link href={link.href} className="lh-footer-link">
-                        {link.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-1 font-mono text-xs">
+              <Link href="/agency" className="lh-footer-link whitespace-nowrap">
+                Agency
+              </Link>
+              <Link href="/qa" className="lh-footer-link whitespace-nowrap">
+                Q&amp;A
+              </Link>
+              <Link href="/contact" className="lh-footer-link whitespace-nowrap">
+                Contact
+              </Link>
+              <Link href="/privacy-policy" className="lh-footer-link whitespace-nowrap">
+                Privacy
+              </Link>
+              <Link href="/terms" className="lh-footer-link whitespace-nowrap">
+                Terms
+              </Link>
+              <a href="/llms.txt" className="lh-footer-link whitespace-nowrap">
+                llms.txt
+              </a>
+              <a href="/sitemap.xml" className="lh-footer-link whitespace-nowrap">
+                sitemap.xml
+              </a>
+            </div>
           </div>
         </div>
+      </footer>
 
-        <div className="lh-footer-bar">
-          <p className="font-mono text-xs text-white/75">
-            © 2026 Lion Heart Advertising · Founded 2009 · Atlantic Highlands, NJ &amp; Delray Beach, FL
-          </p>
-          <div className="flex flex-wrap items-center gap-x-5 gap-y-1 font-mono text-xs">
-            <Link href="/agency" className="lh-footer-link min-w-11 whitespace-nowrap">
-              Agency
-            </Link>
-            <Link href="/qa" className="lh-footer-link min-w-11 whitespace-nowrap">
-              Q&amp;A
-            </Link>
-            <Link href="/contact" className="lh-footer-link min-w-11 whitespace-nowrap">
-              Contact
-            </Link>
-            <Link href="/privacy-policy" className="lh-footer-link min-w-11 whitespace-nowrap">
-              Privacy
-            </Link>
-            <Link href="/terms" className="lh-footer-link min-w-11 whitespace-nowrap">
-              Terms
-            </Link>
-            <a href="/llms.txt" className="lh-footer-link min-w-11 whitespace-nowrap">
-              llms.txt
-            </a>
-            <a href="/rss.xml" className="lh-footer-link min-w-11 whitespace-nowrap">
-              rss.xml
-            </a>
-            <a href="/sitemap.xml" className="lh-footer-link min-w-11 whitespace-nowrap">
-              sitemap.xml
-            </a>
-          </div>
+      {showDock && !hideDockOnPage && (
+        <div className="lh-mobile-dock" role="region" aria-label="Quick contact actions">
+          <a href="tel:7327574841" className="lh-dock-call">
+            Call (732) 757-4841
+          </a>
+          <Link href="/contact?plan=free-audit" className="lh-dock-audit">
+            Free Site Audit →
+          </Link>
         </div>
-      </div>
-    </footer>
+      )}
+    </>
   )
 }

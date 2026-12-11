@@ -41,7 +41,7 @@ const homePageSchema = {
       isPartOf: { '@id': `${SITE_URL}/#website` },
       about: { '@id': `${SITE_URL}/#agency` },
       primaryImageOfPage: { '@id': `${SITE_URL}#primaryimage` },
-      speakable: buildSpeakableSchema(['h1', '#monmouth-guide p:first-of-type', '#monmouth-guide blockquote']),
+      speakable: buildSpeakableSchema(['h1', '#direct-answer p', '#monmouth-guide blockquote']),
     },
     buildImageObjectSchema('hero-home', SITE_URL),
     {

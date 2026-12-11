@@ -31,11 +31,12 @@ export function ShowcaseGrid({ cases }: { cases: ShowcaseCase[] }) {
 
   return (
     <div>
-      <div
-        className="lh-tab-scroll mt-6 flex gap-2 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible"
-        role="tablist"
-        aria-label="Filter case studies by channel"
-      >
+      <div className="lh-tab-scroll-wrap mt-6">
+        <div
+          className="lh-tab-scroll flex gap-2 overflow-x-auto pb-1 pr-8 sm:flex-wrap sm:overflow-visible sm:pr-0"
+          role="tablist"
+          aria-label="Filter case studies by channel"
+        >
         {filters.map((f) => {
           const active = selected === f.key
           return (
@@ -56,6 +57,7 @@ export function ShowcaseGrid({ cases }: { cases: ShowcaseCase[] }) {
             </button>
           )
         })}
+        </div>
       </div>
 
       <div className="mt-8 grid gap-7 md:grid-cols-2 lg:grid-cols-3">
@@ -75,7 +77,7 @@ export function ShowcaseGrid({ cases }: { cases: ShowcaseCase[] }) {
             <div className="flex flex-1 flex-col justify-between p-6">
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 font-mono text-[0.66rem] font-bold uppercase">
-                  <span className="text-[#8c742b]">{c.category}</span>
+                  <span className="text-[#7a631f]">{c.category}</span>
                   <span className="shrink-0 whitespace-nowrap rounded-full bg-[#0504aa]/10 px-2.5 py-0.5 text-[#0504aa]">
                     {c.metric}
                   </span>
@@ -88,10 +90,10 @@ export function ShowcaseGrid({ cases }: { cases: ShowcaseCase[] }) {
                   <strong className="text-[#071a2f]">Results:</strong> {c.results}
                 </p>
               </div>
-              <div className="mt-5 border-t border-[#071a2f]/10 pt-4">
+              <div className="mt-5 border-t border-[#071a2f]/10 pt-3">
                 <Link
                   href={c.ctaHref}
-                  className="inline-flex min-h-[40px] items-center text-xs font-bold text-[#0504aa] hover:underline"
+                  className="inline-flex min-h-[44px] items-center text-xs font-bold text-[#0504aa] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
                 >
                   {c.ctaLabel} →
                 </Link>

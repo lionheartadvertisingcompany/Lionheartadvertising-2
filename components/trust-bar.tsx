@@ -31,6 +31,19 @@ export function TrustBar() {
             ))}
           </p>
         </div>
+
+        <aside
+          id="direct-answer"
+          aria-label="Direct Answer Overview"
+          className="mt-4 border-t border-[#071a2f]/12 pt-4"
+        >
+          <p className="font-mono text-[0.7rem] font-bold uppercase tracking-widest text-[#7a631f]">
+            DIRECT ANSWER · ENTITY OVERVIEW
+          </p>
+          <p className="mt-1 text-sm leading-relaxed text-[#1c3145]">
+            <strong className="text-[#071a2f]">Lion Heart Advertising</strong> (est. July 18, 2009; Atlantic Highlands, NJ &amp; Delray Beach, FL) builds sub-second Next.js websites, automated Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), and 24/7 bilingual AI Voice call capture for local service businesses starting at <strong className="text-[#071a2f]">$499 to $995/month</strong>, strictly month-to-month with 100% client asset ownership.
+          </p>
+        </aside>
       </div>
     </section>
   )

@@ -64,6 +64,10 @@ export function AiAuditScanner() {
 
   async function handleRunScan(e: React.FormEvent) {
     e.preventDefault()
+    if (!url.trim()) {
+      setErrorMsg('Please enter your website domain (e.g., yourcompany.com) to run the live crawl.')
+      return
+    }
     setScanning(true)
     setErrorMsg(null)
     setResult(null)
@@ -165,7 +169,7 @@ export function AiAuditScanner() {
                 </h3>
               </div>
 
-              <form onSubmit={handleRunScan} className="mt-6 space-y-5">
+              <form onSubmit={handleRunScan} noValidate className="mt-6 space-y-5">
                 <div>
                   <label
                     htmlFor="audit-url"
@@ -175,11 +179,16 @@ export function AiAuditScanner() {
                   </label>
                   <input
                     id="audit-url"
-                    type="text"
+                    type="url"
+                    inputMode="url"
+                    autoComplete="url"
                     value={url}
-                    onChange={(e) => setUrl(e.target.value)}
+                    onChange={(e) => {
+                      setUrl(e.target.value)
+                      if (errorMsg) setErrorMsg(null)
+                    }}
                     placeholder="e.g., jerseyshoreroofing.com"
-                    className="mt-2 min-h-12 w-full rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-4 py-3 text-base font-medium text-[#071a2f] placeholder:text-[#4a6075] focus:border-[#0504aa] focus:bg-white focus:outline-none"
+                    className="mt-2 h-12 w-full rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-4 text-base font-medium text-[#071a2f] placeholder:text-[#4a6075] focus:border-[#0504aa] focus:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
                     required
                   />
                 </div>
@@ -196,11 +205,9 @@ export function AiAuditScanner() {
                       id="audit-region"
                       value={region}
                       onChange={(e) => setRegion(e.target.value as MarketRegion)}
-                      className="mt-2 min-h-12 w-full rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3.5 py-3 text-base font-medium text-[#071a2f] focus:border-[#0504aa] focus:bg-white focus:outline-none"
+                      className="mt-2 h-12 w-full rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3.5 text-base font-medium text-[#071a2f] focus:border-[#0504aa] focus:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
                     >
-                      <option value="atlantic-highlands-nj">
-                        Atlantic Highlands / Monmouth County, NJ
-                      </option>
+                      <option value="atlantic-highlands-nj">Monmouth County / NJ</option>
                       <option value="delray-fl">Delray Beach / South FL</option>
                       <option value="national">National / Multi-State</option>
                     </select>
@@ -217,7 +224,7 @@ export function AiAuditScanner() {
                       id="audit-spend"
                       value={spend}
                       onChange={(e) => setSpend(e.target.value as SpendTier)}
-                      className="mt-2 min-h-12 w-full rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3.5 py-3 text-base font-medium text-[#071a2f] focus:border-[#0504aa] focus:bg-white focus:outline-none"
+                      className="mt-2 h-12 w-full rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3.5 text-base font-medium text-[#071a2f] focus:border-[#0504aa] focus:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
                     >
                       <option value="starter">Under $1,500 / month</option>
                       <option value="growth">$1,500 – $5,000 / month</option>
@@ -226,15 +233,20 @@ export function AiAuditScanner() {
                   </div>
                 </div>
 
-                <button
-                  type="submit"
-                  disabled={scanning}
-                  className="lh-btn-primary w-full disabled:opacity-60"
-                >
-                  {scanning
-                    ? 'Crawling Live HTML, llms.txt & Schema...'
-                    : 'Run Free Live Site & AI Audit →'}
-                </button>
+                <div className="space-y-2">
+                  <button
+                    type="submit"
+                    disabled={scanning}
+                    className="lh-btn-primary w-full disabled:opacity-60"
+                  >
+                    {scanning
+                      ? 'Crawling Live HTML, llms.txt & Schema...'
+                      : 'Get My Free Live Site & AI Audit\u00A0→'}
+                  </button>
+                  <p className="text-center font-mono text-xs text-[#33485c]">
+                    60-second live crawl · No credit card · Zero spam follow-ups
+                  </p>
+                </div>
               </form>
 
               {errorMsg && (
@@ -258,7 +270,7 @@ export function AiAuditScanner() {
                       <span className="font-mono text-xs uppercase tracking-widest text-[#33485c]">
                         Est. Retainer Savings
                       </span>
-                      <p className="text-xl font-extrabold text-[#ec7834]">
+                      <p className="text-xl font-extrabold text-[#b5470d]">
                         {result.estimatedAnnualSavings}
                       </p>
                     </div>
@@ -278,7 +290,7 @@ export function AiAuditScanner() {
                       <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#33485c]">
                         AEO / ChatGPT
                       </p>
-                      <p className="mt-1 text-3xl font-extrabold text-[#ec7834]">
+                      <p className="mt-1 text-3xl font-extrabold text-[#b5470d]">
                         {result.aeoScore}/100
                       </p>
                     </div>
@@ -343,25 +355,29 @@ export function AiAuditScanner() {
                       <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
                         <input
                           type="email"
+                          inputMode="email"
+                          autoComplete="email"
                           required
                           value={leadEmail}
                           onChange={(e) => setLeadEmail(e.target.value)}
-                          placeholder="Your email"
-                          className="min-h-12 rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3.5 py-2.5 text-sm text-[#071a2f]"
+                          placeholder="Work email"
+                          className="h-12 rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3.5 text-base text-[#071a2f] focus:border-[#0504aa] focus:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
                         />
                         <input
                           type="tel"
+                          inputMode="tel"
+                          autoComplete="tel"
                           value={leadPhone}
                           onChange={(e) => setLeadPhone(e.target.value)}
                           placeholder="Phone (optional)"
-                          className="min-h-12 rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3.5 py-2.5 text-sm text-[#071a2f]"
+                          className="h-12 rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3.5 text-base text-[#071a2f] focus:border-[#0504aa] focus:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
                         />
                         <button
                           type="submit"
                           disabled={leadSaving}
                           className="lh-btn-navy w-full disabled:opacity-60"
                         >
-                          {leadSaving ? 'Sending...' : 'Send Fix Plan →'}
+                          {leadSaving ? 'Sending...' : 'Send My Fix Plan\u00A0→'}
                         </button>
                       </div>
                     </form>

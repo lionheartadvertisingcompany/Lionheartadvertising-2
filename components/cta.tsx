@@ -15,8 +15,8 @@ export function CTA() {
             Speak with our Atlantic Highlands, NJ or Delray Beach, FL team for 15 minutes. We&apos;ll walk through your live audit, show what you can fix yourself, and map what we can automate for you.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
-            <Link href="/contact" className="lh-btn-primary w-full sm:w-auto">
-              Book Your Free 15-Min Strategy Call →
+            <Link href="/contact?plan=free-audit" className="lh-btn-primary w-full sm:w-auto">
+              Book My Free 15-Min Strategy Call{'\u00A0'}→
             </Link>
             <a
               href="tel:7327574841"
@@ -25,6 +25,9 @@ export function CTA() {
               Or call (732) 757-4841
             </a>
           </div>
+          <p className="mt-3 font-mono text-xs text-white/78">
+            Zero hard-sell pitches · Live in 5 business days · Keep 100% of your code &amp; domain
+          </p>
         </div>
       </div>
     </section>
