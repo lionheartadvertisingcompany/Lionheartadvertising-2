@@ -169,7 +169,7 @@ export default function FounderPage() {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-          { '@type': 'ListItem', position: 2, name: 'About Lion Heart', item: `${SITE_URL}/about` },
+          { '@type': 'ListItem', position: 2, name: 'About Us', item: `${SITE_URL}/about` },
           { '@type': 'ListItem', position: 3, name: 'Peter DiMaira', item: pageUrl },
         ],
       },
@@ -197,7 +197,7 @@ export default function FounderPage() {
           imageKey="loc-west-palm-beach-palm-beach-fl"
           breadcrumbs={[
             { label: 'Home', href: '/' },
-            { label: 'About', href: '/about' },
+            { label: 'About Us', href: '/about' },
             { label: 'Peter DiMaira' },
           ]}
           eyebrow="FOUNDER & CHIEF GROWTH ARCHITECT"

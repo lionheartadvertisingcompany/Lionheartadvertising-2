@@ -726,14 +726,115 @@
 .lh-nav-link {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   min-height: 2.75rem;
+  min-width: 2.75rem;
   padding-inline: 0.25rem;
   font-size: 0.875rem;
   font-weight: 600;
   color: #071a2f;
+  white-space: nowrap;
   transition: color 0.15s ease;
 }
 .lh-nav-link:hover {
+  color: #0504aa;
+}
+.lh-nav-active {
+  color: #0504aa;
+  text-decoration: underline;
+  text-decoration-color: #8c742b;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+.lh-mob-home {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  border-radius: 0.375rem;
+  border: 1px solid var(--hairline-strong);
+  background: #faf8f4;
+  padding-inline: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #071a2f;
+}
+.lh-mob-home:focus-visible {
+  outline: 2px solid #0504aa;
+  outline-offset: 2px;
+}
+.lh-nav-group {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+.lh-nav-caret {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  color: #33485c;
+  cursor: pointer;
+  transition: color 0.15s ease, transform 0.15s ease;
+}
+.lh-nav-caret:hover {
+  color: #0504aa;
+}
+.lh-nav-caret:focus-visible {
+  outline: 2px solid #0504aa;
+  outline-offset: 2px;
+  border-radius: 0.25rem;
+}
+.lh-nav-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  min-width: 15.5rem;
+  padding-top: 0.4rem;
+  z-index: 60;
+}
+.lh-nav-drop-panel {
+  border-radius: 0.375rem;
+  border: 1px solid var(--hairline-strong);
+  background: #ffffff;
+  padding: 0.35rem;
+  box-shadow: 0 14px 32px rgba(7, 26, 47, 0.12);
+}
+.lh-nav-drop-link {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 2.85rem;
+  border-radius: 0.25rem;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #071a2f;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.lh-nav-drop-link:hover {
+  background: #faf8f4;
+  color: #0504aa;
+}
+.lh-nav-drop-link:focus-visible {
+  outline: 2px solid #0504aa;
+  outline-offset: 2px;
+}
+.lh-mob-sublink {
+  display: flex;
+  min-height: 2.85rem;
+  align-items: center;
+  border-bottom: 1px solid var(--hairline);
+  border-left: 2px solid rgba(140, 116, 43, 0.65);
+  margin-left: 0.5rem;
+  padding-left: 0.9rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #263b50;
+}
+.lh-mob-sublink:hover {
   color: #0504aa;
 }
 .lh-nav-cta {

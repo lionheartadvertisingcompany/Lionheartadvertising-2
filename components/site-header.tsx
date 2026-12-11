@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { usePathname } from 'next/navigation'
 import { Menu, X, Phone } from 'lucide-react'
 import { Logo } from '@/components/logo'
@@ -12,11 +12,14 @@ const desktopLinks = [
   { label: 'Industries', href: '/industries' },
   { label: 'Areas', href: '/locations' },
   { label: 'Blog', href: '/blog' },
-  { label: 'About', href: '/about' },
-  { label: 'Founder', href: '/founder' },
 ]
 
-const mobileLinks = [
+const aboutSubLinks = [
+  { label: 'About Lion Heart', sub: 'Agency overview, NJ & FL hubs', href: '/about' },
+  { label: 'Founder: Peter DiMaira', sub: 'Chief Growth Architect', href: '/founder' },
+]
+
+const mobileLinks: Array<{ label: string; href: string; isSub?: boolean }> = [
   { label: 'Home', href: '/' },
   { label: 'Services', href: '/services' },
   { label: 'Industries', href: '/industries' },
@@ -25,13 +28,15 @@ const mobileLinks = [
   { label: 'DIY Learning Blog', href: '/blog' },
   { label: 'DIY Step-by-Step SOPs', href: '/diy' },
   { label: 'Client Showcase', href: '/showcase' },
-  { label: 'About Lion Heart', href: '/about' },
-  { label: 'Founder: Peter DiMaira', href: '/founder' },
+  { label: 'About Us', href: '/about' },
+  { label: 'Founder: Peter DiMaira', href: '/founder', isSub: true },
   { label: 'Q&A', href: '/qa' },
 ]
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false)
+  const [aboutOpen, setAboutOpen] = useState(false)
+  const aboutRef = useRef<HTMLDivElement>(null)
   const pathname = usePathname()
 
   useEffect(() => {
@@ -41,8 +46,33 @@ export function SiteHeader() {
     }
   }, [open])
 
+  useEffect(() => {
+    setAboutOpen(false)
+    setOpen(false)
+  }, [pathname])
+
+  useEffect(() => {
+    if (!aboutOpen) return
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setAboutOpen(false)
+    }
+    const onPointerDown = (e: MouseEvent) => {
+      if (aboutRef.current && !aboutRef.current.contains(e.target as Node)) {
+        setAboutOpen(false)
+      }
+    }
+    document.addEventListener('keydown', onKeyDown)
+    document.addEventListener('mousedown', onPointerDown)
+    return () => {
+      document.removeEventListener('keydown', onKeyDown)
+      document.removeEventListener('mousedown', onPointerDown)
+    }
+  }, [aboutOpen])
+
   const isActive = (href: string) =>
     href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`)
+
+  const isAboutSection = isActive('/about') || isActive('/founder')
 
   return (
     <header className="lh-header">
@@ -79,16 +109,64 @@ export function SiteHeader() {
                 key={l.href}
                 href={l.href}
                 aria-current={active ? 'page' : undefined}
-                className={
-                  active
-                    ? 'lh-nav-link min-w-11 justify-center whitespace-nowrap text-[#0504aa] underline decoration-[#8c742b] decoration-2 underline-offset-[6px]'
-                    : 'lh-nav-link min-w-11 justify-center whitespace-nowrap'
-                }
+                className={active ? 'lh-nav-link lh-nav-active' : 'lh-nav-link'}
               >
                 {l.label}
               </Link>
             )
           })}
+
+          <div
+            ref={aboutRef}
+            className="lh-nav-group"
+            onMouseEnter={() => setAboutOpen(true)}
+            onMouseLeave={() => setAboutOpen(false)}
+          >
+            <Link
+              href="/about"
+              aria-current={pathname === '/about' ? 'page' : undefined}
+              className={isAboutSection ? 'lh-nav-link lh-nav-active' : 'lh-nav-link'}
+            >
+              About Us
+            </Link>
+            <button
+              type="button"
+              onClick={() => setAboutOpen((v) => !v)}
+              aria-expanded={aboutOpen}
+              aria-haspopup="menu"
+              aria-label="Toggle About Us and Founder menu"
+              className="lh-nav-caret"
+            >
+              <span aria-hidden="true" className={aboutOpen ? 'inline-block rotate-180 text-[#0504aa]' : 'inline-block'}>
+                ▾
+              </span>
+            </button>
+
+            {aboutOpen && (
+              <div className="lh-nav-dropdown" role="menu" aria-label="About Us submenu">
+                <div className="lh-nav-drop-panel">
+                  {aboutSubLinks.map((item) => {
+                    const active = isActive(item.href)
+                    return (
+                      <Link
+                        key={item.href}
+                        href={item.href}
+                        role="menuitem"
+                        aria-current={active ? 'page' : undefined}
+                        onClick={() => setAboutOpen(false)}
+                        className={active ? 'lh-nav-drop-link bg-[#faf8f4] text-[#0504aa]' : 'lh-nav-drop-link'}
+                      >
+                        <span>{item.label}</span>
+                        <span className="font-mono text-[0.7rem] font-normal text-[#4a6075]">
+                          {item.sub}
+                        </span>
+                      </Link>
+                    )
+                  })}
+                </div>
+              </div>
+            )}
+          </div>
         </nav>
 
         <div className="hidden items-center lg:flex">
@@ -101,11 +179,7 @@ export function SiteHeader() {
           <Link
             href="/"
             aria-current={pathname === '/' ? 'page' : undefined}
-            className={
-              pathname === '/'
-                ? 'lh-nav-link min-w-11 justify-center rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3 text-[#0504aa]'
-                : 'lh-nav-link min-w-11 justify-center rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3'
-            }
+            className={pathname === '/' ? 'lh-mob-home text-[#0504aa]' : 'lh-mob-home'}
           >
             Home
           </Link>
@@ -129,17 +203,14 @@ export function SiteHeader() {
           <nav aria-label="Mobile" className="lh-wrap flex flex-col py-4">
             {mobileLinks.map((l) => {
               const active = isActive(l.href)
+              const baseClass = l.isSub ? 'lh-mob-sublink' : 'lh-mob-link'
               return (
                 <Link
                   key={l.href}
                   href={l.href}
                   aria-current={active ? 'page' : undefined}
                   onClick={() => setOpen(false)}
-                  className={
-                    active
-                      ? 'lh-mob-link font-bold text-[#0504aa]'
-                      : 'lh-mob-link'
-                  }
+                  className={active ? `${baseClass} font-bold text-[#0504aa]` : baseClass}
                 >
                   {l.label}
                 </Link>
