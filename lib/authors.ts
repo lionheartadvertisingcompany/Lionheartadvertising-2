@@ -13,17 +13,20 @@ export const FOUNDER_PROFILE_CONFIG = {
   jobTitle: 'Founder & Chief Growth Architect',
   linkedinUrl: 'https://www.linkedin.com/in/peter-dimaira-seo-specialist/',
   profilePath: '/founder',
-  // Drop a verified high-res portrait at public/images/peter-dimaira.webp and set '/images/peter-dimaira.webp' here
-  headshotPath: '',
-  headshotAlt: 'Peter DiMaira, Founder of Lion Heart Advertising and SEO Specialist',
+  headshotPath: '/images/peter-dimaira-digital-marketing-specialist.webp',
+  headshotJpgPath: '/images/peter-dimaira-digital-marketing-specialist.jpg',
+  headshotAlt: 'Peter DiMaira, Digital Marketing Specialist and Founder of Lion Heart Advertising',
+  headshotWidth: 400,
+  headshotHeight: 400,
   locationLabel: 'West Palm Beach & Delray Beach, FL · Atlantic Highlands, NJ',
-  bio: 'Growth marketing executive, technical SEO specialist, and systems automation architect with 20,000+ hours scaling agencies ($0 to $1.8M in 18 months), commercial lead pipelines (1.9M+ sq. ft. leased), and custom GoHighLevel, n8n, and full-stack web engineering.',
+  bio: 'Growth marketing executive, digital marketing specialist, technical SEO specialist, and systems automation architect with 20,000+ hours scaling agencies ($0 to $1.8M in 18 months), commercial lead pipelines (1.9M+ sq. ft. leased), and custom GoHighLevel, n8n, and full-stack web engineering.',
   alumniOf: [
     { '@type': 'CollegeOrUniversity', name: 'Digital Media Arts College' },
     { '@type': 'CollegeOrUniversity', name: 'Brookdale Community College' },
     { '@type': 'EducationalOrganization', name: 'Institute of Audio Research' },
   ],
   knowsAbout: [
+    'Digital Marketing Specialist',
     'Search Engine Optimization',
     'Technical SEO',
     'Answer Engine Optimization',
@@ -121,8 +124,22 @@ export function buildFounderPersonSchema() {
     },
     alumniOf: FOUNDER_PROFILE_CONFIG.alumniOf,
     knowsAbout: FOUNDER_PROFILE_CONFIG.knowsAbout,
-    ...(FOUNDER_PROFILE_CONFIG.headshotPath
-      ? { image: `${SITE_URL}${FOUNDER_PROFILE_CONFIG.headshotPath}` }
+    ...(FOUNDER_PROFILE_CONFIG.headshotJpgPath
+      ? {
+          image: {
+            '@type': 'ImageObject',
+            url: `${SITE_URL}${FOUNDER_PROFILE_CONFIG.headshotJpgPath}`,
+            contentUrl: `${SITE_URL}${FOUNDER_PROFILE_CONFIG.headshotJpgPath}`,
+            width: FOUNDER_PROFILE_CONFIG.headshotWidth,
+            height: FOUNDER_PROFILE_CONFIG.headshotHeight,
+            caption: FOUNDER_PROFILE_CONFIG.headshotAlt,
+            creator: { '@type': 'Organization', name: 'Lion Heart Advertising' },
+            creditText: 'Peter DiMaira | Lion Heart Advertising',
+            copyrightNotice: '© 2009–2026 Lion Heart Advertising',
+            license: `${SITE_URL}/terms#image-license`,
+            acquireLicensePage: `${SITE_URL}/contact`,
+          },
+        }
       : {}),
     ...(FOUNDER_PROFILE_CONFIG.linkedinUrl
       ? { sameAs: [FOUNDER_PROFILE_CONFIG.linkedinUrl] }

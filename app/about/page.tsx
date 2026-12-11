@@ -292,13 +292,39 @@ export default function AboutPage() {
             {/* Founder Spotlight Band Linking Directly to /founder */}
             <div className="mt-12 grid items-center gap-8 rounded-xl border border-[#071a2f]/15 bg-[#faf8f4] p-6 sm:p-8 lg:grid-cols-12">
               <div className="lg:col-span-8">
-                <p className="lh-eyebrow">LEADERSHIP &amp; E-E-A-T ACCOUNTABILITY</p>
-                <h3 className="mt-2 text-2xl font-extrabold tracking-tight text-[#071a2f]">
-                  Led by Founder {FOUNDER_PROFILE_CONFIG.name}
-                </h3>
-                <p className="mt-3 text-base leading-relaxed text-[#1c3145]">
-                  Every search architecture, automation workflow, and conversion system deployed by Lion Heart Advertising draws on Peter DiMaira&apos;s 20,000+ hours scaling agencies, directing commercial real estate lead engines, and shipping production GoHighLevel, n8n, Node.js, Flutter, and Next.js infrastructure across South Florida and New Jersey.
-                </p>
+                <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
+                  {FOUNDER_PROFILE_CONFIG.headshotPath && (
+                    <figure className="shrink-0">
+                      <picture>
+                        <source srcSet={FOUNDER_PROFILE_CONFIG.headshotPath} type="image/webp" />
+                        <img
+                          src={FOUNDER_PROFILE_CONFIG.headshotJpgPath}
+                          alt={FOUNDER_PROFILE_CONFIG.headshotAlt}
+                          width={FOUNDER_PROFILE_CONFIG.headshotWidth}
+                          height={FOUNDER_PROFILE_CONFIG.headshotHeight}
+                          loading="lazy"
+                          decoding="async"
+                          className="size-28 rounded-xl border-2 border-[#071a2f]/20 object-cover object-top shadow-sm sm:size-36"
+                        />
+                      </picture>
+                      <figcaption className="mt-1.5 text-center font-mono text-[0.68rem] font-semibold text-[#4a6075]">
+                        Peter DiMaira
+                      </figcaption>
+                    </figure>
+                  )}
+                  <div>
+                    <p className="lh-eyebrow">LEADERSHIP &amp; E-E-A-T ACCOUNTABILITY</p>
+                    <h3 className="mt-2 text-2xl font-extrabold tracking-tight text-[#071a2f]">
+                      Led by Founder {FOUNDER_PROFILE_CONFIG.name}
+                    </h3>
+                    <p className="mt-1 font-mono text-xs font-bold uppercase tracking-wider text-[#7a631f]">
+                      Digital Marketing Specialist · Technical SEO &amp; AI Systems Architect
+                    </p>
+                    <p className="mt-3 text-base leading-relaxed text-[#1c3145]">
+                      Every search architecture, automation workflow, and conversion system deployed by Lion Heart Advertising draws on Peter DiMaira&apos;s 20,000+ hours scaling agencies, directing commercial real estate lead engines, and shipping production GoHighLevel, n8n, Node.js, Flutter, and Next.js infrastructure across South Florida and New Jersey.
+                    </p>
+                  </div>
+                </div>
                 <div className="mt-5 flex flex-wrap items-center gap-4">
                   <Link href="/founder" className="lh-btn-primary">
                     Read Peter DiMaira&apos;s Full Track Record →

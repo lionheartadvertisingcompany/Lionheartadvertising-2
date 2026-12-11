@@ -220,13 +220,22 @@ export default function FounderPage() {
               <div className="lg:col-span-4">
                 <div className="overflow-hidden rounded-xl border border-[#071a2f]/15 bg-[#071a2f] text-white shadow-sm">
                   {FOUNDER_PROFILE_CONFIG.headshotPath ? (
-                    <img
-                      src={FOUNDER_PROFILE_CONFIG.headshotPath}
-                      alt={FOUNDER_PROFILE_CONFIG.headshotAlt}
-                      width={480}
-                      height={540}
-                      className="aspect-[4/4.5] w-full object-cover object-top"
-                    />
+                    <figure>
+                      <picture>
+                        <source srcSet={FOUNDER_PROFILE_CONFIG.headshotPath} type="image/webp" />
+                        <img
+                          src={FOUNDER_PROFILE_CONFIG.headshotJpgPath}
+                          alt={FOUNDER_PROFILE_CONFIG.headshotAlt}
+                          width={FOUNDER_PROFILE_CONFIG.headshotWidth}
+                          height={FOUNDER_PROFILE_CONFIG.headshotHeight}
+                          decoding="async"
+                          className="aspect-square w-full object-cover object-top"
+                        />
+                      </picture>
+                      <figcaption className="border-t border-white/10 bg-[#071a2f] px-5 py-2.5 text-center font-mono text-xs font-bold uppercase tracking-wider text-[#e8b84b]">
+                        Peter DiMaira · Digital Marketing Specialist
+                      </figcaption>
+                    </figure>
                   ) : (
                     <div
                       role="img"

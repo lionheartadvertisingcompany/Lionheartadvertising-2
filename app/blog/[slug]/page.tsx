@@ -7,7 +7,7 @@ import { allBlogPosts, blogPostsBySlug } from '@/lib/blog-data'
 import { getBlogDiyMeta, getDiyTrack } from '@/lib/blog-diy-meta'
 import { locationsBySlug } from '@/lib/locations-data'
 import { diyData } from '@/lib/diy-data'
-import { buildArticleAuthorSchema, PRIMARY_EDITORIAL_AUTHOR } from '@/lib/authors'
+import { buildArticleAuthorSchema, FOUNDER_PROFILE_CONFIG, PRIMARY_EDITORIAL_AUTHOR } from '@/lib/authors'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { GeoPicture } from '@/components/geo-picture'
@@ -250,15 +250,33 @@ export default async function BlogPostPage({ params }: PageProps) {
               className="mt-10 border-t border-[#071a2f]/18 pt-6"
             >
               <p className="lh-eyebrow">TECHNICAL REVIEW · E-E-A-T ATTRIBUTION</p>
-              <p className="mt-1.5 text-base font-extrabold text-[#071a2f]">
-                {PRIMARY_EDITORIAL_AUTHOR.name}
-              </p>
-              <p className="font-mono text-xs text-[#7a631f]">
-                {PRIMARY_EDITORIAL_AUTHOR.role} · {PRIMARY_EDITORIAL_AUTHOR.credentials}
-              </p>
-              <p className="mt-2 text-sm leading-relaxed text-[#33485c]">
-                {PRIMARY_EDITORIAL_AUTHOR.bio}
-              </p>
+              <div className="mt-3 flex items-start gap-4">
+                {FOUNDER_PROFILE_CONFIG.headshotPath && (
+                  <picture className="shrink-0">
+                    <source srcSet={FOUNDER_PROFILE_CONFIG.headshotPath} type="image/webp" />
+                    <img
+                      src={FOUNDER_PROFILE_CONFIG.headshotJpgPath}
+                      alt={FOUNDER_PROFILE_CONFIG.headshotAlt}
+                      width={FOUNDER_PROFILE_CONFIG.headshotWidth}
+                      height={FOUNDER_PROFILE_CONFIG.headshotHeight}
+                      loading="lazy"
+                      decoding="async"
+                      className="size-14 rounded-full border border-[#071a2f]/20 object-cover object-top"
+                    />
+                  </picture>
+                )}
+                <div>
+                  <p className="text-base font-extrabold text-[#071a2f]">
+                    {PRIMARY_EDITORIAL_AUTHOR.name}
+                  </p>
+                  <p className="font-mono text-xs text-[#7a631f]">
+                    {PRIMARY_EDITORIAL_AUTHOR.role} · {PRIMARY_EDITORIAL_AUTHOR.credentials}
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-[#33485c]">
+                    {PRIMARY_EDITORIAL_AUTHOR.bio}
+                  </p>
+                </div>
+              </div>
               <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-1">
                 <Link href="/founder" className="lh-text-link text-sm">
                   Meet Founder {PRIMARY_EDITORIAL_AUTHOR.name} →
