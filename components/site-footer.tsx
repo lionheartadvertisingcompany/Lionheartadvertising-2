@@ -12,9 +12,9 @@ const columns = [
     links: [
       { label: '24/7 AI Voice Receptionist', href: '/services/ai-voice-receptionist' },
       { label: 'AEO, GEO & ChatGPT Search', href: '/services/aeo-geo-ai-search' },
-      { label: '18 AI Service Industries', href: '/industries' },
+      { label: '23 AI Service Industries', href: '/industries' },
       { label: 'Next.js Web Development', href: '/services/web-development' },
-      { label: 'All 16 Agency Services', href: '/services' },
+      { label: 'All 20 Agency Services', href: '/services' },
     ],
   },
   {
@@ -30,11 +30,11 @@ const columns = [
   {
     heading: 'DIY Library & Proof',
     links: [
-      { label: 'DIY Learning Blog (20 Guides)', href: '/blog' },
-      { label: 'DIY Step-by-Step SOPs (9)', href: '/diy' },
+      { label: 'DIY Learning Blog (23 Guides)', href: '/blog' },
+      { label: 'SEO vs. PPC ROI Calculator', href: '/tools/seo-vs-ppc-roi-calculator' },
       { label: 'Live AI Voice Demos', href: '/demos/ai-voice' },
       { label: 'Client Case Studies', href: '/showcase' },
-      { label: 'Compare Us & Free Audit', href: '/compare' },
+      { label: 'Compare Us & DIY SOPs', href: '/compare' },
     ],
   },
 ]

@@ -4,6 +4,7 @@ import { diyData } from '@/lib/diy-data'
 import { allLocations } from '@/lib/locations-data'
 import { allIndustries } from '@/lib/industries-data'
 import { allBlogPosts } from '@/lib/blog-data'
+import { allCaseStudies } from '@/lib/case-studies-data'
 
 const baseUrl = 'https://lionheartadvertising.com'
 // Stable content release timestamp so Google Search Console trusts <lastmod>
@@ -20,6 +21,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/services/ai-voice-receptionist`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.95 },
     { url: `${baseUrl}/services/aeo-geo-ai-search`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.95 },
     { url: `${baseUrl}/demos/ai-voice`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.92 },
+    { url: `${baseUrl}/tools/seo-vs-ppc-roi-calculator`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${baseUrl}/compare`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.92 },
     { url: `${baseUrl}/blog`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${baseUrl}/about`, lastModified: lastMod, changeFrequency: 'monthly', priority: 0.88 },
@@ -68,8 +70,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.78,
   }))
 
+  const caseStudyRoutes: MetadataRoute.Sitemap = allCaseStudies.map((c) => ({
+    url: `${baseUrl}/showcase/${c.slug}`,
+    lastModified: lastMod,
+    changeFrequency: 'monthly',
+    priority: 0.86,
+  }))
+
   return [
     ...staticRoutes,
+    ...caseStudyRoutes,
     ...industryRoutes,
     ...serviceRoutes,
     ...locationRoutes,

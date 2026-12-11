@@ -13,9 +13,9 @@ const pageUrl = `${SITE_URL}/blog`
 
 export const metadata = buildPageMetadata({
   path: '/blog',
-  title: 'DIY Marketing Library: 20 SEO, AEO & Lead Gen Guides',
+  title: 'DIY Marketing Library: 23 SEO, AEO & Lead Gen Guides',
   description:
-    'Free DIY marketing library with 20 plain-English guides and 9 step-by-step SOPs to improve Google Maps, site speed, ChatGPT search, and missed calls.',
+    'Free DIY marketing library with 23 plain-English guides and 9 step-by-step SOPs to improve Google Maps, site speed, ChatGPT search, and missed calls.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
@@ -73,7 +73,7 @@ export default function BlogIndexPage() {
         url: pageUrl,
         name: 'Lion Heart Advertising DIY Marketing Learning Library',
         description:
-          '20 plain-English DIY guides and 9 step-by-step SOPs covering local SEO, Google Maps, ChatGPT AI visibility, 24/7 missed-call recovery, and website speed.',
+          '23 plain-English DIY guides and 9 step-by-step SOPs covering local SEO, Google Maps, ChatGPT AI visibility, 24/7 missed-call recovery, and website speed.',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         publisher: { '@id': `${SITE_URL}/#agency` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
@@ -121,7 +121,7 @@ export default function BlogIndexPage() {
             </nav>
 
             <p className="lh-eyebrow">
-              FREE DIY LEARNING LIBRARY · 20 PLAIN-ENGLISH GUIDES + 9 STEP-BY-STEP SOPS
+              FREE DIY LEARNING LIBRARY · 23 PLAIN-ENGLISH GUIDES + 9 STEP-BY-STEP SOPS
             </p>
             <h1 className="lh-h1-ink max-w-3xl">
               Learn &amp; Build Your Own Local Growth System.

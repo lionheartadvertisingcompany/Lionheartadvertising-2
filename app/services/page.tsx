@@ -15,7 +15,7 @@ export const metadata = buildPageMetadata({
   path: '/services',
   title: 'SEO, AEO, Web Design & AI Voice Services | Lion Heart',
   description:
-    'Explore 16 ROI-driven marketing services in Atlantic Highlands NJ & Delray Beach FL: SEO, AEO, GEO, Next.js, Google LSA, AI Inbox & 24/7 AI Voice.',
+    'Explore 20 ROI-driven marketing services in Atlantic Highlands NJ & Delray Beach FL: SEO, AEO, GEO, Next.js, Google LSA, AI Inbox & 24/7 AI Voice.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
@@ -99,16 +99,16 @@ export default function ServicesPage() {
               className="mb-10 rounded-xl border border-[#071a2f]/14 border-l-4 border-l-[#0504aa] bg-white p-6"
             >
               <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#7a631f]">
-                DIRECT ANSWER · ALL 16 UNIFIED MARKETING &amp; AI CHANNELS
+                DIRECT ANSWER · ALL 20 UNIFIED MARKETING &amp; AI CHANNELS
               </p>
               <p className="mt-2 text-sm leading-relaxed text-[#1c3145] sm:text-base">
-                <strong className="text-[#071a2f]">Lion Heart Advertising</strong> unifies 16 core channels across Monmouth County NJ, Delray Beach FL, and nationwide clients, pairing 24/7 bilingual AI Voice Reception, Google Local Services Ads (LSA), unified omnichannel speed-to-lead, Next.js 100/100 web development, Local Map Pack SEO, ChatGPT/Perplexity AEO &amp; GEO, Digital PR, and CRM database reactivation starting at <strong className="text-[#071a2f]">$499 to $995/month</strong>, month-to-month with 100% ownership.
+                <strong className="text-[#071a2f]">Lion Heart Advertising</strong> unifies 20 core channels across Monmouth County NJ, Delray Beach FL, and nationwide clients, pairing 24/7 bilingual AI Voice Reception, Google Local Services Ads (LSA), unified omnichannel speed-to-lead, AI appointment confirmations, CRM/n8n dispatch bridges, Geo-EXIF GBP velocity, call scoring, Next.js 100/100 web development, and ChatGPT/Perplexity AEO &amp; GEO starting at <strong className="text-[#071a2f]">$499 to $995/month</strong>, month-to-month with 100% ownership.
               </p>
             </aside>
 
             <div className="max-w-3xl">
               <p className="lh-eyebrow">CAPABILITIES PORTFOLIO</p>
-              <h2 className="lh-h2">Sixteen Specialized Channels. One Revenue Engine.</h2>
+              <h2 className="lh-h2">Twenty Specialized Channels. One Revenue Engine.</h2>
               <p className="mt-3 text-base text-[#3f5368]">
                 Click any capability below to inspect deliverables, interactive ROI calculators, transparent pricing tiers, and supporting field guides.
               </p>
@@ -168,7 +168,7 @@ export default function ServicesPage() {
               <p className="lh-eyebrow">
                 BUYER’S GUIDE // MONMOUTH COUNTY NJ &amp; SOUTH FLORIDA GROWTH STACK
               </p>
-              <h2>How Our Sixteen Marketing Channels Work Together Without $5,000 Retainers</h2>
+              <h2>How Our Twenty Marketing Channels Work Together Without $5,000 Retainers</h2>
               <p>
                 Most business owners we meet around Atlantic Highlands, Red Bank, Middletown, Holmdel, and Delray Beach do not suffer from a shortage of marketing pitches: they suffer from disconnected vendors who never share accountability. One freelancer built a sluggish WordPress site four years ago. Another agency bills $3,000 a month for vague SEO summaries. A third contractor buys Google Ads clicks pointing at slow pages while 35% of inbound phone calls ring straight to voicemail after 5:00 PM.
               </p>
@@ -194,6 +194,9 @@ export default function ServicesPage() {
               <h3>How to Choose Your First Channel Across Monmouth County NJ &amp; South Florida</h3>
               <p>
                 Different businesses bottleneck at different points in the funnel. Emergency home trades like roofing, HVAC, plumbing, garage doors, and pest control usually capture their fastest first-week payback by pairing our <Link href="/services/ai-voice-receptionist">24/7 AI Voice Receptionist</Link>, <Link href="/services/google-lsa-management">Google Local Services Ads (LSA)</Link>, and <Link href="/services/ai-omnichannel-inbox">Unified AI Omnichannel Inbox</Link> so zero inbound rings or messages slip away. Established clinics, law firms, CPAs, and multi-town contractors looking to outgrow $5,000 agency retainers typically start with our <Link href="/services/aeo-geo-ai-search">AEO, GEO &amp; Next.js Engine</Link> alongside <Link href="/services/email-sms-retention">Database Lead Reactivation</Link> and <Link href="/services/reputation-review-management">5-Star Review Automation</Link>.
+              </p>
+              <p>
+                Once your lead pipeline is flowing steadily, our four operational AI backend channels turn raw inquiries into maximum closed margin: <Link href="/services/ai-appointment-confirmation-no-show">AI Appointment Confirmation &amp; Waitlist Backfill</Link> cuts clinic and estimator no-shows, <Link href="/services/crm-dispatch-ai-integrations">Field-Service CRM &amp; Dispatch Integrations</Link> sync live call records directly into GoHighLevel, n8n, ServiceTitan, Jobber, Clio, and Dentrix, <Link href="/services/geo-exif-gbp-velocity">Geo-EXIF Google Business Profile Velocity</Link> keeps your Map Pack climbing every week, and <Link href="/services/ai-call-scoring-sales-coaching">AI Call-Quality Scoring</Link> audits daytime front-desk booking rates automatically. You can also test your exact 12-month break-even timeline right now with our free <Link href="/tools/seo-vs-ppc-roi-calculator">SEO vs. Google Ads ROI Calculator</Link>.
               </p>
               <h3>Why Month-to-Month Accountability Beats Every 12-Month Retainer</h3>
               <p>

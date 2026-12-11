@@ -1240,6 +1240,338 @@ export const servicesData: Record<string, ServiceData> = {
     relatedDiySlugs: ['clean-phone-number', 'lead-generation', 'local-seo'],
     relatedLocationSlugs: ['red-bank-nj', 'delray-beach-fl', 'boca-raton-fl'],
   },
+
+  'ai-appointment-confirmation-no-show': {
+    slug: 'ai-appointment-confirmation-no-show',
+    heroImageKey: 'hero-ai-appointment-confirm',
+    metaTitle: 'AI Appointment Confirmation & No-Show Prevention | Lion Heart',
+    metaDesc:
+      'Cut clinic and estimator no-shows with automated 24-hour and 2-hour AI voice and SMS confirmations, live rescheduling, and waitlist backfill in NJ and FL.',
+    tagline: 'CALENDAR PROTECTION // VOICE & SMS REMINDERS • WAITLIST BACKFILL',
+    h1: 'AI Outbound Appointment Confirmation & No-Show Elimination',
+    lead: 'Protect your daily revenue calendar with automated 24-hour and 2-hour bilingual AI voice and SMS confirmations, one-tap live rescheduling, and instant waitlist backfill.',
+    directAnswer:
+      'Lion Heart Advertising deploys automated AI outbound appointment confirmation and no-show prevention workflows for dental clinics, med-spas, law firms, and home-service estimators across NJ and South FL. By sending conversational 24-hour and 2-hour SMS and AI voice check-ins with live rescheduling and waitlist backfill, teams eliminate wasted chair hours and dead truck rolls.',
+    startingPrice: 'Included in Custom AI / From $499/mo',
+    paragraphs: [
+      'A booked appointment that turns into a no-show hurts twice: you already paid to acquire the lead through SEO or ads, and now an expensive clinical chair or field estimator truck sits idle during prime billable hours.',
+      'Static one-way reminder texts ("Reply C to confirm") still lose busy homeowners and patients because the moment someone needs to move a 2:00 PM slot to 4:30 PM, nobody answers the reschedule request fast enough. Our outbound confirmation agent handles two-way SMS and natural bilingual voice check-ins 24 hours and 2 hours before arrival.',
+      'When a client confirms, the job status updates inside your calendar or CRM automatically. If they need to reschedule, the AI offers live open windows immediately and triggers an automated SMS alert to your standby waitlist so the newly opened slot gets filled before your crew leaves the yard.',
+      'Whether you manage multi-chair dental and med-spa schedules in Boca Raton and Red Bank or run five service estimators across Monmouth and Palm Beach County, protecting booked show rates is the fastest zero-ad-spend profit upgrade you can add.',
+    ],
+    subServices: [
+      {
+        badge: '24H & 2H CHECK-IN',
+        title: 'Two-Way Voice & A2P-Compliant SMS Confirmations',
+        description:
+          'Automated conversational reminders in English and Spanish confirming attendance, parking or access details, and decision-maker presence ahead of every visit.',
+      },
+      {
+        badge: 'LIVE RESCHEDULING',
+        title: 'Zero-Friction Calendar Rebooking',
+        description:
+          'If a patient or homeowner runs late or has a conflict, the AI moves the slot directly into open calendar inventory instead of losing the appointment altogether.',
+      },
+      {
+        badge: 'WAITLIST BACKFILL',
+        title: 'Instant Cancellation Slot Recovery',
+        description:
+          'The instant a cancellation opens a prime slot, automated SMS alerts offer the opening to waitlisted patients or urgent nearby estimates.',
+      },
+      {
+        badge: 'TRUCK-ROLL GUARD',
+        title: 'Pre-Arrival Estimator & Field Dispatch Pings',
+        description:
+          'Verify homeowners are actually home two hours before sending a roofing, HVAC, or remodeling estimator on a 40-minute drive.',
+      },
+      {
+        badge: 'CRM SYNC',
+        title: 'Live Confirmed / Rescheduled Status Tagging',
+        description:
+          'Updates GoHighLevel, Google Calendar, ServiceTitan, Jobber, Housecall Pro, or Dentrix automatically so front-desk staff never chase manual confirmations.',
+      },
+      {
+        badge: 'SHOW-RATE METRICS',
+        title: 'Weekly Show-Rate & Saved-Revenue Reporting',
+        description:
+          'See exact confirmation percentages, rescheduled saves, and backfilled slots every week in plain English.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'How much can automated two-way confirmations reduce appointment no-shows?',
+        answer:
+          'Replacing passive one-way alerts with two-way conversational SMS and 2-hour AI voice check-ins paired with live rescheduling and waitlist backfill routinely cuts avoidable no-shows by 40% to 60% across clinics and field-service estimators.',
+      },
+      {
+        question: 'Does the confirmation agent speak both English and Spanish?',
+        answer:
+          'Yes. Every outbound confirmation workflow supports fluent English and Spanish voice and SMS matched automatically to the caller preference logged at intake.',
+      },
+      {
+        question: 'Can we run this on top of our existing scheduling software?',
+        answer:
+          'Yes. We connect cleanly to GoHighLevel, Google Calendar, Calendly, ServiceTitan, Jobber, Housecall Pro, and clinical schedulers via secure webhooks and n8n workflows.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'custom-ai-employees-crm-automation-small-business-roi',
+      'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
+      'lead-generation-metrics-customer-experience',
+    ],
+    relatedServiceSlugs: ['ai-voice-receptionist', 'crm-dispatch-ai-integrations', 'email-sms-retention'],
+    relatedDiySlugs: ['clean-phone-number', 'lead-generation', 'on-page'],
+    relatedLocationSlugs: ['boca-raton-fl', 'red-bank-nj', 'delray-beach-fl'],
+  },
+
+  'crm-dispatch-ai-integrations': {
+    slug: 'crm-dispatch-ai-integrations',
+    heroImageKey: 'hero-crm-dispatch-integrations',
+    metaTitle: 'Field-Service CRM & Dispatch AI Integrations | Lion Heart',
+    metaDesc:
+      'Connect AI voice transcripts, recordings, and bookings directly into GoHighLevel, n8n, ServiceTitan, Jobber, Housecall Pro, Clio, and Dentrix.',
+    tagline: 'SYSTEMS ARCHITECTURE // GHL • N8N • SERVICETITAN • JOBBER • CLIO',
+    h1: 'Field-Service CRM & Dispatch AI Integration Engineering',
+    lead: 'Eliminate manual copy-pasting forever with custom n8n workflows, GoHighLevel pipelines, and secure API bridges writing live AI calls, tags, and bookings straight into your operating system.',
+    directAnswer:
+      'Lion Heart Advertising engineers custom API and webhook middleware built on n8n, Node.js, and GoHighLevel that writes 24/7 AI Voice transcripts, audio links, urgency tags, web form leads, and calendar bookings directly into ServiceTitan, Housecall Pro, Jobber, Clio, Dentrix, OpenDental, and HubSpot.',
+    startingPrice: 'Custom Scoped & Monthly Support',
+    paragraphs: [
+      'Even the smartest AI receptionist or highest-converting landing page falls flat if your office manager still spends two hours every morning retyping phone numbers, job addresses, and notes from five separate email alerts into your dispatch software.',
+      'Led by founder Peter DiMaira, our engineering desk builds clean, fault-tolerant integration pipelines using n8n, Node.js, REST APIs, and GoHighLevel. Every inbound call, missed-call SMS rescue, Google LSA lead, and website quote flows straight into the exact job board, matter intake pipeline, or patient chart your staff already uses.',
+      'We design every bridge with deduplication rules, error alerts, retry queues, and clear source attribution (SEO vs. Google Maps vs. Google Ads vs. Bing Ads vs. ChatGPT referral) so you can trace every closed invoice all the way back to the marketing channel that generated it.',
+      'Best of all, you own 100% of your workflows, API keys, CRM data, and documentation with zero proprietary SaaS hostage lock-in.',
+    ],
+    subServices: [
+      {
+        badge: 'HOME SERVICES',
+        title: 'ServiceTitan, Jobber & Housecall Pro Dispatch Bridges',
+        description:
+          'Auto-create customer profiles, attach call recordings and transcripts, assign urgency tags, and drop booked estimates onto technician dispatch boards.',
+      },
+      {
+        badge: 'LEGAL & MEDICAL',
+        title: 'Clio, Dentrix & OpenDental Intake Routing',
+        description:
+          'Capture bilingual intake details, matter type or treatment interest, and preferred consult windows into clean structured intake records.',
+      },
+      {
+        badge: 'GHL & N8N',
+        title: 'GoHighLevel Pipelines & Multi-Step n8n AI Workflows',
+        description:
+          'Custom-engineered lead scoring, speed-to-lead triggers, multi-channel SMS/email sequences, and automated quote reactivation built on open n8n infrastructure.',
+      },
+      {
+        badge: 'ATTRIBUTION',
+        title: 'Closed-Loop UTM & Call-to-Invoice Tracking',
+        description:
+          'Pass original search keyword, landing page, and call source right through to closed revenue reports so ad budgets stay accountable.',
+      },
+      {
+        badge: 'DATA HYGIENE',
+        title: 'Contact Deduplication & Webhook Error Monitoring',
+        description:
+          'Prevent duplicate customer records and catch expired tokens or CRM downtime automatically before a single lead goes missing.',
+      },
+      {
+        badge: 'OWNERSHIP',
+        title: 'Documented Code & 100% Client Account Control',
+        description:
+          'Every n8n workflow, webhook endpoint, and GoHighLevel snapshot belongs to your business with clean operational runbooks.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Which CRMs and field-service platforms does Lion Heart integrate with?',
+        answer:
+          'We actively integrate GoHighLevel, n8n, HubSpot, Salesforce, ServiceTitan, Housecall Pro, Jobber, Clio, Dentrix, OpenDental, Google Calendar, and custom Node.js or PostgreSQL backends.',
+      },
+      {
+        question: 'Why use n8n and custom webhooks instead of expensive Zapier chains?',
+        answer:
+          'Self-hosted or managed n8n workflows handle complex branching logic, AI transcript parsing, retries, and high monthly lead volume at a fraction of Zapier task pricing while giving you cleaner reliability and full workflow ownership.',
+      },
+      {
+        question: 'How quickly can you connect our AI voice and website leads into our CRM?',
+        answer:
+          'Standard GoHighLevel, Jobber, Housecall Pro, and HubSpot bridges typically deploy within 5 to 10 business days, including full end-to-end test calls and failure alerts.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'custom-ai-employees-crm-automation-small-business-roi',
+      'when-to-build-custom-web-app-vs-off-the-shelf-saas',
+      'measuring-lead-generation-effectiveness-metrics-guide',
+    ],
+    relatedServiceSlugs: ['custom-app-development', 'ai-omnichannel-inbox', 'ai-voice-receptionist'],
+    relatedDiySlugs: ['lead-generation', 'clean-phone-number', 'on-page'],
+    relatedLocationSlugs: ['west-palm-beach-palm-beach-fl', 'holmdel-hazlet-nj', 'delray-beach-fl'],
+  },
+
+  'geo-exif-gbp-velocity': {
+    slug: 'geo-exif-gbp-velocity',
+    heroImageKey: 'hero-geo-exif-gbp',
+    metaTitle: 'Automated Geo-EXIF Google Business Profile Engine | Lion Heart',
+    metaDesc:
+      'Grow local Google Map Pack reach across your 20-mile radius with weekly GBP posts, Q&A seeding, and GPS EXIF-tagged job photos across NJ and South FL.',
+    tagline: 'GOOGLE MAP PACK VELOCITY // WEEKLY GBP • GEO-EXIF • Q&A',
+    h1: 'Automated Geo-EXIF Google Business Profile Velocity Engine',
+    lead: 'Keep your Google Business Profile visibly active across your entire 20- to 25-mile service territory with weekly service posts, structured Q&A seeding, catalog updates, and geo-tagged job photos.',
+    directAnswer:
+      'Lion Heart Advertising manages weekly Google Business Profile (GBP) velocity across Atlantic Highlands NJ, Monmouth County, and Delray Beach / Palm Beach County FL, combining category alignment, weekly local service updates, product and service catalog hygiene, Q&A seeding, and GPS EXIF/XMP-tagged job-site photography.',
+    startingPrice: 'Included in $499/mo & $995/mo Plans',
+    paragraphs: [
+      'Most local business owners verify their Google Business Profile once, upload four blurry photos, and never touch the listing again for three years. Meanwhile, active competitors publishing fresh neighborhood project updates, answered customer questions, and clean service catalogs expand their Map Pack geogrid mile after mile.',
+      'Our Geo-EXIF Google Business Profile Velocity Engine turns your listing into a living local authority hub. Every week, we publish concise, non-spammy service spotlights tied to real local corridors, expand your structured Services and Products tabs, seed high-intent buyer Q&A directly onto the profile, and optimize authentic job-site visuals with clean EXIF 2.32, GPS coordinates, and XMP/IPTC metadata.',
+      'Just as important, we enforce strict white-hat Google Business Profile compliance (clean non-stuffed business names, matching NAP citations, and authentic local evidence) so your primary lead source builds steady Map Pack equity without risking sudden algorithmic suspensions.',
+      'Paired with our automated 5-star review velocity and 24/7 AI Voice answering on your GBP phone number, your profile converts map impressions directly into booked local revenue.',
+    ],
+    subServices: [
+      {
+        badge: 'WEEKLY POSTS',
+        title: 'Consistent Local Corridor GBP Updates',
+        description:
+          'Publish weekly job highlights, seasonal service alerts, and direct-booking CTAs aligned with target towns across your 20- to 25-mile radius.',
+      },
+      {
+        badge: 'GEO-EXIF MEDIA',
+        title: 'EXIF 2.32, GPS & XMP Job-Site Photo Optimization',
+        description:
+          'Process authentic crew, storefront, and completed-project photos with crisp resolution, proper aspect ratios, and clean regional metadata before publishing.',
+      },
+      {
+        badge: 'Q&A SEEDING',
+        title: 'Buyer-Intent GBP Questions & Direct Answers',
+        description:
+          'Pre-answer real homeowner and patient questions (pricing ranges, emergency hours, bilingual intake, service areas) directly on your Google profile.',
+      },
+      {
+        badge: 'CATALOG HYGIENE',
+        title: 'Primary/Secondary Categories & Service Menu Tuning',
+        description:
+          'Audit primary and secondary GBP categories, structured service descriptions, and GBP Products so you appear for every high-margin local search.',
+      },
+      {
+        badge: 'CITATION SYNC',
+        title: 'NAP Alignment Across Google, Bing Places & Apple Maps',
+        description:
+          'Keep exact street address, phone, hours, and website URLs synchronized across Google, Bing Places (ChatGPT feed), and Apple Business Connect.',
+      },
+      {
+        badge: 'SUSPENSION DEFENSE',
+        title: 'White-Hat Compliance & Evidence Folder Readiness',
+        description:
+          'Maintain clean utility bills, state registration alignment, and signage documentation to prevent and rapidly resolve profile verification reviews.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does weekly Google Business Profile activity really expand Map Pack reach?',
+        answer:
+          'Yes. While proximity, categories, and review velocity remain primary ranking drivers, consistent weekly GBP updates, complete service menus, fresh authentic job photos, and engaged Q&A signals measurably strengthen conversion rates and multi-town visibility.',
+      },
+      {
+        question: 'Can you help if our Google Business Profile is currently suspended or stuck in video verification?',
+        answer:
+          'Yes. We audit the exact guideline trigger, assemble a clean verification evidence packet, and guide your one-take video verification so legitimate NJ and FL businesses get reinstated cleanly.',
+      },
+      {
+        question: 'Do you also optimize Bing Places and Apple Business Connect?',
+        answer:
+          'Yes. Optimizing Bing Places alongside Google Business Profile feeds live location verification directly into Microsoft Copilot and ChatGPT Search.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'google-business-profile-suspension-recovery-guide-nj-fl',
+      'local-seo-google-map-pack-20-mile-radius-monmouth-county',
+      'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
+    ],
+    relatedServiceSlugs: ['reputation-review-management', 'digital-marketing', 'aeo-geo-ai-search'],
+    relatedDiySlugs: ['claim-google-map', 'local-seo', 'image-optimization'],
+    relatedLocationSlugs: ['delray-beach-fl', 'atlantic-highlands-nj', 'middletown-nj'],
+  },
+
+  'ai-call-scoring-sales-coaching': {
+    slug: 'ai-call-scoring-sales-coaching',
+    heroImageKey: 'hero-ai-call-scoring',
+    metaTitle: 'AI Call Scoring & Sales Coaching Analytics | Lion Heart',
+    metaDesc:
+      'Transcribe and score every inbound front-desk and sales phone call automatically to flag unbooked estimates, missed upsells, and script gaps weekly.',
+    tagline: 'REVENUE TELEMETRY // CALL SCORING • BOOKING RATE • COACHING',
+    h1: 'AI Call-Quality Scoring & Sales-Coaching Telemetry',
+    lead: 'Stop guessing why paid leads are not closing: automatically transcribe and score every human front-desk and sales call to catch unbooked estimates, missed upsells, and pricing objections every week.',
+    directAnswer:
+      'Lion Heart Advertising deploys automated AI call transcription and quality-scoring telemetry for service companies, clinics, and law firms across NJ and FL, grading every answered inbound call on greeting speed, qualification completeness, booking attempt, and missed upsells in a clean weekly owner scorecard.',
+    startingPrice: 'Add-On / Included in Enterprise Plans',
+    paragraphs: [
+      'Business owners routinely spend $3,000 to $15,000 per month generating inbound phone calls while having zero visibility into what actually happens once the receptionist or estimator picks up the receiver.',
+      'Listening manually to 120 recorded phone calls every Friday is impossible for a busy founder. Our AI Call-Quality Scoring layer transcribes every recorded call automatically, separates real commercial leads from spam or vendor calls, and grades each human conversation against your exact booking playbook.',
+      'Every Monday morning, you receive a crisp 3-minute owner digest highlighting your exact lead-to-booked-appointment rate, the exact 3 to 5 hot leads who hung up without booking (with instant SMS recovery triggers), and the top coaching moments for your desk or sales team.',
+      'Fixing a front-desk booking rate from 42% to 68% immediately lowers your true Cost Per Acquisition across SEO, Google Maps, LSA, and Google Ads without spending an extra dollar on media.',
+    ],
+    subServices: [
+      {
+        badge: 'AUTO TRANSCRIPTION',
+        title: '100% Call Transcription & Lead vs. Spam Tagging',
+        description:
+          'Automatically separate genuine new customer inquiries from existing-client check-ins, robocalls, and vendor pitches for clean marketing ROI reporting.',
+      },
+      {
+        badge: 'BOOKING SCORE',
+        title: '5-Point Front-Desk & Estimator Playbook Grading',
+        description:
+          'Score greeting warmth, caller contact capture, urgency triage, objection handling, and whether the rep actually asked for the booked appointment.',
+      },
+      {
+        badge: 'SALVAGE ALERTS',
+        title: 'Same-Day Unbooked Hot-Lead Recovery Flags',
+        description:
+          'Trigger an instant manager alert whenever a high-value caller asks for a quote and hangs up without an appointment on the calendar.',
+      },
+      {
+        badge: 'UPSELL TRACKING',
+        title: 'Maintenance Plan & Membership Offer Monitoring',
+        description:
+          'Track whether technicians and CSRs consistently mention recurring service agreements, financing options, or multi-service add-ons.',
+      },
+      {
+        badge: 'BILINGUAL QA',
+        title: 'English & Spanish Call Quality Review',
+        description:
+          'Score both English and Spanish customer interactions consistently across Palm Beach, Broward, and Monmouth County service desks.',
+      },
+      {
+        badge: 'OWNER DIGEST',
+        title: 'Plain-English Weekly Executive Scorecard',
+        description:
+          'One concise weekly summary showing total qualified calls, booking percentage by rep, missed-opportunity clips, and exact coaching actions.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does AI call scoring work on calls answered by our human staff, not just the AI receptionist?',
+        answer:
+          'Yes. That is its primary superpower. While our 24/7 AI Voice handles overflow and after-hours calls, AI Call-Quality Scoring audits your daytime human phone calls so you see exactly why qualified prospects booked or walked away.',
+      },
+      {
+        question: 'Is call recording compliant with New Jersey and Florida consent laws?',
+        answer:
+          'Yes. Because Florida is a two-party consent state (unlike one-party NJ), we configure clear, friendly automated opening disclosures ("This call may be recorded for quality assurance") on every tracked line to maintain strict compliance across both states.',
+      },
+      {
+        question: 'How does call scoring improve our Google Ads and SEO ROI?',
+        answer:
+          'By tagging true qualified leads and identifying unbooked hot prospects the same day, you recover lost jobs immediately and feed accurate conversion signals back into your paid and organic strategy.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'lead-generation-metrics-customer-experience',
+      'measuring-lead-generation-effectiveness-metrics-guide',
+      'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
+    ],
+    relatedServiceSlugs: ['strategy-analytics', 'ai-voice-receptionist', 'crm-dispatch-ai-integrations'],
+    relatedDiySlugs: ['clean-phone-number', 'lead-generation', 'on-page'],
+    relatedLocationSlugs: ['red-bank-nj', 'west-palm-beach-palm-beach-fl', 'boca-raton-fl'],
+  },
 }
 
 export const allServicesSummary = [
@@ -1370,5 +1702,37 @@ export const allServicesSummary = [
     title: 'Unified AI Omnichannel Inbox',
     description:
       'Respond to SMS, Web Chat, Instagram/FB DMs, Google Business messages, and missed calls in under 30 seconds 24/7 from one AI booking inbox.',
+  },
+  {
+    slug: 'ai-appointment-confirmation-no-show',
+    heroImageKey: 'hero-ai-appointment-confirm' as ImageManifestKey,
+    badge: 'NO-SHOW SHIELD',
+    title: 'AI Appointment Confirmation & Backfill',
+    description:
+      'Automated 24-hour and 2-hour bilingual voice and SMS confirmations with live rescheduling and instant waitlist backfill for clinics and estimators.',
+  },
+  {
+    slug: 'crm-dispatch-ai-integrations',
+    heroImageKey: 'hero-crm-dispatch-integrations' as ImageManifestKey,
+    badge: 'GHL • N8N • API',
+    title: 'CRM & Dispatch AI Integrations',
+    description:
+      'Custom n8n and Node.js bridges writing live AI call transcripts, urgency tags, and bookings straight into GoHighLevel, ServiceTitan, Jobber, Clio, and Dentrix.',
+  },
+  {
+    slug: 'geo-exif-gbp-velocity',
+    heroImageKey: 'hero-geo-exif-gbp' as ImageManifestKey,
+    badge: 'MAP PACK VELOCITY',
+    title: 'Geo-EXIF GBP Velocity Engine',
+    description:
+      'Weekly Google Business Profile posts, service catalog tuning, Q&A seeding, and GPS EXIF-tagged job-site photography across your 20-mile territory.',
+  },
+  {
+    slug: 'ai-call-scoring-sales-coaching',
+    heroImageKey: 'hero-ai-call-scoring' as ImageManifestKey,
+    badge: 'CALL TELEMETRY',
+    title: 'AI Call Scoring & Sales Coaching',
+    description:
+      'Automated call transcription, 5-point front-desk booking scorecards, same-day unbooked hot-lead alerts, and weekly sales coaching digests.',
   },
 ]

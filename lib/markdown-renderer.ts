@@ -4,6 +4,7 @@ import { allLocations, locationsBySlug, atlanticHighlandsLocations, delrayBeachL
 import { allIndustries, industriesBySlug } from '@/lib/industries-data'
 import { allBlogPosts, blogPostsBySlug } from '@/lib/blog-data'
 import { diyData } from '@/lib/diy-data'
+import { allCaseStudies, caseStudiesBySlug } from '@/lib/case-studies-data'
 import { SOCIAL_PROFILES } from '@/lib/social'
 
 const ENTITY_FOOTER = [
@@ -295,6 +296,43 @@ export function renderRouteAsMarkdown(rawPath: string): string | null {
       '| 24/7 Voice + Speed-to-Lead | Bilingual EN/ES Inbound + <30s Outbound + <60s SMS | Not included | English-only basic answering |',
       '| Client Asset Ownership | 100% domain, code & data | Often agency-controlled | Lost on cancel |',
       '',
+      ENTITY_FOOTER,
+    ].join('\n')
+  }
+
+  if (cleaned === '/tools/seo-vs-ppc-roi-calculator') {
+    return [
+      '# Google Ads CPC vs. Autonomous SEO & AEO Break-Even ROI Calculator',
+      `Canonical URL: ${SITE_URL}/tools/seo-vs-ppc-roi-calculator`,
+      '',
+      '> Interactive 12-month ROI calculator comparing high-CPC Google Ads spend ($1,500–$15,000/mo) against Lion Heart Advertising’s $995/mo Autonomous SEO + AEO + GEO Engine across roofing, water restoration, HVAC, dental implants, personal injury law, and med-spa markets.',
+      '',
+      ENTITY_FOOTER,
+    ].join('\n')
+  }
+
+  if (cleaned.startsWith('/showcase/')) {
+    const slug = cleaned.replace('/showcase/', '')
+    const study = caseStudiesBySlug[slug]
+    if (!study) return null
+    return [
+      `# ${study.h1}`,
+      `Canonical URL: ${SITE_URL}/showcase/${study.slug}`,
+      `Client: ${study.clientName} (${study.locationLabel}) | Category: ${study.category}`,
+      '',
+      `> ${study.directAnswer}`,
+      '',
+      '## Verified Outcomes',
+      ...study.verifiedMetrics.map((m) => `- **${m.label}:** ${m.value} — ${m.note}`),
+      '',
+      ...study.sections.flatMap((sec) => [
+        `## ${sec.heading}`,
+        ...sec.paragraphs,
+        ...(sec.bullets ? sec.bullets.map((b) => `- ${b}`) : []),
+        '',
+      ]),
+      '## Frequently Asked Questions',
+      ...study.faqs.map((f) => `### ${f.question}\n${f.answer}\n`),
       ENTITY_FOOTER,
     ].join('\n')
   }

@@ -123,6 +123,7 @@ export const SITE_CONFIG = {
     '/services/google-lsa-management',
     '/services/ai-omnichannel-inbox',
     '/demos/ai-voice',
+    '/tools/seo-vs-ppc-roi-calculator',
     '/services/digital-marketing',
     '/services/web-development',
     '/compare',

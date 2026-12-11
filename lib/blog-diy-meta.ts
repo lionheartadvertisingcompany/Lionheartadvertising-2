@@ -196,6 +196,24 @@ export const BLOG_DIY_META: Record<string, BlogDiyMeta> = {
     diyLevel: 'Beginner DIY',
     diyTime: '45 min DIY',
   },
+  'google-business-profile-suspension-recovery-guide-nj-fl': {
+    trackId: 'local-maps',
+    diyOutcome: 'Assemble the exact 4-document reinstatement folder and rehearse a first-pass GBP video verification.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '1 hr checklist',
+  },
+  'pass-semrush-ahrefs-google-search-console-100-nextjs': {
+    trackId: 'foundation',
+    diyOutcome: 'Audit canonicals, RSC Text-to-HTML ratios, JSON-LD graphs, and Core Web Vitals on Next.js.',
+    diyLevel: 'Technical DIY',
+    diyTime: '1–2 hr audit',
+  },
+  'south-florida-bilingual-spanish-lead-capture-5-day-fix': {
+    trackId: 'phone-leads',
+    diyOutcome: 'Deploy bilingual EN/ES 24/7 voice intake, missed-call SMS rescue, and Spanish Map Pack signals in 5 days.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '5-day plan',
+  },
 }
 
 export function getBlogDiyMeta(slug: string): BlogDiyMeta {

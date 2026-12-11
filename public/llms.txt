@@ -35,20 +35,24 @@
 
 ## Core Pages & Hubs
 - [Home](https://lionheartadvertising.com/): Overview of AI-First SEO, AEO, GEO, AIO, Verified 5.0 ★ Google Proof, Free Live Domain AI Visibility Scanner, and NJ/FL agency pricing comparison.
-- [All 16 Services Directory](https://lionheartadvertising.com/services): Complete portfolio of 16 unified AI & digital marketing channels.
+- [All 20 Services Directory](https://lionheartadvertising.com/services): Complete portfolio of 20 unified AI & digital marketing channels.
 - [Live AI Voice Demo Hub](https://lionheartadvertising.com/demos/ai-voice): Test 6 live interactive English & Spanish 24/7 AI Voice Receptionist service scenarios with real-time transcripts and CRM capture.
+- [SEO vs. Google Ads ROI Break-Even Calculator](https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator): Interactive 12-month model comparing Google Ads CPC spend against $995/mo autonomous SEO, AEO, and GEO lead generation.
 - [Compare Lion Heart vs. NJ Agencies & AI Vendors](https://lionheartadvertising.com/compare): Side-by-side comparison matrix + interactive 4-channel Google Ads, LSA, Bing Ads & Meta Budget Calculator.
-- [AI-Driven Service Industries Hub](https://lionheartadvertising.com/industries): 18 dedicated service-company verticals optimized for autonomous backend AI automation.
+- [AI-Driven Service Industries Hub](https://lionheartadvertising.com/industries): 23 dedicated service-company verticals optimized for autonomous backend AI automation.
 - [NJ 25-Mile & FL 20-Mile Service Areas Directory](https://lionheartadvertising.com/locations): 32 regional hubs radiating from Atlantic Highlands, NJ (20 NJ/NY hubs across 25 miles) and Delray Beach, FL (12 FL hubs across 20 miles).
-- [Strategy Blog (20 Guides)](https://lionheartadvertising.com/blog): 20 long-form human-voiced guides mapped across our core services.
+- [Strategy Blog (23 Guides)](https://lionheartadvertising.com/blog): 23 long-form human-voiced guides authored by Peter DiMaira mapped across our core services.
 - [DIY Outsourcing Guides](https://lionheartadvertising.com/diy): 9 free step-by-step SOPs, vetting checklists, and briefs eliminating agency markups.
 - [About Lion Heart Advertising](https://lionheartadvertising.com/about): Founded 2009 — predictable revenue systems combining technical SEO, AEO, lead generation, and custom GoHighLevel/n8n AI automation across FL and NJ (alias: `/agency`).
 - [Founder: Peter DiMaira](https://lionheartadvertising.com/founder): Official E-E-A-T founder profile for Peter DiMaira — 20,000+ hours scaling agencies, commercial pipelines, and AI automation systems (alias: `/peter-dimaira`).
-- [Client Showcase](https://lionheartadvertising.com/showcase): Channel-filterable verified case studies (+300% organic rank lift, >$50 CPA reduction, funnel rescues) + live 100/100 AEO/GEO technical proof.
+- [Client Showcase](https://lionheartadvertising.com/showcase): Channel-filterable verified case studies (+300% organic rank lift, >$50 CPA reduction, funnel rescues) + deep-dive teardowns:
+  - [AASTRO Roofing Case Study](https://lionheartadvertising.com/showcase/aastro-roofing): +300% organic ranking lift and >$50 lower paid CPA across South Florida.
+  - [Diversified Roofing Case Study](https://lionheartadvertising.com/showcase/diversified-roofing): 100% direct lead recovery after fixing third-party form leaks.
+  - [The Big Apple Shopping Bazaar Case Study](https://lionheartadvertising.com/showcase/big-apple-shopping-bazaar): Dual Microsoft (Bing) & Google SEM foot-traffic and vendor growth.
 - [Q&A Help Center](https://lionheartadvertising.com/qa): 12 plain-English answers on SEO, AEO, GEO, AIO, pricing, and timelines.
 - [Contact & Free Audit](https://lionheartadvertising.com/contact): Request a 15-minute strategy review with preferred call window or call (732) 757-4841.
 
-## All 16 Agency Services
+## All 20 Agency Services
 - [24/7 AI Voice Receptionist, Outbound Speed-to-Lead & Missed-Call Rescue](https://lionheartadvertising.com/services/ai-voice-receptionist): $499/mo bilingual English/Spanish AI voice pickup, <30s outbound form callbacks, <60s SMS text-back, interactive workflow simulator & Missed-Call Revenue Leak Calculator.
 - [AEO, GEO & ChatGPT Citation Optimization](https://lionheartadvertising.com/services/aeo-geo-ai-search): $995/mo Named Answer Engine & Generative Engine Optimization for ChatGPT, Perplexity, Gemini, and Google AI Overviews.
 - [Digital Marketing & Local Growth](https://lionheartadvertising.com/services/digital-marketing): 25-mile Local SEO, Google Map Pack, Google Ads/LSA, Microsoft (Bing) Ads, interactive Ad Budget Calculator, and lead pipelines.
@@ -65,8 +69,12 @@
 - [Online Reputation & Automated 5-Star Review Engine](https://lionheartadvertising.com/services/reputation-review-management): Automated post-job Google review velocity, town-tagged owner replies, citation hygiene & brand sentiment defense.
 - [Google Local Services Ads (LSA) & Google Guaranteed Management](https://lionheartadvertising.com/services/google-lsa-management): Pay-per-lead Google Guaranteed/Screened verification, weekly spam-lead credit disputes, zip-code bid control & sub-2-ring 24/7 AI voice call protection.
 - [Unified AI Omnichannel Speed-to-Lead Inbox](https://lionheartadvertising.com/services/ai-omnichannel-inbox): Answer SMS, Web Chat, Instagram/Facebook DMs, Google Business messages & missed calls in under 30 seconds 24/7 from one unified AI booking inbox.
+- [AI Outbound Appointment Confirmation & No-Show Elimination](https://lionheartadvertising.com/services/ai-appointment-confirmation-no-show): Automated 24-hour and 2-hour bilingual voice/SMS confirmations, live rescheduling & instant waitlist backfill for clinics and estimators.
+- [Field-Service CRM & Dispatch AI Integration Engineering](https://lionheartadvertising.com/services/crm-dispatch-ai-integrations): Custom n8n, Node.js, and GoHighLevel API bridges writing live AI call transcripts and bookings into ServiceTitan, Jobber, Housecall Pro, Clio, and Dentrix.
+- [Automated Geo-EXIF Google Business Profile Velocity Engine](https://lionheartadvertising.com/services/geo-exif-gbp-velocity): Weekly GBP service posts, Q&A seeding, catalog hygiene & GPS EXIF-tagged job-site photography across 20- to 25-mile territories.
+- [AI Call-Quality Scoring & Sales-Coaching Telemetry](https://lionheartadvertising.com/services/ai-call-scoring-sales-coaching): Automated transcription, 5-point front-desk booking scorecards, same-day unbooked hot-lead alerts & weekly owner digests.
 
-## All 18 AI-Driven Service Industry Blueprints
+## All 23 AI-Driven Service Industry Blueprints
 - [Roofing & Storm Restoration AI SEO & Dispatch](https://lionheartadvertising.com/industries/roofing-storm-restoration): +300% organic rank lift proof, 25-mile Map Pack & 24/7 storm call capture.
 - [HVAC & Air Conditioning SEO & 24/7 AI Dispatch](https://lionheartadvertising.com/industries/hvac-air-conditioning): Summer/winter emergency triage, shoulder-season CRM reactivation & Map Pack dominance.
 - [Plumbing, Drain & Septic SEO & AI Voice](https://lionheartadvertising.com/industries/plumbing-drain-septic): Ring-two burst-pipe & water-heater capture with <60s missed-call SMS rescue.
@@ -85,6 +93,11 @@
 - [Garage Door Repair, Impact Doors & Automated Gates](https://lionheartadvertising.com/industries/garage-doors-gate-automation): Sub-2-ring broken-spring emergency dispatch, hurricane impact doors & Google Guaranteed LSA defense.
 - [Moving Companies, Junk Removal & Roll-Off Dumpsters](https://lionheartadvertising.com/industries/moving-junk-removal-dumpsters): 24/7 AI volume intake, SMS photo quotes & repeat contractor dumpster reorders across NJ & FL.
 - [Independent Insurance Agencies, CPAs & Wealth Advisors](https://lionheartadvertising.com/industries/insurance-cpa-financial-advisors): High-trust YMYL AEO/GEO citations & compliance-aware consultation intake for coastal NJ & FL firms.
+- [Funeral Homes, Memorial Chapels & Cremation Services](https://lionheartadvertising.com/industries/funeral-homes-cremation): Calm, dignified 24/7 bilingual first-call intake, pre-need planning SEO & Map Pack trust across NJ & FL.
+- [Concrete, Pavers, Asphalt & Epoxy Garage Flooring](https://lionheartadvertising.com/industries/concrete-pavers-epoxy-flooring): Capture $6K–$45K travertine paver, concrete & epoxy garage leads with SMS photo quoting while crews pour.
+- [Fencing, Pool Screen Enclosures (Lanais) & Seamless Gutters](https://lionheartadvertising.com/industries/fencing-screen-enclosures-gutters): South FL pool-cage/lanai & NJ vinyl/aluminum fence SEO with HOA-approval follow-up automation.
+- [Commercial Refrigeration, Fire Suppression & Access Control](https://lionheartadvertising.com/industries/commercial-refrigeration-fire-security): 2 AM walk-in cooler emergency dispatch, NFPA hood inspections & B2B Bing/ChatGPT GEO.
+- [Appliance Repair, 24/7 Locksmiths & Carpet/Tile Restoration](https://lionheartadvertising.com/industries/appliance-repair-locksmith-restoration): Sub-2-ring emergency dispatch, luxury appliance repair SEO & Google Guaranteed LSA protection.
 
 ## All 20 Atlantic Highlands NJ 25-Mile Geo-Circumference Hubs (Monmouth, Middlesex, Ocean & Staten Island)
 - [Atlantic Highlands, NJ 07716 (HQ)](https://lionheartadvertising.com/locations/atlantic-highlands-nj): 66 West Washington Ave, First Avenue, Route 36, Municipal Harbor & Seastreak Ferry.
@@ -122,7 +135,7 @@
 - [Pompano Beach & Coconut Creek, FL 33060 / 33062 / 33073](https://lionheartadvertising.com/locations/pompano-beach-coconut-creek-fl): Atlantic Blvd, Fishing Village, Promenade at Coconut Creek & Copans Rd trade belt.
 - [West Palm Beach & Palm Beach, FL 33401 / 33480](https://lionheartadvertising.com/locations/west-palm-beach-palm-beach-fl): Clematis St, Flagler Dr ("Wall Street South"), CityPlace & Worth Avenue.
 
-## All 20 Service-Mapped Strategy Blog Guides
+## All 23 Service-Mapped Strategy Blog Guides
 - [What Is Lead Generation? Complete 2026 Guide](https://lionheartadvertising.com/blog/what-is-lead-generation-comprehensive-guide)
 - [Benefits of Bing Ads (Microsoft Advertising) in the Era of ChatGPT & Copilot](https://lionheartadvertising.com/blog/benefits-of-bing-ads-microsoft-advertising-guide)
 - [Measuring Lead Generation Effectiveness: CPL, CAC & Closed-Loop Attribution](https://lionheartadvertising.com/blog/measuring-lead-generation-effectiveness-metrics-guide)
@@ -143,6 +156,9 @@
 - [Video SEO & VideoObject Schema: Ranking Local Commercial Videos](https://lionheartadvertising.com/blog/video-seo-youtube-schema-local-business-lead-generation)
 - [Short-Form Commercial Video Ads That Convert: 3-Second Hooks & Proof](https://lionheartadvertising.com/blog/short-form-commercial-video-ads-that-actually-convert)
 - [Human-Voice Content & Hub-and-Spoke Clusters: Beating Generic AI Slop](https://lionheartadvertising.com/blog/human-voice-content-clusters-beating-generic-ai-slop)
+- [How to Recover a Suspended Google Business Profile in NJ & FL (Exact Video Verification Evidence List)](https://lionheartadvertising.com/blog/google-business-profile-suspension-recovery-guide-nj-fl)
+- [How to Pass Semrush, Ahrefs & Google Search Console at 100/100 on Next.js](https://lionheartadvertising.com/blog/pass-semrush-ahrefs-google-search-console-100-nextjs)
+- [Why South Florida & NJ Service Companies Lose Spanish-Speaking Leads Before Ring 4 (And the 5-Day Fix)](https://lionheartadvertising.com/blog/south-florida-bilingual-spanish-lead-capture-5-day-fix)
 
 ## All 9 Free DIY Outsourcing Blueprints
 - [How to Claim & Verify Your Google Business Profile](https://lionheartadvertising.com/diy/claim-google-map)

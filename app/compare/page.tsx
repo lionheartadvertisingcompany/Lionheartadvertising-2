@@ -257,16 +257,16 @@ export default function ComparePage() {
           heading="Inspect Our Technical Architecture & Free DIY Guides"
           links={[
             {
-              href: '/showcase',
-              tag: 'Client Proof',
-              title: 'Verified Client Turnarounds (+300% Organic)',
-              description: 'Review real NJ & FL ranking lifts, CPA drops, and lead funnel rescues.',
+              href: '/tools/seo-vs-ppc-roi-calculator',
+              tag: 'Free ROI Tool',
+              title: 'SEO vs. Google Ads Break-Even Calculator',
+              description: 'Model month by month when $995/mo compounding SEO + AEO beats $4,000+/mo PPC clicks.',
             },
             {
-              href: '/services/ai-voice-receptionist',
-              tag: 'AI Voice + Outbound',
-              title: '24/7 Bilingual AI Voice & <30s Speed-to-Lead',
-              description: 'Walk through live English, Spanish, and outbound callback workflows.',
+              href: '/showcase/aastro-roofing',
+              tag: 'Verified Proof',
+              title: 'AASTRO Roofing: +300% Organic & -$50+ CPA',
+              description: 'Read our verified South Florida roofing SEO and paid search turnaround.',
             },
             {
               href: '/diy',

@@ -2,6 +2,7 @@ import { blogPostsPart1 } from './blog-posts-1'
 import { blogPostsPart2 } from './blog-posts-2'
 import { blogPostsPart3 } from './blog-posts-3'
 import { blogPostsPart4 } from './blog-posts-4'
+import { blogPostsPart5 } from './blog-posts-5'
 import type { BlogPost } from './blog-types'
 
 export type { BlogPost, BlogSection, BlogFaq } from './blog-types'
@@ -11,6 +12,7 @@ export const allBlogPosts: BlogPost[] = [
   ...blogPostsPart2,
   ...blogPostsPart3,
   ...blogPostsPart4,
+  ...blogPostsPart5,
 ]
 
 export const blogPostsBySlug: Record<string, BlogPost> = Object.fromEntries(

@@ -14,9 +14,9 @@ const pageUrl = `${SITE_URL}/industries`
 
 export const metadata: Metadata = buildPageMetadata({
   path: '/industries',
-  title: 'AI-Driven Marketing & Automation for 18 Service Industries',
+  title: 'AI-Driven Marketing & Automation for 23 Service Industries',
   description:
-    'Autonomous SEO, AEO, GEO, Next.js web builds & 24/7 bilingual AI Voice built for 18 high-LTV service niches across NJ, South FL & nationwide.',
+    'Autonomous SEO, AEO, GEO, Next.js web builds & 24/7 bilingual AI Voice built for 23 high-LTV service niches across NJ, South FL & nationwide.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
@@ -54,7 +54,7 @@ export default function IndustriesPage() {
         url: pageUrl,
         name: 'AI-Driven SEO, AEO, GEO & 24/7 Voice Automation for Service Industries',
         description:
-          'Autonomous AI backend marketing, 20-mile Local SEO, ChatGPT GEO citations, and 24/7 bilingual AI Voice reception for 12 high-LTV service industries.',
+          'Autonomous AI backend marketing, 20-mile Local SEO, ChatGPT GEO citations, and 24/7 bilingual AI Voice reception for 23 high-LTV service industries.',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
       },
@@ -98,14 +98,14 @@ export default function IndustriesPage() {
           secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
         />
 
-        {/* 18 Priority Service Niches Grid */}
+        {/* 23 Priority Service Niches Grid */}
         <section className="lh-section-tint">
           <div className="lh-wrap">
             <div className="max-w-3xl">
-              <p className="lh-eyebrow">18 HIGH-ROI SERVICE VERTICALS // PLAYBOOKS & AI BACKEND WORKFLOWS</p>
+              <p className="lh-eyebrow">23 HIGH-ROI SERVICE VERTICALS // PLAYBOOKS &amp; AI BACKEND WORKFLOWS</p>
               <h2 className="lh-h2">Select Your Service Industry Blueprint</h2>
               <p className="mt-3 text-base text-[#3f5368]">
-                Every vertical below pairs tailored 24/7 AI backend automation with hyper-local Map Pack and ChatGPT authority across our{' '}
+                Every vertical below pairs custom 24/7 AI backend automation with hyper-local Map Pack and ChatGPT authority across our{' '}
                 <Link href="/locations" className="font-semibold text-[#0504aa] hover:underline">
                   Atlantic Highlands, NJ &amp; Delray Beach, FL 25-mile circumferences
                 </Link>

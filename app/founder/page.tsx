@@ -462,7 +462,7 @@ export default function FounderPage() {
             },
             {
               href: '/blog',
-              tag: '20 Field Guides',
+              tag: '23 Field Guides',
               title: 'Read Peter’s DIY SEO & AI Guides',
               description: 'Technical playbooks covering Map Pack, AEO, Core Web Vitals, and 24/7 AI Voice.',
             },

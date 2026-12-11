@@ -459,7 +459,7 @@ export default function AboutPage() {
             },
             {
               href: '/services',
-              tag: '16 Services',
+              tag: '20 Services',
               title: 'Full AI, SEO, AEO & Automation Portfolio',
               description: 'Compare our $499/mo AI Voice plan, $995/mo Growth Engine, and custom systems.',
             },

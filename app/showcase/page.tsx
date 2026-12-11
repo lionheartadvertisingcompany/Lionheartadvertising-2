@@ -22,8 +22,8 @@ const cases: ShowcaseCase[] = [
     goal: 'Scale local lead calls for a residential roofing company while slashing bloated paid search acquisition costs.',
     results:
       'Organic rankings jumped 300% across the target service radius while paid Cost Per Acquisition fell by more than $50 per conversion.',
-    ctaLabel: 'See Roofing AI Blueprint',
-    ctaHref: '/industries/roofing-storm-restoration',
+    ctaLabel: 'Read Full AASTRO Case Study',
+    ctaHref: '/showcase/aastro-roofing',
   },
   {
     id: 'diversified',
@@ -36,8 +36,8 @@ const cases: ShowcaseCase[] = [
     goal: 'Reclaim homeowner roofing leads that legacy site routing was quietly leaking toward third-party competitors.',
     results:
       'Audited form and routing code, restored exclusive direct inbox/phone ownership, and launched local organic optimization driving immediate calls.',
-    ctaLabel: 'See Web CRO & Funnel Audits',
-    ctaHref: '/services/web-development',
+    ctaLabel: 'Read Full Funnel Rescue Case',
+    ctaHref: '/showcase/diversified-roofing',
   },
   {
     id: 'bigapple',
@@ -50,8 +50,8 @@ const cases: ShowcaseCase[] = [
     goal: 'Drive regional foot traffic and merchant inquiries to a high-volume Delray Beach jewelry exchange and bazaar venue.',
     results:
       'Engineered high-CTR Microsoft (Bing) and Google localized search ads paired with directory hygiene, boosting seasonal visitor volume at lower CPCs.',
-    ctaLabel: 'See Digital Marketing & Bing SEM',
-    ctaHref: '/services/digital-marketing',
+    ctaLabel: 'Read Full Bing SEM Case Study',
+    ctaHref: '/showcase/big-apple-shopping-bazaar',
   },
   {
     id: 'dragon',
