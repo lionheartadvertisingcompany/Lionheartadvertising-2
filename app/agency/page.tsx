@@ -162,6 +162,7 @@ export default function AgencyPage() {
       },
       {
         '@type': 'FAQPage',
+        '@id': `${pageUrl}#faq`,
         mainEntity: agencyFaqs.map((f) => ({
           '@type': 'Question',
           name: f.question,

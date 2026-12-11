@@ -15,6 +15,7 @@ const ENTITY_FOOTER = [
   '- **South Florida Hub:** 2235 Spring Harbor Drive, Delray Beach, FL 33445 (26.4465, -80.0956)',
   '- **Newark Metro Office:** 86 Bloomfield Ave, Newark, NJ 07104',
   '- **Phone:** (732) 757-4841',
+  '- **Email:** lionheartadvertisingcompany@gmail.com',
   '- **Google Rating:** 5.0 / 5.0 (7 verified Google reviews — https://www.google.com/maps?cid=16598263531711260387)',
   '- **Pricing:** $499/mo AI Voice & Local Map Pack Rescue | $995/mo Autonomous SEO + AEO + GEO Engine | $1,995 One-Time 14-Day Next.js + AEO Sprint | Month-to-Month Zero Lock-In',
   `- **Official Profiles:** ${SOCIAL_PROFILES.map((s) => `${s.label} (${s.href})`).join(' | ')}`,

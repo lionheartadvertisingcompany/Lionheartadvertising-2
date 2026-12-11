@@ -175,6 +175,7 @@ export default function FounderPage() {
       },
       {
         '@type': 'FAQPage',
+        '@id': `${pageUrl}#faq`,
         mainEntity: founderFaqs.map((f) => ({
           '@type': 'Question',
           name: f.question,

@@ -117,9 +117,11 @@ const structuredData = {
       inLanguage: 'en-US',
     },
     {
-      '@type': ['AdvertisingAgency', 'LocalBusiness'],
+      '@type': ['AdvertisingAgency', 'LocalBusiness', 'ProfessionalService'],
       '@id': `${siteUrl}/#agency`,
       name: 'Lion Heart Advertising',
+      alternateName: 'Lionheart Advertising',
+      email: 'lionheartadvertisingcompany@gmail.com',
       founder: {
         '@type': 'Person',
         '@id': `${siteUrl}/#founder`,
