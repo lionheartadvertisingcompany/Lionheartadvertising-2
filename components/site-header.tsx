@@ -11,19 +11,18 @@ const desktopAfterAboutLinks = [
   { label: 'Industries', href: '/industries' },
   { label: 'Areas', href: '/locations' },
   { label: 'Blog', href: '/blog' },
+  { label: 'Contact', href: '/contact' },
 ]
 
 const aboutSubLinks = [
   { label: 'About Lion Heart', sub: 'Agency overview, NJ & FL hubs', href: '/about' },
   { label: 'Founder: Peter DiMaira', sub: 'Chief Growth Architect', href: '/founder' },
-  { label: 'Contact Us', sub: 'Offices, phone & free audit', href: '/contact' },
 ]
 
 const mobileLinks: Array<{ label: string; href: string; isSub?: boolean }> = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/about' },
   { label: 'Founder: Peter DiMaira', href: '/founder', isSub: true },
-  { label: 'Contact Us', href: '/contact', isSub: true },
   { label: 'Services', href: '/services' },
   { label: 'Industries', href: '/industries' },
   { label: 'Live AI Voice Demos', href: '/demos/ai-voice' },
@@ -32,6 +31,7 @@ const mobileLinks: Array<{ label: string; href: string; isSub?: boolean }> = [
   { label: 'DIY Step-by-Step SOPs', href: '/diy' },
   { label: 'Client Showcase', href: '/showcase' },
   { label: 'Q&A', href: '/qa' },
+  { label: 'Contact Us', href: '/contact' },
 ]
 
 export function SiteHeader() {
@@ -73,7 +73,7 @@ export function SiteHeader() {
   const isActive = (href: string) =>
     href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`)
 
-  const isAboutSection = isActive('/about') || isActive('/founder') || isActive('/contact')
+  const isAboutSection = isActive('/about') || isActive('/founder')
 
   return (
     <header className="lh-header">
@@ -102,7 +102,7 @@ export function SiteHeader() {
           <Logo className="h-9 w-auto" />
         </Link>
 
-        <nav aria-label="Primary" className="hidden items-center gap-5 xl:gap-7 lg:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-4 xl:gap-6 lg:flex">
           <Link
             href="/"
             aria-current={isActive('/') ? 'page' : undefined}
@@ -116,26 +116,32 @@ export function SiteHeader() {
             className="lh-nav-group"
             onMouseEnter={() => setAboutOpen(true)}
             onMouseLeave={() => setAboutOpen(false)}
+            onFocus={() => setAboutOpen(true)}
+            onBlur={(e) => {
+              if (!aboutRef.current?.contains(e.relatedTarget as Node)) {
+                setAboutOpen(false)
+              }
+            }}
           >
             <Link
               href="/about"
               aria-current={pathname === '/about' ? 'page' : undefined}
-              className={isAboutSection ? 'lh-nav-link lh-nav-active' : 'lh-nav-link'}
-            >
-              About Us
-            </Link>
-            <button
-              type="button"
-              onClick={() => setAboutOpen((v) => !v)}
-              aria-expanded={aboutOpen}
               aria-haspopup="menu"
-              aria-label="Toggle About Us and Founder menu"
-              className="lh-nav-caret"
+              aria-expanded={aboutOpen}
+              className={isAboutSection ? 'lh-nav-link lh-nav-active gap-1' : 'lh-nav-link gap-1'}
             >
-              <span aria-hidden="true" className={aboutOpen ? 'inline-block rotate-180 text-[#0504aa]' : 'inline-block'}>
+              <span>About Us</span>
+              <span
+                aria-hidden="true"
+                className={
+                  aboutOpen
+                    ? 'inline-block rotate-180 text-[0.75em] text-[#0504aa] transition-transform'
+                    : 'inline-block text-[0.75em] text-[#4a6075] transition-transform'
+                }
+              >
                 ▾
               </span>
-            </button>
+            </Link>
 
             {aboutOpen && (
               <div className="lh-nav-dropdown" role="menu" aria-label="About Us submenu">
