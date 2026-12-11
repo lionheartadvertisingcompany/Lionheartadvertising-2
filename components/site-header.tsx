@@ -7,6 +7,7 @@ import { Logo } from '@/components/logo'
 import Link from 'next/link'
 
 const desktopLinks = [
+  { label: 'Home', href: '/' },
   { label: 'Services', href: '/services' },
   { label: 'Industries', href: '/industries' },
   { label: 'Areas', href: '/locations' },
