@@ -141,6 +141,7 @@ export const SITE_CONFIG = {
     '/locations/west-palm-beach-palm-beach-fl',
     '/qa',
     '/agency',
+    '/peter-dimaira',
     '/showcase',
     '/blog',
     '/contact',

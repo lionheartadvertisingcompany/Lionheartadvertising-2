@@ -132,8 +132,14 @@ export default async function BlogPostPage({ params }: PageProps) {
             </p>
 
             <p className="mt-4 border-t border-[#071a2f]/14 pt-3 font-mono text-xs text-[#4a6075]">
-              Updated {post.dateDisplay} · By {post.author}
-              {!post.author.includes(hero.geo.city) ? ` · ${hero.geo.city}, ${hero.geo.state}` : ''} ({hero.geo.zip})
+              Updated {post.dateDisplay} · By{' '}
+              <Link
+                href="/peter-dimaira"
+                className="font-semibold text-[#0504aa] underline decoration-[#0504aa]/40 underline-offset-4 hover:text-[#071a2f]"
+              >
+                {PRIMARY_EDITORIAL_AUTHOR.name}
+              </Link>{' '}
+              ({PRIMARY_EDITORIAL_AUTHOR.role}) · {hero.geo.city}, {hero.geo.state} ({hero.geo.zip})
             </p>
           </div>
         </header>
@@ -253,9 +259,24 @@ export default async function BlogPostPage({ params }: PageProps) {
               <p className="mt-2 text-sm leading-relaxed text-[#33485c]">
                 {PRIMARY_EDITORIAL_AUTHOR.bio}
               </p>
-              <Link href="/agency" className="lh-text-link mt-1 text-sm">
-                About Our Atlantic Highlands &amp; Delray Beach Team →
-              </Link>
+              <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-1">
+                <Link href="/peter-dimaira" className="lh-text-link text-sm">
+                  Meet Founder {PRIMARY_EDITORIAL_AUTHOR.name} →
+                </Link>
+                {PRIMARY_EDITORIAL_AUTHOR.linkedinUrl && (
+                  <a
+                    href={PRIMARY_EDITORIAL_AUTHOR.linkedinUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="lh-text-link text-sm"
+                  >
+                    LinkedIn Profile ↗
+                  </a>
+                )}
+                <Link href="/agency" className="lh-text-link text-sm">
+                  About Lion Heart Advertising →
+                </Link>
+              </div>
             </aside>
 
             {/* Two Honest Paths Next: Keep DIYing vs. Done-For-You */}

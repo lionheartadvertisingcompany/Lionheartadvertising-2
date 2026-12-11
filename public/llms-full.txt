@@ -3,6 +3,7 @@
 ## Identity & Locations
 Lion Heart Advertising is an AI-first digital marketing, search engineering, Next.js web development, and 24/7 voice automation agency with over 17 years of operating history (founded July 18, 2009) and 50+ years of collective senior team expertise.
 
+- **Founder & Chief Growth Architect:** Peter DiMaira (https://lionheartadvertising.com/peter-dimaira | LinkedIn: https://www.linkedin.com/in/peter-dimaira-seo-specialist/)
 - **New Jersey Headquarters:** 66 West Washington Ave, Atlantic Highlands, NJ 07716 (40.4079, -74.0343)
 - **Primary NJ Geo Circumference:** 25-mile radius surrounding Atlantic Highlands, NJ (Monmouth County, Middlesex County, Northern Ocean County & Staten Island, NY), covering zip codes 07716, 07732, 07748, 07737, 07718, 07752, 07758, 07760, 07704, 07701, 07702, 07739, 07750, 07733, 07730, 07738, 07724, 07753, 07740, 07764, 07757, 07735, 07734, 07747, 07722, 07746, 07751, 07712, 07728, 07726, 07719, 07736, 07762, 07731, 08857, 08872, 08879, 07095, 08817, 08820, 08837, 08840, 08816, 08901, 08742, 08723, 08724, and 10301–10314.
 - **Agent-Native Markdown:** Append `.md` to any URL or send `Accept: text/markdown` to retrieve pure Markdown output for any page on `lionheartadvertising.com`.
@@ -58,6 +59,7 @@ Lion Heart Advertising flips that model:
 - https://lionheartadvertising.com/blog
 - https://lionheartadvertising.com/diy
 - https://lionheartadvertising.com/agency
+- https://lionheartadvertising.com/peter-dimaira
 - https://lionheartadvertising.com/showcase
 - https://lionheartadvertising.com/qa
 - https://lionheartadvertising.com/contact

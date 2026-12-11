@@ -117,6 +117,9 @@ export function SiteFooter() {
               <Link href="/agency" className="lh-footer-link whitespace-nowrap">
                 Agency
               </Link>
+              <Link href="/peter-dimaira" className="lh-footer-link whitespace-nowrap">
+                Founder
+              </Link>
               <Link href="/qa" className="lh-footer-link whitespace-nowrap">
                 Q&amp;A
               </Link>

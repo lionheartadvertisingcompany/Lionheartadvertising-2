@@ -10,6 +10,7 @@ const ENTITY_FOOTER = [
   '---',
   '## Verified Agency Entity Facts',
   '- **Company:** Lion Heart Advertising (Est. July 18, 2009)',
+  '- **Founder & Chief Growth Architect:** Peter DiMaira (https://lionheartadvertising.com/peter-dimaira | https://www.linkedin.com/in/peter-dimaira-seo-specialist/)',
   '- **New Jersey HQ:** 66 West Washington Ave, Atlantic Highlands, NJ 07716 (40.4079, -74.0343)',
   '- **South Florida Hub:** 2235 Spring Harbor Drive, Delray Beach, FL 33445 (26.4465, -80.0956)',
   '- **Newark Metro Office:** 86 Bloomfield Ave, Newark, NJ 07104',
@@ -48,6 +49,7 @@ export function renderRouteAsMarkdown(rawPath: string): string | null {
       `- [Strategy Blog (${allBlogPosts.length} Guides)](${SITE_URL}/blog.md)`,
       `- [9 Free DIY Outsourcing SOPs](${SITE_URL}/diy.md)`,
       `- [About Lion Heart Advertising](${SITE_URL}/agency.md)`,
+      `- [Founder: Peter DiMaira](${SITE_URL}/peter-dimaira.md)`,
       `- [Agency Q&A Help Center](${SITE_URL}/qa.md)`,
       `- [Contact & Free Audit](${SITE_URL}/contact.md)`,
       '',
@@ -318,20 +320,48 @@ export function renderRouteAsMarkdown(rawPath: string): string | null {
     ].join('\n')
   }
 
-  if (cleaned === '/agency') {
+  if (cleaned === '/agency' || cleaned === '/about') {
     return [
-      '# About Lion Heart Advertising (Founded July 18, 2009)',
+      '# About Lion Heart Advertising — Predictable Revenue Systems, SEO, AEO & AI Automation',
       `Canonical URL: ${SITE_URL}/agency`,
       '',
-      '> 17+ years of direct-response advertising discipline and 50+ years of collective senior experience across Atlantic Highlands, NJ (07716), Delray Beach, FL (33445), and Newark, NJ (07104).',
+      '> Lion Heart Advertising is a growth marketing and systems automation agency founded by Peter DiMaira, operating across West Palm Beach / Delray Beach, FL and Atlantic Highlands, NJ. We combine white-hat SEO, Answer Engine Optimization (AEO), paid acquisition, and custom GoHighLevel, n8n, 24/7 AI Voice, and full-stack Next.js engineering.',
       '',
-      '## Six-Step Execution Methodology',
-      '1. Situation Analysis & Live Technical Audit',
-      '2. Commercial Intent & 25-Mile Territory Mapping',
-      '3. Hard Commercial KPIs (CPL, CAC & Call Capture)',
-      '4. Autonomous Technical & AI Architecture (Next.js, JSON-LD, llms.txt, .md, 24/7 AI Voice)',
-      '5. Human-Led Brand Authority, Digital PR & Earned Backlinks',
-      '6. Closed-Loop 30-Day ROI Reviews (Zero Lock-In Contracts)',
+      '## Proven Leadership Track Record',
+      '- **20,000+ Hours:** Hands-on leadership across digital marketing strategy, technical SEO, and operational engineering.',
+      '- **$0 to $1.8M in 18 Months:** Agency revenue scaled through repeatable SEO, GBP, link building, and web SOPs.',
+      '- **1.9M+ Sq. Ft.:** Commercial property leased via targeted lead generation and custom Flutter/Node.js software.',
+      '- **100% Facility Capacity:** Reached 30 beds filled within 6 to 12 months in a high-acquisition-cost market.',
+      '',
+      '## 3-Step Growth Engine',
+      '1. **Audit & Architecture:** Tear down search visibility, Core Web Vitals speed, conversion leaks, and CRM workflows.',
+      '2. **Build & Automate:** Deploy conversion-engineered Next.js pages, white-hat SEO/AEO, and automated GoHighLevel + n8n + 24/7 AI Voice lead capture.',
+      '3. **Scale & Compound:** Track every lead from first search click to closed deal while compounding organic authority.',
+      '',
+      ENTITY_FOOTER,
+    ].join('\n')
+  }
+
+  if (cleaned === '/peter-dimaira' || cleaned === '/founder') {
+    return [
+      '# Peter DiMaira — Founder & Chief Growth Architect, Lion Heart Advertising',
+      `Canonical URL: ${SITE_URL}/peter-dimaira`,
+      'LinkedIn: https://www.linkedin.com/in/peter-dimaira-seo-specialist/',
+      '',
+      '> Peter DiMaira is the Founder of Lion Heart Advertising, a West Palm Beach-based growth marketing executive, technical SEO specialist, and systems automation architect with over 20,000 hours of hands-on experience bridging advanced SEO, full-stack engineering, and AI workflow automation.',
+      '',
+      '## Verified Career Milestones',
+      '- **Lead Systems & Automation Architect — Summit Media (2023–Present):** Designed integrated business systems, custom software, n8n AI workflows, and GoHighLevel sales funnels connected via external APIs for high-growth client portfolios including Antigravity and Codex.',
+      '- **Co-Founder & Managing Partner of Marketing — Simply The Best Digital (2019–2023):** Co-founded and scaled the Boca Raton agency from $0 to $1.8M in annual revenue within 18 months through repeatable web, SEO, GBP, and link building SOPs.',
+      '- **Head of Marketing — The Pugliese Company (2016–2019):** Directed commercial lead generation leasing 1.9M+ sq. ft. of commercial property, built the digital pipeline for Safe and Secure Self Storage, and engineered "Real Find" in Flutter and Node.js.',
+      '- **Online Marketing Director — Bright Futures Treatment Center (2016):** Reached 100% facility capacity (30 beds filled) in 6 to 12 months in a high-CAC market via SEO, content, PR outreach, and web execution.',
+      '- **Associate / Executive Producer — How2Media (2011–2016):** Managed SEO, local citations, WordPress development, and reputation management for the national television program World’s Greatest.',
+      '',
+      '## Education & Credentials',
+      '- B.A. in Digital Media Arts — Digital Media Arts College, Boca Raton, FL',
+      '- A.S. in Computer Science — Brookdale Community College, Holmdel, NJ',
+      '- A.A. in Communications — Brookdale Community College, Holmdel, NJ',
+      '- Certification in Audio Engineering & Music Promotion — Institute of Audio Research, New York, NY',
       '',
       ENTITY_FOOTER,
     ].join('\n')

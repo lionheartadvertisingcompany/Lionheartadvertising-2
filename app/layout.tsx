@@ -36,8 +36,11 @@ export const metadata: Metadata = {
   },
   description:
     'Atlantic Highlands, NJ & Delray Beach, FL agency for SEO, AEO, GEO, Next.js web design, and 24/7 AI Voice lead capture starting at $499/mo.',
-  authors: [{ name: 'Lion Heart Advertising', url: `${siteUrl}/agency` }],
-  creator: 'Lion Heart Advertising',
+  authors: [
+    { name: 'Peter DiMaira', url: `${siteUrl}/peter-dimaira` },
+    { name: 'Lion Heart Advertising', url: `${siteUrl}/agency` },
+  ],
+  creator: 'Peter DiMaira',
   publisher: 'Lion Heart Advertising',
   alternates: {
     types: {
@@ -117,6 +120,12 @@ const structuredData = {
       '@type': ['AdvertisingAgency', 'LocalBusiness'],
       '@id': `${siteUrl}/#agency`,
       name: 'Lion Heart Advertising',
+      founder: {
+        '@type': 'Person',
+        '@id': `${siteUrl}/#founder`,
+        name: 'Peter DiMaira',
+        url: `${siteUrl}/peter-dimaira`,
+      },
       description:
         'AI-first SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js web design, and 24/7 bilingual AI Voice lead capture agency serving Monmouth County NJ, South Florida, and nationwide clients since 2009.',
       url: siteUrl,

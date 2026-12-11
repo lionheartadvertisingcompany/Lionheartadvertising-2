@@ -14,8 +14,9 @@ interface PageHeroProps {
   lead: string
   breadcrumbs?: BreadcrumbItem[]
   primaryCta?: { label: string; href: string; isTel?: boolean }
-  secondaryCta?: { label: string; href: string; isTel?: boolean }
+  secondaryCta?: { label: string; href: string; isTel?: boolean; external?: boolean }
   metaLine?: string
+  riskReversal?: string
 }
 
 export function PageHero({
@@ -27,6 +28,7 @@ export function PageHero({
   primaryCta,
   secondaryCta,
   metaLine,
+  riskReversal,
 }: PageHeroProps) {
   return (
     <section className="lh-hero">
@@ -77,12 +79,25 @@ export function PageHero({
                   <a href={secondaryCta.href} className="lh-text-link-light justify-center sm:justify-start">
                     {secondaryCta.label}
                   </a>
+                ) : secondaryCta.external ? (
+                  <a
+                    href={secondaryCta.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="lh-text-link-light justify-center sm:justify-start"
+                  >
+                    {secondaryCta.label}
+                  </a>
                 ) : (
                   <Link href={secondaryCta.href} className="lh-text-link-light justify-center sm:justify-start">
                     {secondaryCta.label}
                   </Link>
                 ))}
             </div>
+          )}
+
+          {riskReversal && (
+            <p className="mt-3 font-mono text-xs text-white/85">{riskReversal}</p>
           )}
         </div>
       </div>

@@ -1,11 +1,13 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { usePathname } from 'next/navigation'
 import { Menu, X, Phone } from 'lucide-react'
 import { Logo } from '@/components/logo'
 import Link from 'next/link'
 
 const desktopLinks = [
+  { label: 'Home', href: '/' },
   { label: 'Services', href: '/services' },
   { label: 'Industries', href: '/industries' },
   { label: 'Areas', href: '/locations' },
@@ -24,11 +26,13 @@ const mobileLinks = [
   { label: 'DIY Step-by-Step SOPs', href: '/diy' },
   { label: 'Client Showcase', href: '/showcase' },
   { label: 'Agency & Track Record', href: '/agency' },
+  { label: 'Founder: Peter DiMaira', href: '/peter-dimaira' },
   { label: 'Q&A', href: '/qa' },
 ]
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false)
+  const pathname = usePathname()
 
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : ''
@@ -36,6 +40,9 @@ export function SiteHeader() {
       document.body.style.overflow = ''
     }
   }, [open])
+
+  const isActive = (href: string) =>
+    href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`)
 
   return (
     <header className="lh-header">
@@ -64,21 +71,44 @@ export function SiteHeader() {
           <Logo className="h-9 w-auto" />
         </Link>
 
-        <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex">
-          {desktopLinks.map((l) => (
-            <Link key={l.href} href={l.href} className="lh-nav-link">
-              {l.label}
-            </Link>
-          ))}
+        <nav aria-label="Primary" className="hidden items-center gap-5 xl:gap-7 lg:flex">
+          {desktopLinks.map((l) => {
+            const active = isActive(l.href)
+            return (
+              <Link
+                key={l.href}
+                href={l.href}
+                aria-current={active ? 'page' : undefined}
+                className={
+                  active
+                    ? 'lh-nav-link min-w-11 justify-center whitespace-nowrap text-[#0504aa] underline decoration-[#8c742b] decoration-2 underline-offset-[6px]'
+                    : 'lh-nav-link min-w-11 justify-center whitespace-nowrap'
+                }
+              >
+                {l.label}
+              </Link>
+            )
+          })}
         </nav>
 
         <div className="hidden items-center lg:flex">
-          <Link href="/#ai-audit" className="lh-nav-cta">
+          <Link href="/#ai-audit" className="lh-nav-cta whitespace-nowrap">
             Run Free Site Audit →
           </Link>
         </div>
 
         <div className="flex items-center gap-2 lg:hidden">
+          <Link
+            href="/"
+            aria-current={pathname === '/' ? 'page' : undefined}
+            className={
+              pathname === '/'
+                ? 'lh-nav-link min-w-11 justify-center rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3 text-[#0504aa]'
+                : 'lh-nav-link min-w-11 justify-center rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-3'
+            }
+          >
+            Home
+          </Link>
           <a href="tel:7327574841" aria-label="Call (732) 757-4841" className="lh-mob-tel">
             <Phone className="size-4" aria-hidden="true" />
           </a>
@@ -97,11 +127,24 @@ export function SiteHeader() {
       {open && (
         <div className="lh-mob-drawer">
           <nav aria-label="Mobile" className="lh-wrap flex flex-col py-4">
-            {mobileLinks.map((l) => (
-              <Link key={l.href} href={l.href} onClick={() => setOpen(false)} className="lh-mob-link">
-                {l.label}
-              </Link>
-            ))}
+            {mobileLinks.map((l) => {
+              const active = isActive(l.href)
+              return (
+                <Link
+                  key={l.href}
+                  href={l.href}
+                  aria-current={active ? 'page' : undefined}
+                  onClick={() => setOpen(false)}
+                  className={
+                    active
+                      ? 'lh-mob-link font-bold text-[#0504aa]'
+                      : 'lh-mob-link'
+                  }
+                >
+                  {l.label}
+                </Link>
+              )
+            })}
             <div className="mt-5 flex flex-col gap-2">
               <Link href="/#ai-audit" onClick={() => setOpen(false)} className="lh-btn-primary w-full">
                 Run Free Live Site Audit →

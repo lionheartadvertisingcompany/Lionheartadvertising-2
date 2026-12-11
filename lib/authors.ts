@@ -10,10 +10,33 @@ import { SITE_URL } from './seo'
  * with zero fabricated personal names.
  */
 export const FOUNDER_PROFILE_CONFIG = {
-  name: '', // [INSERT VERIFIED FOUNDER NAME]
-  jobTitle: 'Founder & Principal Growth Architect',
-  linkedinUrl: '', // [INSERT VERIFIED LINKEDIN URL]
-  bio: 'Founded Lion Heart Advertising on July 18, 2009 across Atlantic Highlands, NJ and Delray Beach, FL.',
+  name: 'Peter DiMaira',
+  jobTitle: 'Founder & Chief Growth Architect',
+  linkedinUrl: 'https://www.linkedin.com/in/peter-dimaira-seo-specialist/',
+  profilePath: '/peter-dimaira',
+  // Drop a verified high-res portrait at public/images/peter-dimaira.webp and set '/images/peter-dimaira.webp' here
+  headshotPath: '',
+  headshotAlt: 'Peter DiMaira, Founder of Lion Heart Advertising and SEO Specialist',
+  locationLabel: 'West Palm Beach & Delray Beach, FL · Atlantic Highlands, NJ',
+  bio: 'Growth marketing executive, technical SEO specialist, and systems automation architect with 20,000+ hours scaling agencies ($0 to $1.8M in 18 months), commercial lead pipelines (1.9M+ sq. ft. leased), and custom GoHighLevel, n8n, and full-stack web engineering.',
+  alumniOf: [
+    { '@type': 'CollegeOrUniversity', name: 'Digital Media Arts College' },
+    { '@type': 'CollegeOrUniversity', name: 'Brookdale Community College' },
+    { '@type': 'EducationalOrganization', name: 'Institute of Audio Research' },
+  ],
+  knowsAbout: [
+    'Technical SEO',
+    'Answer Engine Optimization (AEO)',
+    'Generative Engine Optimization (GEO)',
+    'Link Building',
+    'Google Business Profile Optimization',
+    'Google Ads & Paid Acquisition',
+    'Conversion Rate Optimization (CRO)',
+    'n8n Workflow Automation',
+    'GoHighLevel CRM & Funnel Engineering',
+    'Custom AI Bot & Voice Deployment',
+    'Node.js, Flutter & Next.js Full-Stack Engineering',
+  ],
 }
 
 export interface EditorialAuthor {
@@ -26,6 +49,7 @@ export interface EditorialAuthor {
   experienceSince: string
   locations: string
   profileUrl: string
+  linkedinUrl: string
   sameAs: string[]
 }
 
@@ -35,11 +59,12 @@ export const PRIMARY_EDITORIAL_AUTHOR: EditorialAuthor = FOUNDER_PROFILE_CONFIG.
       schemaType: 'Person',
       name: FOUNDER_PROFILE_CONFIG.name,
       role: FOUNDER_PROFILE_CONFIG.jobTitle,
-      credentials: 'Founder, Lion Heart Advertising (Est. July 18, 2009 • 17+ Years)',
+      credentials: 'Founder, Lion Heart Advertising · 20,000+ Hours in SEO, Growth & AI Systems',
       bio: FOUNDER_PROFILE_CONFIG.bio,
       experienceSince: '2009-07-18',
-      locations: 'Atlantic Highlands, NJ 07716 & Delray Beach, FL 33445',
-      profileUrl: `${SITE_URL}/agency`,
+      locations: FOUNDER_PROFILE_CONFIG.locationLabel,
+      profileUrl: `${SITE_URL}${FOUNDER_PROFILE_CONFIG.profilePath}`,
+      linkedinUrl: FOUNDER_PROFILE_CONFIG.linkedinUrl,
       sameAs: [
         ...(FOUNDER_PROFILE_CONFIG.linkedinUrl ? [FOUNDER_PROFILE_CONFIG.linkedinUrl] : []),
         'https://www.linkedin.com/company/lion-heart-advertising',
@@ -50,11 +75,12 @@ export const PRIMARY_EDITORIAL_AUTHOR: EditorialAuthor = FOUNDER_PROFILE_CONFIG.
       schemaType: 'Organization',
       name: 'Lion Heart Advertising Senior Search & AI Team',
       role: 'Direct-Response SEO, AEO/GEO & AI Voice Engineering Desk',
-      credentials: 'Operating since July 18, 2009 • 17+ Years in NJ & South Florida',
+      credentials: 'Operating since July 18, 2009 · 17+ Years in NJ & South Florida',
       bio: 'Written and technically audited in-house by our Atlantic Highlands, NJ and Delray Beach, FL search engineers. Every guide reflects live campaign telemetry from Google Search Console, Bing Webmaster Tools, call-tracking logs, and real client turnarounds across Monmouth County and Palm Beach County.',
       experienceSince: '2009-07-18',
       locations: 'Atlantic Highlands, NJ 07716 & Delray Beach, FL 33445',
       profileUrl: `${SITE_URL}/agency`,
+      linkedinUrl: 'https://www.linkedin.com/company/lion-heart-advertising',
       sameAs: [
         'https://www.linkedin.com/company/lion-heart-advertising',
         'https://www.youtube.com/@LionHeartAdvertising',
@@ -83,8 +109,16 @@ export function buildFounderPersonSchema() {
     '@id': `${SITE_URL}/#founder`,
     name: FOUNDER_PROFILE_CONFIG.name,
     jobTitle: FOUNDER_PROFILE_CONFIG.jobTitle,
-    url: `${SITE_URL}/agency`,
+    description: FOUNDER_PROFILE_CONFIG.bio,
+    url: `${SITE_URL}${FOUNDER_PROFILE_CONFIG.profilePath}`,
     worksFor: { '@id': `${SITE_URL}/#agency` },
-    ...(FOUNDER_PROFILE_CONFIG.linkedinUrl ? { sameAs: [FOUNDER_PROFILE_CONFIG.linkedinUrl] } : {}),
+    alumniOf: FOUNDER_PROFILE_CONFIG.alumniOf,
+    knowsAbout: FOUNDER_PROFILE_CONFIG.knowsAbout,
+    ...(FOUNDER_PROFILE_CONFIG.headshotPath
+      ? { image: `${SITE_URL}${FOUNDER_PROFILE_CONFIG.headshotPath}` }
+      : {}),
+    ...(FOUNDER_PROFILE_CONFIG.linkedinUrl
+      ? { sameAs: [FOUNDER_PROFILE_CONFIG.linkedinUrl] }
+      : {}),
   }
 }

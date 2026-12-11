@@ -9,13 +9,18 @@ interface InlineAuditCaptureProps {
   defaultIndustry?: string
   defaultPlan?: string
   sourceTag: string
+  heading?: string
+  subcopy?: string
+  ctaLabel?: string
+  riskReversal?: string
+  secondaryLink?: { label: string; href: string; external?: boolean }
 }
 
 const LEAK_OPTIONS = [
-  'Missed calls & after-hours voicemail',
-  'Google Map Pack & local rankings',
-  'ChatGPT / AI Overviews visibility',
-  'Slow website or $5K+ agency retainer',
+  'Missed calls & voicemail',
+  'Google Map Pack & local SEO',
+  'ChatGPT & AI Overviews',
+  'Slow site or high agency retainer',
 ]
 
 export function InlineAuditCapture({
@@ -24,6 +29,11 @@ export function InlineAuditCapture({
   defaultIndustry = '',
   defaultPlan = 'Free 15-Minute Strategy Audit',
   sourceTag,
+  heading,
+  subcopy,
+  ctaLabel,
+  riskReversal,
+  secondaryLink,
 }: InlineAuditCaptureProps) {
   const [step, setStep] = useState<1 | 2>(1)
   const [website, setWebsite] = useState('')
@@ -95,8 +105,13 @@ export function InlineAuditCapture({
               <h2 className="mt-1 text-xl font-extrabold tracking-tight text-[#071a2f] sm:text-2xl">
                 {done
                   ? `We Are Auditing ${website} Now`
-                  : `Get Your Free ${contextLabel} Growth & Call-Leak Audit`}
+                  : heading || `Get Your Free ${contextLabel} Growth & Call-Leak Audit`}
               </h2>
+              {!done && subcopy && (
+                <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#33485c]">
+                  {subcopy}
+                </p>
+              )}
             </div>
             {!done && (
               <div className="flex items-center gap-1.5" aria-label={`Step ${step} of 2`}>
@@ -171,11 +186,30 @@ export function InlineAuditCapture({
               {err && <p role="alert" className="text-sm font-semibold text-red-700">{err}</p>}
               <div className="space-y-2">
                 <button type="submit" className="lh-btn-primary w-full">
-                  Get My Free {contextLabel} Audit →
+                  {ctaLabel || `Get My Free ${contextLabel} Audit →`}
                 </button>
                 <p className="text-center font-mono text-xs text-[#33485c]">
-                  15-minute actionable breakdown · Month-to-month, zero lock-in · 100% ownership
+                  {riskReversal ||
+                    '15-minute actionable breakdown · Month-to-month, zero lock-in · 100% ownership'}
                 </p>
+                {secondaryLink && (
+                  <div className="pt-1 text-center">
+                    {secondaryLink.external ? (
+                      <a
+                        href={secondaryLink.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="lh-text-link justify-center text-sm"
+                      >
+                        {secondaryLink.label}
+                      </a>
+                    ) : (
+                      <a href={secondaryLink.href} className="lh-text-link justify-center text-sm">
+                        {secondaryLink.label}
+                      </a>
+                    )}
+                  </div>
+                )}
               </div>
             </form>
           ) : (

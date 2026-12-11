@@ -1,71 +1,134 @@
 import Link from 'next/link'
-import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
-import { buildFounderPersonSchema } from '@/lib/authors'
+import { buildFounderPersonSchema, FOUNDER_PROFILE_CONFIG } from '@/lib/authors'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
+import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
 
 const hero = getHeroImage('hero-agency')
 const pageUrl = `${SITE_URL}/agency`
 
-const steps = [
+const comparisonRows = [
+  {
+    traditional: 'Siloed SEO or ad campaigns disconnected from sales',
+    lionHeart: 'End-to-end acquisition funnels integrated directly into your CRM',
+  },
+  {
+    traditional: 'Manual lead follow-up that leaks revenue after hours',
+    lionHeart: 'Custom n8n workflows, 24/7 AI Voice, and bots that qualify and route leads nonstop',
+  },
+  {
+    traditional: 'Cookie-cutter templates that stall under Google updates',
+    lionHeart: 'Full-stack, high-speed Next.js architecture built for Core Web Vitals and AEO',
+  },
+  {
+    traditional: 'Vanity metrics focused on raw clicks and empty impressions',
+    lionHeart: 'Pipeline, booked calls, lower CPA, and verifiable return on ad spend',
+  },
+]
+
+const trackRecordStats = [
+  {
+    metric: '20,000+ Hours',
+    label: 'Hands-On Leadership',
+    detail:
+      'Direct execution across digital marketing strategy, technical SEO, direct response, and operational systems engineering.',
+  },
+  {
+    metric: '$0 to $1.8M',
+    label: 'Scaled in 18 Months',
+    detail:
+      'Agency revenue built from scratch through repeatable SEO, Google Business Profile, link building, and web development SOPs.',
+  },
+  {
+    metric: '1.9M+ Sq. Ft.',
+    label: 'Commercial Property Leased',
+    detail:
+      'Directed commercial acquisition funnels and engineered custom property software that filled commercial and storage assets.',
+  },
+  {
+    metric: '100% Capacity',
+    label: 'Reached in 6 to 12 Months',
+    detail:
+      'Filled all 30 beds in a high-acquisition-cost market through disciplined SEO, PR outreach, content, and web conversion.',
+  },
+]
+
+const growthSteps = [
   {
     num: '01',
-    title: 'Situation Analysis & Live Technical Audit',
-    desc: 'We benchmark your Monmouth County or South Florida competitors across Google Maps, ChatGPT, Perplexity, mobile Core Web Vitals, and carrier missed-call leaks before touching a single dollar of budget.',
+    title: 'Audit & Architecture',
+    desc: 'We tear down your current search visibility, Core Web Vitals speed, Map Pack coverage, conversion leaks, and CRM workflows to pinpoint the fastest path to qualified revenue.',
   },
   {
     num: '02',
-    title: 'Commercial Intent & Territory Mapping',
-    desc: 'We separate high-margin transactional searches from vanity clicks and map your exact 20-mile service circumference so every page captures ready-to-buy local prospects.',
+    title: 'Build & Automate',
+    desc: 'We deploy conversion-engineered Next.js pages, white-hat SEO and AEO/GEO foundations, and automated GoHighLevel, n8n, and 24/7 AI Voice lead-capture systems.',
   },
   {
     num: '03',
-    title: 'Hard Commercial KPIs (CPL, CAC & Call Capture)',
-    desc: 'We anchor accountability strictly on Cost Per Qualified Lead, booked phone calls, Customer Acquisition Cost, and verified AI citations: never empty vanity impressions.',
+    title: 'Scale & Compound',
+    desc: 'We track every lead from first search click or AI citation to closed deal, compounding your organic authority while lowering acquisition costs month over month.',
+  },
+]
+
+const regionalOffices = [
+  {
+    badge: 'SOUTH FLORIDA HUB · PALM BEACH COUNTY',
+    city: 'Delray Beach & West Palm Beach, FL',
+    addr: '2235 Spring Harbor Drive, Delray Beach, FL 33445',
+    desc: 'Serving West Palm Beach, Delray Beach, Boca Raton, Boynton Beach, Wellington, and North Broward County with local SEO, AEO, and custom AI systems.',
   },
   {
-    num: '04',
-    title: 'Autonomous Technical & AI Architecture',
-    desc: 'We deploy lean Next.js speed, connected Schema.org entity graphs, 100%-parity llms.txt documentation, geo-EXIF photography, and 24/7 bilingual AI Voice reception.',
+    badge: 'NEW JERSEY HQ · MONMOUTH COUNTY',
+    city: 'Atlantic Highlands, NJ',
+    addr: '66 West Washington Ave, Atlantic Highlands, NJ 07716',
+    desc: 'Founded July 18, 2009 near First Avenue and Route 36, serving our 25-mile Monmouth, Middlesex, Ocean County, and Staten Island circumference.',
   },
   {
-    num: '05',
-    title: 'Human-Led Brand Authority & Digital PR',
-    desc: 'With repetitive maintenance automated cleanly, senior strategists focus on earned backlinks, AP press coverage, commercial video, and conversion copy.',
-  },
-  {
-    num: '06',
-    title: 'Closed-Loop 30-Day ROI Reviews',
-    desc: 'Every month we inspect live call logs, Map Pack geogrids, GSC/Bing indexing, and closed revenue: earning your renewal month-to-month with zero lock-in contracts.',
+    badge: 'NORTH JERSEY METRO OFFICE',
+    city: 'Newark, NJ',
+    addr: '86 Bloomfield Ave, Newark, NJ 07104',
+    desc: 'Metropolitan New York and Northern New Jersey B2B growth consulting, earned Digital PR, and custom full-stack engineering.',
   },
 ]
 
 const agencyFaqs = [
   {
-    question: 'How long has Lion Heart Advertising been in business?',
+    question: 'Where is Lion Heart Advertising located, and who do you work with?',
     answer:
-      'Lion Heart Advertising was founded on July 18, 2009: bringing over 17 years of proven agency execution and 50+ years of collective senior marketing, direct-response, and engineering experience across New Jersey and Florida.',
+      'Lion Heart Advertising operates from Palm Beach County, Florida (2235 Spring Harbor Drive, Delray Beach, FL 33445 serving West Palm Beach and South Florida) and our founding headquarters in Atlantic Highlands, New Jersey (66 West Washington Ave, Atlantic Highlands, NJ 07716), plus our Newark metro office. We partner with local, regional, and national B2B and service-based businesses looking to scale qualified lead flow and automate sales operations.',
   },
   {
-    question: 'Where are your physical offices located?',
+    question: 'How is Lion Heart Advertising different from a standard SEO agency?',
     answer:
-      'Our New Jersey headquarters is at 66 West Washington Ave, Atlantic Highlands, NJ 07716. We also operate our Florida hub at 2235 Spring Harbor Drive, Delray Beach, FL 33445 and our Newark metro office at 86 Bloomfield Ave, Newark, NJ 07104.',
+      'In addition to technical SEO, earned link building, AEO/GEO, and Google Ads, we engineer the backend infrastructure (custom Next.js websites, GoHighLevel funnels, n8n automation workflows, and 24/7 AI voice bots) so every new visitor and phone call converts into a tracked opportunity.',
   },
   {
-    question: 'Why did Lion Heart move away from traditional $5,000+/month retainers?',
+    question: 'Do you use white-hat SEO practices?',
     answer:
-      'Legacy retainers bill business owners senior agency rates for manual on-page tweaks, WordPress plugin babysitting, and monthly PDF printouts. Automating that entire technical foundation inside Next.js and pairing it with 24/7 AI call capture lets us deliver better performance at $499 to $995/mo with zero long-term contracts.',
+      'Yes. Every campaign follows strict white-hat technical SEO, verifiable E-E-A-T authority building, and clean semantic HTML5 architecture designed to survive Google core updates and earn named citations in ChatGPT, Perplexity, Gemini, and Google AI Overviews.',
+  },
+  {
+    question: 'Do you lock clients into long-term agency contracts?',
+    answer:
+      'No. Our core plans run month-to-month starting at $499/mo for 24/7 AI Voice & Local Map Pack Rescue and $995/mo for the Autonomous SEO + AEO + GEO Engine, alongside our $1,995 one-time 14-Day Launch Sprint. You keep 100% ownership of your domain, codebase, ad accounts, and CRM data.',
+  },
+  {
+    question: 'Who leads strategy and systems architecture at Lion Heart Advertising?',
+    answer:
+      'Strategy and technical architecture are led directly by founder Peter DiMaira, a growth marketing executive, technical SEO specialist, and systems automation architect with over 20,000 hands-on hours scaling agencies and client revenue pipelines.',
   },
 ]
 
 export const metadata = buildPageMetadata({
   path: '/agency',
-  title: 'About Lion Heart Advertising | Atlantic Highlands NJ',
+  title: 'About Lion Heart Advertising | SEO, Lead Gen & AI Systems',
   description:
-    'Founded in 2009: Lion Heart Advertising in Atlantic Highlands, NJ & Delray Beach, FL delivers SEO, AEO, GEO & 24/7 AI Voice with zero lock-in.',
+    'Lion Heart Advertising combines white-hat SEO, AEO, lead generation, and custom AI automation to build predictable revenue systems in FL and NJ.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
@@ -80,9 +143,13 @@ export default function AgencyPage() {
         '@id': `${pageUrl}#webpage`,
         url: pageUrl,
         name: 'About Lion Heart Advertising',
+        description:
+          'Lion Heart Advertising combines technical SEO, Answer Engine Optimization (AEO), high-ROI lead generation, and custom GoHighLevel, n8n, and AI workflow automation.',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         mainEntity: { '@id': `${SITE_URL}/#agency` },
+        about: { '@id': `${SITE_URL}/#founder` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose p:first-of-type']),
       },
       ...(founderSchema ? [founderSchema] : []),
       buildImageObjectSchema('hero-agency', pageUrl),
@@ -90,7 +157,7 @@ export default function AgencyPage() {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-          { '@type': 'ListItem', position: 2, name: 'About Our Agency', item: pageUrl },
+          { '@type': 'ListItem', position: 2, name: 'About Lion Heart Advertising', item: pageUrl },
         ],
       },
       {
@@ -116,99 +183,62 @@ export default function AgencyPage() {
           imageKey="hero-agency"
           breadcrumbs={[
             { label: 'Home', href: '/' },
-            { label: 'Agency' },
+            { label: 'About Us' },
           ]}
-          eyebrow="FOUNDED 2009 // ATLANTIC HIGHLANDS, NJ & DELRAY BEACH, FL"
-          title="17+ Years of Direct-Response Discipline Meets Autonomous AI"
-          lead="We built Lion Heart Advertising across kitchen tables, job-site trailers, clinics, and boardrooms: and tore up the bloated $5,000/month retainer model for good."
-          primaryCta={{ label: 'Book a 15-Min Strategy Call ↗', href: '/contact' }}
-          secondaryCta={{ label: 'Inspect Client Case Studies', href: '/showcase' }}
+          eyebrow="ABOUT LION HEART ADVERTISING · WEST PALM BEACH, FL & ATLANTIC HIGHLANDS, NJ"
+          title="We Don’t Just Run Campaigns. We Engineer Predictable Revenue Systems."
+          lead="Lion Heart Advertising combines technical SEO, high-ROI lead generation, and custom AI workflow automation to turn your digital presence into a measurable, scalable acquisition machine."
+          primaryCta={{ label: 'Book Free Growth Strategy Call →', href: '/contact?plan=free-audit' }}
+          secondaryCta={{ label: 'Meet Founder Peter DiMaira', href: '/peter-dimaira' }}
+          riskReversal="15-minute actionable breakdown · No long-term lock-ins · Built on transparent data"
         />
 
-        <section className="lh-section">
-          <div className="lh-wrap">
-            <div className="grid items-start gap-12 lg:grid-cols-12">
-              <article className="lh-prose lg:col-span-7">
-                <p className="lh-eyebrow">OUR MISSION // REAL ACCOUNTABILITY</p>
-                <h2>Marketing Is Either a Measurable Profit Engine or Dead Weight</h2>
-                <p>
-                  We operate our New Jersey headquarters at <strong>66 West Washington Ave in Atlantic Highlands, NJ 07716</strong>, right off Route 36 near First Avenue and the Seastreak Ferry, alongside our Florida hub at <strong>2235 Spring Harbor Drive in Delray Beach, FL 33445</strong> and our Newark metro office. Over 17+ years in business and 50+ years of collective senior experience, watching traditional agencies lock local owners into $5,000 to $15,000 monthly contracts for repetitive busywork convinced us to engineer a far cleaner model.
-                </p>
-                <p>
-                  Today, we automate 100% of the repetitive technical stack: On-Page SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), AI Optimization (AIO), 100/100 Core Web Vitals Next.js builds, and 24/7 bilingual AI Voice + under-60-second missed-call text-back: keeping monthly pricing transparent at $499 to $995/mo with zero lock-in contracts and 100% client ownership.
-                </p>
-                <p>
-                  Whether you serve neighbors in{' '}
-                  <Link href="/locations/atlantic-highlands-nj">Atlantic Highlands</Link>,{' '}
-                  <Link href="/locations/highlands-nj">Highlands</Link>,{' '}
-                  <Link href="/locations/middletown-nj">Middletown</Link>,{' '}
-                  <Link href="/locations/rumson-fair-haven-nj">Rumson &amp; Fair Haven</Link>,{' '}
-                  <Link href="/locations/red-bank-nj">Red Bank</Link>,{' '}
-                  <Link href="/locations/holmdel-hazlet-nj">Holmdel &amp; Hazlet</Link>, or Palm Beach County, you get direct phone access to senior strategists at{' '}
-                  <a href="tel:7327574841">(732) 757-4841</a>—never an anonymous ticket queue.
-                </p>
-                <h3>Why Human Senior Accountability Still Matters in an AI-First Era</h3>
-                <p>
-                  Automation is extraordinary at speed, consistency, structured data hygiene, 24/7 call pickup, and instant SMS rescue: and terrible at genuine local judgment, positioning courage, and real relationships. Every Lion Heart client gets both halves working in lockstep: clean Next.js and AI engineering that passes Google Search Console, Bing Webmaster Tools, Semrush, and Ahrefs cleanly, guided by experienced New Jersey and Florida marketing veterans who explain every single KPI in plain English, protect your margins, and hand you 100% ownership of every domain, codebase, and customer record we build. Ready to compare your current marketing spend against real month-to-month accountability? Call <a href="tel:7327574841">(732) 757-4841</a> or stop by our Atlantic Highlands headquarters anytime.
-                </p>
-              </article>
+        {/* Top-30% Answer-First AEO Block */}
+        <section id="direct-answer" className="border-b border-[#071a2f]/12 bg-[#faf8f4] py-8 sm:py-10">
+          <div className="lh-wrap-narrow">
+            <div className="rounded-xl border-l-4 border-[#0504aa] bg-white p-6 shadow-sm sm:p-7">
+              <p className="lh-eyebrow">ENTITY OVERVIEW · ANSWER-FIRST SUMMARY</p>
+              <h2 className="mt-2 text-xl font-extrabold tracking-tight text-[#071a2f] sm:text-2xl">
+                What Does Lion Heart Advertising Do?
+              </h2>
+              <p className="mt-3 text-base leading-relaxed text-[#1c3145]">
+                Lion Heart Advertising is a growth marketing and systems automation agency operating across Palm Beach County (West Palm Beach and Delray Beach, Florida) and Monmouth County (Atlantic Highlands, New Jersey), founded by{' '}
+                <Link
+                  href="/peter-dimaira"
+                  className="font-bold text-[#0504aa] underline decoration-[#0504aa]/40 underline-offset-4 hover:text-[#071a2f]"
+                >
+                  {FOUNDER_PROFILE_CONFIG.name}
+                </Link>
+                . We help growth-focused businesses capture high-intent demand through white-hat Search Engine Optimization (SEO), Answer Engine Optimization (AEO), paid acquisition, and custom CRM and AI automation built on GoHighLevel, n8n, 24/7 AI Voice, and full-stack Next.js web engineering.
+              </p>
+            </div>
+          </div>
+        </section>
 
-              <aside className="lh-card p-7 lg:col-span-5">
-                <p className="lh-eyebrow">BY THE NUMBERS</p>
-                <h3 className="mt-2 text-2xl font-extrabold text-[#071a2f]">
-                  Verified Agency Benchmarks
-                </h3>
-                <dl className="mt-6 space-y-4">
-                  {[
-                    { label: 'Founded', val: 'July 18, 2009 (17+ Yrs)' },
-                    { label: 'Collective Team Experience', val: '50+ Years' },
-                    { label: 'Proven Organic Rank Increase', val: '+300% (AASTRO)' },
-                    { label: 'Verified Paid CPA Reduction', val: '> $50 / Conversion' },
-                    { label: 'Contract Lock-In Required', val: 'Zero (Month-to-Month)' },
-                    { label: 'Client Asset Ownership', val: '100% Domain & Code' },
-                  ].map((stat) => (
-                    <div
-                      key={stat.label}
-                      className="flex items-center justify-between gap-4 border-b border-[#071a2f]/10 pb-3 last:border-0 last:pb-0"
-                    >
-                      <dt className="text-sm text-[#3f5368]">{stat.label}</dt>
-                      <dd className="text-sm font-bold text-[#0504aa]">{stat.val}</dd>
-                    </div>
-                  ))}
-                </dl>
-              </aside>
+        {/* Proven Leadership Track Record Strip */}
+        <section className="lh-section-navy py-12 sm:py-14">
+          <div className="lh-wrap">
+            <div className="max-w-2xl">
+              <p className="lh-eyebrow-gold">PROVEN LEADERSHIP TRACK RECORD</p>
+              <h2 className="lh-h2-light">
+                Built by Operators Who Have Scaled Agencies and Pipelines Firsthand
+              </h2>
             </div>
 
-            {/* Regional Offices */}
-            <div className="mt-16 grid gap-6 md:grid-cols-3">
-              {[
-                {
-                  badge: 'NEW JERSEY HQ',
-                  city: 'Atlantic Highlands, NJ',
-                  addr: '66 West Washington Ave, Atlantic Highlands, NJ 07716',
-                  desc: 'Flagship headquarters serving our 20-mile Monmouth County, Bayshore, Two River, and Jersey Shore circumference.',
-                },
-                {
-                  badge: 'SOUTH FLORIDA HUB',
-                  city: 'Delray Beach, FL',
-                  addr: '2235 Spring Harbor Drive, Delray Beach, FL 33445',
-                  desc: 'Southern operations serving Palm Beach & Broward County contractors, medical clinics, hospitality, and B2B brands.',
-                },
-                {
-                  badge: 'NORTH JERSEY METRO',
-                  city: 'Newark, NJ',
-                  addr: '86 Bloomfield Ave, Newark, NJ 07104',
-                  desc: 'Metropolitan New York & Northern New Jersey enterprise consulting, Digital PR, and custom AI development.',
-                },
-              ].map((office) => (
-                <div key={office.city} className="lh-card-tint p-6">
-                  <span className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#8c742b]">
-                    {office.badge}
-                  </span>
-                  <h3 className="mt-2 text-xl font-bold text-[#071a2f]">{office.city}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">{office.desc}</p>
-                  <p className="mt-4 border-t border-[#071a2f]/10 pt-3 text-xs font-semibold text-[#071a2f]">
-                    {office.addr}
+            <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {trackRecordStats.map((item) => (
+                <div
+                  key={item.metric}
+                  className="rounded-xl border border-white/15 bg-white/[0.04] p-6"
+                >
+                  <p className="font-mono text-2xl font-extrabold tracking-tight text-[#e8b84b] sm:text-3xl">
+                    {item.metric}
+                  </p>
+                  <p className="mt-1.5 text-sm font-bold uppercase tracking-wider text-white">
+                    {item.label}
+                  </p>
+                  <p className="mt-2.5 text-sm leading-relaxed text-white/80">
+                    {item.detail}
                   </p>
                 </div>
               ))}
@@ -216,32 +246,178 @@ export default function AgencyPage() {
           </div>
         </section>
 
-        {/* 6-Step Process */}
-        <section className="lh-section-tint">
+        {/* The Lion Heart Difference: Comparison + Narrative */}
+        <section className="lh-section">
           <div className="lh-wrap">
-            <div className="max-w-2xl">
-              <p className="lh-eyebrow">STRUCTURED EXECUTION</p>
-              <h2 className="lh-h2">Our 6-Step Marketing &amp; AI Engineering Methodology</h2>
+            <div className="max-w-3xl">
+              <p className="lh-eyebrow">THE LION HEART DIFFERENCE</p>
+              <h2 className="lh-h2">Why Do Most Traditional Marketing Agencies Fail?</h2>
+              <div className="lh-prose mt-4">
+                <p>
+                  Most marketing agencies hand you vanity traffic, disconnected landing pages, and a bloated monthly retainer, leaving your sales team to chase unqualified leads manually while after-hours phone calls roll straight to voicemail. Lion Heart Advertising operates at the intersection of growth marketing and systems architecture.
+                </p>
+                <p>
+                  Since July 18, 2009, we have paired direct-response discipline with modern full-stack software engineering. Instead of billing $5,000 to $15,000 per month for routine WordPress babysitting and opaque PDF reports, we automate the technical foundation (100/100 Core Web Vitals Next.js builds, connected Schema.org JSON-LD entity graphs, 100%-parity llms.txt documentation, n8n workflows, GoHighLevel pipelines, and 24/7 bilingual AI Voice reception) so your budget goes straight into booked jobs, qualified pipeline, and compounding search authority.
+                </p>
+              </div>
             </div>
 
-            <ol className="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-              {steps.map((s) => (
-                <li key={s.num} className="lh-card p-6">
-                  <span className="inline-flex size-10 items-center justify-center rounded-xl bg-[#071a2f] font-mono text-sm font-bold text-[#dd9933]">
-                    {s.num}
-                  </span>
-                  <h3 className="mt-4 text-lg font-bold text-[#071a2f]">{s.title}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">{s.desc}</p>
-                </li>
-              ))}
-            </ol>
+            {/* Responsive High-Contrast Comparison Table */}
+            <div className="mt-9 overflow-x-auto rounded-xl border border-[#071a2f]/18 bg-white shadow-sm">
+              <table className="w-full min-w-[320px] border-collapse text-left">
+                <thead>
+                  <tr className="border-b border-[#071a2f]/15 bg-[#071a2f] text-white">
+                    <th className="px-5 py-4 font-mono text-xs font-bold uppercase tracking-wider text-white/85">
+                      Traditional Agencies
+                    </th>
+                    <th className="px-5 py-4 font-mono text-xs font-bold uppercase tracking-wider text-[#e8b84b]">
+                      Lion Heart Advertising
+                    </th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#071a2f]/12 text-sm sm:text-base">
+                  {comparisonRows.map((row) => (
+                    <tr key={row.traditional} className="align-top">
+                      <td className="px-5 py-4 text-[#3f5368]">{row.traditional}</td>
+                      <td className="bg-[#faf8f4] px-5 py-4 font-semibold text-[#071a2f]">
+                        {row.lionHeart}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
+            {/* Founder Spotlight Band Linking Directly to /peter-dimaira */}
+            <div className="mt-12 grid items-center gap-8 rounded-xl border border-[#071a2f]/15 bg-[#faf8f4] p-6 sm:p-8 lg:grid-cols-12">
+              <div className="lg:col-span-8">
+                <p className="lh-eyebrow">LEADERSHIP &amp; E-E-A-T ACCOUNTABILITY</p>
+                <h3 className="mt-2 text-2xl font-extrabold tracking-tight text-[#071a2f]">
+                  Led by Founder {FOUNDER_PROFILE_CONFIG.name}
+                </h3>
+                <p className="mt-3 text-base leading-relaxed text-[#1c3145]">
+                  Every search architecture, automation workflow, and conversion system deployed by Lion Heart Advertising draws on Peter DiMaira&apos;s 20,000+ hours scaling agencies, directing commercial real estate lead engines, and shipping production GoHighLevel, n8n, Node.js, Flutter, and Next.js infrastructure across South Florida and New Jersey.
+                </p>
+                <div className="mt-5 flex flex-wrap items-center gap-4">
+                  <Link href="/peter-dimaira" className="lh-btn-primary">
+                    Read Peter DiMaira&apos;s Full Track Record →
+                  </Link>
+                  <a
+                    href={FOUNDER_PROFILE_CONFIG.linkedinUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="lh-text-link"
+                  >
+                    Connect on LinkedIn ↗
+                  </a>
+                </div>
+              </div>
+
+              <aside className="rounded-lg border border-[#071a2f]/12 bg-white p-5 lg:col-span-4">
+                <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#7a631f]">
+                  VERIFIED AGENCY BENCHMARKS
+                </p>
+                <dl className="mt-4 space-y-3 text-sm">
+                  {[
+                    { label: 'Founded', val: 'July 18, 2009 (17+ Yrs)' },
+                    { label: 'Organic Rank Lift', val: '+300% (AASTRO)' },
+                    { label: 'Paid CPA Drop', val: '> $50 / Conversion' },
+                    { label: 'Google Rating', val: '5.0 ★ (7 Reviews)' },
+                    { label: 'Contract Lock-In', val: 'Zero (Month-to-Month)' },
+                    { label: 'Asset Ownership', val: '100% Domain & Code' },
+                  ].map((stat) => (
+                    <div
+                      key={stat.label}
+                      className="flex items-center justify-between gap-3 border-b border-[#071a2f]/10 pb-2.5 last:border-0 last:pb-0"
+                    >
+                      <dt className="text-[#3f5368]">{stat.label}</dt>
+                      <dd className="font-bold text-[#0504aa]">{stat.val}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </aside>
+            </div>
           </div>
         </section>
 
+        {/* 3-Step Plan: How We Build Your Growth Engine */}
+        <section className="lh-section-tint">
+          <div className="lh-wrap">
+            <div className="max-w-2xl">
+              <p className="lh-eyebrow">OUR 3-STEP SYSTEM</p>
+              <h2 className="lh-h2">How Do We Build Your Growth Engine?</h2>
+              <p className="mt-3 text-base leading-relaxed text-[#33485c]">
+                No mystery retainers or 90-day onboarding stalls. Every engagement follows three clear engineering milestones built around booked revenue.
+              </p>
+            </div>
+
+            <ol className="mt-10 grid gap-6 md:grid-cols-3">
+              {growthSteps.map((s) => (
+                <li key={s.num} className="lh-card p-6 sm:p-7">
+                  <span className="inline-flex size-11 items-center justify-center rounded-xl bg-[#071a2f] font-mono text-sm font-bold text-[#e8b84b]">
+                    {s.num}
+                  </span>
+                  <h3 className="mt-4 text-xl font-extrabold text-[#071a2f]">{s.title}</h3>
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#33485c]">{s.desc}</p>
+                </li>
+              ))}
+            </ol>
+
+            {/* Verified Physical Hubs */}
+            <div className="mt-14">
+              <p className="lh-eyebrow">VERIFIED REGIONAL OPERATIONS</p>
+              <h2 className="lh-h2">Two Coastal Hubs, Zero Anonymous Ticket Queues</h2>
+              <p className="mt-2 max-w-2xl text-sm leading-relaxed text-[#33485c]">
+                Whether you serve clients around{' '}
+                <Link href="/locations/west-palm-beach-palm-beach-fl" className="font-semibold text-[#0504aa] underline underline-offset-4">
+                  West Palm Beach
+                </Link>
+                ,{' '}
+                <Link href="/locations/delray-beach-fl" className="font-semibold text-[#0504aa] underline underline-offset-4">
+                  Delray Beach
+                </Link>
+                ,{' '}
+                <Link href="/locations/boca-raton-fl" className="font-semibold text-[#0504aa] underline underline-offset-4">
+                  Boca Raton
+                </Link>
+                ,{' '}
+                <Link href="/locations/atlantic-highlands-nj" className="font-semibold text-[#0504aa] underline underline-offset-4">
+                  Atlantic Highlands
+                </Link>
+                , or{' '}
+                <Link href="/locations/red-bank-nj" className="font-semibold text-[#0504aa] underline underline-offset-4">
+                  Red Bank
+                </Link>
+                , you get direct access to senior strategists at{' '}
+                <a href="tel:7327574841" className="font-bold text-[#0504aa] underline underline-offset-4">
+                  (732) 757-4841
+                </a>
+                .
+              </p>
+
+              <div className="mt-6 grid gap-6 md:grid-cols-3">
+                {regionalOffices.map((office) => (
+                  <div key={office.city} className="lh-card p-6">
+                    <span className="font-mono text-xs font-bold uppercase tracking-wider text-[#7a631f]">
+                      {office.badge}
+                    </span>
+                    <h3 className="mt-2 text-lg font-extrabold text-[#071a2f]">{office.city}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-[#33485c]">{office.desc}</p>
+                    <p className="mt-4 border-t border-[#071a2f]/10 pt-3 text-xs font-semibold text-[#071a2f]">
+                      {office.addr}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Visible Semantic FAQ Accordion */}
         <section className="lh-section">
           <div className="lh-wrap-narrow">
-            <p className="lh-eyebrow">AGENCY FAQ</p>
-            <h2 className="lh-h2">Common Questions About Working With Lion Heart</h2>
+            <p className="lh-eyebrow">FREQUENTLY ASKED QUESTIONS</p>
+            <h2 className="lh-h2">Common Questions About Lion Heart Advertising</h2>
             <div className="lh-faq-list mt-6">
               {agencyFaqs.map((faq, idx) => (
                 <details key={faq.question} className="lh-faq" open={idx === 0}>
@@ -253,27 +429,38 @@ export default function AgencyPage() {
           </div>
         </section>
 
+        {/* Bottom 2-Step Conversion Band */}
+        <InlineAuditCapture
+          contextLabel="Growth & Systems"
+          defaultPlan="Free Growth & Systems Audit"
+          sourceTag="about-page-bottom"
+          heading="Ready to Turn Traffic Into Automated Revenue?"
+          subcopy="Stop stitching together freelancers, bloated agencies, and broken CRMs. Get a clear roadmap built by an operator who has scaled agencies and client pipelines from the ground up."
+          ctaLabel="Get My Free Growth Audit →"
+          riskReversal="15-minute actionable breakdown · No long-term lock-ins · Built on transparent data"
+        />
+
         <InterlinkMesh
           eyebrow="EXPLORE FURTHER"
-          heading="See Our Methodology in Action"
+          heading="Inspect Our Leadership, Services & Proof"
           links={[
+            {
+              href: '/peter-dimaira',
+              tag: 'Founder Profile',
+              title: 'Peter DiMaira: Founder & Chief Growth Architect',
+              description: 'Review 20,000+ hours of verified SEO, agency scaling, and AI automation milestones.',
+            },
             {
               href: '/showcase',
               tag: 'Verified Proof',
               title: 'Client Case Studies & Turnarounds',
-              description: 'Inspect +300% organic rank increases and $50+ paid CPA drops across NJ & FL.',
+              description: 'Inspect +300% organic rank increases and $50+ paid CPA drops across FL and NJ.',
             },
             {
               href: '/services',
-              tag: '10 Services',
-              title: 'Full AI & Digital Marketing Portfolio',
-              description: 'Compare our $499/mo AI Voice plan, $995/mo Growth Engine, and custom services.',
-            },
-            {
-              href: '/blog/human-voice-content-clusters-beating-generic-ai-slop',
-              tag: 'Editorial Guide',
-              title: 'Human-Voice Content vs. Generic AI Slop',
-              description: 'Why authentic local clarity wins Google E-E-A-T and ChatGPT citations.',
+              tag: '16 Services',
+              title: 'Full AI, SEO, AEO & Automation Portfolio',
+              description: 'Compare our $499/mo AI Voice plan, $995/mo Growth Engine, and custom systems.',
             },
           ]}
         />

@@ -575,6 +575,7 @@ export const servicesData: Record<string, ServiceData> = {
       'Pretty drone footage set to generic stock music feels nice at a company holiday party, and it almost never makes your phone ring. Effective commercial video obeys the exact same direct-response laws as great sales copy: hook the right local buyer in the first three seconds, show undeniable real-world proof, and give them one clear next step.',
       'We handle the complete pipeline: direct-response scripting, storyboarding, on-location coastal New Jersey and South Florida shoots or crisp studio animation, broadcast audio mastering, vertical cuts for Reels/Shorts/TikTok, and full Video SEO indexing.',
       'Even better, we never dump a finished video file onto a dead page and walk away. Every video deploys with keyword-aligned titles, chapter timestamps, closed-caption transcripts, and validated Schema.org VideoObject markup so Google Search and YouTube index your expertise for high-intent local buyers.',
+      'We also pair every finished ad cut and client testimonial directly with your Google Business Profile updates, paid Meta and YouTube retargeting sequences, and Next.js service landing pages using fast facade embeds. That way, one afternoon on location in Monmouth County or Palm Beach County builds months of high-converting social proof without sacrificing mobile load speed or Core Web Vitals.',
     ],
     subServices: [
       {
