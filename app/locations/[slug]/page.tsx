@@ -7,7 +7,9 @@ import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { GeoPicture } from '@/components/geo-picture'
+import { GeoServiceMapEmbed } from '@/components/geo-service-map-embed'
 import { InlineAuditCapture } from '@/components/inline-audit-capture'
+import { FL_GEO_MAP, NJ_GEO_MAP } from '@/lib/geo-maps'
 import { allLocations, locationsBySlug } from '@/lib/locations-data'
 import { getBlogPostsByLocation } from '@/lib/blog-data'
 
@@ -46,6 +48,7 @@ export default async function LocationDetailPage({ params }: PageProps) {
 
   const imageKey = `loc-${loc.slug}` as ImageManifestKey
   const isFl = loc.state === 'FL'
+  const regionMap = isFl ? FL_GEO_MAP : NJ_GEO_MAP
   const nearby = loc.nearbySlugs.map((s) => locationsBySlug[s]).filter(Boolean)
   const relatedBlogs = getBlogPostsByLocation(loc.slug)
   const pageUrl = `${siteUrl}/locations/${loc.slug}`
@@ -73,6 +76,7 @@ export default async function LocationDetailPage({ params }: PageProps) {
         areaServed: {
           '@type': 'Place',
           name: `${loc.name} (${loc.zipCodes.join(', ')})`,
+          hasMap: regionMap.viewerUrl,
           geo: {
             '@type': 'GeoCoordinates',
             latitude: loc.lat,
@@ -250,6 +254,21 @@ export default async function LocationDetailPage({ params }: PageProps) {
                     <p>{faq.answer}</p>
                   </details>
                 ))}
+              </div>
+            </div>
+
+            {/* Interactive Regional Google My Maps Territory Embed */}
+            <div className="mt-14 border-t border-[#071a2f]/10 pt-12">
+              <p className="lh-eyebrow">
+                {isFl ? 'LIVE SOUTH FLORIDA TERRITORY MAP' : 'LIVE MONMOUTH COUNTY TERRITORY MAP'}
+              </p>
+              <h2 className="lh-h2">
+                {isFl
+                  ? `Explore Our 20-Mile Delray Beach Map Covering ${loc.shortName}`
+                  : `Explore Our 20-Mile Atlantic Highlands Map Covering ${loc.shortName}`}
+              </h2>
+              <div className="mt-6">
+                <GeoServiceMapEmbed map={regionMap} compact />
               </div>
             </div>
 

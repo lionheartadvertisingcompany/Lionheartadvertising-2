@@ -8,6 +8,8 @@ import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { ContactForm } from './contact-form'
 import { SocialLinks } from '@/components/social-links'
+import { GeoServiceMapEmbed } from '@/components/geo-service-map-embed'
+import { FL_GEO_MAP, NJ_GEO_MAP } from '@/lib/geo-maps'
 import { Phone, MapPin, Clock } from 'lucide-react'
 
 const siteUrl = SITE_URL
@@ -250,6 +252,22 @@ export default function ContactPage() {
                   </details>
                 ))}
               </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="lh-section-tint">
+          <div className="lh-wrap">
+            <div className="max-w-3xl">
+              <p className="lh-eyebrow">VERIFIED OFFICE TERRITORIES // GOOGLE MY MAPS</p>
+              <h2 className="lh-h2">Interactive NJ &amp; South Florida Service-Area Maps</h2>
+              <p className="mt-2 text-base leading-relaxed text-[#33485c]">
+                Inspect our live 20-mile service rings anchored at our Atlantic Highlands, NJ headquarters and our Delray Beach, FL regional hub.
+              </p>
+            </div>
+            <div className="mt-8 grid gap-8 lg:grid-cols-2">
+              <GeoServiceMapEmbed map={NJ_GEO_MAP} compact />
+              <GeoServiceMapEmbed map={FL_GEO_MAP} compact />
             </div>
           </div>
         </section>

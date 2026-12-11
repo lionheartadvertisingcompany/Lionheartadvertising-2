@@ -2,6 +2,7 @@ import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Plus_Jakarta_Sans, Instrument_Serif, Geist_Mono } from 'next/font/google'
 import { ENTITY_SAME_AS } from '@/lib/social'
+import { FL_GEO_MAP, NJ_GEO_MAP } from '@/lib/geo-maps'
 import './globals.css'
 
 const jakarta = Plus_Jakarta_Sans({
@@ -157,7 +158,12 @@ const structuredData = {
       },
       telephone: '+1-732-757-4841',
       priceRange: '$$',
-      hasMap: 'https://www.google.com/maps?cid=16598263531711260387',
+      hasMap: [
+        'https://www.google.com/maps?cid=16598263531711260387',
+        'https://www.google.com/maps?cid=10573428901201471003',
+        NJ_GEO_MAP.viewerUrl,
+        FL_GEO_MAP.viewerUrl,
+      ],
       sameAs: ENTITY_SAME_AS,
       contactPoint: [
         {

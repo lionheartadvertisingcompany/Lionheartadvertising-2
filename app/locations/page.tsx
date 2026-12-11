@@ -12,6 +12,8 @@ import {
 } from '@/lib/locations-data'
 import { InterlinkMesh } from '@/components/interlink-mesh'
 import { GeoPicture } from '@/components/geo-picture'
+import { GeoServiceMapEmbed } from '@/components/geo-service-map-embed'
+import { FL_GEO_MAP, NJ_GEO_MAP } from '@/lib/geo-maps'
 
 const siteUrl = SITE_URL
 const hero = getHeroImage('hero-locations')
@@ -204,7 +206,7 @@ export default function LocationsPage() {
               </div>
             </div>
 
-            <div className="lh-card border-l-4 border-l-[#ec7834] p-6">
+            <div className="lh-card border-l-4 border-l-[#c24e10] p-6">
               <p className="lh-eyebrow">SOUTH FLORIDA REGIONAL HUB // 12 TOWN HUBS</p>
               <h2 className="mt-2 text-2xl font-bold text-[#071a2f]">Delray Beach, FL 20-Mile Circumference</h2>
               <p className="mt-2 text-sm leading-relaxed text-[#3f5368]">
@@ -218,6 +220,21 @@ export default function LocationsPage() {
                   Delray Beach Guide ↗
                 </Link>
               </div>
+            </div>
+          </div>
+
+          {/* Interactive Dual-Coast Google My Maps Circumference Embeds */}
+          <div className="lh-wrap mt-12">
+            <div className="max-w-3xl">
+              <p className="lh-eyebrow">LIVE GOOGLE MY MAPS // VERIFIED 20-MILE TERRITORY RINGS</p>
+              <h2 className="lh-h2">Interactive NJ &amp; South Florida Geo-Circumference Maps</h2>
+              <p className="mt-2 text-base text-[#33485c]">
+                Click any town pin or concentric radius ring below to inspect ZIP codes, local commercial corridors, and verified Google Business Profile entity links across Monmouth County, NJ and Palm Beach / North Broward County, FL.
+              </p>
+            </div>
+            <div className="mt-8 grid gap-8 lg:grid-cols-2">
+              <GeoServiceMapEmbed map={NJ_GEO_MAP} />
+              <GeoServiceMapEmbed map={FL_GEO_MAP} />
             </div>
           </div>
         </section>
