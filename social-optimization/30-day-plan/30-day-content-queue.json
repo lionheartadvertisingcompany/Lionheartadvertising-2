@@ -121,7 +121,9 @@
       "status": "published",
       "publishedUrl": "https://www.youtube.com/watch?v=77XE0ww1JeE",
       "shortsUrl": "https://www.youtube.com/shorts/77XE0ww1JeE",
-      "publishedAt": "2026-12-10T16:32:56Z"
+      "publishedAt": "2026-12-10T16:32:56Z",
+      "videoUrl": "https://lionheartadvertising.com/videos/day-01-missed-calls-100k-ai-voice.mp4",
+      "thumbnailUrl": "https://lionheartadvertising.com/images/youtube/day-01-missed-calls-100k-ai-voice-thumb.jpg"
     },
     {
       "day": 1,
@@ -265,7 +267,9 @@
       "script": "[0-3s] Hook: Test your own business inside ChatGPT right now.\n[4-15s] Traditional SEO alone misses AI Overviews, ChatGPT Search & Perplexity because LLMs verify structured entities, not keyword repetition.\n[16-42s] Show the 4 pillars on screen: 1) Connected LocalBusiness + Service + FAQPage JSON-LD schema, 2) Clean llms.txt entity directory, 3) 100/100 fast server-rendered Next.js pages, 4) Consistent NAP + sameAs citations.\n[43-55s] CTA: Want to see what ChatGPT says about your domain? Run our free live AI Visibility Scanner at lionheartadvertising.com.",
       "hook3Sec": "Type 'best [your trade] near me' into ChatGPT right now\u2014if your competitor shows up and you don't, here are the 4 reasons why.",
       "charCount": 1031,
-      "status": "needs-video-render"
+      "status": "scheduled_zapier",
+      "videoUrl": "https://lionheartadvertising.com/videos/day-02-rank-in-chatgpt-ai-overviews.mp4",
+      "thumbnailUrl": "https://lionheartadvertising.com/images/youtube/day-02-rank-in-chatgpt-ai-overviews-thumb.jpg"
     },
     {
       "day": 2,
@@ -407,7 +411,9 @@
       "script": "[0-3s] Hook: Show a bloated WordPress source view vs. clean Next.js HTML.\n[4-18s] Most local sites run 30+ WordPress plugins, score under 50 on Mobile Core Web Vitals, and leave a <5% text-to-HTML ratio.\n[19-42s] Compare Next.js: 98-100/100 mobile speed, zero plugin security holes, clean 15%+ semantic text-to-HTML ratio that Google and AI crawlers love, and zero babysitting retainers.\n[43-55s] CTA: Want to see your real score? Check the full breakdown and run a free live audit at lionheartadvertising.com.",
       "hook3Sec": "Your WordPress page builder is wrapping 300 words of copy inside 18,000 lines of bloated code\u2014and Google hates it.",
       "charCount": 987,
-      "status": "needs-video-render"
+      "status": "scheduled_zapier",
+      "videoUrl": "https://lionheartadvertising.com/videos/day-03-nextjs-vs-wordpress-seo-speed.mp4",
+      "thumbnailUrl": "https://lionheartadvertising.com/images/youtube/day-03-nextjs-vs-wordpress-seo-speed-thumb.jpg"
     },
     {
       "day": 3,
@@ -549,7 +555,9 @@
       "script": "[0-3s] Hook: Show a red/green local geogrid dropping off 2 miles from HQ.\n[4-15s] Google Maps defaults to tight proximity unless your site and GBP prove real authority across neighboring towns.\n[16-43s] 4 levers: 1) Real neighborhood hubs (corridors + ZIPs, never doorway spam), 2) Complete GBP primary/secondary categories + 10 structured Products, 3) Weekly geo-EXIF authentic photos + steady 5-star review velocity, 4) GeoCircle JSON-LD schema.\n[44-55s] CTA: Read our full 20-mile Map Pack blueprint at lionheartadvertising.com.",
       "hook3Sec": "If you rank #1 in your own town on Google Maps but disappear 3 miles away, here is the 4-part fix that expands your radius.",
       "charCount": 1037,
-      "status": "needs-video-render"
+      "status": "scheduled_zapier",
+      "videoUrl": "https://lionheartadvertising.com/videos/day-04-20-mile-google-map-pack-seo.mp4",
+      "thumbnailUrl": "https://lionheartadvertising.com/images/youtube/day-04-20-mile-google-map-pack-seo-thumb.jpg"
     },
     {
       "day": 4,
@@ -691,7 +699,9 @@
       "script": "[0-3s] Hook: 15 minutes is already too late for a local service lead.\n[4-18s] When someone needs an emergency plumber, roofer, dentist, or attorney, the FIRST business that responds wins the job over 70% of the time.\n[19-43s] Show the 2-layer shield: Layer 1\u201424/7 bilingual English & Spanish AI Voice answers on ring two; Layer 2\u2014if a caller hangs up early, an under-60-second SMS immediately texts them to lock in their details and stop them from dialing the next Google listing.\n[44-55s] CTA: Full setup blueprint at lionheartadvertising.com\u2014live in 5 days for $499/mo.",
       "hook3Sec": "If you wait 15 minutes to call a lead back, they've already booked your competitor\u2014here's how 60-second SMS rescue stops that cold.",
       "charCount": 1013,
-      "status": "needs-video-render"
+      "status": "scheduled_zapier",
+      "videoUrl": "https://lionheartadvertising.com/videos/day-05-60-second-missed-call-text-back.mp4",
+      "thumbnailUrl": "https://lionheartadvertising.com/images/youtube/day-05-60-second-missed-call-text-back-thumb.jpg"
     },
     {
       "day": 5,
@@ -833,7 +843,9 @@
       "script": "[0-3s] Hook: Show /robots.txt, /sitemap.xml, and /llms.txt side-by-side.\n[4-18s] LLMs hate parsing messy marketing fluff. Adding a clean /llms.txt Markdown index gives AI models verified facts: exact NAP, service areas, transparent pricing, and canonical URLs.\n[19-43s] Pair it with a connected Schema.org @graph (LocalBusiness + GeoCircle + Service + FAQPage + sameAs social links) so Google's Knowledge Graph and AI search engines share 100% entity parity.\n[44-55s] CTA: Copy our exact technical blueprint at lionheartadvertising.com.",
       "hook3Sec": "You know robots.txt and sitemap.xml\u2014but there is a third file in 2026 that tells ChatGPT and Perplexity exactly why to recommend your business.",
       "charCount": 1002,
-      "status": "needs-video-render"
+      "status": "scheduled_zapier",
+      "videoUrl": "https://lionheartadvertising.com/videos/day-06-llms-txt-json-ld-schema-blueprint.mp4",
+      "thumbnailUrl": "https://lionheartadvertising.com/images/youtube/day-06-llms-txt-json-ld-schema-blueprint-thumb.jpg"
     },
     {
       "day": 6,
@@ -975,7 +987,9 @@
       "script": "[0-3s] Hook: Call out bloated $5,000/mo agency lock-ins.\n[4-18s] Legacy retainers bill you senior rates for manual on-page tweaks, WordPress plugin updates, and vanity PDFs\u2014while holding your website hostage.\n[19-43s] When you automate the technical foundation inside Next.js, schema, llms.txt, and 24/7 AI Voice pickup, you deliver BETTER rankings and call capture for $499 to $995/mo\u2014month-to-month, 100% client ownership.\n[44-55s] CTA: Founded 2009 in NJ & FL. Book a straight-talking 15-minute audit at lionheartadvertising.com.",
       "hook3Sec": "If a local marketing agency is charging you $5,000 a month on a 12-month contract to babysit a slow WordPress site, you are getting robbed.",
       "charCount": 978,
-      "status": "needs-video-render"
+      "status": "scheduled_zapier",
+      "videoUrl": "https://lionheartadvertising.com/videos/day-07-why-5000-agency-retainers-are-dead.mp4",
+      "thumbnailUrl": "https://lionheartadvertising.com/images/youtube/day-07-why-5000-agency-retainers-are-dead-thumb.jpg"
     },
     {
       "day": 7,
