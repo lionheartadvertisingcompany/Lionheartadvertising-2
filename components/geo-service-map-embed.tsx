@@ -15,7 +15,7 @@ export function GeoServiceMapEmbed({ map, compact = false }: GeoServiceMapEmbedP
     <article
       className={`lh-card ${borderAccent} flex h-full flex-col overflow-hidden bg-white`}
     >
-      <div className="p-5 sm:p-6">
+      <div className="flex-1 p-5 sm:p-6">
         <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#7a631f]">
           {map.eyebrow}
         </p>
@@ -35,7 +35,7 @@ export function GeoServiceMapEmbed({ map, compact = false }: GeoServiceMapEmbedP
         />
       </div>
 
-      <div className="mt-auto flex flex-wrap items-center justify-between gap-3 bg-[#faf8f4] px-5 py-4 sm:px-6">
+      <div className="flex flex-wrap items-center justify-between gap-3 bg-[#faf8f4] px-5 py-4 sm:px-6">
         <p className="text-xs font-semibold text-[#33485c]">{map.address}</p>
         <div className="flex flex-wrap items-center gap-3">
           <a
