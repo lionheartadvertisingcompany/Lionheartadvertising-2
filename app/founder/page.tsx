@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
-import { buildFounderPersonSchema, FOUNDER_PROFILE_CONFIG } from '@/lib/authors'
+import { buildFounderPersonSchema, FOUNDER_ENTITY_ID, FOUNDER_PROFILE_CONFIG } from '@/lib/authors'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
@@ -9,7 +9,7 @@ import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
 
 const hero = getHeroImage('loc-west-palm-beach-palm-beach-fl')
-const pageUrl = `${SITE_URL}/peter-dimaira`
+const pageUrl = `${SITE_URL}/founder`
 
 const careerMilestones = [
   {
@@ -137,7 +137,7 @@ const founderFaqs = [
 ]
 
 export const metadata = buildPageMetadata({
-  path: '/peter-dimaira',
+  path: '/founder',
   title: 'Peter DiMaira | Founder of Lion Heart | SEO & AI Architect',
   description:
     'Meet Peter DiMaira, Founder of Lion Heart Advertising. Growth marketing executive, SEO specialist & AI systems architect with 20,000+ hours scaling revenue.',
@@ -159,7 +159,7 @@ export default function FounderPage() {
           'Official founder profile for Peter DiMaira, growth marketing executive, technical SEO specialist, and AI systems automation architect.',
         dateModified: '2026-12-11',
         isPartOf: { '@id': `${SITE_URL}/#website` },
-        mainEntity: { '@id': `${SITE_URL}/#founder` },
+        mainEntity: { '@id': FOUNDER_ENTITY_ID },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
         speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose p:first-of-type']),
       },
@@ -169,7 +169,7 @@ export default function FounderPage() {
         '@type': 'BreadcrumbList',
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
-          { '@type': 'ListItem', position: 2, name: 'About Lion Heart', item: `${SITE_URL}/agency` },
+          { '@type': 'ListItem', position: 2, name: 'About Lion Heart', item: `${SITE_URL}/about` },
           { '@type': 'ListItem', position: 3, name: 'Peter DiMaira', item: pageUrl },
         ],
       },
@@ -197,7 +197,7 @@ export default function FounderPage() {
           imageKey="loc-west-palm-beach-palm-beach-fl"
           breadcrumbs={[
             { label: 'Home', href: '/' },
-            { label: 'About', href: '/agency' },
+            { label: 'About', href: '/about' },
             { label: 'Peter DiMaira' },
           ]}
           eyebrow="FOUNDER & CHIEF GROWTH ARCHITECT"
@@ -259,7 +259,7 @@ export default function FounderPage() {
                     <div className="flex items-center justify-between text-xs">
                       <span className="font-mono uppercase tracking-wider text-white/75">Agency</span>
                       <Link
-                        href="/agency"
+                        href="/about"
                         className="inline-flex min-h-11 items-center font-bold text-white underline underline-offset-4 hover:text-[#e8b84b]"
                       >
                         Lion Heart Advertising
@@ -287,7 +287,14 @@ export default function FounderPage() {
                     Who Is Peter DiMaira?
                   </h2>
                   <p className="mt-3 text-base leading-relaxed text-[#1c3145]">
-                    Peter DiMaira is the Founder of Lion Heart Advertising, a West Palm Beach-based growth marketing executive, technical SEO specialist, and systems automation architect with over 20,000 hours of hands-on experience. He is known for bridging advanced search engine optimization, full-stack software development, and AI workflow automation, including co-founding and scaling a digital marketing agency from $0 to $1.8M in annual revenue in 18 months.
+                    Peter DiMaira is the Founder of{' '}
+                    <Link
+                      href="/about"
+                      className="font-bold text-[#0504aa] underline decoration-[#0504aa]/40 underline-offset-4 hover:text-[#071a2f]"
+                    >
+                      Lion Heart Advertising
+                    </Link>
+                    , a West Palm Beach-based growth marketing executive, technical SEO specialist, and systems automation architect with over 20,000 hours of hands-on experience. He is known for bridging advanced search engine optimization, full-stack software development, and AI workflow automation, including co-founding and scaling a digital marketing agency from $0 to $1.8M in annual revenue in 18 months.
                   </p>
                 </div>
 
@@ -343,7 +350,7 @@ export default function FounderPage() {
                     <p className="mt-1 text-sm font-semibold text-[#0504aa]">{item.organization}</p>
                   </div>
                   <div className="lg:col-span-8">
-                    <p className="inline-block rounded-md bg-[#faf8f4] px-3 py-1 font-mono text-xs font-bold text-[#071a2f] border border-[#071a2f]/12">
+                    <p className="inline-block rounded-md border border-[#071a2f]/12 bg-[#faf8f4] px-3 py-1 font-mono text-xs font-bold text-[#071a2f]">
                       {item.impact}
                     </p>
                     <p className="mt-3 text-base leading-relaxed text-[#1c3145]">
@@ -442,7 +449,7 @@ export default function FounderPage() {
           heading="See the Systems Peter & Lion Heart Build"
           links={[
             {
-              href: '/agency',
+              href: '/about',
               tag: 'About Us',
               title: 'About Lion Heart Advertising',
               description: 'Compare our end-to-end revenue systems against legacy retainers and view all regional hubs.',

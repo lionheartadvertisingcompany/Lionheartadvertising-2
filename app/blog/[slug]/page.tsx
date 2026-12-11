@@ -134,7 +134,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             <p className="mt-4 border-t border-[#071a2f]/14 pt-3 font-mono text-xs text-[#4a6075]">
               Updated {post.dateDisplay} · By{' '}
               <Link
-                href="/peter-dimaira"
+                href="/founder"
                 className="font-semibold text-[#0504aa] underline decoration-[#0504aa]/40 underline-offset-4 hover:text-[#071a2f]"
               >
                 {PRIMARY_EDITORIAL_AUTHOR.name}
@@ -260,7 +260,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                 {PRIMARY_EDITORIAL_AUTHOR.bio}
               </p>
               <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-1">
-                <Link href="/peter-dimaira" className="lh-text-link text-sm">
+                <Link href="/founder" className="lh-text-link text-sm">
                   Meet Founder {PRIMARY_EDITORIAL_AUTHOR.name} →
                 </Link>
                 {PRIMARY_EDITORIAL_AUTHOR.linkedinUrl && (
@@ -273,7 +273,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                     LinkedIn Profile ↗
                   </a>
                 )}
-                <Link href="/agency" className="lh-text-link text-sm">
+                <Link href="/about" className="lh-text-link text-sm">
                   About Lion Heart Advertising →
                 </Link>
               </div>

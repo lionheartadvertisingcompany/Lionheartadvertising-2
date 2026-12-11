@@ -114,10 +114,10 @@ export function SiteFooter() {
               © 2026 Lion Heart Advertising · Founded 2009 · Atlantic Highlands, NJ &amp; Delray Beach, FL
             </p>
             <div className="flex flex-wrap items-center gap-x-5 gap-y-1 font-mono text-xs">
-              <Link href="/agency" className="lh-footer-link whitespace-nowrap">
-                Agency
+              <Link href="/about" className="lh-footer-link whitespace-nowrap">
+                About
               </Link>
-              <Link href="/peter-dimaira" className="lh-footer-link whitespace-nowrap">
+              <Link href="/founder" className="lh-footer-link whitespace-nowrap">
                 Founder
               </Link>
               <Link href="/qa" className="lh-footer-link whitespace-nowrap">

@@ -149,15 +149,15 @@ const nextConfig = {
         destination: '/blog',
         permanent: true,
       },
-      // Canonical founder & about vanity aliases (zero cannibalization)
+      // Legacy agency & founder path redirects -> canonical /about & /founder
       {
-        source: '/about',
-        destination: '/agency',
+        source: '/agency',
+        destination: '/about',
         permanent: true,
       },
       {
-        source: '/founder',
-        destination: '/peter-dimaira',
+        source: '/peter-dimaira',
+        destination: '/founder',
         permanent: true,
       },
       // Dead WordPress / RankMath sitemaps -> clean Next.js sitemap.xml

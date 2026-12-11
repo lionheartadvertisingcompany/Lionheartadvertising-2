@@ -37,8 +37,8 @@ export const metadata: Metadata = {
   description:
     'Atlantic Highlands, NJ & Delray Beach, FL agency for SEO, AEO, GEO, Next.js web design, and 24/7 AI Voice lead capture starting at $499/mo.',
   authors: [
-    { name: 'Peter DiMaira', url: `${siteUrl}/peter-dimaira` },
-    { name: 'Lion Heart Advertising', url: `${siteUrl}/agency` },
+    { name: 'Peter DiMaira', url: `${siteUrl}/founder` },
+    { name: 'Lion Heart Advertising', url: `${siteUrl}/about` },
   ],
   creator: 'Peter DiMaira',
   publisher: 'Lion Heart Advertising',
@@ -124,9 +124,9 @@ const structuredData = {
       email: 'lionheartadvertisingcompany@gmail.com',
       founder: {
         '@type': 'Person',
-        '@id': `${siteUrl}/#founder`,
+        '@id': `${siteUrl}/founder#peter-dimaira`,
         name: 'Peter DiMaira',
-        url: `${siteUrl}/peter-dimaira`,
+        url: `${siteUrl}/founder`,
       },
       description:
         'AI-first SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js web design, and 24/7 bilingual AI Voice lead capture agency serving Monmouth County NJ, South Florida, and nationwide clients since 2009.',
@@ -221,6 +221,12 @@ export default function RootLayout({
       lang="en"
       className={`${jakarta.variable} ${instrumentSerif.variable} ${geistMono.variable}`}
     >
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        />
+      </head>
       <body className="font-sans antialiased">
         <a
           href="#main-content"
@@ -228,10 +234,6 @@ export default function RootLayout({
         >
           Skip to main content
         </a>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
-        />
         {children}
         {process.env.VERCEL === '1' && <Analytics />}
       </body>

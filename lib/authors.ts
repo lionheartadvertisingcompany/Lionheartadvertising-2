@@ -3,17 +3,16 @@ import { SITE_URL } from './seo'
 /**
  * E-E-A-T Editorial & Founder Person Schema Configuration
  * -------------------------------------------------------
- * Fill `FOUNDER_PROFILE_CONFIG.name` and `linkedinUrl` with your verified
- * founder identity to automatically emit `@type: 'Person'` + `founder`
- * JSON-LD across /agency and all 20 /blog/[slug] articles.
- * Leaving `name` empty cleanly falls back to verified Organization attribution
- * with zero fabricated personal names.
+ * Emits canonical `@type: 'Person'` + `founder` JSON-LD across
+ * /about, /founder, and all 20 /blog/[slug] articles.
  */
+export const FOUNDER_ENTITY_ID = `${SITE_URL}/founder#peter-dimaira`
+
 export const FOUNDER_PROFILE_CONFIG = {
   name: 'Peter DiMaira',
   jobTitle: 'Founder & Chief Growth Architect',
   linkedinUrl: 'https://www.linkedin.com/in/peter-dimaira-seo-specialist/',
-  profilePath: '/peter-dimaira',
+  profilePath: '/founder',
   // Drop a verified high-res portrait at public/images/peter-dimaira.webp and set '/images/peter-dimaira.webp' here
   headshotPath: '',
   headshotAlt: 'Peter DiMaira, Founder of Lion Heart Advertising and SEO Specialist',
@@ -81,7 +80,7 @@ export const PRIMARY_EDITORIAL_AUTHOR: EditorialAuthor = FOUNDER_PROFILE_CONFIG.
       bio: 'Written and technically audited in-house by our Atlantic Highlands, NJ and Delray Beach, FL search engineers. Every guide reflects live campaign telemetry from Google Search Console, Bing Webmaster Tools, call-tracking logs, and real client turnarounds across Monmouth County and Palm Beach County.',
       experienceSince: '2009-07-18',
       locations: 'Atlantic Highlands, NJ 07716 & Delray Beach, FL 33445',
-      profileUrl: `${SITE_URL}/agency`,
+      profileUrl: `${SITE_URL}/about`,
       linkedinUrl: 'https://www.linkedin.com/company/lion-heart-advertising',
       sameAs: [
         'https://www.linkedin.com/company/lion-heart-advertising',
@@ -94,7 +93,7 @@ export function buildArticleAuthorSchema() {
   const a = PRIMARY_EDITORIAL_AUTHOR
   return {
     '@type': a.schemaType,
-    '@id': a.schemaType === 'Person' ? `${SITE_URL}/#founder` : `${SITE_URL}/#agency`,
+    '@id': a.schemaType === 'Person' ? FOUNDER_ENTITY_ID : `${SITE_URL}/#agency`,
     name: a.name,
     url: a.profileUrl,
     ...(a.schemaType === 'Person'
@@ -108,7 +107,7 @@ export function buildFounderPersonSchema() {
   if (!FOUNDER_PROFILE_CONFIG.name) return null
   return {
     '@type': 'Person',
-    '@id': `${SITE_URL}/#founder`,
+    '@id': FOUNDER_ENTITY_ID,
     name: FOUNDER_PROFILE_CONFIG.name,
     jobTitle: FOUNDER_PROFILE_CONFIG.jobTitle,
     description: FOUNDER_PROFILE_CONFIG.bio,

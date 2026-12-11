@@ -12,7 +12,7 @@ const proofMetrics = [
     value: '17+ Yrs',
     label: 'Operating Since 2009',
     detail: '50+ years collective NJ & South Florida direct-response track record',
-    href: '/agency',
+    href: '/about',
     external: false,
   },
   {

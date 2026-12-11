@@ -7,13 +7,12 @@ import { Logo } from '@/components/logo'
 import Link from 'next/link'
 
 const desktopLinks = [
-  { label: 'Home', href: '/' },
   { label: 'Services', href: '/services' },
   { label: 'Industries', href: '/industries' },
   { label: 'Areas', href: '/locations' },
-  { label: 'DIY Blog', href: '/blog' },
-  { label: 'Showcase', href: '/showcase' },
-  { label: 'Agency', href: '/agency' },
+  { label: 'Blog', href: '/blog' },
+  { label: 'About', href: '/about' },
+  { label: 'Founder', href: '/founder' },
 ]
 
 const mobileLinks = [
@@ -25,8 +24,8 @@ const mobileLinks = [
   { label: 'DIY Learning Blog', href: '/blog' },
   { label: 'DIY Step-by-Step SOPs', href: '/diy' },
   { label: 'Client Showcase', href: '/showcase' },
-  { label: 'Agency & Track Record', href: '/agency' },
-  { label: 'Founder: Peter DiMaira', href: '/peter-dimaira' },
+  { label: 'About Lion Heart', href: '/about' },
+  { label: 'Founder: Peter DiMaira', href: '/founder' },
   { label: 'Q&A', href: '/qa' },
 ]
 

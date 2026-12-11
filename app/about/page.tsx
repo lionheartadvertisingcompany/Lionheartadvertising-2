@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
-import { buildFounderPersonSchema, FOUNDER_PROFILE_CONFIG } from '@/lib/authors'
+import { buildFounderPersonSchema, FOUNDER_ENTITY_ID, FOUNDER_PROFILE_CONFIG } from '@/lib/authors'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
@@ -9,7 +9,7 @@ import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
 
 const hero = getHeroImage('hero-agency')
-const pageUrl = `${SITE_URL}/agency`
+const pageUrl = `${SITE_URL}/about`
 
 const comparisonRows = [
   {
@@ -125,7 +125,7 @@ const agencyFaqs = [
 ]
 
 export const metadata = buildPageMetadata({
-  path: '/agency',
+  path: '/about',
   title: 'About Lion Heart Advertising | SEO, Lead Gen & AI Systems',
   description:
     'Lion Heart Advertising combines white-hat SEO, AEO, lead generation, and custom AI automation to build predictable revenue systems in FL and NJ.',
@@ -133,7 +133,7 @@ export const metadata = buildPageMetadata({
   imageAlt: hero.alt,
 })
 
-export default function AgencyPage() {
+export default function AboutPage() {
   const founderSchema = buildFounderPersonSchema()
   const structuredData = {
     '@context': 'https://schema.org',
@@ -147,7 +147,7 @@ export default function AgencyPage() {
           'Lion Heart Advertising combines technical SEO, Answer Engine Optimization (AEO), high-ROI lead generation, and custom GoHighLevel, n8n, and AI workflow automation.',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         mainEntity: { '@id': `${SITE_URL}/#agency` },
-        about: { '@id': `${SITE_URL}/#founder` },
+        about: { '@id': FOUNDER_ENTITY_ID },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
         speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose p:first-of-type']),
       },
@@ -190,7 +190,7 @@ export default function AgencyPage() {
           title="We Don’t Just Run Campaigns. We Engineer Predictable Revenue Systems."
           lead="Lion Heart Advertising combines technical SEO, high-ROI lead generation, and custom AI workflow automation to turn your digital presence into a measurable, scalable acquisition machine."
           primaryCta={{ label: 'Book Free Growth Strategy Call →', href: '/contact?plan=free-audit' }}
-          secondaryCta={{ label: 'Meet Founder Peter DiMaira', href: '/peter-dimaira' }}
+          secondaryCta={{ label: 'Meet Founder Peter DiMaira', href: '/founder' }}
           riskReversal="15-minute actionable breakdown · No long-term lock-ins · Built on transparent data"
         />
 
@@ -205,7 +205,7 @@ export default function AgencyPage() {
               <p className="mt-3 text-base leading-relaxed text-[#1c3145]">
                 Lion Heart Advertising is a growth marketing and systems automation agency operating across Palm Beach County (West Palm Beach and Delray Beach, Florida) and Monmouth County (Atlantic Highlands, New Jersey), founded by{' '}
                 <Link
-                  href="/peter-dimaira"
+                  href="/founder"
                   className="font-bold text-[#0504aa] underline decoration-[#0504aa]/40 underline-offset-4 hover:text-[#071a2f]"
                 >
                   {FOUNDER_PROFILE_CONFIG.name}
@@ -289,7 +289,7 @@ export default function AgencyPage() {
               </table>
             </div>
 
-            {/* Founder Spotlight Band Linking Directly to /peter-dimaira */}
+            {/* Founder Spotlight Band Linking Directly to /founder */}
             <div className="mt-12 grid items-center gap-8 rounded-xl border border-[#071a2f]/15 bg-[#faf8f4] p-6 sm:p-8 lg:grid-cols-12">
               <div className="lg:col-span-8">
                 <p className="lh-eyebrow">LEADERSHIP &amp; E-E-A-T ACCOUNTABILITY</p>
@@ -300,7 +300,7 @@ export default function AgencyPage() {
                   Every search architecture, automation workflow, and conversion system deployed by Lion Heart Advertising draws on Peter DiMaira&apos;s 20,000+ hours scaling agencies, directing commercial real estate lead engines, and shipping production GoHighLevel, n8n, Node.js, Flutter, and Next.js infrastructure across South Florida and New Jersey.
                 </p>
                 <div className="mt-5 flex flex-wrap items-center gap-4">
-                  <Link href="/peter-dimaira" className="lh-btn-primary">
+                  <Link href="/founder" className="lh-btn-primary">
                     Read Peter DiMaira&apos;s Full Track Record →
                   </Link>
                   <a
@@ -446,7 +446,7 @@ export default function AgencyPage() {
           heading="Inspect Our Leadership, Services & Proof"
           links={[
             {
-              href: '/peter-dimaira',
+              href: '/founder',
               tag: 'Founder Profile',
               title: 'Peter DiMaira: Founder & Chief Growth Architect',
               description: 'Review 20,000+ hours of verified SEO, agency scaling, and AI automation milestones.',

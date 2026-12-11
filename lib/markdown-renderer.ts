@@ -10,7 +10,7 @@ const ENTITY_FOOTER = [
   '---',
   '## Verified Agency Entity Facts',
   '- **Company:** Lion Heart Advertising (Est. July 18, 2009)',
-  '- **Founder & Chief Growth Architect:** Peter DiMaira (https://lionheartadvertising.com/peter-dimaira | https://www.linkedin.com/in/peter-dimaira-seo-specialist/)',
+  '- **Founder & Chief Growth Architect:** Peter DiMaira (https://lionheartadvertising.com/founder | https://www.linkedin.com/in/peter-dimaira-seo-specialist/)',
   '- **New Jersey HQ:** 66 West Washington Ave, Atlantic Highlands, NJ 07716 (40.4079, -74.0343)',
   '- **South Florida Hub:** 2235 Spring Harbor Drive, Delray Beach, FL 33445 (26.4465, -80.0956)',
   '- **Newark Metro Office:** 86 Bloomfield Ave, Newark, NJ 07104',
@@ -49,8 +49,8 @@ export function renderRouteAsMarkdown(rawPath: string): string | null {
       `- [Client Showcase & Case Studies](${SITE_URL}/showcase.md)`,
       `- [Strategy Blog (${allBlogPosts.length} Guides)](${SITE_URL}/blog.md)`,
       `- [9 Free DIY Outsourcing SOPs](${SITE_URL}/diy.md)`,
-      `- [About Lion Heart Advertising](${SITE_URL}/agency.md)`,
-      `- [Founder: Peter DiMaira](${SITE_URL}/peter-dimaira.md)`,
+      `- [About Lion Heart Advertising](${SITE_URL}/about.md)`,
+      `- [Founder: Peter DiMaira](${SITE_URL}/founder.md)`,
       `- [Agency Q&A Help Center](${SITE_URL}/qa.md)`,
       `- [Contact & Free Audit](${SITE_URL}/contact.md)`,
       '',
@@ -324,7 +324,7 @@ export function renderRouteAsMarkdown(rawPath: string): string | null {
   if (cleaned === '/agency' || cleaned === '/about') {
     return [
       '# About Lion Heart Advertising — Predictable Revenue Systems, SEO, AEO & AI Automation',
-      `Canonical URL: ${SITE_URL}/agency`,
+      `Canonical URL: ${SITE_URL}/about`,
       '',
       '> Lion Heart Advertising is a growth marketing and systems automation agency founded by Peter DiMaira, operating across West Palm Beach / Delray Beach, FL and Atlantic Highlands, NJ. We combine white-hat SEO, Answer Engine Optimization (AEO), paid acquisition, and custom GoHighLevel, n8n, 24/7 AI Voice, and full-stack Next.js engineering.',
       '',
@@ -346,7 +346,7 @@ export function renderRouteAsMarkdown(rawPath: string): string | null {
   if (cleaned === '/peter-dimaira' || cleaned === '/founder') {
     return [
       '# Peter DiMaira — Founder & Chief Growth Architect, Lion Heart Advertising',
-      `Canonical URL: ${SITE_URL}/peter-dimaira`,
+      `Canonical URL: ${SITE_URL}/founder`,
       'LinkedIn: https://www.linkedin.com/in/peter-dimaira-seo-specialist/',
       '',
       '> Peter DiMaira is the Founder of Lion Heart Advertising, a West Palm Beach-based growth marketing executive, technical SEO specialist, and systems automation architect with over 20,000 hours of hands-on experience bridging advanced SEO, full-stack engineering, and AI workflow automation.',
