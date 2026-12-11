@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Lion Heart Advertising — Delray Beach, FL 20-Mile Geo-Circumference Map</name>
+    <description>20-mile Palm Beach &amp; North Broward, FL service circumference centered on 2235 Spring Harbor Drive, Delray Beach, FL 33445. Local SEO, AEO, GEO, Next.js Web Architecture &amp; 24/7 Bilingual AI Voice Reception. (732) 757-4841 | https://lionheartadvertising.com/locations/delray-beach-fl</description>
+    <Folder>
+      <name>Concentric Geo-Circumference Rings (5 / 10 / 15 / 20 Miles)</name>
+    <Placemark>
+      <name>5-Mile Inner Circumference Ring (Delray Beach / Highland Beach / Gulf Stream / West Delray)</name>
+      <description>Lion Heart Advertising 5-mile local SEO, AEO, GEO &amp; 24/7 AI Voice service circumference radiating from 2235 Spring Harbor Drive, Delray Beach, FL 33445. Call (732) 757-4841.</description>
+      <Style>
+        <LineStyle><color>ff3478ec</color><width>2.5</width></LineStyle>
+        <PolyStyle><color>1a3478ec</color></PolyStyle>
+      </Style>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-80.095600,26.518865,0 -80.088551,26.518590,0 -80.081557,26.517765,0 -80.074669,26.516398,0 -80.067941,26.514498,0 -80.061423,26.512081,0 -80.055166,26.509164,0 -80.049218,26.505771,0 -80.043623,26.501925,0 -80.038424,26.497658,0 -80.033661,26.493002,0 -80.029370,26.487992,0 -80.025583,26.482665,0 -80.022330,26.477064,0 -80.019635,26.471230,0 -80.017518,26.465208,0 -80.015996,26.459044,0 -80.015080,26.452784,0 -80.014777,26.446477,0 -80.015089,26.440170,0 -80.016013,26.433912,0 -80.017544,26.427749,0 -80.019667,26.421730,0 -80.022369,26.415899,0 -80.025627,26.410300,0 -80.029417,26.404978,0 -80.033711,26.399971,0 -80.038475,26.395319,0 -80.043673,26.391056,0 -80.049266,26.387215,0 -80.055210,26.383824,0 -80.061462,26.380911,0 -80.067973,26.378496,0 -80.074694,26.376599,0 -80.081574,26.375234,0 -80.088560,26.374410,0 -80.095600,26.374135,0 -80.102640,26.374410,0 -80.109626,26.375234,0 -80.116506,26.376599,0 -80.123227,26.378496,0 -80.129738,26.380911,0 -80.135990,26.383824,0 -80.141934,26.387215,0 -80.147527,26.391056,0 -80.152725,26.395319,0 -80.157489,26.399971,0 -80.161783,26.404978,0 -80.165573,26.410300,0 -80.168831,26.415899,0 -80.171533,26.421730,0 -80.173656,26.427749,0 -80.175187,26.433912,0 -80.176111,26.440170,0 -80.176423,26.446477,0 -80.176120,26.452784,0 -80.175204,26.459044,0 -80.173682,26.465208,0 -80.171565,26.471230,0 -80.168870,26.477064,0 -80.165617,26.482665,0 -80.161830,26.487992,0 -80.157539,26.493002,0 -80.152776,26.497658,0 -80.147577,26.501925,0 -80.141982,26.505771,0 -80.136034,26.509164,0 -80.129777,26.512081,0 -80.123259,26.514498,0 -80.116531,26.516398,0 -80.109643,26.517765,0 -80.102649,26.518590,0 -80.095600,26.518865,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>10-Mile Core Circumference Ring (Boca Raton / Boynton Beach / Ocean Ridge / Deerfield Beach)</name>
+      <description>Lion Heart Advertising 10-mile local SEO, AEO, GEO &amp; 24/7 AI Voice service circumference radiating from 2235 Spring Harbor Drive, Delray Beach, FL 33445. Call (732) 757-4841.</description>
+      <Style>
+        <LineStyle><color>ff3399dd</color><width>2.5</width></LineStyle>
+        <PolyStyle><color>1a3399dd</color></PolyStyle>
+      </Style>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-80.095600,26.591230,0 -80.081494,26.590679,0 -80.067496,26.589029,0 -80.053712,26.586293,0 -80.040248,26.582491,0 -80.027207,26.577654,0 -80.014689,26.571817,0 -80.002788,26.565026,0 -79.991596,26.557332,0 -79.981197,26.548794,0 -79.971672,26.539477,0 -79.963092,26.529453,0 -79.955522,26.518797,0 -79.949021,26.507591,0 -79.943637,26.495920,0 -79.939411,26.483874,0 -79.936375,26.471544,0 -79.934551,26.459024,0 -79.933954,26.446409,0 -79.934586,26.433796,0 -79.936444,26.421280,0 -79.939512,26.408956,0 -79.943767,26.396919,0 -79.949176,26.385260,0 -79.955698,26.374067,0 -79.963282,26.363425,0 -79.971872,26.353416,0 -79.981400,26.344115,0 -79.991796,26.335593,0 -80.002979,26.327914,0 -80.014865,26.321137,0 -80.027363,26.315314,0 -80.040379,26.310488,0 -80.053813,26.306695,0 -80.067565,26.303966,0 -80.081529,26.302320,0 -80.095600,26.301770,0 -80.109671,26.302320,0 -80.123635,26.303966,0 -80.137387,26.306695,0 -80.150821,26.310488,0 -80.163837,26.315314,0 -80.176335,26.321137,0 -80.188221,26.327914,0 -80.199404,26.335593,0 -80.209800,26.344115,0 -80.219328,26.353416,0 -80.227918,26.363425,0 -80.235502,26.374067,0 -80.242024,26.385260,0 -80.247433,26.396919,0 -80.251688,26.408956,0 -80.254756,26.421280,0 -80.256614,26.433796,0 -80.257246,26.446409,0 -80.256649,26.459024,0 -80.254825,26.471544,0 -80.251789,26.483874,0 -80.247563,26.495920,0 -80.242179,26.507591,0 -80.235678,26.518797,0 -80.228108,26.529453,0 -80.219528,26.539477,0 -80.210003,26.548794,0 -80.199604,26.557332,0 -80.188412,26.565026,0 -80.176511,26.571817,0 -80.163993,26.577654,0 -80.150952,26.582491,0 -80.137488,26.586293,0 -80.123704,26.589029,0 -80.109706,26.590679,0 -80.095600,26.591230,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>15-Mile Palm Beach &amp; North Broward Ring (Lake Worth Beach / Parkland / Coral Springs / Pompano)</name>
+      <description>Lion Heart Advertising 15-mile local SEO, AEO, GEO &amp; 24/7 AI Voice service circumference radiating from 2235 Spring Harbor Drive, Delray Beach, FL 33445. Call (732) 757-4841.</description>
+      <Style>
+        <LineStyle><color>ffaa0405</color><width>2.5</width></LineStyle>
+        <PolyStyle><color>1aaa0405</color></PolyStyle>
+      </Style>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-80.095600,26.663595,0 -80.074428,26.662768,0 -80.053417,26.660291,0 -80.032730,26.656184,0 -80.012523,26.650479,0 -79.992952,26.643218,0 -79.974167,26.634459,0 -79.956310,26.624266,0 -79.939518,26.612720,0 -79.923919,26.599907,0 -79.909632,26.585926,0 -79.896765,26.570883,0 -79.885417,26.554894,0 -79.875673,26.538080,0 -79.867606,26.520570,0 -79.861278,26.502497,0 -79.856736,26.484000,0 -79.854014,26.465218,0 -79.853131,26.446295,0 -79.854093,26.427376,0 -79.856892,26.408604,0 -79.861507,26.390121,0 -79.867900,26.372069,0 -79.876023,26.354584,0 -79.885813,26.337799,0 -79.897195,26.321842,0 -79.910082,26.306834,0 -79.924376,26.292889,0 -79.939968,26.280111,0 -79.956739,26.268599,0 -79.974562,26.258439,0 -79.993302,26.249708,0 -80.012817,26.242473,0 -80.032958,26.236788,0 -80.053573,26.232697,0 -80.074507,26.230229,0 -80.095600,26.229405,0 -80.116693,26.230229,0 -80.137627,26.232697,0 -80.158242,26.236788,0 -80.178383,26.242473,0 -80.197898,26.249708,0 -80.216638,26.258439,0 -80.234461,26.268599,0 -80.251232,26.280111,0 -80.266824,26.292889,0 -80.281118,26.306834,0 -80.294005,26.321842,0 -80.305387,26.337799,0 -80.315177,26.354584,0 -80.323300,26.372069,0 -80.329693,26.390121,0 -80.334308,26.408604,0 -80.337107,26.427376,0 -80.338069,26.446295,0 -80.337186,26.465218,0 -80.334464,26.484000,0 -80.329922,26.502497,0 -80.323594,26.520570,0 -80.315527,26.538080,0 -80.305783,26.554894,0 -80.294435,26.570883,0 -80.281568,26.585926,0 -80.267281,26.599907,0 -80.251682,26.612720,0 -80.234890,26.624266,0 -80.217033,26.634459,0 -80.198248,26.643218,0 -80.178677,26.650479,0 -80.158470,26.656184,0 -80.137783,26.660291,0 -80.116772,26.662768,0 -80.095600,26.663595,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    <Placemark>
+      <name>20-Mile Full South Florida Circumference (Wellington / Royal Palm Beach / West Palm Beach)</name>
+      <description>Lion Heart Advertising 20-mile local SEO, AEO, GEO &amp; 24/7 AI Voice service circumference radiating from 2235 Spring Harbor Drive, Delray Beach, FL 33445. Call (732) 757-4841.</description>
+      <Style>
+        <LineStyle><color>ff55360b</color><width>2.5</width></LineStyle>
+        <PolyStyle><color>1a55360b</color></PolyStyle>
+      </Style>
+      <Polygon>
+        <outerBoundaryIs>
+          <LinearRing>
+            <coordinates>-80.095600,26.735960,0 -80.067352,26.734856,0 -80.039321,26.731552,0 -80.011721,26.726073,0 -79.984765,26.718461,0 -79.958658,26.708775,0 -79.933600,26.697089,0 -79.909783,26.683492,0 -79.887390,26.668089,0 -79.866590,26.650997,0 -79.847542,26.632347,0 -79.830391,26.612283,0 -79.815268,26.590957,0 -79.802286,26.568532,0 -79.791543,26.545179,0 -79.783120,26.521078,0 -79.777080,26.496411,0 -79.773468,26.471367,0 -79.772308,26.446136,0 -79.773609,26.420911,0 -79.777358,26.395883,0 -79.783527,26.371243,0 -79.792065,26.347178,0 -79.802908,26.323871,0 -79.815971,26.301498,0 -79.831155,26.280229,0 -79.848342,26.260226,0 -79.867402,26.241640,0 -79.888190,26.224611,0 -79.910547,26.209269,0 -79.934304,26.195730,0 -79.959280,26.184095,0 -79.985287,26.174454,0 -80.012128,26.166879,0 -80.039599,26.161426,0 -80.067493,26.158138,0 -80.095600,26.157040,0 -80.123707,26.158138,0 -80.151601,26.161426,0 -80.179072,26.166879,0 -80.205913,26.174454,0 -80.231920,26.184095,0 -80.256896,26.195730,0 -80.280653,26.209269,0 -80.303010,26.224611,0 -80.323798,26.241640,0 -80.342858,26.260226,0 -80.360045,26.280229,0 -80.375229,26.301498,0 -80.388292,26.323871,0 -80.399135,26.347178,0 -80.407673,26.371243,0 -80.413842,26.395883,0 -80.417591,26.420911,0 -80.418892,26.446136,0 -80.417732,26.471367,0 -80.414120,26.496411,0 -80.408080,26.521078,0 -80.399657,26.545179,0 -80.388914,26.568532,0 -80.375932,26.590957,0 -80.360809,26.612283,0 -80.343658,26.632347,0 -80.324610,26.650997,0 -80.303810,26.668089,0 -80.281417,26.683492,0 -80.257600,26.697089,0 -80.232542,26.708775,0 -80.206435,26.718461,0 -80.179479,26.726073,0 -80.151879,26.731552,0 -80.123848,26.734856,0 -80.095600,26.735960,0</coordinates>
+          </LinearRing>
+        </outerBoundaryIs>
+      </Polygon>
+    </Placemark>
+    </Folder>
+    <Folder>
+      <name>South Florida Service Area Hubs (12 Towns)</name>
+    <Placemark>
+      <name>Lion Heart Advertising — Delray Beach, FL (FL Hub) (33445, 33483, 33444, 33446, 33484)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Delray Beach, FL (FL Hub)</b><br/>Ring: FL Hub (0 Miles) (0.0 mi from FL Hub)<br/>ZIP Codes: 33445, 33483, 33444, 33446, 33484<br/>Key Corridors: 2235 Spring Harbor Drive, Atlantic Avenue & I-95 Corridor<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 Bilingual AI Voice Reception (from $499/mo)<br/>FL Hub: 2235 Spring Harbor Drive, Delray Beach, FL 33445 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/delray-beach-fl]]></description>
+      <Point>
+        <coordinates>-80.095600,26.446500,6.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Highland Beach &amp; Gulf Stream, FL (33487, 33483)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Highland Beach & Gulf Stream, FL</b><br/>Ring: Inner Ring (0–7 Miles) (3.8 mi from FL Hub)<br/>ZIP Codes: 33487, 33483<br/>Key Corridors: South Ocean Boulevard (A1A) & Intracoastal Coastal Corridor<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 Bilingual AI Voice Reception (from $499/mo)<br/>FL Hub: 2235 Spring Harbor Drive, Delray Beach, FL 33445 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/highland-beach-gulf-stream-fl]]></description>
+      <Point>
+        <coordinates>-80.066400,26.399800,4.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — West Delray Beach &amp; Delray Marketplace, FL (33446, 33484)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — West Delray Beach & Delray Marketplace, FL</b><br/>Ring: Inner Ring (0–7 Miles) (4.2 mi from FL Hub)<br/>ZIP Codes: 33446, 33484<br/>Key Corridors: West Atlantic Avenue, Jog Road, Lyons Road & Delray Marketplace<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 Bilingual AI Voice Reception (from $499/mo)<br/>FL Hub: 2235 Spring Harbor Drive, Delray Beach, FL 33445 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/west-delray-kings-point-fl]]></description>
+      <Point>
+        <coordinates>-80.161900,26.461800,6.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Boynton Beach, FL (33435, 33436, 33426, 33437, 33472)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Boynton Beach, FL</b><br/>Ring: Inner Ring (0–7 Miles) (5.8 mi from FL Hub)<br/>ZIP Codes: 33435, 33436, 33426, 33437, 33472<br/>Key Corridors: Boynton Beach Blvd, Congress Ave, Federal Hwy & I-95<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 Bilingual AI Voice Reception (from $499/mo)<br/>FL Hub: 2235 Spring Harbor Drive, Delray Beach, FL 33445 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/boynton-beach-fl]]></description>
+      <Point>
+        <coordinates>-80.066400,26.525400,6.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Boca Raton, FL (33431, 33432, 33433, 33434, 33486, 33487, 33496)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Boca Raton, FL</b><br/>Ring: Inner Ring (0–7 Miles) (6.2 mi from FL Hub)<br/>ZIP Codes: 33431, 33432, 33433, 33434, 33486, 33487, 33496<br/>Key Corridors: Mizner Park, Glades Road, Palmetto Park Road & Town Center<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 Bilingual AI Voice Reception (from $499/mo)<br/>FL Hub: 2235 Spring Harbor Drive, Delray Beach, FL 33445 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/boca-raton-fl]]></description>
+      <Point>
+        <coordinates>-80.128900,26.368300,5.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Ocean Ridge, Lantana &amp; Manalapan, FL (33435, 33462)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Ocean Ridge, Lantana & Manalapan, FL</b><br/>Ring: Inner Ring (0–7 Miles) (9.5 mi from FL Hub)<br/>ZIP Codes: 33435, 33462<br/>Key Corridors: Ocean Blvd (A1A), Lantana Road & Hypoluxo Coastal Corridor<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 Bilingual AI Voice Reception (from $499/mo)<br/>FL Hub: 2235 Spring Harbor Drive, Delray Beach, FL 33445 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/ocean-ridge-briny-breezes-manalapan-fl]]></description>
+      <Point>
+        <coordinates>-80.052000,26.586700,4.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Deerfield Beach &amp; Lighthouse Point, FL (33441, 33442, 33064)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Deerfield Beach & Lighthouse Point, FL</b><br/>Ring: Outer Ring (8–20 Miles) (9.0 mi from FL Hub)<br/>ZIP Codes: 33441, 33442, 33064<br/>Key Corridors: Hillsboro Blvd, Federal Hwy (US-1), Powerline Rd & I-95<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 Bilingual AI Voice Reception (from $499/mo)<br/>FL Hub: 2235 Spring Harbor Drive, Delray Beach, FL 33445 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/deerfield-beach-lighthouse-point-fl]]></description>
+      <Point>
+        <coordinates>-80.099800,26.318400,4.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Lake Worth Beach &amp; Greenacres, FL (33460, 33461, 33463, 33467)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Lake Worth Beach & Greenacres, FL</b><br/>Ring: Outer Ring (8–20 Miles) (12.0 mi from FL Hub)<br/>ZIP Codes: 33460, 33461, 33463, 33467<br/>Key Corridors: Lake Avenue, Lucerne Ave, Jog Road & Lake Worth Road<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 Bilingual AI Voice Reception (from $499/mo)<br/>FL Hub: 2235 Spring Harbor Drive, Delray Beach, FL 33445 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/lake-worth-beach-greenacres-fl]]></description>
+      <Point>
+        <coordinates>-80.057000,26.616800,6.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Parkland &amp; Coral Springs, FL (33067, 33076, 33065, 33071)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Parkland & Coral Springs, FL</b><br/>Ring: Outer Ring (8–20 Miles) (13.5 mi from FL Hub)<br/>ZIP Codes: 33067, 33076, 33065, 33071<br/>Key Corridors: University Drive, Sample Road, Holmberg Rd & Sawgrass Expy<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 Bilingual AI Voice Reception (from $499/mo)<br/>FL Hub: 2235 Spring Harbor Drive, Delray Beach, FL 33445 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/coral-springs-parkland-fl]]></description>
+      <Point>
+        <coordinates>-80.237300,26.310100,4.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Wellington &amp; Royal Palm Beach, FL (33414, 33411, 33449)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Wellington & Royal Palm Beach, FL</b><br/>Ring: Outer Ring (8–20 Miles) (17.5 mi from FL Hub)<br/>ZIP Codes: 33414, 33411, 33449<br/>Key Corridors: Forest Hill Blvd, Southern Blvd, State Road 7 & Equestrian Corridor<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 Bilingual AI Voice Reception (from $499/mo)<br/>FL Hub: 2235 Spring Harbor Drive, Delray Beach, FL 33445 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/wellington-royal-palm-beach-fl]]></description>
+      <Point>
+        <coordinates>-80.241400,26.661800,5.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — Pompano Beach &amp; Coconut Creek, FL (33060, 33062, 33066, 33073)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — Pompano Beach & Coconut Creek, FL</b><br/>Ring: Outer Ring (8–20 Miles) (15.0 mi from FL Hub)<br/>ZIP Codes: 33060, 33062, 33066, 33073<br/>Key Corridors: Atlantic Blvd, Lyons Road, Federal Hwy & Coconut Creek Promenade<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 Bilingual AI Voice Reception (from $499/mo)<br/>FL Hub: 2235 Spring Harbor Drive, Delray Beach, FL 33445 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/pompano-beach-coconut-creek-fl]]></description>
+      <Point>
+        <coordinates>-80.124800,26.237900,4.0</coordinates>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Lion Heart Advertising — West Palm Beach &amp; Palm Beach, FL (33401, 33480, 33405, 33407, 33409)</name>
+      <description><![CDATA[<b>Lion Heart Advertising — West Palm Beach & Palm Beach, FL</b><br/>Ring: Outer Ring (8–20 Miles) (18.5 mi from FL Hub)<br/>ZIP Codes: 33401, 33480, 33405, 33407, 33409<br/>Key Corridors: Clematis Street, Flagler Drive, Worth Avenue & Okeechobee Blvd<br/>Services: Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js Web Development &amp; 24/7 Bilingual AI Voice Reception (from $499/mo)<br/>FL Hub: 2235 Spring Harbor Drive, Delray Beach, FL 33445 | (732) 757-4841<br/>Landing Page: https://lionheartadvertising.com/locations/west-palm-beach-palm-beach-fl]]></description>
+      <Point>
+        <coordinates>-80.053400,26.715300,6.0</coordinates>
+      </Point>
+    </Placemark>
+    </Folder>
+  </Document>
+</kml>
