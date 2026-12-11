@@ -790,7 +790,7 @@
 .lh-nav-dropdown {
   position: absolute;
   top: 100%;
-  right: 0;
+  left: 0;
   min-width: 15.5rem;
   padding-top: 0.4rem;
   z-index: 60;

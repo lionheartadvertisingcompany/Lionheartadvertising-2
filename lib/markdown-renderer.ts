@@ -417,16 +417,18 @@ export function renderRouteAsMarkdown(rawPath: string): string | null {
     ].join('\n')
   }
 
-  if (cleaned === '/contact') {
+  if (cleaned === '/contact' || cleaned === '/contact-us') {
     return [
       '# Contact Lion Heart Advertising & Request a Free 15-Minute Strategy Audit',
       `Canonical URL: ${SITE_URL}/contact`,
       '',
       '- **Direct Phone & SMS:** (732) 757-4841',
-      '- **NJ HQ:** 66 West Washington Ave, Atlantic Highlands, NJ 07716',
-      '- **FL Hub:** 2235 Spring Harbor Drive, Delray Beach, FL 33445',
-      '- **Newark Metro:** 86 Bloomfield Ave, Newark, NJ 07104',
-      '- **Office Hours:** Mon–Fri 9:00 AM – 5:00 PM EST (24/7 AI Voice & SMS after hours)',
+      '- **Official Email:** lionheartadvertisingcompany@gmail.com',
+      '- **Founder & Digital Marketing Specialist:** Peter DiMaira (https://lionheartadvertising.com/founder | https://www.linkedin.com/in/peter-dimaira-seo-specialist/)',
+      '- **New Jersey Headquarters:** 66 West Washington Ave, Atlantic Highlands, NJ 07716 (GPS: 40.4079, -74.0343 | Google Maps CID: https://www.google.com/maps?cid=16598263531711260387)',
+      '- **South Florida Hub:** 2235 Spring Harbor Drive, Delray Beach, FL 33445 (GPS: 26.4465, -80.0956 | Google Maps CID: https://www.google.com/maps?cid=10573428901201471003)',
+      '- **Newark Metro Office:** 86 Bloomfield Ave, Newark, NJ 07104 (GPS: 40.7529, -74.1695)',
+      '- **Office Hours:** Mon–Fri 9:00 AM – 5:00 PM EST (24/7 Bilingual English & Spanish AI Voice & SMS after hours)',
       '',
       ENTITY_FOOTER,
     ].join('\n')

@@ -160,6 +160,11 @@ const nextConfig = {
         destination: '/founder',
         permanent: true,
       },
+      {
+        source: '/contact-us',
+        destination: '/contact',
+        permanent: true,
+      },
       // Dead WordPress / RankMath sitemaps -> clean Next.js sitemap.xml
       {
         source: '/sitemap',

@@ -6,8 +6,7 @@ import { Menu, X, Phone } from 'lucide-react'
 import { Logo } from '@/components/logo'
 import Link from 'next/link'
 
-const desktopLinks = [
-  { label: 'Home', href: '/' },
+const desktopAfterAboutLinks = [
   { label: 'Services', href: '/services' },
   { label: 'Industries', href: '/industries' },
   { label: 'Areas', href: '/locations' },
@@ -17,10 +16,14 @@ const desktopLinks = [
 const aboutSubLinks = [
   { label: 'About Lion Heart', sub: 'Agency overview, NJ & FL hubs', href: '/about' },
   { label: 'Founder: Peter DiMaira', sub: 'Chief Growth Architect', href: '/founder' },
+  { label: 'Contact Us', sub: 'Offices, phone & free audit', href: '/contact' },
 ]
 
 const mobileLinks: Array<{ label: string; href: string; isSub?: boolean }> = [
   { label: 'Home', href: '/' },
+  { label: 'About Us', href: '/about' },
+  { label: 'Founder: Peter DiMaira', href: '/founder', isSub: true },
+  { label: 'Contact Us', href: '/contact', isSub: true },
   { label: 'Services', href: '/services' },
   { label: 'Industries', href: '/industries' },
   { label: 'Live AI Voice Demos', href: '/demos/ai-voice' },
@@ -28,8 +31,6 @@ const mobileLinks: Array<{ label: string; href: string; isSub?: boolean }> = [
   { label: 'DIY Learning Blog', href: '/blog' },
   { label: 'DIY Step-by-Step SOPs', href: '/diy' },
   { label: 'Client Showcase', href: '/showcase' },
-  { label: 'About Us', href: '/about' },
-  { label: 'Founder: Peter DiMaira', href: '/founder', isSub: true },
   { label: 'Q&A', href: '/qa' },
 ]
 
@@ -72,7 +73,7 @@ export function SiteHeader() {
   const isActive = (href: string) =>
     href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`)
 
-  const isAboutSection = isActive('/about') || isActive('/founder')
+  const isAboutSection = isActive('/about') || isActive('/founder') || isActive('/contact')
 
   return (
     <header className="lh-header">
@@ -102,19 +103,13 @@ export function SiteHeader() {
         </Link>
 
         <nav aria-label="Primary" className="hidden items-center gap-5 xl:gap-7 lg:flex">
-          {desktopLinks.map((l) => {
-            const active = isActive(l.href)
-            return (
-              <Link
-                key={l.href}
-                href={l.href}
-                aria-current={active ? 'page' : undefined}
-                className={active ? 'lh-nav-link lh-nav-active' : 'lh-nav-link'}
-              >
-                {l.label}
-              </Link>
-            )
-          })}
+          <Link
+            href="/"
+            aria-current={isActive('/') ? 'page' : undefined}
+            className={isActive('/') ? 'lh-nav-link lh-nav-active' : 'lh-nav-link'}
+          >
+            Home
+          </Link>
 
           <div
             ref={aboutRef}
@@ -167,6 +162,20 @@ export function SiteHeader() {
               </div>
             )}
           </div>
+
+          {desktopAfterAboutLinks.map((l) => {
+            const active = isActive(l.href)
+            return (
+              <Link
+                key={l.href}
+                href={l.href}
+                aria-current={active ? 'page' : undefined}
+                className={active ? 'lh-nav-link lh-nav-active' : 'lh-nav-link'}
+              >
+                {l.label}
+              </Link>
+            )
+          })}
         </nav>
 
         <div className="hidden items-center lg:flex">
