@@ -26,6 +26,21 @@ export function proxy(request: NextRequest) {
     return NextResponse.next()
   }
 
+  // 0. Legacy Google/Bing AJAX crawl fragments (?_escaped_fragment_=/contact, /webdesign, etc.)
+  const escapedFragment = request.nextUrl.searchParams.get('_escaped_fragment_')
+  if (escapedFragment !== null) {
+    const frag = escapedFragment.toLowerCase().replace(/^\/+|\/+$/g, '')
+    let targetPath = pathname === '/' ? '/' : pathname.replace(/\/+$/, '')
+    if (frag === 'contact') targetPath = '/contact'
+    else if (frag === 'webdesign' || frag === 'development') targetPath = '/services/web-development'
+    else if (frag === 'payperclick') targetPath = '/services/digital-marketing'
+    else if (frag === 'strategy') targetPath = '/services/strategy-analytics'
+    const cleanUrl = request.nextUrl.clone()
+    cleanUrl.pathname = targetPath
+    cleanUrl.search = ''
+    return NextResponse.redirect(cleanUrl, 301)
+  }
+
   // 1. Explicit `.md` suffix (e.g. /services/aeo-geo-ai-search.md, /locations/red-bank-nj.md, /index.md)
   if (/\.md$/i.test(pathname)) {
     const requestHeaders = new Headers(request.headers)
