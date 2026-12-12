@@ -1277,7 +1277,9 @@
       "script": "[0-3s] Hook: Stop paying $80/click on Google when the same buyer costs 40% less on Bing.\n[4-18s] 3 reasons Microsoft Advertising crushes in 2026: 1) 30-45% lower CPCs due to lighter advertiser competition.\n[19-42s] 2) Affluent desktop homeowner & corporate Windows audience across Bing, Yahoo & DuckDuckGo; 3) Native LinkedIn job-title & industry targeting + direct Microsoft Copilot & ChatGPT Search synergy.\n[43-55s] CTA: Import your winning Google campaigns cleanly\u2014read the full guide at lionheartadvertising.com.",
       "hook3Sec": "Everyone ignores Bing Ads\u2014which is exactly why smart local businesses are buying high-ticket leads there for 40% less than Google Ads.",
       "charCount": 991,
-      "status": "needs-video-render"
+      "status": "scheduled_zapier",
+      "videoUrl": "https://lionheartadvertising.com/videos/day-09-bing-ads-vs-google-ads-2026.mp4",
+      "thumbnailUrl": "https://lionheartadvertising.com/images/youtube/day-09-bing-ads-vs-google-ads-2026-thumb.jpg"
     },
     {
       "day": 9,
@@ -1419,7 +1421,9 @@
       "script": "[0-3s] Hook: Double leads from your EXISTING traffic.\n[4-18s] 75%+ of local buyers are on mobile. If they see giant slow sliders, hidden phone numbers, and 12-field forms, they bounce back to Google.\n[19-43s] 4 must-haves: 1) Exact service + town headline above the fold, 2) Thumb-zone sticky Click-to-Call + Free Audit dock, 3) Real local work photos + verified reviews + founding year, 4) Sub-2-second mobile load + short 3-field form.\n[44-55s] CTA: Grab the complete mobile UX checklist at lionheartadvertising.com.",
       "hook3Sec": "You don't need double the traffic to double your leads\u2014you just need to fix these 4 mobile mistakes on your landing page.",
       "charCount": 1021,
-      "status": "needs-video-render"
+      "status": "scheduled_zapier",
+      "videoUrl": "https://lionheartadvertising.com/videos/day-10-mobile-landing-page-ux-checklist.mp4",
+      "thumbnailUrl": "https://lionheartadvertising.com/images/youtube/day-10-mobile-landing-page-ux-checklist-thumb.jpg"
     },
     {
       "day": 10,
@@ -1561,7 +1565,9 @@
       "script": "[0-3s] Hook: Stop buying $199 spam backlink packs.\n[4-18s] Link farms leave massive footprints across Ahrefs, Semrush, and Google's SpamBrain\u2014zero real traffic, zero trust, high penalty risk.\n[19-43s] Compare white-hat Digital PR: 5 earned links from local news outlets, industry associations, chambers, and data-backed press coverage boost both Google Map Pack authority AND ChatGPT/Perplexity entity trust permanently.\n[44-55s] CTA: Learn our exact Digital PR framework at lionheartadvertising.com.",
       "hook3Sec": "Buying a $199 pack of 500 'high DA' backlinks is the fastest way to get your business website buried by Google in 2026.",
       "charCount": 980,
-      "status": "needs-video-render"
+      "status": "scheduled_zapier",
+      "videoUrl": "https://lionheartadvertising.com/videos/day-11-digital-pr-vs-spammy-backlinks.mp4",
+      "thumbnailUrl": "https://lionheartadvertising.com/images/youtube/day-11-digital-pr-vs-spammy-backlinks-thumb.jpg"
     },
     {
       "day": 11,
@@ -1703,7 +1709,9 @@
       "script": "[0-3s] Hook: Why awesome local videos stall at 37 views.\n[4-18s] Google and YouTube need structured clues to trigger rich video thumbnails and Key Moments above organic results.\n[19-43s] 5 fixes: 1) Buyer-question title + timestamped chapters, 2) Clean edited captions + on-page transcript, 3) VideoObject JSON-LD schema, 4) Canonical service link + NAP in lines 1-2 of description, 5) Facade lazy-load embed to protect 100/100 Core Web Vitals.\n[44-55s] CTA: Full Video SEO checklist at lionheartadvertising.com.",
       "hook3Sec": "You spent $3,000 filming an awesome business video, uploaded it to YouTube, and it got 37 views\u2014here are the 5 SEO switches you missed.",
       "charCount": 1019,
-      "status": "needs-video-render"
+      "status": "scheduled_zapier",
+      "videoUrl": "https://lionheartadvertising.com/videos/day-12-youtube-video-seo-videoobject-schema.mp4",
+      "thumbnailUrl": "https://lionheartadvertising.com/images/youtube/day-12-youtube-video-seo-videoobject-schema-thumb.jpg"
     },
     {
       "day": 12,
@@ -1845,7 +1853,9 @@
       "script": "[0-3s] Hook: Impressions don't pay payroll.\n[4-18s] Most agencies hide weak ROI behind clicks, bounce rates, and social likes.\n[19-43s] Demand 4 hard KPIs every 30 days: 1) Cost Per Qualified Lead (not raw clicks), 2) Live Call Answer & 60s Rescue Rate, 3) Customer Acquisition Cost (total spend / closed deals), 4) Return on Ad Spend & LTV:CAC.\n[44-55s] CTA: Steal our closed-loop attribution framework at lionheartadvertising.com.",
       "hook3Sec": "If your marketing agency sends you a 20-page PDF about 'impressions' and 'reach' instead of cost per booked job, fire them.",
       "charCount": 995,
-      "status": "needs-video-render"
+      "status": "scheduled_zapier",
+      "videoUrl": "https://lionheartadvertising.com/videos/day-13-cost-per-lead-cac-marketing-metrics.mp4",
+      "thumbnailUrl": "https://lionheartadvertising.com/images/youtube/day-13-cost-per-lead-cac-marketing-metrics-thumb.jpg"
     },
     {
       "day": 13,
@@ -1987,7 +1997,9 @@
       "script": "[0-3s] Hook: Kill the spinning logo intro forever.\n[4-18s] Winning 9:16 commercial ads follow 4 beats: Beat 1 (0-3s)\u2014call out the exact city or painful problem immediately.\n[19-42s] Beat 2 (4-18s)\u2014show real local work or client proof; Beat 3 (19-35s)\u2014handle the #1 price/timeline objection directly; Beat 4 (36-45s)\u2014one crystal-clear CTA with burned-in captions in mobile safe margins.\n[43-55s] CTA: Full script template & multi-format shoot plan at lionheartadvertising.com.",
       "hook3Sec": "If your business video ad starts with a spinning 3D logo animation, 80% of viewers already swiped past before you said word one.",
       "charCount": 1032,
-      "status": "needs-video-render"
+      "status": "scheduled_zapier",
+      "videoUrl": "https://lionheartadvertising.com/videos/day-14-short-form-video-ads-3-second-hook.mp4",
+      "thumbnailUrl": "https://lionheartadvertising.com/images/youtube/day-14-short-form-video-ads-3-second-hook-thumb.jpg"
     },
     {
       "day": 14,
