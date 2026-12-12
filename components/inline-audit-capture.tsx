@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { CALENDAR_BOOKING_URL } from '@/lib/booking'
+import { trackLeadConversion } from '@/lib/analytics'
 
 interface InlineAuditCaptureProps {
   contextLabel: string
@@ -81,6 +82,7 @@ export function InlineAuditCapture({
       if (!res.ok) {
         setErr('Could not submit request. Call (732) 757-4841 directly.')
       } else {
+        trackLeadConversion({ source: sourceTag, plan: defaultPlan, town: defaultTown })
         setDone(true)
       }
     } catch {

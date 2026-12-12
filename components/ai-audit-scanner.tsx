@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import { trackAiAuditScan, trackLeadConversion } from '@/lib/analytics'
 
 type MarketRegion = 'atlantic-highlands-nj' | 'delray-fl' | 'national'
 type SpendTier = 'starter' | 'growth' | 'legacy'
@@ -83,6 +84,12 @@ export function AiAuditScanner() {
       if (!res.ok) {
         setErrorMsg(data.error || 'Could not complete scan. Please try again.')
       } else {
+        trackAiAuditScan({
+          domain: data.domain,
+          region: data.regionLabel,
+          aeoScore: data.aeoScore,
+          schemaScore: data.schemaScore,
+        })
         setResult(data)
       }
     } catch {
@@ -121,6 +128,11 @@ export function AiAuditScanner() {
         }),
       })
       if (res.ok) {
+        trackLeadConversion({
+          source: 'homepage-live-scanner',
+          plan: 'Live AI & AEO Audit Follow-Up',
+          town: result.regionLabel,
+        })
         setLeadSent(true)
       }
     } finally {

@@ -3,6 +3,7 @@ import type { Metadata, Viewport } from 'next'
 import { Plus_Jakarta_Sans, Instrument_Serif, Geist_Mono } from 'next/font/google'
 import { ENTITY_SAME_AS } from '@/lib/social'
 import { FL_GEO_MAP, NJ_GEO_MAP } from '@/lib/geo-maps'
+import { GoogleAnalytics } from '@/components/google-analytics'
 import './globals.css'
 
 const jakarta = Plus_Jakarta_Sans({
@@ -241,6 +242,7 @@ export default function RootLayout({
           Skip to main content
         </a>
         {children}
+        <GoogleAnalytics />
         {process.env.VERCEL === '1' && <Analytics />}
       </body>
     </html>

@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import { useSearchParams } from 'next/navigation'
 import Link from 'next/link'
 import { CALENDAR_BOOKING_URL } from '@/lib/booking'
+import { trackLeadConversion } from '@/lib/analytics'
 
 interface FieldErrors {
   name?: string
@@ -125,6 +126,7 @@ export function ContactForm() {
       if (!res.ok) {
         setErrorMsg(data.error || 'Could not send your request. Please call (732) 757-4841.')
       } else {
+        trackLeadConversion({ source: 'contact-2step', plan, town })
         setSubmitted(true)
       }
     } catch {
