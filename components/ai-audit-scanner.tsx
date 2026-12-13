@@ -333,8 +333,8 @@ export function AiAuditScanner() {
                               f.status === 'pass'
                                 ? 'mr-2 text-emerald-700'
                                 : f.status === 'warning'
-                                  ? 'mr-2 text-[#8c742b]'
-                                  : 'mr-2 text-[#ec7834]'
+                                  ? 'mr-2 text-[#7a631f]'
+                                  : 'mr-2 text-[#c24e10]'
                             }
                           >
                             {f.status === 'pass' ? '✓' : '▲'}

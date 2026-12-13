@@ -1,12 +1,13 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { allIndustries } from '@/lib/industries-data'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { GeoPicture } from '@/components/geo-picture'
+import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
 
 const hero = getHeroImage('hero-industries')
@@ -54,9 +55,10 @@ export default function IndustriesPage() {
         url: pageUrl,
         name: 'AI-Driven SEO, AEO, GEO & 24/7 Voice Automation for Service Industries',
         description:
-          'Autonomous AI backend marketing, 20-mile Local SEO, ChatGPT GEO citations, and 24/7 bilingual AI Voice reception for 23 high-LTV service industries.',
+          'Autonomous AI backend marketing, 25-mile Local SEO, ChatGPT GEO citations, and 24/7 bilingual AI Voice reception for 23 high-LTV service industries.',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        speakable: buildSpeakableSchema(['h1', '.lh-prose p:first-of-type']),
       },
       buildImageObjectSchema('hero-industries', pageUrl),
       {
@@ -131,7 +133,7 @@ export default function IndustriesPage() {
                     </Link>
                     <div className="p-6 pb-0">
                       <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-[0.66rem] font-bold">
-                        <span className="uppercase text-[#8c742b]">{ind.badge}</span>
+                        <span className="uppercase text-[#7a631f]">{ind.badge}</span>
                       </div>
                       <h3 className="mt-2.5 text-xl font-bold leading-snug text-[#071a2f]">
                         <Link href={`/industries/${ind.slug}`} className="hover:text-[#0504aa]">
@@ -149,7 +151,7 @@ export default function IndustriesPage() {
                   <div className="p-6 pt-5">
                     <Link
                       href={`/industries/${ind.slug}`}
-                      className="text-sm font-bold text-[#0504aa] hover:text-[#ec7834]"
+                      className="text-sm font-bold text-[#0504aa] hover:text-[#c24e10]"
                     >
                       {`Explore ${ind.shortName} AI Playbook\u00A0↗`}
                     </Link>
@@ -197,7 +199,7 @@ export default function IndustriesPage() {
                 <strong>The Service-Company ROI Math:</strong> In call-driven service niches, roofing, HVAC, plumbing, restoration, impact glass, dental implants, med-spas, law, marine, and commercial B2B, recovering just <strong>one single job or client per month</strong> that would have bounced off voicemail pays for 3x to 25x the entire $499–$995/mo month-to-month investment.
               </blockquote>
 
-              <h3>Complete Spectrum of Service Businesses Lean by Our AI Backend</h3>
+              <h3>Complete Spectrum of Service Businesses Scaled by Our AI Backend</h3>
               <ul>
                 <li>
                   <strong>Emergency &amp; High-Ticket Home Trades:</strong> Roofing, storm restoration, HVAC, plumbing, drain/septic, electrical, standby generators, solar/battery, water/fire/mold mitigation, impact windows, kitchen/bath remodeling, custom pools, tree care, garage doors, pest control, fencing, junk removal, and moving companies.
@@ -247,11 +249,17 @@ export default function IndustriesPage() {
             },
             {
               href: '/locations',
-              tag: '24 Town Hubs',
-              title: 'Atlantic Highlands, NJ & Delray Beach, FL 20-Mile Circumferences',
+              tag: '32 Town Hubs',
+              title: 'Atlantic Highlands, NJ (25-Mi) & Delray Beach, FL (20-Mi) Circumferences',
               description: 'Pair niche AI backend automation with hyper-local Map Pack dominance across NJ and South FL.',
             },
           ]}
+        />
+
+        <InlineAuditCapture
+          contextLabel="Service Industry"
+          defaultPlan="AI Voice & Map Pack Rescue ($499/mo)"
+          sourceTag="industries-hub"
         />
       </main>
       <SiteFooter />

@@ -6,11 +6,15 @@ import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { allBlogPosts, blogPostsBySlug } from '@/lib/blog-data'
 import { getBlogDiyMeta, getDiyTrack } from '@/lib/blog-diy-meta'
 import { locationsBySlug } from '@/lib/locations-data'
+import { industriesBySlug } from '@/lib/industries-data'
+import { caseStudiesBySlug } from '@/lib/case-studies-data'
 import { diyData } from '@/lib/diy-data'
+import { getBlogEnhancement } from '@/lib/cross-silo-links'
 import { buildArticleAuthorSchema, FOUNDER_PROFILE_CONFIG, PRIMARY_EDITORIAL_AUTHOR } from '@/lib/authors'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { GeoPicture } from '@/components/geo-picture'
+import { InlineAuditCapture } from '@/components/inline-audit-capture'
 
 interface PageProps {
   params: Promise<{ slug: string }>
@@ -47,12 +51,19 @@ export default async function BlogPostPage({ params }: PageProps) {
   const hero = getHeroImage(post.imageKey)
   const diyMeta = getBlogDiyMeta(post.slug)
   const track = getDiyTrack(diyMeta.trackId)
+  const blogEnh = getBlogEnhancement(post.slug, post.serviceSlug)
 
   const relatedPosts = post.relatedBlogSlugs
     .map((s) => blogPostsBySlug[s])
     .filter(Boolean)
   const relatedLocations = post.relatedLocationSlugs
     .map((s) => locationsBySlug[s])
+    .filter(Boolean)
+  const relatedIndustries = blogEnh.industrySlugs
+    .map((s) => industriesBySlug[s])
+    .filter(Boolean)
+  const relatedShowcases = blogEnh.showcaseSlugs
+    .map((s) => caseStudiesBySlug[s])
     .filter(Boolean)
   const relatedDiy = diyData[post.relatedDiySlug]
 
@@ -67,7 +78,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         description: post.metaDesc,
         articleSection: track.title,
         datePublished: post.datePublished,
-        dateModified: '2026-12-09',
+        dateModified: '2026-12-13',
         inLanguage: 'en-US',
         image: { '@id': `${pageUrl}#primaryimage` },
         author: buildArticleAuthorSchema(),
@@ -77,9 +88,10 @@ export default async function BlogPostPage({ params }: PageProps) {
           name: post.serviceLabel,
           url: `${SITE_URL}/services/${post.serviceSlug}`,
         },
-        speakable: buildSpeakableSchema(['h1', 'aside p', '.lh-prose p:first-of-type']),
+        speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose p:first-of-type']),
       },
-      buildImageObjectSchema(post.imageKey, pageUrl),
+      buildImageObjectSchema(post.imageKey, pageUrl, '#primaryimage'),
+      buildImageObjectSchema(blogEnh.midVisualKey, pageUrl, '#editorial-visual-1'),
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -131,6 +143,15 @@ export default async function BlogPostPage({ params }: PageProps) {
               {diyMeta.diyOutcome}
             </p>
 
+            <div className="mt-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-5">
+              <a href="#section-1" className="lh-btn-primary w-full sm:w-auto">
+                Start Reading Step-by-Step ↓
+              </a>
+              <a href="#inline-audit" className="lh-text-link justify-center sm:justify-start">
+                Or Request a Free 15-Min Audit →
+              </a>
+            </div>
+
             <p className="mt-4 border-t border-[#071a2f]/14 pt-3 font-mono text-xs text-[#4a6075]">
               Updated {post.dateDisplay} · By{' '}
               <Link
@@ -148,6 +169,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           <div className="lh-wrap-narrow">
             {/* AEO Direct Answer & DIY Action Box — Immediately Readable */}
             <aside
+              id="direct-answer"
               aria-label="Direct Answer and DIY Summary"
               className="mb-8 border-l-4 border-[#0504aa] bg-[#faf8f4] p-5 sm:p-6"
             >
@@ -202,7 +224,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               </figcaption>
             </figure>
 
-            {/* Long-Form Human-Voiced Guide Body */}
+            {/* Long-Form Human-Voiced Guide Body with Mid-Article Geo-EXIF Break */}
             <article className="lh-prose">
               {post.sections.map((section, sIdx) => (
                 <div key={section.heading}>
@@ -240,6 +262,19 @@ export default async function BlogPostPage({ params }: PageProps) {
                     </div>
                   )}
                   {section.callout && <blockquote>{section.callout}</blockquote>}
+
+                  {sIdx === 1 && (
+                    <figure className="my-8 overflow-hidden rounded-md border border-[#071a2f]/15 bg-[#faf8f4]">
+                      <GeoPicture
+                        imageKey={blogEnh.midVisualKey}
+                        sizes="(max-width: 768px) 100vw, 768px"
+                        className="aspect-[16/9] w-full object-cover"
+                      />
+                      <figcaption className="border-t border-[#071a2f]/10 px-4 py-2.5 font-mono text-xs text-[#33485c]">
+                        {blogEnh.midVisualCaption}
+                      </figcaption>
+                    </figure>
+                  )}
                 </div>
               ))}
             </article>
@@ -294,10 +329,13 @@ export default async function BlogPostPage({ params }: PageProps) {
                 <Link href="/about" className="lh-text-link text-sm">
                   About Lion Heart Advertising →
                 </Link>
+                <Link href="/qa" className="lh-text-link text-sm">
+                  Read Agency Q&amp;A →
+                </Link>
               </div>
             </aside>
 
-            {/* Two Honest Paths Next: Keep DIYing vs. Done-For-You */}
+            {/* Two Honest Paths Next + Cross-Silo Links */}
             <div className="mt-10 border-y-2 border-[#071a2f] bg-[#faf8f4] p-6 sm:p-8">
               <p className="lh-eyebrow">YOUR NEXT STEP · CHOOSE WHAT FITS YOUR SCHEDULE</p>
               <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-[#071a2f]">
@@ -342,18 +380,30 @@ export default async function BlogPostPage({ params }: PageProps) {
                 </div>
               </div>
 
-              {relatedLocations.length > 0 && (
-                <div className="mt-6 border-t border-[#071a2f]/14 pt-5">
-                  <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#33485c]">
-                    Local Market Guides Referenced:
-                  </p>
-                  <div className="mt-2.5 flex flex-wrap gap-2">
+              {(relatedShowcases.length > 0 || relatedIndustries.length > 0 || relatedLocations.length > 0) && (
+                <div className="mt-6 space-y-4 border-t border-[#071a2f]/14 pt-5">
+                  {relatedShowcases.length > 0 && (
+                    <div>
+                      <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#7a631f]">
+                        Verified Client Proof Using This Playbook:
+                      </p>
+                      <div className="mt-2 flex flex-wrap gap-2">
+                        {relatedShowcases.map((cs) => (
+                          <Link key={cs.slug} href={`/showcase/${cs.slug}`} className="lh-pill">
+                            {cs.clientName}: {cs.headlineMetric} →
+                          </Link>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+                  <div className="flex flex-wrap gap-2">
+                    {relatedIndustries.map((ind) => (
+                      <Link key={ind.slug} href={`/industries/${ind.slug}`} className="lh-pill">
+                        {ind.shortName}
+                      </Link>
+                    ))}
                     {relatedLocations.map((loc) => (
-                      <Link
-                        key={loc.slug}
-                        href={`/locations/${loc.slug}`}
-                        className="lh-pill"
-                      >
+                      <Link key={loc.slug} href={`/locations/${loc.slug}`} className="lh-pill">
                         {loc.name} ({loc.zipCodes[0]})
                       </Link>
                     ))}
@@ -378,7 +428,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           </div>
         </section>
 
-        {/* Clean Hairline Related Reading List (No Stock-Photo Card Wall) */}
+        {/* Clean Hairline Related Reading List */}
         {relatedPosts.length > 0 && (
           <section className="lh-section-tint">
             <div className="lh-wrap-narrow">
@@ -388,7 +438,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                   <h2 className="lh-h2">Recommended Next Reading</h2>
                 </div>
                 <Link href="/blog" className="lh-text-link">
-                  Browse All 20 DIY Guides →
+                  Browse All 23 DIY Guides →
                 </Link>
               </div>
 
@@ -417,31 +467,15 @@ export default async function BlogPostPage({ params }: PageProps) {
           </section>
         )}
 
-        {/* Calm Single-CTA Conversion Footer */}
-        <section className="lh-section-navy">
-          <div className="lh-wrap-narrow">
-            <p className="lh-eyebrow-gold">
-              ATLANTIC HIGHLANDS, NJ · DELRAY BEACH, FL · MONTH-TO-MONTH
-            </p>
-            <h2 className="lh-h2-light">
-              Want Us to Audit Your Site &amp; Show What to Fix First?
-            </h2>
-            <p className="mt-3 text-base leading-relaxed text-white/85">
-              Book a free 15-minute live walkthrough, whether you end up fixing it in-house or having our team deploy it from $499/month.
-            </p>
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-6">
-              <Link href="/contact" className="lh-btn-primary w-full sm:w-auto">
-                Book Free 15-Min Walkthrough →
-              </Link>
-              <a
-                href="tel:7327574841"
-                className="lh-text-link-light justify-center sm:justify-start"
-              >
-                Or call (732) 757-4841
-              </a>
-            </div>
-          </div>
-        </section>
+        {/* Below-the-Fold 2-Step Contextual Lead Capture */}
+        <InlineAuditCapture
+          contextLabel={track.shortLabel}
+          defaultPlan="Free 15-Minute Strategy Audit"
+          sourceTag={`blog-${post.slug}`}
+          heading="Want Us to Audit Your Site &amp; Show What to Fix First?"
+          subcopy="Whether you apply this DIY guide in-house or have our Atlantic Highlands & Delray Beach engineers deploy it from $499/mo, start with a free 15-minute live audit."
+          ctaLabel="Get My Free Site Audit →"
+        />
       </main>
       <SiteFooter />
     </>

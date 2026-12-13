@@ -9,6 +9,7 @@ import { AiAuditScanner } from '@/components/ai-audit-scanner'
 import { CompetitorIntel } from '@/components/competitor-intel'
 import { Shift } from '@/components/shift'
 import { Engine } from '@/components/engine'
+import { HomePortfolioStrip } from '@/components/home-portfolio-strip'
 import { Economics } from '@/components/economics'
 import { Process } from '@/components/process'
 import { HumanTouch } from '@/components/human-touch'
@@ -73,6 +74,7 @@ export default function Page() {
         <CompetitorIntel />
         <Shift />
         <Engine />
+        <HomePortfolioStrip />
         <Economics />
         <Process />
         <HumanTouch />

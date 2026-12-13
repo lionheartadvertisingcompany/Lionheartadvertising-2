@@ -608,7 +608,7 @@ export function AiVoiceDemoPlayer() {
                     <span
                       className={
                         'font-mono text-[0.68rem] font-bold uppercase tracking-wider ' +
-                        (turn.speaker === 'ai' ? 'text-[#0504aa]' : 'text-[#8c742b]')
+                        (turn.speaker === 'ai' ? 'text-[#0504aa]' : 'text-[#7a631f]')
                       }
                     >
                       {turn.label}
@@ -659,7 +659,7 @@ export function AiVoiceDemoPlayer() {
           </div>
 
           <div className="rounded-xl border border-[#0504aa]/20 bg-white p-5">
-            <p className="font-mono text-[0.7rem] font-bold uppercase tracking-wider text-[#8c742b]">
+            <p className="font-mono text-[0.7rem] font-bold uppercase tracking-wider text-[#7a631f]">
               DEPLOY ON YOUR NUMBER IN 5 DAYS
             </p>
             <p className="mt-1.5 text-sm leading-relaxed text-[#3f5368]">

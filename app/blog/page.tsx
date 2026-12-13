@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { allBlogPosts } from '@/lib/blog-data'
 import { getBlogDiyMeta } from '@/lib/blog-diy-meta'
@@ -77,6 +77,7 @@ export default function BlogIndexPage() {
         isPartOf: { '@id': `${SITE_URL}/#website` },
         publisher: { '@id': `${SITE_URL}/#agency` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        speakable: buildSpeakableSchema(['h1', '.lh-prose p:first-of-type']),
         blogPost: allBlogPosts.slice(0, 6).map((p) => ({
           '@type': 'BlogPosting',
           headline: p.title,
@@ -132,7 +133,7 @@ export default function BlogIndexPage() {
 
             <div className="mt-6 grid grid-cols-1 gap-4 border-t border-[#071a2f]/18 pt-5 sm:grid-cols-3 sm:gap-6">
               <div>
-                <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#ec7834]">
+                <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#c24e10]">
                   Step 01 · Diagnose Free
                 </p>
                 <p className="mt-1 text-sm text-[#263b50]">
@@ -183,7 +184,7 @@ export default function BlogIndexPage() {
               </p>
               <h3>DIY vs. Done-For-You: How to Decide What Fits Your Schedule</h3>
               <p>
-                If you have a few hours each week and enjoy owning every detail, use these twenty guides and nine checklists 100% free. If your calendar is already packed running crews, seeing patients, or quoting jobs, and you want the technical SEO, AEO/GEO schema, fast Next.js website, and <Link href="/services/ai-voice-receptionist">24/7 bilingual AI Voice Receptionist</Link> built and automated for you month-to-month, reach out whenever you&apos;re ready.
+                If you have a few hours each week and enjoy owning every detail, use these twenty-three guides and nine checklists 100% free. If your calendar is already packed running crews, seeing patients, or quoting jobs, and you want the technical SEO, AEO/GEO schema, fast Next.js website, and <Link href="/services/ai-voice-receptionist">24/7 bilingual AI Voice Receptionist</Link> built and automated for you month-to-month, reach out whenever you&apos;re ready.
               </p>
             </article>
 

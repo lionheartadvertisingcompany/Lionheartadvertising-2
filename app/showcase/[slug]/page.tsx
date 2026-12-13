@@ -43,7 +43,12 @@ export default async function CaseStudyDetailPage({ params }: PageProps) {
   if (!study) notFound()
 
   const pageUrl = `${SITE_URL}/showcase/${study.slug}`
-  const otherStudies = allCaseStudies.filter((c) => c.slug !== study.slug).slice(0, 3)
+  const curIdx = allCaseStudies.findIndex((c) => c.slug === study.slug)
+  const rotated = [
+    ...allCaseStudies.slice(curIdx + 1),
+    ...allCaseStudies.slice(0, curIdx),
+  ]
+  const otherStudies = rotated.slice(0, 3)
   const relatedServices = study.relatedServiceSlugs
     .map((s) => servicesData[s])
     .filter(Boolean)

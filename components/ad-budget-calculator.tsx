@@ -172,20 +172,20 @@ export function AdBudgetCalculator() {
             Est. Monthly Leads
           </p>
           <p className="mt-1 text-2xl font-extrabold text-[#0504aa]">{estLeads}</p>
-          <p className="mt-0.5 font-mono text-[0.65rem] text-[#8c742b]">~${estCpl} CPL</p>
+          <p className="mt-0.5 font-mono text-[0.65rem] text-[#7a631f]">~${estCpl} CPL</p>
         </div>
         <div className="rounded-2xl border border-[#071a2f]/10 bg-[#f6f7f9] p-4 text-center">
           <p className="font-mono text-[0.65rem] font-bold uppercase tracking-wider text-[#3f5368]">
             Est. Booked Jobs
           </p>
           <p className="mt-1 text-2xl font-extrabold text-[#071a2f]">{estJobs}</p>
-          <p className="mt-0.5 font-mono text-[0.65rem] text-[#8c742b]">~${estCac} CAC</p>
+          <p className="mt-0.5 font-mono text-[0.65rem] text-[#7a631f]">~${estCac} CAC</p>
         </div>
         <div className="rounded-2xl border border-[#ec7834]/30 bg-[#ec7834]/10 p-4 text-center">
           <p className="font-mono text-[0.65rem] font-bold uppercase tracking-wider text-[#071a2f]">
             Projected Revenue
           </p>
-          <p className="mt-1 text-2xl font-extrabold text-[#d4621f]">
+          <p className="mt-1 text-2xl font-extrabold text-[#c24e10]">
             ${estRevenue.toLocaleString()}
           </p>
           <p className="mt-0.5 font-mono text-[0.65rem] text-[#071a2f]">/month est.</p>
@@ -207,7 +207,7 @@ export function AdBudgetCalculator() {
         </p>
         <Link
           href="/contact"
-          className="shrink-0 rounded-full bg-[#ec7834] px-5 py-2.5 text-xs font-bold text-white shadow hover:bg-[#d4621f]"
+          className="shrink-0 rounded-full bg-[#c24e10] px-5 py-2.5 text-xs font-bold text-white shadow hover:bg-[#a8410b]"
         >
           Get Custom Media Plan ↗
         </Link>

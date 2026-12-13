@@ -143,7 +143,7 @@ export function BlogDirectory({ posts, diySopsBySlug }: BlogDirectoryProps) {
                   className="group flex min-h-12 flex-col justify-between gap-1.5 py-3.5 sm:flex-row sm:items-baseline sm:gap-6"
                 >
                   <div className="flex items-baseline gap-3">
-                    <span className="font-mono text-xs font-bold text-[#ec7834]">
+                    <span className="font-mono text-xs font-bold text-[#c24e10]">
                       0{idx + 1}
                     </span>
                     <span className="text-base font-extrabold text-[#071a2f] group-hover:text-[#0504aa]">
@@ -177,7 +177,7 @@ export function BlogDirectory({ posts, diySopsBySlug }: BlogDirectoryProps) {
             }}
             className="lh-btn-outline mt-5"
           >
-            Show All 20 DIY Guides
+            Show All 23 DIY Guides
           </button>
         </div>
       )}
@@ -220,7 +220,7 @@ export function BlogDirectory({ posts, diySopsBySlug }: BlogDirectoryProps) {
                           {post.diyTime} · {post.readingTime}
                         </span>
                         {post.startHere && (
-                          <span className="font-bold uppercase tracking-wider text-[#ec7834]">
+                          <span className="font-bold uppercase tracking-wider text-[#c24e10]">
                             ★ Recommended First Step
                           </span>
                         )}
@@ -273,7 +273,7 @@ export function BlogDirectory({ posts, diySopsBySlug }: BlogDirectoryProps) {
                     <Link
                       key={sop.slug}
                       href={`/diy/${sop.slug}`}
-                      className="inline-flex min-h-11 items-center text-sm font-bold text-[#0504aa] underline decoration-[#8c742b]/60 underline-offset-4 hover:text-[#ec7834]"
+                      className="inline-flex min-h-11 items-center text-sm font-bold text-[#0504aa] underline decoration-[#8c742b]/60 underline-offset-4 hover:text-[#c24e10]"
                     >
                       {sop.h1} →
                     </Link>

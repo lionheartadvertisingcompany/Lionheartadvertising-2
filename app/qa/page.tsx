@@ -158,7 +158,7 @@ export default function QaPage() {
                 <details key={faq.question} className="lh-faq" open={idx < 3}>
                   <summary>
                     <span>
-                      <span className="mb-1 block font-mono text-[0.65rem] font-bold uppercase tracking-wider text-[#8c742b]">
+                      <span className="mb-1 block font-mono text-[0.65rem] font-bold uppercase tracking-wider text-[#7a631f]">
                         {faq.category}
                       </span>
                       {faq.question}

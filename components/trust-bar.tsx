@@ -22,7 +22,7 @@ export function TrustBar() {
             {engines.map((engine, idx) => (
               <span key={engine} className="inline-flex items-center gap-2 whitespace-nowrap">
                 {idx > 0 && (
-                  <span aria-hidden="true" className="text-[#8c742b]">
+                  <span aria-hidden="true" className="text-[#7a631f]">
                     ·
                   </span>
                 )}

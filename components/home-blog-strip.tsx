@@ -48,7 +48,7 @@ export function HomeBlogStrip() {
                   className="group grid min-h-12 grid-cols-1 gap-2 py-5 transition-colors hover:bg-[#faf8f4] sm:px-3 lg:grid-cols-12 lg:items-baseline lg:gap-6"
                 >
                   <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-xs lg:col-span-3">
-                    <span className="font-bold text-[#ec7834]">
+                    <span className="font-bold text-[#c24e10]">
                       {String(idx + 1).padStart(2, '0')}
                     </span>
                     <span className="font-bold uppercase tracking-wider text-[#7a631f]">
@@ -66,7 +66,7 @@ export function HomeBlogStrip() {
                     </p>
                   </div>
 
-                  <div className="pt-1 font-mono text-xs font-bold uppercase tracking-wider text-[#0504aa] group-hover:text-[#ec7834] lg:col-span-2 lg:pt-0 lg:text-right">
+                  <div className="pt-1 font-mono text-xs font-bold uppercase tracking-wider text-[#0504aa] group-hover:text-[#c24e10] lg:col-span-2 lg:pt-0 lg:text-right">
                     Read Guide →
                   </div>
                 </Link>

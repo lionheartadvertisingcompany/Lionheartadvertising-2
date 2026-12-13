@@ -11,6 +11,7 @@ import {
   type GeoLocationData,
 } from '@/lib/locations-data'
 import { InterlinkMesh } from '@/components/interlink-mesh'
+import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { GeoPicture } from '@/components/geo-picture'
 import { GeoServiceMapEmbed } from '@/components/geo-service-map-embed'
 import { FL_GEO_MAP, NJ_GEO_MAP } from '@/lib/geo-maps'
@@ -98,7 +99,7 @@ function LocationCard({ loc, accent }: { loc: GeoLocationData; accent: 'blue' | 
   const badgeClass =
     accent === 'blue'
       ? 'rounded-full bg-[#0504aa]/10 px-2.5 py-0.5 text-[#0504aa]'
-      : 'rounded-full bg-[#ec7834]/12 px-2.5 py-0.5 text-[#d4621f]'
+      : 'rounded-full bg-[#ec7834]/12 px-2.5 py-0.5 text-[#c24e10]'
 
   return (
     <article className="lh-card lh-card-hover flex flex-col justify-between overflow-hidden">
@@ -112,7 +113,7 @@ function LocationCard({ loc, accent }: { loc: GeoLocationData; accent: 'blue' | 
         </Link>
         <div className="p-6 pb-0">
           <div className="flex items-center justify-between gap-2 font-mono text-[0.68rem] font-bold">
-            <span className="uppercase text-[#8c742b]">{loc.distanceFromHQ}</span>
+            <span className="uppercase text-[#7a631f]">{loc.distanceFromHQ}</span>
             <span className={badgeClass}>{loc.zipCodes.slice(0, 2).join(', ')}</span>
           </div>
           <h3 className="mt-3 text-xl font-bold text-[#071a2f]">
@@ -124,7 +125,7 @@ function LocationCard({ loc, accent }: { loc: GeoLocationData; accent: 'blue' | 
         </div>
       </div>
       <div className="p-6 pt-5">
-        <Link href={`/locations/${loc.slug}`} className="text-sm font-bold text-[#0504aa] hover:text-[#ec7834]">
+        <Link href={`/locations/${loc.slug}`} className="text-sm font-bold text-[#0504aa] hover:text-[#c24e10]">
           {`View ${loc.shortName} SEO & AI Guide\u00A0↗`}
         </Link>
       </div>
@@ -425,6 +426,14 @@ export default function LocationsPage() {
               description: 'Become the #1 named recommendation when NJ & South Florida buyers prompt AI.',
             },
           ]}
+        />
+        <InlineAuditCapture
+          contextLabel="Local Market"
+          defaultPlan="Autonomous SEO + AEO + GEO ($995/mo)"
+          sourceTag="locations-hub"
+          heading="Check Your Local Map Pack & AI Visibility Across NJ or South FL"
+          subcopy="Enter your website below. We will map your exact local rank grid and missed-call leaks across your surrounding 25-mile service radius."
+          ctaLabel="Get My Free Local Rank Audit →"
         />
       </main>
       <SiteFooter />

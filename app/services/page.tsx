@@ -6,6 +6,7 @@ import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { GeoPicture } from '@/components/geo-picture'
+import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
 
 const hero = getHeroImage('hero-services')
@@ -32,7 +33,7 @@ const servicesFaqs = [
       'Because automating routine technical SEO, schema, llms.txt, and 24/7 call capture removes bloated manual labor overhead. We launch fast, show you exact calls and rankings every thirty days, and let real return on investment earn your renewal.',
   },
   {
-    question: 'Do all sixteen service channels connect cleanly inside one attribution system?',
+    question: 'Do all twenty service channels connect cleanly inside one attribution system?',
     answer:
       'Yes. Rather than juggling four disconnected vendors who blame one another, every Lion Heart channel shares one GA4, Search Console, Bing Webmaster, and call-tracking layer tied directly to Cost Per Lead and closed revenue.',
   },
@@ -84,11 +85,16 @@ export default function ServicesPage() {
             { label: 'Home', href: '/' },
             { label: 'Services' },
           ]}
-          eyebrow="16 UNIFIED GROWTH CHANNELS // ZERO LOCK-IN"
+          eyebrow="20 UNIFIED GROWTH CHANNELS // ZERO LOCK-IN"
           title="AI-First Marketing, Search & Conversion Services"
           lead="Stop paying four fragmented vendors to work against each other. Every service below plugs into one ROI-accountable ecosystem built in Atlantic Highlands, NJ and Delray Beach, FL, starting at $499 to $995/month."
-          primaryCta={{ label: 'Run Free Live AI Audit ↗', href: '/#ai-audit' }}
+          primaryCta={{ label: 'Get My Free Service Audit ↓', href: '#inline-audit' }}
           secondaryCta={{ label: 'Test Live AI Voice Demos', href: '/demos/ai-voice' }}
+          quickProof={[
+            { value: '20 Channels', label: 'SEO, AEO, GEO, Next.js & AI Voice' },
+            { value: 'From $499/mo', label: 'Month-to-month · Zero lock-in' },
+            { value: '100% Owned', label: 'Your domain, code & CRM data' },
+          ]}
         />
 
         <section className="lh-section-tint">
@@ -244,6 +250,11 @@ export default function ServicesPage() {
               description: 'Compare Local SEO, Google/Bing Ads, AEO/GEO, and outbound pipelines side by side.',
             },
           ]}
+        />
+        <InlineAuditCapture
+          contextLabel="Growth Stack"
+          defaultPlan="Autonomous SEO + AEO + GEO ($995/mo)"
+          sourceTag="services-hub"
         />
       </main>
       <SiteFooter />

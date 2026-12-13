@@ -240,7 +240,7 @@ export function AiVoiceSimulator() {
                     ? 'text-[#7ec3f5]'
                     : step.speaker === 'system'
                       ? 'text-[#dd9933]'
-                      : 'text-[#ec7834]'
+                      : 'text-[#c24e10]'
                 }
               >
                 {step.speaker === 'ai'

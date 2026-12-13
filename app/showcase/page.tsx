@@ -5,6 +5,7 @@ import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { ShowcaseGrid, type ShowcaseCase } from '@/components/showcase-grid'
+import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
 
 const hero = getHeroImage('hero-showcase')
@@ -280,8 +281,13 @@ export default function ShowcasePage() {
           eyebrow="VERIFIED CLIENT PORTFOLIO // NEW JERSEY & FLORIDA"
           title="Real Turnarounds, Lower CPA & Measurable ROI"
           lead="Vanity impression decks don’t pay payroll. Filter verified client engagements by channel: plus inspect our live 100/100 SEO, AEO, GEO & Next.js technical benchmarks."
-          primaryCta={{ label: 'Run Your Own Live AI Audit ↗', href: '/#ai-audit' }}
+          primaryCta={{ label: 'Get My Free Portfolio Audit ↓', href: '#inline-audit' }}
           secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
+          quickProof={[
+            { value: '13 Verified Builds', label: 'NJ, FL & nationwide proof' },
+            { value: '93-96 PSI', label: 'Verified mobile/desktop builds' },
+            { value: '100% Owned', label: 'Zero lock-in · Zero fake claims' },
+          ]}
         />
 
         <section className="lh-section-tint">
@@ -402,6 +408,14 @@ export default function ShowcasePage() {
               description: 'Why Bing + Google paid search lowered CPCs for regional retail and B2B clients.',
             },
           ]}
+        />
+        <InlineAuditCapture
+          contextLabel="Portfolio Strategy"
+          defaultPlan="Free 15-Minute Strategy Audit"
+          sourceTag="showcase-hub"
+          heading="Want Results Like These Built Under Your Own Brand?"
+          subcopy="Enter your site below. We will walk you through your speed, local search, AI visibility, and lead-capture gaps in 15 plain-English minutes."
+          ctaLabel="Get My Free Site Audit →"
         />
       </main>
       <SiteFooter />

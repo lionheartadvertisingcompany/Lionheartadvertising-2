@@ -48,7 +48,7 @@ export function Engine() {
               className="grid grid-cols-1 gap-3 border-b border-[#071a2f]/14 py-6 lg:grid-cols-12 lg:items-baseline lg:gap-8"
             >
               <div className="flex items-baseline gap-3 lg:col-span-2">
-                <span className="font-mono text-sm font-bold text-[#ec7834]">{pillar.num}</span>
+                <span className="font-mono text-sm font-bold text-[#c24e10]">{pillar.num}</span>
                 <span className="font-mono text-xs font-bold uppercase tracking-widest text-[#7a631f]">
                   {pillar.code}
                 </span>

@@ -29,7 +29,7 @@ export function DiyChecklist({ items }: ChecklistProps) {
         </div>
         <div className="h-2.5 w-full overflow-hidden rounded-full bg-[#eef2f7]">
           <div
-            className="h-full bg-[#ec7834] transition-all duration-300"
+            className="h-full bg-[#c24e10] transition-all duration-300"
             style={{ width: `${progressPercent}%` }}
           />
         </div>

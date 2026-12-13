@@ -41,7 +41,7 @@ export function InterlinkMesh({
               className="lh-card lh-card-hover flex flex-col justify-between p-6"
             >
               <div>
-                <span className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#8c742b]">
+                <span className="font-mono text-[0.68rem] font-bold uppercase tracking-wider text-[#7a631f]">
                   {item.tag}
                 </span>
                 <h3 className="mt-2 text-lg font-bold leading-snug text-[#071a2f]">

@@ -1,10 +1,11 @@
 import Link from 'next/link'
-import { buildPageMetadata, SITE_URL } from '@/lib/seo'
+import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage, type ImageManifestKey } from '@/lib/hero-images'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { GeoPicture } from '@/components/geo-picture'
+import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
 
 const hero = getHeroImage('hero-diy')
@@ -97,6 +98,7 @@ export default function DiyPage() {
         name: 'DIY Marketing & SEO Outsourcing Guides',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        speakable: buildSpeakableSchema(['h1', '.lh-prose p:first-of-type']),
       },
       buildImageObjectSchema('hero-diy', pageUrl),
       {
@@ -170,9 +172,9 @@ export default function DiyPage() {
                         <li key={g.slug}>
                           <Link
                             href={`/diy/${g.slug}`}
-                            className="inline-flex items-start gap-2 text-sm font-bold text-[#0504aa] hover:text-[#ec7834]"
+                            className="inline-flex items-start gap-2 text-sm font-bold text-[#0504aa] hover:text-[#c24e10]"
                           >
-                            <span aria-hidden="true" className="text-[#ec7834]">→</span>
+                            <span aria-hidden="true" className="text-[#c24e10]">→</span>
                             <span>{g.label}</span>
                           </Link>
                         </li>
@@ -197,18 +199,24 @@ export default function DiyPage() {
                 <Link href="/locations/keyport-aberdeen-matawan-nj">Keyport</Link>, and Delray Beach knows the routine by heart. Your phone rings twice a day promising exclusive local leads if you press 1, or a slick sales rep pitches a 12-month agency retainer while quietly outsourcing your work for pennies and pocketing a 1,500% margin.
               </p>
               <p>
-                We published these nine complete blueprints so you always hold use. Handle one-off cleanup projects, claiming Google Maps, scrubbing Spam Likely caller flags, compressing slow photos, or formatting an AP press release, directly in-house or through vetted specialists with zero long-term contracts.
+                We published these nine complete blueprints so you always hold full control. Handle one-off cleanup projects, claiming Google Maps, scrubbing Spam Likely caller flags, compressing slow photos, or formatting an AP press release, directly in-house or through vetted specialists with zero long-term contracts.
               </p>
               <blockquote>
                 <strong>What You Should Never Outsource Cheaply:</strong> Tactical gigs like image compression or citation cleanup work great on freelance marketplaces. Three core revenue pillars still deserve senior accountability: your brand positioning, your Core Web Vitals &amp; AEO/GEO website architecture, and your live 24/7 inbound call answering.
               </blockquote>
-              <h3>Our 4-Part Freelancer Vetting Standard (Use Before Paying Anyone)</h3>
+              <h3>What Is Our 4-Part Freelancer Vetting Standard Before Paying Anyone?</h3>
               <p>
-                Before hiring any marketplace specialist for local citations, image compression, Twilio setup, or AP press release distribution, enforce four non-negotiable standards: (1) inspect at least 12 months of verified reviews specifically in that exact task rather than broad "do-everything" gig bundles; (2) insist all work be applied inside Google, Twilio, DNS, and directory accounts registered under your company email; (3) attach our exact QA checklist inside the order brief so expectations are black-and-white before payment clears; and (4) capture baseline metrics (speed, Map Pack grid, caller ID status) before edits begin so you can prove true return on investment thirty days later.
+                Before hiring any marketplace specialist for local citations, image compression, Twilio setup, or AP press release distribution, enforce four non-negotiable standards: (1) inspect at least 12 months of verified reviews specifically in that exact task rather than broad &ldquo;do-everything&rdquo; gig bundles; (2) insist all work be applied inside Google, Twilio, DNS, and directory accounts registered under your company email; (3) attach our exact QA checklist inside the order brief so expectations are black-and-white before payment clears; and (4) capture baseline metrics (speed, Map Pack grid, caller ID status) before edits begin so you can prove true return on investment thirty days later.
+              </p>
+              <h3>How Should You Sequence These Nine Blueprints Over Your First Month?</h3>
+              <p>
+                Start Week 1 by claiming and verifying your Google Business Profile and scrubbing any Spam Likely carrier flags on your main business line so existing callers actually pick up. In Week 2, run on-page heading, canonical, and schema cleanup alongside 3-tier WebP image compression and EXIF geo-tagging so your pages clear Semrush, Ahrefs, and Google Search Console Core Web Vitals cleanly. In Weeks 3 and 4, map high-intent commercial and long-tail keywords, clean Tier-1 local citations (Bing Places, Apple Business Connect, Yelp, BBB), and launch Google Guaranteed Local Services Ads or an AP-style local announcement. Want straight answers on what to DIY versus automate? Browse our{' '}
+                <Link href="/qa">Q&amp;A Help Center</Link> or inspect live builds in our{' '}
+                <Link href="/showcase">Verified Client Portfolio</Link>.
               </p>
               <h3>Ready to Hand Off Ongoing Technical Execution Without Retainer Bloat?</h3>
               <p>
-                Whenever managing freelancers starts eating into your evenings, our done-for-you ecosystem takes over smoothly month-to-month: <Link href="/services/ai-voice-receptionist">$499/mo for 24/7 Bilingual AI Voice, 60-Second SMS Rescue &amp; Google Map Pack Dominance</Link>, or <Link href="/services/aeo-geo-ai-search">$995/mo for the full 100/100 Core Web Vitals Next.js + SEO + AEO + GEO Engine</Link>. Call our Atlantic Highlands headquarters at <a href="tel:7327574841">(732) 757-4841</a> anytime: whether you stay 100% DIY or transition to our autonomous stack, you always retain spotless account ownership, clean Search Console and Bing Webmaster records, and total use over every vendor you ever hire.
+                Whenever managing freelancers starts eating into your evenings, our done-for-you ecosystem takes over cleanly month-to-month: <Link href="/services/ai-voice-receptionist">$499/mo for 24/7 Bilingual AI Voice, 60-Second SMS Rescue &amp; Google Map Pack Dominance</Link>, or <Link href="/services/aeo-geo-ai-search">$995/mo for the full 100/100 Core Web Vitals Next.js + SEO + AEO + GEO Engine</Link>. Call our Atlantic Highlands headquarters at <a href="tel:7327574841">(732) 757-4841</a> anytime: whether you stay 100% DIY or transition to our autonomous stack, you always retain spotless account ownership, clean Search Console and Bing Webmaster records, and total control over every vendor you ever hire.
               </p>
             </article>
 
@@ -250,6 +258,14 @@ export default function DiyPage() {
               description: 'Why lean semantic HTML5 beats page builders across Semrush, Ahrefs, and Google.',
             },
           ]}
+        />
+        <InlineAuditCapture
+          contextLabel="DIY Blueprint"
+          defaultPlan="Free 15-Minute Strategy Audit"
+          sourceTag="diy-hub"
+          heading="Want Us to Audit Your Site Before You Start DIYing?"
+          subcopy="Enter your URL below. We will point out which of these 9 fixes will move your rankings and phone calls fastest."
+          ctaLabel="Get My Free Priority Checklist →"
         />
       </main>
       <SiteFooter />

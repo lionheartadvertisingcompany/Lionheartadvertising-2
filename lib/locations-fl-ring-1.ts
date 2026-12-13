@@ -303,7 +303,7 @@ export const flRingOneLocations: GeoLocationData[] = [
           'Google weighs physical proximity alongside review recency, category precision, local page relevance, and entity consistency. Strengthening your 33446/33484 geo-signals, publishing West Atlantic and Jog Rd corridor content, and automating review velocity quickly closes that Map Pack gap.',
       },
       {
-        question: 'Is your website design easy to navigate for older active-adult residents as well as young families?',
+        question: 'Is your website design easy to browse and read for older active-adult residents as well as young families?',
         answer:
           'Absolutely. Every site we engineer features high-contrast typography, crystal-clear tap-to-call buttons, zero intrusive pop-up clutter, and sub-second mobile loading so every resident from Kings Point to Seven Bridges can reach you smoothly.',
       },

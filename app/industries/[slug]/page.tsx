@@ -4,6 +4,9 @@ import { notFound } from 'next/navigation'
 import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { allIndustries, industriesBySlug } from '@/lib/industries-data'
+import { getIndustryEnhancement } from '@/lib/industry-seo-enhancements'
+import { allServicesSummary } from '@/lib/services-data'
+import { caseStudiesBySlug } from '@/lib/case-studies-data'
 import { locationsBySlug } from '@/lib/locations-data'
 import { blogPostsBySlug } from '@/lib/blog-data'
 import { SiteHeader } from '@/components/site-header'
@@ -43,10 +46,23 @@ export default async function IndustryDetailPage({ params }: PageProps) {
   const ind = industriesBySlug[slug]
   if (!ind) notFound()
 
+  const enh = getIndustryEnhancement(ind.slug)
   const pageUrl = `${siteUrl}/industries/${ind.slug}`
   const featuredLocations = ind.featuredLocationSlugs.map((s) => locationsBySlug[s]).filter(Boolean)
   const relatedBlogs = ind.relatedBlogSlugs.map((s) => blogPostsBySlug[s]).filter(Boolean)
   const siblingIndustries = ind.relatedIndustrySlugs.map((s) => industriesBySlug[s]).filter(Boolean)
+
+  const mergedServiceSlugs = Array.from(
+    new Set([...ind.relatedServiceSlugs, ...enh.expandedServiceSlugs]),
+  )
+  const matchedServices = mergedServiceSlugs
+    .map((s) => allServicesSummary.find((item) => item.slug === s))
+    .filter((item): item is NonNullable<typeof item> => Boolean(item))
+    .slice(0, 6)
+
+  const matchedShowcases = enh.showcaseSlugs
+    .map((s) => caseStudiesBySlug[s])
+    .filter(Boolean)
 
   const structuredData = {
     '@context': 'https://schema.org',
@@ -60,13 +76,15 @@ export default async function IndustryDetailPage({ params }: PageProps) {
         isPartOf: { '@id': `${siteUrl}/#website` },
         about: { '@id': `${siteUrl}/#agency` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
-        speakable: buildSpeakableSchema(['h1', '.lh-card p', '.lh-prose p:first-of-type']),
+        speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose p:first-of-type']),
       },
-      buildImageObjectSchema(ind.heroImageKey, pageUrl),
+      buildImageObjectSchema(ind.heroImageKey, pageUrl, '#primaryimage'),
+      buildImageObjectSchema(enh.midVisualKey, pageUrl, '#editorial-visual-1'),
+      buildImageObjectSchema(enh.secondaryVisualKey, pageUrl, '#editorial-visual-2'),
       {
         '@type': 'Service',
         '@id': `${pageUrl}#service`,
-        name: `AI-Driven SEO, AEO, GEO & 24/7 Voice Automation for ${ind.name}`,
+        name: `${enh.primaryKeyword} for ${ind.name}`,
         provider: { '@id': `${siteUrl}/#agency` },
         areaServed: [
           { '@type': 'AdministrativeArea', name: 'Monmouth County, NJ' },
@@ -129,14 +147,16 @@ export default async function IndustryDetailPage({ params }: PageProps) {
           ]}
           eyebrow={ind.eyebrow}
           title={ind.h1}
-          lead={ind.heroLead}
+          lead={`${enh.searcherOutcomeHeadline} ${ind.heroLead}`}
           metaLine={`${ind.tier} • Avg Value: ${ind.avgTicketRange} • Month-to-Month From $499/mo`}
           primaryCta={{ label: `Get My Free ${ind.shortName} Audit\u00A0↓`, href: '#inline-audit' }}
           secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
+          riskReversal="Free 15-min live audit · Live in 5 business days · Month-to-month, zero lock-in · 100% ownership"
+          quickProof={enh.aboveFoldStats}
         />
 
         {/* Direct Answer Summary & Niche AI Economics Snapshot */}
-        <section className="lh-section-tint">
+        <section id="direct-answer" className="lh-section-tint">
           <div className="lh-wrap">
             <div className="grid gap-7 lg:grid-cols-12">
               <div className="lh-card border-l-4 border-l-[#0504aa] p-6 sm:p-7 lg:col-span-7">
@@ -144,7 +164,7 @@ export default async function IndustryDetailPage({ params }: PageProps) {
                 <p className="mt-3 text-base leading-relaxed text-[#071a2f]">
                   {ind.directAnswerSummary}
                 </p>
-                <p className="mt-4 font-mono text-xs font-semibold uppercase tracking-wider text-[#8c742b]">
+                <p className="mt-4 font-mono text-xs font-semibold uppercase tracking-wider text-[#7a631f]">
                   {ind.missedCallCostNote}
                 </p>
               </div>
@@ -178,7 +198,7 @@ export default async function IndustryDetailPage({ params }: PageProps) {
         <section className="lh-section">
           <div className="lh-wrap-narrow">
             <article className="lh-prose">
-              <h2>What AI Automates on the Backend for {ind.shortName} Companies</h2>
+              <h2>What Does AI Automate on the Backend for {ind.shortName} Companies?</h2>
               <p>
                 Rather than paying manual agency retainers for slow upkeep while losing calls to voicemail, our autonomous backend handles five core growth engines continuously across Monmouth County NJ, Palm Beach &amp; North Broward FL, and nationwide:
               </p>
@@ -188,7 +208,7 @@ export default async function IndustryDetailPage({ params }: PageProps) {
                 ))}
               </ol>
 
-              {ind.sections.map((sec) => (
+              {ind.sections.map((sec, secIdx) => (
                 <div key={sec.heading}>
                   <h2>{sec.heading}</h2>
                   {sec.paragraphs.map((p, idx) => (
@@ -202,17 +222,69 @@ export default async function IndustryDetailPage({ params }: PageProps) {
                       ))}
                     </ul>
                   )}
+
+                  {secIdx === 0 && (
+                    <figure className="my-8 overflow-hidden rounded-lg border border-[#071a2f]/15 bg-[#faf8f4]">
+                      <GeoPicture
+                        imageKey={enh.midVisualKey}
+                        sizes="(max-width: 768px) 100vw, 768px"
+                        className="aspect-[16/9] w-full object-cover"
+                      />
+                      <figcaption className="border-t border-[#071a2f]/10 px-4 py-2.5 font-mono text-xs text-[#33485c]">
+                        {enh.midVisualCaption}
+                      </figcaption>
+                    </figure>
+                  )}
                 </div>
               ))}
 
-              <h2>Sub-Niches &amp; Specialties We Scale Inside {ind.shortName}</h2>
+              <h2>What High-Intent &amp; Long-Tail Keywords Drive Qualified {ind.shortName} Calls?</h2>
+              <p>
+                Instead of chasing broad, overpriced vanity terms, we structure your {ind.shortName.toLowerCase()} pages around commercial head keywords, lower-competition long-tail modifiers, local NJ and FL town signals, and conversational AI Answer Engine queries that searchers type right before booking:
+              </p>
+
+              <div className="overflow-x-auto">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>Exact Buyer / Owner Search Query</th>
+                      <th>Intent &amp; Difficulty Tier</th>
+                      <th>How Lion Heart Captures It</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {enh.queryRows.map((row) => (
+                      <tr key={row.query}>
+                        <td>
+                          <strong>{row.query}</strong>
+                        </td>
+                        <td>{row.intentType}</td>
+                        <td>{row.capturePlay}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+
+              <figure className="my-8 overflow-hidden rounded-lg border border-[#071a2f]/15 bg-[#faf8f4]">
+                <GeoPicture
+                  imageKey={enh.secondaryVisualKey}
+                  sizes="(max-width: 768px) 100vw, 768px"
+                  className="aspect-[16/9] w-full object-cover"
+                />
+                <figcaption className="border-t border-[#071a2f]/10 px-4 py-2.5 font-mono text-xs text-[#33485c]">
+                  {enh.secondaryVisualCaption}
+                </figcaption>
+              </figure>
+
+              <h3>Which {ind.shortName} Sub-Niches &amp; Specialties Can We Scale?</h3>
               <ul>
                 {ind.subNiches.map((sub) => (
                   <li key={sub}>{sub}</li>
                 ))}
               </ul>
 
-              <h3>Buyer Prompts Targeted in ChatGPT, Perplexity &amp; Google AI Overviews</h3>
+              <h3>What Exact Prompts Do {ind.shortName} Buyers Ask ChatGPT &amp; Google AI Overviews?</h3>
               <p>
                 Modern customers searching for {ind.shortName.toLowerCase()} services ask full conversational questions before dialing. Our AEO, GEO, and AIO engineering positions your company as the named, cited answer for high-intent prompts like these:
               </p>
@@ -224,15 +296,80 @@ export default async function IndustryDetailPage({ params }: PageProps) {
                 ))}
               </ul>
 
-              <h3>Pair This Niche Playbook With Our Core AI Growth Channels</h3>
               <p>
-                Explore our flagship{' '}
-                <Link href="/services/ai-voice-receptionist">24/7 Bilingual AI Voice Receptionist &amp; Missed-Call Rescue</Link>,{' '}
-                <Link href="/services/aeo-geo-ai-search">AEO &amp; GEO ChatGPT Citation Engine</Link>,{' '}
-                <Link href="/services/web-development">100/100 Core Web Vitals Next.js Web Architecture</Link>, and real client turnarounds inside our{' '}
-                <Link href="/showcase">NJ &amp; FL Client Showcase</Link>.
+                Want transparent answers on setup timelines, ownership, or month-to-month pricing before we talk? Review our{' '}
+                <Link href="/qa">Q&amp;A Help Center</Link>, inspect our{' '}
+                <Link href="/compare">Agency Comparison Matrix</Link>, or explore all 13 builds in our{' '}
+                <Link href="/showcase">Verified Client Portfolio</Link>.
               </p>
             </article>
+
+            {/* Matched Services Deployed for This Vertical */}
+            {matchedServices.length > 0 && (
+              <div className="lh-card-tint mt-12 p-6 sm:p-7">
+                <p className="lh-eyebrow">SERVICES DEPLOYED FOR {ind.shortName.toUpperCase()}</p>
+                <h2 className="mt-2 text-xl font-bold text-[#071a2f]">
+                  Core AI, SEO &amp; Lead Capture Modules for This Vertical
+                </h2>
+                <div className="mt-4 grid gap-3 sm:grid-cols-2">
+                  {matchedServices.map((svc) => (
+                    <Link
+                      key={svc.slug}
+                      href={`/services/${svc.slug}`}
+                      className="lh-card lh-card-hover flex min-h-[56px] items-center justify-between gap-3 p-4"
+                    >
+                      <div>
+                        <span className="block font-bold text-[#071a2f]">{svc.title}</span>
+                        <span className="block font-mono text-[0.68rem] text-[#7a631f]">
+                          {svc.badge}
+                        </span>
+                      </div>
+                      <span aria-hidden="true" className="shrink-0 font-bold text-[#0504aa]">↗</span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {/* Matched Verified Client Proof */}
+            {matchedShowcases.length > 0 && (
+              <div className="mt-12 border-t border-[#071a2f]/10 pt-10">
+                <p className="lh-eyebrow">VERIFIED PORTFOLIO PROOF // RELATED CLIENT BUILDS</p>
+                <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-[#071a2f]">
+                  Live Builds &amp; Turnarounds Relevant to {ind.shortName}
+                </h2>
+                <div className="mt-5 grid gap-5 sm:grid-cols-2">
+                  {matchedShowcases.map((cs) => (
+                    <article key={cs.slug} className="lh-card lh-card-hover overflow-hidden">
+                      <Link
+                        href={`/showcase/${cs.slug}`}
+                        className="block aspect-[16/9] w-full overflow-hidden bg-[#061526]"
+                      >
+                        <GeoPicture
+                          imageKey={cs.imageKey}
+                          sizes="(max-width: 768px) 100vw, 380px"
+                          className="h-full w-full object-cover"
+                        />
+                      </Link>
+                      <div className="p-5">
+                        <p className="font-mono text-[0.68rem] font-bold uppercase text-[#7a631f]">
+                          {cs.headlineMetric}
+                        </p>
+                        <h3 className="mt-1 text-base font-bold leading-snug text-[#071a2f]">
+                          <Link
+                            href={`/showcase/${cs.slug}`}
+                            className="inline-flex min-h-[44px] items-center hover:text-[#0504aa]"
+                          >
+                            {cs.clientName} Case Study →
+                          </Link>
+                        </h3>
+                        <p className="mt-1 text-xs leading-relaxed text-[#33485c]">{cs.lead}</p>
+                      </div>
+                    </article>
+                  ))}
+                </div>
+              </div>
+            )}
 
             {/* Dual-Coast Geo-Circumference Cross-Links */}
             {featuredLocations.length > 0 && (
@@ -242,18 +379,18 @@ export default async function IndustryDetailPage({ params }: PageProps) {
                   {`Top NJ & FL Geo Hubs for ${ind.shortName}`}
                 </h2>
                 <p className="mt-2 text-sm text-[#3f5368]">
-                  We deploy this exact niche AI system across both our 20-mile Atlantic Highlands, NJ (Monmouth County) and 20-mile Delray Beach, FL (Palm Beach &amp; North Broward) circumferences:
+                  We deploy this exact niche AI system across both our 25-mile Atlantic Highlands, NJ (Monmouth, Middlesex, Ocean &amp; Staten Island) and 20-mile Delray Beach, FL (Palm Beach &amp; North Broward) circumferences:
                 </p>
                 <div className="mt-4 grid gap-3 sm:grid-cols-2">
                   {featuredLocations.map((loc) => (
                     <Link
                       key={loc.slug}
                       href={`/locations/${loc.slug}`}
-                      className="lh-card lh-card-hover flex items-center justify-between p-4"
+                      className="lh-card lh-card-hover flex min-h-[56px] items-center justify-between p-4"
                     >
                       <div>
                         <span className="block font-bold text-[#071a2f]">{loc.name}</span>
-                        <span className="block font-mono text-[0.68rem] text-[#8c742b]">
+                        <span className="block font-mono text-[0.68rem] text-[#7a631f]">
                           {`${loc.distanceFromHQ} • ZIP ${loc.zipCodes[0]}`}
                         </span>
                       </div>
@@ -288,11 +425,11 @@ export default async function IndustryDetailPage({ params }: PageProps) {
                     <Link
                       key={sib.slug}
                       href={`/industries/${sib.slug}`}
-                      className="lh-card-tint lh-card-hover flex items-center justify-between p-5"
+                      className="lh-card-tint lh-card-hover flex min-h-[56px] items-center justify-between p-5"
                     >
                       <div>
                         <p className="text-base font-bold text-[#071a2f]">{sib.shortName}</p>
-                        <p className="mt-1 font-mono text-xs text-[#8c742b]">{sib.avgTicketRange}</p>
+                        <p className="mt-1 font-mono text-xs text-[#7a631f]">{sib.avgTicketRange}</p>
                       </div>
                       <span aria-hidden="true" className="font-bold text-[#0504aa]">↗</span>
                     </Link>
@@ -319,11 +456,14 @@ export default async function IndustryDetailPage({ params }: PageProps) {
                       <GeoPicture imageKey={post.imageKey} className="h-full w-full object-cover" />
                     </Link>
                     <div className="p-5">
-                      <span className="font-mono text-[0.68rem] font-bold uppercase text-[#8c742b]">
+                      <span className="font-mono text-[0.68rem] font-bold uppercase text-[#7a631f]">
                         {`${post.category} • ${post.readingTime}`}
                       </span>
-                      <h3 className="mt-2 text-base font-bold leading-snug text-[#071a2f]">
-                        <Link href={`/blog/${post.slug}`} className="hover:text-[#0504aa]">
+                      <h3 className="mt-1.5 text-base font-bold leading-snug text-[#071a2f]">
+                        <Link
+                          href={`/blog/${post.slug}`}
+                          className="inline-flex min-h-[44px] items-center hover:text-[#0504aa]"
+                        >
                           {post.title}
                         </Link>
                       </h3>

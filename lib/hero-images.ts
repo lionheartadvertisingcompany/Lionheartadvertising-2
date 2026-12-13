@@ -323,14 +323,18 @@ export function getHeroImage(key: ImageManifestKey): ImageManifestEntry & {
   }
 }
 
-export function buildImageObjectSchema(key: ImageManifestKey, pageUrl?: string) {
+export function buildImageObjectSchema(
+  key: ImageManifestKey,
+  pageUrl?: string,
+  idSuffix = '#primaryimage',
+) {
   const img = getHeroImage(key)
   const resolvedPageUrl = pageUrl || `${SITE_URL}${img.pagePath === '/' ? '' : img.pagePath}`
   const fullImgUrl = `${SITE_URL}${img.publicPath}`
 
   return {
     '@type': 'ImageObject',
-    '@id': `${resolvedPageUrl}#primaryimage`,
+    '@id': `${resolvedPageUrl}${idSuffix}`,
     url: fullImgUrl,
     contentUrl: fullImgUrl,
     width: img.width,

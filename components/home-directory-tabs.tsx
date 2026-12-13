@@ -89,7 +89,7 @@ export function HomeDirectoryTabs({ njItems, flItems, industryItems }: HomeDirec
               className="lh-card lh-card-hover px-4 py-3 text-sm"
             >
               <span className="block font-bold text-[#071a2f]">{item.title}</span>
-              <span className="block font-mono text-[0.68rem] text-[#8c742b]">{item.meta}</span>
+              <span className="block font-mono text-[0.68rem] text-[#7a631f]">{item.meta}</span>
             </Link>
           ))}
         </div>

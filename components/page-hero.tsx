@@ -17,6 +17,7 @@ interface PageHeroProps {
   secondaryCta?: { label: string; href: string; isTel?: boolean; external?: boolean }
   metaLine?: string
   riskReversal?: string
+  quickProof?: { value: string; label: string }[]
 }
 
 export function PageHero({
@@ -28,7 +29,8 @@ export function PageHero({
   primaryCta,
   secondaryCta,
   metaLine,
-  riskReversal,
+  riskReversal = 'Free 15-min live audit · Live in 5 business days · Month-to-month, zero lock-in · 100% ownership',
+  quickProof,
 }: PageHeroProps) {
   return (
     <section className="lh-hero">
@@ -54,16 +56,16 @@ export function PageHero({
 
           <p className="lh-eyebrow-gold">{eyebrow}</p>
           <h1 className="lh-h1">{title}</h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/90 sm:text-lg">
+          <p className="mt-3.5 max-w-2xl text-base leading-relaxed text-white/92 sm:text-lg">
             {lead}
           </p>
 
           {metaLine && (
-            <p className="mt-4 font-mono text-xs text-[#e8b84b]">{metaLine}</p>
+            <p className="mt-3 font-mono text-xs text-[#e8b84b]">{metaLine}</p>
           )}
 
           {(primaryCta || secondaryCta) && (
-            <div className="mt-7 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-6">
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-6">
               {primaryCta &&
                 (primaryCta.isTel ? (
                   <a href={primaryCta.href} className="lh-btn-primary w-full sm:w-auto">
@@ -100,6 +102,24 @@ export function PageHero({
             <p className="mt-3 font-mono text-xs text-white/85">{riskReversal}</p>
           )}
         </div>
+
+        {quickProof && quickProof.length > 0 && (
+          <dl className="mt-6 grid grid-cols-1 gap-2.5 border-t border-white/20 pt-4 sm:mt-8 sm:grid-cols-3 sm:gap-8 sm:pt-5">
+            {quickProof.map((stat) => (
+              <div
+                key={stat.label}
+                className="flex items-baseline justify-between gap-3 border-b border-white/10 pb-2 last:border-b-0 last:pb-0 sm:block sm:border-b-0 sm:pb-0"
+              >
+                <dt className="shrink-0 whitespace-nowrap text-lg font-extrabold tracking-tight text-white sm:text-xl">
+                  {stat.value}
+                </dt>
+                <dd className="text-right font-mono text-[0.72rem] text-white/80 sm:mt-1 sm:text-left sm:text-xs">
+                  {stat.label}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        )}
       </div>
     </section>
   )
