@@ -39,5 +39,6 @@ social-optimization/raw-drops/**/*.wav
 social-optimization/raw-drops/**/*.mp3
 social-optimization/video-factory/rendered-shorts/*.mp4
 social-optimization/video-factory/rendered-raw-edits/*.mp4
+social-optimization/video-factory/captures/
 
 
