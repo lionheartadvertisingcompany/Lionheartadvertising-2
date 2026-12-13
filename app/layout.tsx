@@ -72,6 +72,7 @@ export const metadata: Metadata = {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
       { url: '/icon-light-32x32.png', type: 'image/png', sizes: '32x32' },
+      { url: '/icon-192x192.png', type: 'image/png', sizes: '192x192' },
     ],
     apple: [{ url: '/apple-icon.png', sizes: '180x180', type: 'image/png' }],
   },
@@ -84,10 +85,10 @@ export const metadata: Metadata = {
       'Atlantic Highlands, NJ & Delray Beach, FL agency for SEO, AEO, GEO, Next.js web design, and 24/7 AI Voice lead capture starting at $499/mo.',
     images: [
       {
-        url: '/assets/og-share.jpg',
+        url: '/assets/og-share-banner.jpg',
         width: 1200,
         height: 630,
-        alt: 'Lion Heart Advertising: Atlantic Highlands NJ & Delray Beach FL SEO, AEO, GEO & AI Voice Agency',
+        alt: 'Lion Heart Advertising — Google Maps, ChatGPT & 24/7 AI Voice Agency (Atlantic Highlands, NJ & Delray Beach, FL)',
       },
     ],
   },
@@ -96,7 +97,7 @@ export const metadata: Metadata = {
     title: 'Lion Heart Advertising | NJ AI SEO, AEO & Voice Agency',
     description:
       'Automated SEO, AEO, GEO, AIO & 24/7 AI Voice Receptionists in Atlantic Highlands, Monmouth County NJ and Delray Beach, FL.',
-    images: ['/assets/og-share.jpg'],
+    images: ['/assets/og-share-banner.jpg'],
   },
 }
 
@@ -137,12 +138,12 @@ const structuredData = {
       logo: `${siteUrl}/assets/logo-main.png`,
       image: {
         '@type': 'ImageObject',
-        url: `${siteUrl}/assets/og-share.jpg`,
-        contentUrl: `${siteUrl}/assets/og-share.jpg`,
+        url: `${siteUrl}/assets/og-share-banner.jpg`,
+        contentUrl: `${siteUrl}/assets/og-share-banner.jpg`,
         width: 1200,
         height: 630,
         caption:
-          'Lion Heart Advertising: Atlantic Highlands, NJ (07716) AI SEO, AEO, GEO & 24/7 Voice Agency',
+          'Lion Heart Advertising — Google Maps, ChatGPT & 24/7 AI Voice Agency (Atlantic Highlands, NJ & Delray Beach, FL)',
         creator: {
           '@type': 'Organization',
           name: 'Lion Heart Advertising',

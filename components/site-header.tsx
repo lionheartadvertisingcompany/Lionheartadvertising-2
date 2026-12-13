@@ -99,7 +99,7 @@ export function SiteHeader() {
           className="flex min-h-11 min-w-11 shrink-0 items-center"
           aria-label="Lion Heart Advertising Home"
         >
-          <Logo className="h-9 w-auto" />
+          <Logo className="h-13 w-auto sm:h-14" />
         </Link>
 
         <nav aria-label="Primary" className="hidden items-center gap-4 xl:gap-6 lg:flex">

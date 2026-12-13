@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
 
 export const SITE_URL = 'https://lionheartadvertising.com'
-export const DEFAULT_OG_IMAGE = '/assets/og-share.jpg'
+export const DEFAULT_OG_IMAGE = '/assets/og-share-banner.jpg'
+export const DEFAULT_OG_ALT =
+  'Lion Heart Advertising — Google Maps, ChatGPT & 24/7 AI Voice Agency (Atlantic Highlands, NJ & Delray Beach, FL)'
 
 export function buildSpeakableSchema(
   cssSelectors: string[] = ['h1', '.lh-prose p:first-of-type', '.lh-prose blockquote'],
@@ -19,6 +21,7 @@ interface PageSeoOptions {
   type?: 'website' | 'article'
   image?: string
   imageAlt?: string
+  useCustomOgImage?: boolean
 }
 
 export function buildPageMetadata({
@@ -26,11 +29,14 @@ export function buildPageMetadata({
   title,
   description,
   type = 'website',
-  image = DEFAULT_OG_IMAGE,
+  image,
   imageAlt,
+  useCustomOgImage = false,
 }: PageSeoOptions): Metadata {
   const normalizedPath = path === '/' ? '' : path.startsWith('/') ? path : `/${path}`
   const canonicalUrl = `${SITE_URL}${normalizedPath}`
+  const shareImage = useCustomOgImage && image ? image : DEFAULT_OG_IMAGE
+  const shareAlt = useCustomOgImage && imageAlt ? imageAlt : DEFAULT_OG_ALT
 
   return {
     title: { absolute: title },
@@ -52,10 +58,10 @@ export function buildPageMetadata({
       description,
       images: [
         {
-          url: image,
+          url: shareImage,
           width: 1200,
           height: 630,
-          alt: imageAlt || title,
+          alt: shareAlt,
         },
       ],
     },
@@ -63,7 +69,7 @@ export function buildPageMetadata({
       card: 'summary_large_image',
       title,
       description,
-      images: [image],
+      images: [shareImage],
     },
   }
 }

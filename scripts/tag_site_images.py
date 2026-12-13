@@ -139,8 +139,8 @@ def optimize_brand_and_showcase_assets() -> None:
     """Create crisp WebP companions for brand logos and showcase case-study visuals."""
     assets_dir = PUBLIC_DIR / "assets"
     targets = [
-        ("logo-main.png", "logo-main.webp", (300, 222), 88),
-        ("logo-dark-bg.png", "logo-dark-bg.webp", (480, 361), 88),
+        ("logo-main.png", "logo-main.webp", (278, 320), 92),
+        ("logo-dark-bg.png", "logo-dark-bg.webp", (365, 420), 92),
         ("case-aastro.png", "case-aastro.webp", None, 82),
         ("case-diversified.jpg", "case-diversified.webp", None, 82),
         ("case-bigapple.png", "case-bigapple.webp", None, 82),
@@ -281,21 +281,7 @@ def main() -> None:
     if missing_keys:
         print(f"\n[WARN] {len(missing_keys)} manifest keys not in sources: {', '.join(missing_keys)}")
 
-    if "hero-home" in sources:
-        og_dest = PUBLIC_DIR / "assets" / "og-share.jpg"
-        hub = geo.GEO_HUBS["atlantic-highlands-nj"]
-        hm = manifest["hero-home"]
-        with Image.open(sources["hero-home"]) as im:
-            im = ImageOps.exif_transpose(im).convert("RGB")
-            og_im = ImageOps.fit(im, (1200, 630), method=Image.Resampling.LANCZOS, centering=(0.5, 0.5))
-            buf = io.BytesIO()
-            og_im.save(buf, format="JPEG", quality=82, optimize=True, progressive=True)
-            raw_og = buf.getvalue()
-        exif_b = geo.build_exif_bytes(hub, str(hm["title"]), str(hm["subject"]), str(hm["description"]), list(hm["keywords"]))
-        xmp_b = geo.build_xmp_packet(hub, str(hm["title"]), str(hm["subject"]), str(hm["description"]), list(hm["keywords"]), geo.HQ_WEBSITE)
-        og_dest.write_bytes(geo.inject_exif_and_xmp_into_jpeg_bytes(raw_og, exif_b, xmp_b))
-        print(f"[OK] Refreshed public/assets/og-share.jpg ({round(og_dest.stat().st_size / 1024, 1)} KB)")
-
+    # Preserve branded og-share.jpg & og-share-banner.jpg (do not overwrite with generic hero-home)
     optimize_brand_and_showcase_assets()
 
     if not missing_keys:

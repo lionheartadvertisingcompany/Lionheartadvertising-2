@@ -63,7 +63,7 @@ export function SiteFooter() {
                 className="inline-flex min-h-11 items-center"
                 aria-label="Lion Heart Advertising Home"
               >
-                <Logo variant="dark" className="h-12 w-auto" />
+                <Logo variant="dark" className="h-20 w-auto" />
               </Link>
               <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/82">
                 Local SEO, ChatGPT &amp; AI search optimization, fast Next.js websites, and 24/7 bilingual AI phone answering: month-to-month with 100% client ownership.
