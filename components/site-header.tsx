@@ -8,6 +8,7 @@ import Link from 'next/link'
 
 const desktopAfterAboutLinks = [
   { label: 'Services', href: '/services' },
+  { label: 'Portfolio', href: '/showcase' },
   { label: 'Industries', href: '/industries' },
   { label: 'Areas', href: '/locations' },
   { label: 'Blog', href: '/blog' },
@@ -24,12 +25,12 @@ const mobileLinks: Array<{ label: string; href: string; isSub?: boolean }> = [
   { label: 'About Us', href: '/about' },
   { label: 'Founder: Peter DiMaira', href: '/founder', isSub: true },
   { label: 'Services', href: '/services' },
+  { label: 'Portfolio', href: '/showcase' },
   { label: 'Industries', href: '/industries' },
   { label: 'Live AI Voice Demos', href: '/demos/ai-voice' },
   { label: 'NJ & FL Service Areas', href: '/locations' },
   { label: 'DIY Learning Blog', href: '/blog' },
   { label: 'DIY Step-by-Step SOPs', href: '/diy' },
-  { label: 'Client Showcase', href: '/showcase' },
   { label: 'Q&A', href: '/qa' },
   { label: 'Contact Us', href: '/contact' },
 ]
@@ -102,7 +103,7 @@ export function SiteHeader() {
           <Logo className="h-13 w-auto sm:h-14" />
         </Link>
 
-        <nav aria-label="Primary" className="hidden items-center gap-4 xl:gap-6 lg:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-3.5 xl:gap-5 lg:flex">
           <Link
             href="/"
             aria-current={isActive('/') ? 'page' : undefined}
@@ -185,7 +186,7 @@ export function SiteHeader() {
         </nav>
 
         <div className="hidden items-center lg:flex">
-          <Link href="/#ai-audit" className="lh-nav-cta whitespace-nowrap">
+          <Link href="/#ai-audit" className="lh-nav-cta">
             Run Free Site Audit →
           </Link>
         </div>

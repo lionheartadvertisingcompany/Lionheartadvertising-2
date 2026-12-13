@@ -848,6 +848,7 @@
   font-size: 0.875rem;
   font-weight: 700;
   color: #ffffff;
+  white-space: nowrap;
   transition: background-color 0.15s ease;
 }
 .lh-nav-cta:hover {
