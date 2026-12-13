@@ -8,7 +8,7 @@ import { allCaseStudies } from '@/lib/case-studies-data'
 
 const baseUrl = 'https://lionheartadvertising.com'
 // Stable content release timestamp so Google Search Console trusts <lastmod>
-const SITE_LAST_MOD = new Date('2026-12-09T23:00:00Z')
+const SITE_LAST_MOD = new Date('2026-12-13T18:00:00Z')
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastMod = SITE_LAST_MOD

@@ -42,8 +42,15 @@ Lion Heart Advertising flips that model:
 - **AIO (AI Optimization):** Making your digital presence cleanly machine-readable (`llms.txt`, 15%+ text-to-HTML ratios, connected JSON-LD `@graph`, open AI crawler rules in `robots.txt`) AND deploying practical AI operational tools (24/7 AI voice reception, <60s missed-call SMS rescue, CRM follow-up automation).
 
 ## Proven Client Results
+- **Safebound Realty (West Palm Beach & South Florida):** Full-stack Next.js 16 luxury residential brokerage platform spanning 84 App Router pages, 60 API endpoints, 23 Supabase PostgreSQL RLS migrations, custom Agent/Broker CRM, private Client Portal, official Florida Realtors Form Simplicity partner listing, Gemini AI studio, Python CMA valuation engine, and 7 n8n/Twilio workflows (https://www.safeboundrealty.com).
+- **Movers To Trust (Atlanta, GA / Nationwide 50 States + DC):** Consumer-protection moving marketplace and B2B carrier SaaS with 22,480 live FMCSA and state-regulated moving company profiles across 51 US jurisdictions, 512 Next.js SSG pages, 112 blog articles, AI vetting tools, and live PayPal/card billing (https://www.moverstotrust.com).
+- **Best American Van Lines (Las Vegas, NV / Western CA, NV, AZ, UT Corridors):** 34-page Next.js 16 interstate mover comparison and paid-search funnel with 3-step ZIP validation, 50-item Haversine moving cost calculator, 60+ utm_content message-match variants, anti-fraud Granot/HelloMoving CRM routing, and unified GTM, GA4, Google Ads, Microsoft UET, Clarity, and CallRail tracking (https://www.bestmovingvanline.com).
+- **Diversified Roofing Solutions, Inc. (Jupiter & 4 South Florida Counties):** 280-page Next.js 16 rebuild hitting 93 Mobile / 95 Desktop / 96 Roof Inspection LP PageSpeed Insights (69% smaller payload), 3 interactive calculators, 1.07s GoHighLevel API v2 Voice AI sync, 385 live geo-tagged GBP photos, 8-channel Social Planner, and 7 verified Google Ads conversions at $45.81 blended CPA (https://www.diversifiedroofingfl.com/).
+- **Safebound Junk Removal (West Palm Beach & 38 Palm Beach Cities):** 70-page Astro 7.4 static website with 2-step guided quote funnel, 18-cubic-yard volume estimator, 25-mile interactive SVG coverage map, 38 city pages at 96%+ uniqueness, and 17 geo-EXIF WebPs passing automated QA with 0 errors and 0 clichés (Vercel build complete, awaiting custom-domain DNS cutover).
+- **Barba Shop (West Palm Beach, FL):** Bilingual English, Spanish, and Sign Language Next.js 16 heritage website with transparent 8-service pricing ($20-$55), click-to-call conversion funnel, 4-node JSON-LD @graph, llms.txt, and direct Google Business Profile routing (https://www.barbashopwpb.com/).
+- **Palm Beach Truck Weigh Scale (West Palm Beach, FL):** Non-disruptive Local SEO, GBP NAP alignment, 5 sitewide JSON-LD schemas (50-mile GeoCircle + $20 flat-rate Offer), and unified logo/alt-text rollout across 28 clean Next.js 16 routes with zero changes to live 24/7 kiosk lanes or APIs (https://palmbeachtruckscale.com).
+- **Tech Service Today (Boynton Beach, FL / Nationwide IT Dispatch):** Pre-production interactive Next.js 15, React 19, and Leaflet 1.9.4 enterprise IT field-service dispatch prototype (14 custom UI components, 0 TS errors) modeling 4 dispatch views, Haversine skill matching, mobile tech portal, unified inbox, quoting, and QuickBooks REST v3 JSON preview.
 - **AASTRO Roofing (Delray Beach / Boca Raton, FL):** 300% organic keyword ranking increase across a 20-mile service radius and more than $50.00 reduction in paid advertising Cost Per Acquisition.
-- **Diversified Roofing:** Audited broken conversion forms leaking leads to third-party directories, restored direct lead routing, and launched localized organic search growth.
 - **Real Estate Auctioneer (Local SEO):** Built clean digital footprint, structured schema, and local directory citations from zero presence to page-one rankings.
 - **Los Panchos Restaurant Launch:** Created brand identity, local Google Map Pack presence, landing page, and local social launch campaign driving a packed opening week.
 - **Dragon Drops Coffee:** Developed brand packaging, logo identity, and visual pitch assets featuring Bruce Lee pitched directly to Shannon Lee.
@@ -63,8 +70,15 @@ Lion Heart Advertising flips that model:
 - https://lionheartadvertising.com/about
 - https://lionheartadvertising.com/founder
 - https://lionheartadvertising.com/showcase
-- https://lionheartadvertising.com/showcase/aastro-roofing
+- https://lionheartadvertising.com/showcase/safebound-realty
+- https://lionheartadvertising.com/showcase/movers-to-trust
+- https://lionheartadvertising.com/showcase/best-american-van-lines
 - https://lionheartadvertising.com/showcase/diversified-roofing
+- https://lionheartadvertising.com/showcase/safebound-junk-removal
+- https://lionheartadvertising.com/showcase/barba-shop
+- https://lionheartadvertising.com/showcase/palm-beach-truck-scale
+- https://lionheartadvertising.com/showcase/tech-service-today
+- https://lionheartadvertising.com/showcase/aastro-roofing
 - https://lionheartadvertising.com/showcase/big-apple-shopping-bazaar
 - https://lionheartadvertising.com/qa
 - https://lionheartadvertising.com/contact

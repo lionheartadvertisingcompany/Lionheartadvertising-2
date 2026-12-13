@@ -12,6 +12,125 @@ const pageUrl = `${SITE_URL}/showcase`
 
 const cases: ShowcaseCase[] = [
   {
+    id: 'safebound-realty',
+    img: '/images/heroes/case-safebound-realty-wpb-fl-sm.webp',
+    alt: 'Safebound Realty South Florida waterfront luxury estate brokerage platform, custom CRM, and Gemini AI suite case study',
+    category: 'Next.js Brokerage, CRM & AI',
+    filterGroup: 'platform',
+    metric: '84 Pages · 60 APIs',
+    title: 'Safebound Realty',
+    goal: 'Unify a South Florida luxury brokerage, white-glove relocation brand, custom Agent/Broker CRM, Client Portal, and Florida Realtors legal paperwork under one roof.',
+    results:
+      'Shipped 84 App Router pages, 60 APIs, 23 Supabase RLS migrations, Form Simplicity partner listing, Gemini AI studio, Python CMA engine, and 7 n8n/Twilio workflows.',
+    ctaLabel: 'Read Full Safebound Realty Case',
+    ctaHref: '/showcase/safebound-realty',
+    liveUrl: 'https://www.safeboundrealty.com',
+  },
+  {
+    id: 'movers-to-trust',
+    img: '/images/heroes/case-movers-to-trust-saas-directory-sm.webp',
+    alt: 'Movers To Trust nationwide FMCSA verified moving companies directory and B2B carrier SaaS case study',
+    category: 'National SaaS & Directory',
+    filterGroup: 'platform',
+    metric: '22,480 Movers · 512 SSG',
+    title: 'Movers To Trust',
+    goal: 'Build a nationwide consumer-protection moving directory and recurring B2B carrier SaaS countering broker bait-and-switch quotes.',
+    results:
+      'Launched 22,480 FMCSA/state carrier profiles across 51 US jurisdictions, 512 Next.js SSG pages, 112 editorial articles, AI vetting tools, and live PayPal/card billing.',
+    ctaLabel: 'Read Full Movers To Trust Case',
+    ctaHref: '/showcase/movers-to-trust',
+    liveUrl: 'https://www.moverstotrust.com',
+  },
+  {
+    id: 'best-american-van-lines',
+    img: '/images/heroes/case-best-american-van-lines-funnel-sm.webp',
+    alt: 'Best American Van Lines interstate moving lead generation funnel, 50-item cost calculator, and Granot CRM case study',
+    category: 'PPC Funnel & Granot CRM',
+    filterGroup: 'funnel',
+    metric: '34 SSG · 60+ UTM Flows',
+    title: 'Best American Van Lines',
+    goal: 'Rebrand a single-carrier moving funnel into an interstate mover comparison platform with clean Google/Microsoft Ads attribution and zero bot leads.',
+    results:
+      'Deployed 34 SSG pages, 50-item Haversine cost calculator, 3-step ZIP funnel, 60+ UTM message-match variants, anti-fraud Granot CRM routing, and 6 fixed analytics trackers.',
+    ctaLabel: 'Read Full Moving Funnel Case',
+    ctaHref: '/showcase/best-american-van-lines',
+    liveUrl: 'https://www.bestmovingvanline.com',
+  },
+  {
+    id: 'diversified',
+    img: '/images/heroes/case-diversified-roofing-fl-sm.webp',
+    alt: 'Diversified Roofing Solutions Jupiter Florida Next.js rebuild, calculators, Voice AI, and GBP overhaul case study',
+    category: 'Next.js, AI & Funnel Overhaul',
+    filterGroup: 'funnel',
+    metric: '93-96 PSI · $45.81 CPA',
+    title: 'Diversified Roofing Solutions',
+    goal: 'Replace a slow WordPress site, stop lead leaks, clean 113 broken GBP services, and unify 4-county South Florida paid search, CRM, and 24/7 AI intake.',
+    results:
+      'Built 280 SSG pages hitting 93-96 PageSpeed (69% smaller payload), 3 roof calculators, 1.07s GHL API v2 Voice AI sync, 385 GBP photos, and $45.81 blended Ads CPA.',
+    ctaLabel: 'Read Full Diversified Case Study',
+    ctaHref: '/showcase/diversified-roofing',
+    liveUrl: 'https://www.diversifiedroofingfl.com/',
+  },
+  {
+    id: 'safebound-junk-removal',
+    img: '/assets/case-safebound-card.webp',
+    alt: 'Safebound Junk Removal West Palm Beach Astro website, 2-step guided quote funnel, and 38-city local SEO case study',
+    category: 'Astro SSG & 38-City SEO',
+    filterGroup: 'platform',
+    metric: '70 Pages · 0 Errors',
+    title: 'Safebound Junk Removal',
+    goal: 'Launch a conversion-first website and 25-mile Palm Beach County local SEO footprint built to compete head-to-head with national hauling franchises.',
+    results:
+      'Shipped 70 Astro static pages (38 unique city pages at 96%+ uniqueness), a 2-step ZIP quote funnel, 18-cu-yd estimator, 17 geo-EXIF WebPs, and 0 audit errors (awaiting DNS cutover).',
+    ctaLabel: 'Read Full Safebound Junk Case',
+    ctaHref: '/showcase/safebound-junk-removal',
+  },
+  {
+    id: 'barba-shop',
+    img: '/assets/case-barba-shop-card.webp',
+    alt: 'Barba Shop West Palm Beach bilingual English, Spanish, and Sign Language Next.js website and GBP funnel case study',
+    category: 'Bilingual Local SEO & GBP',
+    filterGroup: 'seo',
+    metric: 'Bilingual · 5.0★ (5,061)',
+    title: 'Barba Shop (West Palm Beach)',
+    goal: 'Create a fast bilingual English, Spanish, and Sign Language web presence funneling West Palm Beach searches straight into phone calls and Google Maps.',
+    results:
+      'Launched live Next.js 16 heritage site with transparent 8-service menu ($20-$55), click-to-call CTAs, 4-node JSON-LD @graph, llms.txt, and direct GBP directions routing.',
+    ctaLabel: 'Read Full Barba Shop Case Study',
+    ctaHref: '/showcase/barba-shop',
+    liveUrl: 'https://www.barbashopwpb.com/',
+  },
+  {
+    id: 'palm-beach-truck-scale',
+    img: '/images/heroes/case-palm-beach-truck-scale-wpb-fl-sm.webp',
+    alt: 'Palm Beach Truck Weigh Scale West Palm Beach Local SEO, GBP alignment, and 5-schema JSON-LD upgrade case study',
+    category: 'Local SEO & 5-Schema AEO',
+    filterGroup: 'seo',
+    metric: '5 Schemas · 0 Downtime',
+    title: 'Palm Beach Truck Weigh Scale',
+    goal: 'Upgrade a live 24/7 automated commercial truck weigh station app for Local SEO, GBP NAP alignment, and AI discovery without touching live kiosk APIs.',
+    results:
+      'Shipped global GBP NAP + embedded map, 5 sitewide JSON-LD schemas (50-mi GeoCircle + $20 Offer), unified logos/alt text across 7 files, and 28/28 clean Next.js routes.',
+    ctaLabel: 'Read Full Truck Scale Case Study',
+    ctaHref: '/showcase/palm-beach-truck-scale',
+    liveUrl: 'https://palmbeachtruckscale.com',
+  },
+  {
+    id: 'tech-service-today',
+    img: '/images/heroes/case-tech-service-today-fl-sm.webp',
+    alt: 'Tech Service Today Boynton Beach custom Next.js 15 nationwide IT field dispatch and Leaflet GPS platform prototype case study',
+    category: 'Custom Dispatch Prototype',
+    filterGroup: 'platform',
+    metric: '14 Modules · Prototype',
+    title: 'Tech Service Today',
+    goal: 'Model a custom-owned nationwide 24/7 IT field-dispatch platform consolidating six legacy SaaS tools (dispatch, CRM, comms, and billing) into one workspace.',
+    results:
+      'Built an interactive Next.js 15 / Leaflet GPS pre-production prototype with 4 dispatch views, Haversine skill matching, mobile tech portal, quoting, and QuickBooks JSON preview (0 TS errors).',
+    ctaLabel: 'Read Full Tech Service Case',
+    ctaHref: '/showcase/tech-service-today',
+    liveUrl: 'https://techservicetoday.com',
+  },
+  {
     id: 'aastro',
     img: '/images/heroes/case-aastro-roofing-fl-sm.webp',
     alt: 'AASTRO Roofing Company Delray Beach SEO and SEM local search marketing case study',
@@ -26,26 +145,12 @@ const cases: ShowcaseCase[] = [
     ctaHref: '/showcase/aastro-roofing',
   },
   {
-    id: 'diversified',
-    img: '/images/heroes/case-diversified-roofing-fl-sm.webp',
-    alt: 'Diversified Roofing lead capture funnel audit and local organic keyword optimization case study',
-    category: 'Funnel Leak Rescue',
-    filterGroup: 'funnel',
-    metric: '100% Lead Recovery',
-    title: 'Diversified Roofing',
-    goal: 'Reclaim homeowner roofing leads that legacy site routing was quietly leaking toward third-party competitors.',
-    results:
-      'Audited form and routing code, restored exclusive direct inbox/phone ownership, and launched local organic optimization driving immediate calls.',
-    ctaLabel: 'Read Full Funnel Rescue Case',
-    ctaHref: '/showcase/diversified-roofing',
-  },
-  {
     id: 'bigapple',
     img: '/images/heroes/case-big-apple-bazaar-fl-sm.webp',
     alt: 'The Big Apple Shopping Bazaar regional paid ads and Bing local marketing case study',
     category: 'Bing & Google SEM',
     filterGroup: 'sem',
-    metric: 'Lower CPC • Higher Foot Traffic',
+    metric: 'Lower CPC • Higher Traffic',
     title: 'The Big Apple Shopping Bazaar',
     goal: 'Drive regional foot traffic and merchant inquiries to a high-volume Delray Beach jewelry exchange and bazaar venue.',
     results:
@@ -119,9 +224,9 @@ const showcaseFaqs = [
 
 export const metadata = buildPageMetadata({
   path: '/showcase',
-  title: 'Client Marketing Case Studies & ROI Results | Lion Heart',
+  title: 'Client Portfolio, Next.js Builds & ROI Cases | Lion Heart',
   description:
-    'Verified NJ & FL client results: 300% organic rank increases, $50+ paid CPA drops, lead funnel leak rescues, Bing SEM wins, and 100/100 AEO/GEO proof.',
+    'Verified NJ, FL & national portfolio: custom Next.js CRMs, 22,480-mover SaaS, 93-96 PageSpeed builds, 38-city Astro SEO, +300% rank lifts & lower CPA.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
@@ -183,9 +288,9 @@ export default function ShowcasePage() {
           <div className="lh-wrap">
             <div className="max-w-2xl">
               <p className="lh-eyebrow">CHANNEL-SEGMENTED PROOF PORTFOLIO</p>
-              <h2 className="lh-h2">Six Verified NJ &amp; FL Client Wins</h2>
+              <h2 className="lh-h2">Thirteen Verified NJ, FL &amp; Nationwide Client Builds</h2>
               <p className="mt-2 text-sm text-[#3f5368]">
-                Filter by growth channel below to inspect exact goals, technical fixes, and measurable ROI outcomes.
+                Filter by engineering or growth channel below to inspect live platforms, custom CRMs, local SEO rollouts, and verified ROI turnarounds.
               </p>
             </div>
 
@@ -243,11 +348,11 @@ export default function ShowcasePage() {
               </p>
               <h3>1. Breaking Out of the 2-Mile Local Map Pack Trap (AASTRO Roofing)</h3>
               <p>
-                Home-service contractors: whether roofing crews in Palm Beach County or HVAC, remodeling, and plumbing companies radiating out from <Link href="/locations/atlantic-highlands-nj">Atlantic Highlands</Link> and <Link href="/locations/middletown-nj">Middletown, NJ</Link>—routinely get stuck ranking only within two miles of their office street address. By rebuilding local geo-radius signals, aligning landing pages tightly to commercial buyer intent, and eliminating wasteful paid-search keyword bleed, we expanded organic rankings by 300% while cutting paid Cost Per Acquisition by more than $50 per conversion.
+                Home-service contractors, whether roofing crews in Palm Beach County or HVAC, remodeling, and plumbing companies radiating out from <Link href="/locations/atlantic-highlands-nj">Atlantic Highlands</Link> and <Link href="/locations/middletown-nj">Middletown, NJ</Link>, routinely get stuck ranking only within two miles of their office street address. By rebuilding local geo-radius signals, aligning landing pages tightly to commercial buyer intent, and eliminating wasteful paid-search keyword bleed, we expanded organic rankings by 300% while cutting paid Cost Per Acquisition by more than $50 per conversion.
               </p>
-              <h3>2. Auditing Silent Conversion &amp; Form Routing Leaks (Diversified Roofing)</h3>
+              <h3>2. Full-Stack Platforms, Custom CRMs &amp; AI Automation (Safebound Realty, Movers To Trust &amp; Diversified Roofing)</h3>
               <p>
-                Never pour more ad budget into a leaky website. Before writing a single new ad for Diversified Roofing, our technical audit uncovered legacy form routing silently siphoning homeowner inquiries away from the client toward third-party directory competitors. Reclaiming direct form ownership, tightening mobile load speed, and optimizing local service keywords immediately converted existing visitors into exclusive client phone calls.
+                Modern growth requires far more than brochures. Across <Link href="/showcase/safebound-realty">Safebound Realty</Link> (84 Next.js pages, 60 API endpoints, custom Supabase CRM, Client Portal, Gemini AI studio, and Florida Realtors Form Simplicity partner listing), <Link href="/showcase/movers-to-trust">Movers To Trust</Link> (22,480 live FMCSA carrier profiles across 51 jurisdictions), and <Link href="/showcase/diversified-roofing">Diversified Roofing Solutions</Link> (280 SSG pages hitting 93-96 PageSpeed, three interactive calculators, 1.07-second GoHighLevel API v2 Voice AI sync, and $45.81 blended Google Ads CPA), we own the code, speed, attribution, and AI intake end to end.
               </p>
               <h3>3. Lowering Acquisition Costs With Dual-Engine Bing &amp; Google SEM (Big Apple Shopping Bazaar)</h3>
               <p>

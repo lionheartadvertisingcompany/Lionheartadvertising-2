@@ -1623,17 +1623,17 @@
   },
   "case-diversified": {
     "publicPath": "/images/heroes/case-diversified-roofing-fl.jpg",
-    "pagePath": "/showcase",
-    "geoHub": "delray-beach-fl",
-    "title": "Diversified Roofing Lead Funnel Recovery and Local SEO Visual",
-    "subject": "Coastal Residential Roofing Funnel Audit and Direct Lead Recovery",
-    "alt": "Clean coastal standing-seam metal roof installation on a sunlit Florida home representing the Diversified Roofing direct lead recovery turnaround",
-    "description": "Lead capture audit and local organic SEO turnaround for Diversified Roofing reclaiming 100% direct homeowner inquiries by Lion Heart Advertising.",
+    "pagePath": "/showcase/diversified-roofing",
+    "geoHub": "west-palm-beach-palm-beach-fl",
+    "title": "Diversified Roofing Solutions Jupiter FL Next.js, AI & 4-County SEO Case Study",
+    "subject": "South Florida HVHZ Roofing Next.js Platform, Calculators, Voice AI & GBP Overhaul",
+    "alt": "Aerial drone view of residential terracotta and concrete tile roofs across a sunlit South Florida neighborhood representing Diversified Roofing Solutions",
+    "description": "Full-stack Next.js 16 rebuild (280 prerendered pages, 93-96 PageSpeed), interactive roof calculators, GoHighLevel API v2 Voice AI, and 385-photo GBP overhaul for Diversified Roofing Solutions in Jupiter FL.",
     "keywords": [
-      "Diversified Roofing case study",
-      "roofing lead funnel audit",
-      "local roofing SEO Florida",
-      "direct homeowner lead recovery",
+      "Diversified Roofing Solutions case study",
+      "Jupiter FL roofing Next.js SEO",
+      "satellite roof cost calculator build",
+      "GoHighLevel Voice AI roofing CRM",
       "Lion Heart Advertising showcase"
     ]
   },
@@ -2051,6 +2051,118 @@
       "Hispanic local SEO NJ FL service business",
       "bilingual missed call text back system",
       "Delray Beach Boca Raton Spanish marketing"
+    ]
+  },
+  "case-movers-to-trust": {
+    "publicPath": "/images/heroes/case-movers-to-trust-saas-directory.jpg",
+    "pagePath": "/showcase/movers-to-trust",
+    "geoHub": "atlantic-highlands-nj",
+    "title": "Movers To Trust National FMCSA Moving Directory & B2B Carrier SaaS Case Study",
+    "subject": "Full-Stack Next.js, Supabase, AI Vetting Tools & Programmatic SEO Platform",
+    "alt": "Family standing in front of their new home while uniformed licensed movers carry furniture from a clean blue moving truck representing the Movers To Trust platform build",
+    "description": "Full-stack Next.js 16, Supabase, and AI consumer-protection marketplace built by Lion Heart Advertising featuring 22,480 FMCSA-verified movers across all 50 states and DC.",
+    "keywords": [
+      "Movers To Trust case study",
+      "custom Next.js SaaS directory build",
+      "FMCSA verified moving companies platform",
+      "programmatic SEO and AI tools agency",
+      "Lion Heart Advertising portfolio"
+    ]
+  },
+  "case-barba-shop": {
+    "publicPath": "/images/heroes/case-barba-shop-wpb-fl.jpg",
+    "pagePath": "/showcase/barba-shop",
+    "geoHub": "west-palm-beach-palm-beach-fl",
+    "title": "Barba Shop West Palm Beach Bilingual Next.js Web Design, Local SEO & GBP Funnel",
+    "subject": "Vintage Heritage Bilingual English/Spanish & Sign Language Barbershop Launch",
+    "alt": "Clean sunlit barbershop interior with vintage barber chairs, mirrors, and modern storefront glass in West Palm Beach Florida representing Barba Shop",
+    "description": "Bilingual English, Spanish, and Sign Language Next.js website, call-to-book conversion flow, and Google Business Profile funnel built for Barba Shop in West Palm Beach FL.",
+    "keywords": [
+      "Barba Shop West Palm Beach case study",
+      "bilingual barbershop website design FL",
+      "West Palm Beach local SEO GBP funnel",
+      "Next.js BarberShop schema AEO GEO",
+      "Lion Heart Advertising portfolio"
+    ]
+  },
+  "case-safebound-junk-removal": {
+    "publicPath": "/images/heroes/case-safebound-junk-removal-wpb-fl.jpg",
+    "pagePath": "/showcase/safebound-junk-removal",
+    "geoHub": "west-palm-beach-palm-beach-fl",
+    "title": "Safebound Junk Removal West Palm Beach Astro SSG, 38-City Local SEO & Quote Funnel",
+    "subject": "70-Page Astro 7 Build, 2-Step Guided Quote Funnel & 25-Mile Palm Beach Local SEO",
+    "alt": "Uniformed two-person Safebound Junk Removal crew standing in front of their clean white hauling truck on a sunlit West Palm Beach paver driveway",
+    "description": "70-page Astro static website, 2-step guided quote funnel, 18-cubic-yard volume estimator, and 38-city 25-mile West Palm Beach geo-EXIF SEO architecture for Safebound Junk Removal.",
+    "keywords": [
+      "Safebound Junk Removal case study",
+      "junk removal website design West Palm Beach",
+      "Astro SSG local SEO 38 city pages",
+      "2-step junk removal quote calculator",
+      "Lion Heart Advertising portfolio"
+    ]
+  },
+  "case-palm-beach-truck-scale": {
+    "publicPath": "/images/heroes/case-palm-beach-truck-scale-wpb-fl.jpg",
+    "pagePath": "/showcase/palm-beach-truck-scale",
+    "geoHub": "west-palm-beach-palm-beach-fl",
+    "title": "Palm Beach Truck Weigh Scale Local SEO, GBP Alignment & 5-Schema AI Search Upgrade",
+    "subject": "Certified 24/7 Public Truck Scale Next.js Local SEO, AEO, GEO & Brand Unification",
+    "alt": "Commercial dark-navy semi-truck positioned cleanly on a modern concrete and steel public weigh scale platform lined with palms at golden hour in West Palm Beach Florida",
+    "description": "Non-disruptive Local SEO, Google Business Profile alignment, 5-schema JSON-LD @graph, and brand unification for Palm Beach Truck Weigh Scale's 24/7 Next.js kiosk web app in West Palm Beach FL.",
+    "keywords": [
+      "Palm Beach Truck Weigh Scale case study",
+      "truck weigh scale Local SEO West Palm Beach",
+      "Next.js 5 schema JSON-LD AEO GEO upgrade",
+      "commercial logistics Google Business Profile alignment",
+      "Lion Heart Advertising portfolio"
+    ]
+  },
+  "case-tech-service-today": {
+    "publicPath": "/images/heroes/case-tech-service-today-fl.jpg",
+    "pagePath": "/showcase/tech-service-today",
+    "geoHub": "boynton-beach-fl",
+    "title": "Tech Service Today Enterprise IT Field Dispatch & Operations Platform Prototype",
+    "subject": "Custom Next.js 15 Nationwide Field Dispatch Grid, Leaflet GPS Routing & SaaS Consolidation",
+    "alt": "Modern South Florida IT field operations workspace with curved dark-navy screens showing abstract sapphire and gold route arcs beside glass-enclosed enterprise server racks",
+    "description": "Interactive Next.js 15, React 19, and Leaflet 1.9.4 enterprise IT field-service dispatch prototype engineered by Lion Heart Advertising for Boynton Beach FL nationwide dispatcher Tech Service Today.",
+    "keywords": [
+      "Tech Service Today case study",
+      "custom Next.js field dispatch software prototype",
+      "IT field services GPS routing skill matching",
+      "SaaS consolidation custom web app Boynton Beach FL",
+      "Lion Heart Advertising portfolio"
+    ]
+  },
+  "case-safebound-realty": {
+    "publicPath": "/images/heroes/case-safebound-realty-wpb-fl.jpg",
+    "pagePath": "/showcase/safebound-realty",
+    "geoHub": "west-palm-beach-palm-beach-fl",
+    "title": "Safebound Realty Luxury Brokerage Platform, Custom CRM, Client Portal & Gemini AI Suite",
+    "subject": "84-Page Next.js 16 Brokerage Platform, 60 API Endpoints, Supabase RLS & Form Simplicity",
+    "alt": "Aerial sunset view of a South Florida waterfront luxury estate with infinity pool, private yacht dock, and tropical palms along the Intracoastal Waterway representing Safebound Realty",
+    "description": "Full-stack Next.js 16 luxury real estate brokerage website, custom agent/broker CRM, private client portal, Gemini AI marketing and scoring suite, Python CMA valuation engine, and Form Simplicity partner integration built for Safebound Realty in West Palm Beach FL.",
+    "keywords": [
+      "Safebound Realty case study",
+      "custom real estate brokerage CRM Next.js Supabase",
+      "Florida Realtors Form Simplicity integration partner",
+      "luxury real estate AI valuation CMA platform South Florida",
+      "Lion Heart Advertising portfolio"
+    ]
+  },
+  "case-best-american-van-lines": {
+    "publicPath": "/images/heroes/case-best-american-van-lines-funnel.jpg",
+    "pagePath": "/showcase/best-american-van-lines",
+    "geoHub": "atlantic-highlands-nj",
+    "title": "Best American Van Lines Interstate Moving Funnel, Cost Calculator & Granot CRM",
+    "subject": "34-Page Next.js PPC Lead Funnel, 50-Item Haversine Calculator & Multi-Channel Attribution",
+    "alt": "Unbranded dark-navy and white cross-country moving tractor-trailer traveling along a sunlit Western interstate highway framed by sandstone ridges at golden hour",
+    "description": "Next.js 16 interstate moving comparison brand, 3-step ZIP quote funnel, 50-item Haversine cost calculator, 60+ UTM ad-group landing variants, Granot CRM gateway, and multi-channel attribution built for Best American Van Lines.",
+    "keywords": [
+      "Best American Van Lines case study",
+      "moving lead generation funnel Next.js",
+      "interactive moving cost calculator Haversine",
+      "Granot HelloMoving CRM integration anti-fraud",
+      "Lion Heart Advertising portfolio"
     ]
   }
 }

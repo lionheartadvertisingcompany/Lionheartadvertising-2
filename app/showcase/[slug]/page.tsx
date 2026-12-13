@@ -43,7 +43,7 @@ export default async function CaseStudyDetailPage({ params }: PageProps) {
   if (!study) notFound()
 
   const pageUrl = `${SITE_URL}/showcase/${study.slug}`
-  const otherStudies = allCaseStudies.filter((c) => c.slug !== study.slug)
+  const otherStudies = allCaseStudies.filter((c) => c.slug !== study.slug).slice(0, 3)
   const relatedServices = study.relatedServiceSlugs
     .map((s) => servicesData[s])
     .filter(Boolean)
@@ -66,8 +66,8 @@ export default async function CaseStudyDetailPage({ params }: PageProps) {
         author: buildArticleAuthorSchema(),
         publisher: { '@id': `${SITE_URL}/#agency` },
         image: { '@id': `${pageUrl}#primaryimage` },
-        datePublished: '2026-12-11',
-        dateModified: '2026-12-11',
+        datePublished: '2026-12-13',
+        dateModified: '2026-12-13',
         speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose p:first-of-type']),
       },
       buildImageObjectSchema(study.imageKey, pageUrl),
@@ -114,15 +114,46 @@ export default async function CaseStudyDetailPage({ params }: PageProps) {
           riskReversal={`Verified engagement · ${study.locationLabel} · Zero fabricated metrics`}
         />
 
-        {/* Top-30% Direct Answer */}
+        {/* Top-30% Direct Answer + Client Identity & Live Site Link */}
         <section id="direct-answer" className="border-b border-[#071a2f]/12 bg-[#faf8f4] py-8 sm:py-10">
           <div className="lh-wrap-narrow">
             <div className="rounded-xl border-l-4 border-[#0504aa] bg-white p-6 shadow-sm sm:p-7">
-              <p className="lh-eyebrow">CASE SUMMARY · VERIFIED OUTCOME</p>
-              <h2 className="mt-2 text-xl font-extrabold tracking-tight text-[#071a2f] sm:text-2xl">
-                What Results Did Lion Heart Deliver for {study.clientName}?
-              </h2>
+              <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
+                <div className="flex-1">
+                  <p className="lh-eyebrow">CASE SUMMARY · VERIFIED OUTCOME</p>
+                  <h2 className="mt-2 text-xl font-extrabold tracking-tight text-[#071a2f] sm:text-2xl">
+                    What Results Did Lion Heart Deliver for {study.clientName}?
+                  </h2>
+                </div>
+                {study.clientLogo && (
+                  <div className="flex shrink-0 items-center justify-center rounded-lg border border-[#071a2f]/12 bg-[#faf8f4] p-2.5">
+                    <img
+                      src={study.clientLogo.src}
+                      alt={study.clientLogo.alt}
+                      width={study.clientLogo.width}
+                      height={study.clientLogo.height}
+                      loading="eager"
+                      decoding="async"
+                      className="h-14 w-auto max-w-[168px] rounded object-contain"
+                    />
+                  </div>
+                )}
+              </div>
+
               <p className="mt-3 text-base leading-relaxed text-[#1c3145]">{study.directAnswer}</p>
+
+              {study.liveUrl && (
+                <div className="mt-4 border-t border-[#071a2f]/12 pt-3">
+                  <a
+                    href={study.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="lh-text-link text-sm"
+                  >
+                    {study.liveUrlLabel || `Visit Live Site: ${study.liveUrl} ↗`}
+                  </a>
+                </div>
+              )}
             </div>
           </div>
         </section>
@@ -152,6 +183,23 @@ export default async function CaseStudyDetailPage({ params }: PageProps) {
         {/* Case Breakdown Body */}
         <section className="lh-section">
           <div className="lh-wrap-narrow">
+            {study.livePreview && (
+              <figure className="mb-10 overflow-hidden rounded-lg border border-[#071a2f]/18 bg-[#faf8f4] shadow-sm">
+                <img
+                  src={study.livePreview.src}
+                  alt={study.livePreview.alt}
+                  width={study.livePreview.width}
+                  height={study.livePreview.height}
+                  loading="lazy"
+                  decoding="async"
+                  className="h-auto w-full object-cover"
+                />
+                <figcaption className="border-t border-[#071a2f]/12 px-4 py-3 font-mono text-xs text-[#33485c]">
+                  {study.livePreview.caption}
+                </figcaption>
+              </figure>
+            )}
+
             <article className="lh-prose">
               {study.sections.map((sec) => (
                 <div key={sec.heading}>
@@ -241,7 +289,7 @@ export default async function CaseStudyDetailPage({ params }: PageProps) {
         </section>
 
         <InlineAuditCapture
-          contextLabel={study.clientName}
+          contextLabel="Growth & Funnel"
           defaultTown={study.locationLabel}
           defaultPlan="Free 15-Minute Strategy Audit"
           sourceTag={`case-study-${study.slug}`}
@@ -263,8 +311,8 @@ export default async function CaseStudyDetailPage({ params }: PageProps) {
             {
               href: '/showcase',
               tag: 'Full Portfolio',
-              title: 'View All 6 Showcase Case Studies',
-              description: 'Filter verified SEO, paid search, funnel rescue, and brand launch outcomes.',
+              title: 'View Full Client Showcase Portfolio',
+              description: 'Filter verified Next.js builds, AI automation, SEO, paid search, and brand launch outcomes.',
             },
           ]}
         />
