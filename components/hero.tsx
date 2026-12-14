@@ -1,4 +1,8 @@
 import { GeoPicture } from '@/components/geo-picture'
+import { HeroLionVideo } from '@/components/hero-lion-video'
+import { getHeroImage } from '@/lib/hero-images'
+
+const heroImg = getHeroImage('hero-home')
 
 const heroProof = [
   { value: 'From $499/mo', label: 'Month\u2011to\u2011month · Zero\u00A0lock\u2011in' },
@@ -9,8 +13,14 @@ const heroProof = [
 export function Hero() {
   return (
     <section id="top" className="lh-hero">
-      <GeoPicture imageKey="hero-home" priority sizes="100vw" className="lh-hero-bg" />
-      <div className="lh-hero-scrim" aria-hidden="true" />
+      <GeoPicture
+        imageKey="hero-home"
+        priority
+        sizes="100vw"
+        className="lh-hero-bg lh-hero-lion-img"
+      />
+      <HeroLionVideo poster={heroImg.webpPath} />
+      <div className="lh-hero-scrim lh-hero-scrim-lion" aria-hidden="true" />
 
       <div className="lh-wrap lh-hero-content">
         <div className="max-w-3xl">
@@ -38,7 +48,7 @@ export function Hero() {
               Or call (732) 757-4841
             </a>
           </div>
-          <p className="mt-2.5 font-mono text-xs text-white/80">
+          <p className="mt-2.5 font-mono text-xs text-white/85">
             Free 60-sec live crawl · Live in 5 business days · Month-to-month, zero lock-in
           </p>
         </div>
@@ -52,7 +62,7 @@ export function Hero() {
               <dt className="shrink-0 whitespace-nowrap text-lg font-extrabold tracking-tight text-white sm:text-2xl">
                 {stat.value}
               </dt>
-              <dd className="text-right font-mono text-[0.72rem] text-white/78 sm:mt-1 sm:text-left sm:text-xs">
+              <dd className="text-right font-mono text-[0.72rem] text-white/82 sm:mt-1 sm:text-left sm:text-xs">
                 {stat.label}
               </dd>
             </div>

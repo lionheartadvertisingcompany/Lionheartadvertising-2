@@ -258,6 +258,9 @@ export default function AboutPage() {
                   Most marketing agencies hand you vanity traffic, disconnected landing pages, and a bloated monthly retainer, leaving your sales team to chase unqualified leads manually while after-hours phone calls roll straight to voicemail. Lion Heart Advertising operates at the intersection of growth marketing and systems architecture.
                 </p>
                 <p>
+                  Every engagement follows three operational principles: first, eliminate existing conversion leaks (slow mobile load times, broken contact forms, missed after-hours calls, and unverified Google Business Profiles) before increasing ad spend; second, own 100% of your company assets including domains, GitHub repositories, Vercel hosting, Google Analytics, Search Console, Bing Webmaster Tools, and CRM pipelines with zero agency hostage agreements; and third, verify every launch through automated 4-pillar technical SEO, AIO, AEO, and GEO audits plus live mobile and desktop browser inspection before publishing.
+                </p>
+                <p>
                   Since July 18, 2009, we have paired direct-response discipline with modern full-stack software engineering. Instead of billing $5,000 to $15,000 per month for routine WordPress babysitting and opaque PDF reports, we automate the technical foundation (100/100 Core Web Vitals Next.js builds, connected Schema.org JSON-LD entity graphs, 100%-parity llms.txt documentation, n8n workflows, GoHighLevel pipelines, and 24/7 bilingual AI Voice reception) so your budget goes straight into booked jobs, qualified pipeline, and compounding search authority.
                 </p>
               </div>

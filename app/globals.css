@@ -188,6 +188,18 @@
     rgba(7, 26, 47, 0.44) 100%
   );
 }
+.lh-hero-lion-img {
+  object-position: center 35%;
+  opacity: 1;
+}
+.lh-hero-scrim-lion {
+  background: linear-gradient(
+    90deg,
+    rgba(7, 26, 47, 0.92) 0%,
+    rgba(7, 26, 47, 0.7) 52%,
+    rgba(7, 26, 47, 0.38) 100%
+  );
+}
 .lh-hero-content {
   position: relative;
   z-index: 2;
