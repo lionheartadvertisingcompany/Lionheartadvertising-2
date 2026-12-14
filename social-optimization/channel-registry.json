@@ -6,12 +6,36 @@
   "rssFeed": "https://lionheartadvertising.com/rss.xml",
   "zapierWorkflow": {
     "id": "01a25e12-602c-7dd9-8d01-71e7c1961f41",
-    "name": "Lion Heart Advertising — 30-Day Peak-Time Social Autopilot",
+    "name": "Lion Heart Advertising — 60-Day Peak-Time Social Autopilot",
     "editorUrl": "https://zapier.com/workflow/01a25e12-602c-7dd9-8d01-71e7c1961f41",
     "status": "enabled-active",
-    "schedule": "Every Day at 9:15 AM America/New_York (weekends included)"
+    "schedule": "Every Day at 9:15 AM America/New_York (weekends included) — Month 1 (Days 2-30: Dec 11, 2026 - Jan 8, 2027, 7 channels) + Month 2 (Days 31-60: Jan 9 - Feb 7, 2027, 6 channels across all 30 Illustrated Industry Guides)"
   },
-  "lastUpdated": "2026-12-09",
+  "industryPinterestWorkflow": {
+    "id": "01a275b8-71ff-706e-9b64-7f11c3d14ce7",
+    "name": "Lion Heart Advertising — 27-Day Industry Pinterest Blueprints Autopilot",
+    "editorUrl": "https://zapier.com/workflow/01a275b8-71ff-706e-9b64-7f11c3d14ce7",
+    "status": "enabled-active",
+    "schedule": "Every Day at 7:30 PM America/New_York (weekends included) — Dec 15, 2026 through Jan 10, 2027 (27 remaining 1000x1500 vertical industry blueprint pins)",
+    "flagshipLivePinsDec14": [
+      {
+        "slug": "roofing-seo-storm-call-ai-stop-buying-shared-leads",
+        "pinUrl": "https://www.pinterest.com/pin/1053631275349797885/",
+        "boardId": "1053631344013198533"
+      },
+      {
+        "slug": "dental-implant-invisalign-seo-bilingual-ai-booking",
+        "pinUrl": "https://www.pinterest.com/pin/1053631275349797886/",
+        "boardId": "1053631344013198536"
+      },
+      {
+        "slug": "volume-calculators-anti-fraud-crm-routing-moving-cpl",
+        "pinUrl": "https://www.pinterest.com/pin/1053631275349797890/",
+        "boardId": "1053631344012809392"
+      }
+    ]
+  },
+  "lastUpdated": "2026-12-14",
   "channels": [
     {
       "id": "gbp",
@@ -62,7 +86,9 @@
         "Monmouth County NJ Local Marketing": "1053631344013198535",
         "South Florida & Delray Beach Marketing": "1053631344013198536",
         "DIY Marketing & Outsourcing SOPs": "1053631344013198537",
-        "Commercial Video, Branding & Digital PR": "1053631344013198538"
+        "Commercial Video, Branding & Digital PR": "1053631344013198538",
+        "Our Digital Marketing Blog": "1053631344012809392",
+        "Our Case Studies": "1053631344012809380"
       },
       "includeInSameAs": true
     },
