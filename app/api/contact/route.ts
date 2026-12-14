@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server'
+import { buildLeadEmail } from '@/lib/lead-email-template'
 
 export const runtime = 'nodejs'
 
@@ -61,6 +62,8 @@ export async function POST(request: Request) {
       message,
     }
 
+    const formattedEmail = buildLeadEmail(leadRecord)
+
     // Structured runtime log (always visible in Vercel Function Logs)
     console.info('[LIONHEART_LEAD]', JSON.stringify(leadRecord))
 
@@ -84,22 +87,9 @@ export async function POST(request: Request) {
           from: fromEmail,
           to: [toEmail],
           reply_to: email,
-          subject: `[Lion Heart Lead] ${name} — ${town || website || plan || 'Strategy Call'}`,
-          text: [
-            `New Lead Received (${leadRecord.timestamp})`,
-            `Source: ${leadRecord.source}`,
-            `Name: ${leadRecord.name}`,
-            `Email: ${leadRecord.email}`,
-            `Phone: ${leadRecord.phone}`,
-            `Town / Territory: ${leadRecord.town}`,
-            `Website: ${leadRecord.website}`,
-            `Selected Plan: ${leadRecord.plan}`,
-            `Preferred Call Window: ${leadRecord.callWindow}`,
-            `SMS Consent: ${leadRecord.smsConsent ? 'Yes' : 'No'}`,
-            '',
-            'Details:',
-            leadRecord.message,
-          ].join('\n'),
+          subject: formattedEmail.subject,
+          html: formattedEmail.html,
+          text: formattedEmail.text,
         }),
       }).catch((err) => {
         resendError = String(err)
@@ -121,7 +111,14 @@ export async function POST(request: Request) {
       const hookRes = await fetch(webhookUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(leadRecord),
+        body: JSON.stringify({
+          ...leadRecord,
+          formattedTimeEst: formattedEmail.formattedTime,
+          sourceLabel: formattedEmail.sourceLabel,
+          websiteHref: formattedEmail.websiteHref,
+          phoneDigits: formattedEmail.phoneDigits,
+          emailSubject: formattedEmail.subject,
+        }),
       }).catch(() => null)
 
       if (hookRes && hookRes.ok) {
