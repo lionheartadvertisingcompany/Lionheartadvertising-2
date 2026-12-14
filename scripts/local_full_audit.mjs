@@ -64,6 +64,10 @@ const LEGACY_REDIRECTS = [
   ['/services?_escaped_fragment_=/contact', '/contact'],
   ['/services?_escaped_fragment_=/webdesign', '/services/web-development'],
   ['/services?_escaped_fragment_=/strategy', '/services/strategy-analytics'],
+  ['/establishing-a-strong-online-presence-a-step-by-step-guide-2', '/blog/high-converting-local-service-landing-page-ux-checklist'],
+  ['/add-listing/places', '/locations'],
+  ['/category-sitemap.xml', '/sitemap.xml'],
+  ['/dt_portfolio-sitemap.xml', '/sitemap.xml'],
 ]
 
 function decodeEntities(s) {

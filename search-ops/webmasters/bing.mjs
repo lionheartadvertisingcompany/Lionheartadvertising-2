@@ -77,14 +77,38 @@ export async function getBingUserSites() {
   return Array.isArray(sites) ? sites : []
 }
 
+export async function addBingSite(siteUrl) {
+  await bingRequest('AddSite', {
+    httpMethod: 'POST',
+    body: { siteUrl },
+  })
+  return { siteUrl, addedAt: new Date().toISOString() }
+}
+
+export async function verifyBingSite(siteUrl) {
+  const res = await bingRequest('VerifySite', {
+    httpMethod: 'POST',
+    body: { siteUrl },
+  })
+  return res
+}
+
 export async function resolveBingSiteUrl() {
   const cfg = requireBingKey()
   const sites = await getBingUserSites()
   const host = cfg.host.replace(/^www\./i, '').toLowerCase()
 
   const norm = (u) => String(u || '').toLowerCase().replace(/\/+$/, '')
-  const exact = sites.find((s) => norm(s.Url) === norm(cfg.bingSiteUrl))
+  const exact = sites.find((s) => norm(s.Url) === norm(cfg.bingSiteUrl) && s.IsVerified)
   if (exact) return { siteUrl: exact.Url, verified: exact.IsVerified, allSites: sites }
+
+  const httpsMatch = sites.find(
+    (s) =>
+      String(s.Url || '').toLowerCase().startsWith('https://') &&
+      String(s.Url || '').toLowerCase().includes(host) &&
+      s.IsVerified,
+  )
+  if (httpsMatch) return { siteUrl: httpsMatch.Url, verified: httpsMatch.IsVerified, allSites: sites }
 
   const byHost = sites.find((s) => String(s.Url || '').toLowerCase().includes(host))
   if (byHost) return { siteUrl: byHost.Url, verified: byHost.IsVerified, allSites: sites }
@@ -485,6 +509,30 @@ async function main() {
     const site = await resolveBingSiteUrl()
     const quota = await getUrlSubmissionQuota(site.siteUrl)
     console.log(JSON.stringify({ siteUrl: site.siteUrl, quota }, null, 2))
+    return
+  }
+
+  if (cmd === 'add-https') {
+    const targetUrl = positional || `${cfg.siteUrl}/`
+    try {
+      await addBingSite(targetUrl)
+      console.log(`Added site in Bing Webmaster Tools: ${targetUrl}`)
+    } catch (e) {
+      console.log(`AddSite note (${targetUrl}): ${e.message}`)
+    }
+    try {
+      const verifyRes = await verifyBingSite(targetUrl)
+      console.log(`VerifySite result (${targetUrl}):`, JSON.stringify(verifyRes))
+    } catch (e) {
+      console.log(`VerifySite note (${targetUrl}): ${e.message}`)
+    }
+    const sites = await getBingUserSites()
+    const match = sites.find((s) => String(s.Url || '').toLowerCase() === targetUrl.toLowerCase())
+    console.log('Matched property state:', JSON.stringify(match || null))
+    if (match?.IsVerified) {
+      await submitBingSitemap(match.Url, cfg.sitemapUrl)
+      console.log(`Submitted sitemap ${cfg.sitemapUrl} under ${match.Url}`)
+    }
     return
   }
 

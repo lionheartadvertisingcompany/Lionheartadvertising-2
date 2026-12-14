@@ -229,6 +229,7 @@ export const industriesPart4: IndustryData[] = [
         paragraphs: [
           'Fence and screen enclosure jobs routinely pause for two to four weeks while homeowners wait on HOA architectural review boards or municipal permit packets. Most contractors send one PDF quote and move on to the next call.',
           'Our GoHighLevel and n8n follow-up automations check in politely via SMS and email at day 3, day 10, day 21, and day 35, catching homeowners the exact afternoon their HOA approval lands in their mailbox.',
+          'Pairing that polite follow-up loop with ready-to-submit HOA spec sheets (color swatches, wind-load engineering stamps, and COI proof) removes administrative friction for homeowners in Wellington, Parkland, Boca Raton, Howell, and Freehold, turning stalled quotes into signed installation deposits every month.',
         ],
         bullets: [
           'Separate fast-turn rescreening repairs from $25,000+ custom structural lanai builds automatically.',
@@ -398,6 +399,7 @@ export const industriesPart4: IndustryData[] = [
         paragraphs: [
           'Locksmith and appliance search results are packed with deceptive out-of-state call centers and fake pins. Legitimate local NJ and Florida operators win permanently through strict Google Business Profile verification hygiene, authentic geo-EXIF job photos, high verified review velocity, and brand-specific service pages targeting luxury appliances and real town corridors.',
           'Every booking flows cleanly into dispatch calendars with exact zip-code routing, model numbers, and diagnostic fee approval logged upfront so technicians complete more profitable stops per shift with fewer unpaid windshield miles.',
+          'Adding automated SMS model-plate photo capture for Sub-Zero, Wolf, Viking, and Miele appliances lets technicians verify exact OEM part numbers before rolling out to Rumson, Red Bank, Delray Beach, or Boca Raton, cutting second-trip callbacks and earning spontaneous 5-star reviews.',
         ],
         bullets: [
           'Target high-ticket Sub-Zero, Wolf, Viking, and Miele owners across affluent Rumson, Colts Neck, Boca Raton, and Palm Beach zip codes.',

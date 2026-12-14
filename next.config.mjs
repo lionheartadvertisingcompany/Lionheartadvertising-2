@@ -346,6 +346,26 @@ const nextConfig = {
         destination: '/blog',
         statusCode: 301,
       },
+      {
+        source: '/establishing-a-strong-online-presence-a-step-by-step-guide-2',
+        destination: '/blog/high-converting-local-service-landing-page-ux-checklist',
+        statusCode: 301,
+      },
+      {
+        source: '/establishing-a-strong-online-presence-a-step-by-step-guide',
+        destination: '/blog/high-converting-local-service-landing-page-ux-checklist',
+        statusCode: 301,
+      },
+      {
+        source: '/add-listing',
+        destination: '/locations',
+        statusCode: 301,
+      },
+      {
+        source: '/add-listing/:path*',
+        destination: '/locations',
+        statusCode: 301,
+      },
       // Legacy agency & founder path redirects -> canonical /about & /founder
       {
         source: '/agency',

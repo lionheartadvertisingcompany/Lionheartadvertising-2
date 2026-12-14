@@ -53,9 +53,10 @@ export const metadata: Metadata = {
   },
   verification: {
     google: process.env.NEXT_PUBLIC_GSC_VERIFICATION || undefined,
-    other: process.env.NEXT_PUBLIC_BING_VERIFICATION
-      ? { 'msvalidate.01': process.env.NEXT_PUBLIC_BING_VERIFICATION }
-      : undefined,
+    other: {
+      'msvalidate.01':
+        process.env.NEXT_PUBLIC_BING_VERIFICATION || 'E7344E4DC5902C744BD70DCB0CC76F99',
+    },
   },
   robots: {
     index: true,
