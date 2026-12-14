@@ -38,4 +38,8 @@ export interface BlogPost {
   relatedBlogSlugs: string[]
   relatedLocationSlugs: string[]
   relatedDiySlug: string
+  industrySlug?: string
+  pinterestPinPath?: string
+  pinterestPinAlt?: string
+  pinterestSummary?: string
 }

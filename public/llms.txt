@@ -41,7 +41,7 @@
 - [Compare Lion Heart vs. NJ Agencies & AI Vendors](https://lionheartadvertising.com/compare): Side-by-side comparison matrix + interactive 4-channel Google Ads, LSA, Bing Ads & Meta Budget Calculator.
 - [AI-Driven Service Industries Hub](https://lionheartadvertising.com/industries): 23 dedicated service-company verticals optimized for autonomous backend AI automation.
 - [NJ 25-Mile & FL 20-Mile Service Areas Directory](https://lionheartadvertising.com/locations): 32 regional hubs radiating from Atlantic Highlands, NJ (20 NJ/NY hubs across 25 miles) and Delray Beach, FL (12 FL hubs across 20 miles).
-- [Strategy Blog (23 Guides)](https://lionheartadvertising.com/blog): 23 long-form human-voiced guides authored by Peter DiMaira mapped across our core services.
+- [Strategy Blog (53 DIY & Industry Guides)](https://lionheartadvertising.com/blog): 53 long-form human-voiced guides with custom editorial illustrations and 2:3 Pinterest visual blueprints authored by Peter DiMaira.
 - [DIY Outsourcing Guides](https://lionheartadvertising.com/diy): 9 free step-by-step SOPs, vetting checklists, and briefs eliminating agency markups.
 - [About Lion Heart Advertising](https://lionheartadvertising.com/about): Founded 2009 — predictable revenue systems combining technical SEO, AEO, lead generation, and custom GoHighLevel/n8n AI automation across FL and NJ (alias: `/agency`).
 - [Founder: Peter DiMaira](https://lionheartadvertising.com/founder): Official E-E-A-T founder profile for Peter DiMaira — 20,000+ hours scaling agencies, commercial pipelines, and AI automation systems (alias: `/peter-dimaira`).
@@ -142,7 +142,7 @@
 - [Pompano Beach & Coconut Creek, FL 33060 / 33062 / 33073](https://lionheartadvertising.com/locations/pompano-beach-coconut-creek-fl): Atlantic Blvd, Fishing Village, Promenade at Coconut Creek & Copans Rd trade belt.
 - [West Palm Beach & Palm Beach, FL 33401 / 33480](https://lionheartadvertising.com/locations/west-palm-beach-palm-beach-fl): Clematis St, Flagler Dr ("Wall Street South"), CityPlace & Worth Avenue.
 
-## All 23 Service-Mapped Strategy Blog Guides
+## All 53 Service & Industry Strategy Blog Guides
 - [What Is Lead Generation? Complete 2026 Guide](https://lionheartadvertising.com/blog/what-is-lead-generation-comprehensive-guide)
 - [Benefits of Bing Ads (Microsoft Advertising) in the Era of ChatGPT & Copilot](https://lionheartadvertising.com/blog/benefits-of-bing-ads-microsoft-advertising-guide)
 - [Measuring Lead Generation Effectiveness: CPL, CAC & Closed-Loop Attribution](https://lionheartadvertising.com/blog/measuring-lead-generation-effectiveness-metrics-guide)
@@ -166,6 +166,36 @@
 - [How to Recover a Suspended Google Business Profile in NJ & FL (Exact Video Verification Evidence List)](https://lionheartadvertising.com/blog/google-business-profile-suspension-recovery-guide-nj-fl)
 - [How to Pass Semrush, Ahrefs & Google Search Console at 100/100 on Next.js](https://lionheartadvertising.com/blog/pass-semrush-ahrefs-google-search-console-100-nextjs)
 - [Why South Florida & NJ Service Companies Lose Spanish-Speaking Leads Before Ring 4 (And the 5-Day Fix)](https://lionheartadvertising.com/blog/south-florida-bilingual-spanish-lead-capture-5-day-fix)
+- [Roofing SEO & Storm-Call AI: How Local Roofers Stop Buying $90 Shared Leads](https://lionheartadvertising.com/blog/roofing-seo-storm-call-ai-stop-buying-shared-leads)
+- [How Interactive Roof Cost Calculators Double Qualified Estimates for Contractors](https://lionheartadvertising.com/blog/roofing-cost-calculators-double-qualified-estimates)
+- [HVAC After-Hours Dispatch AI: Capture Every 2 AM No-Cool & No-Heat Call](https://lionheartadvertising.com/blog/hvac-after-hours-dispatch-ai-capture-emergency-calls)
+- [How HVAC Companies Fill Shoulder-Season Tune-Ups Using CRM AI Reactivation](https://lionheartadvertising.com/blog/hvac-shoulder-season-tune-ups-crm-reactivation)
+- [Plumbing Map Pack SEO & Ring-Two Burst-Pipe Call Rescue for Local Plumbers](https://lionheartadvertising.com/blog/plumbing-map-pack-seo-ring-two-emergency-rescue)
+- [Electrician SEO for 200A Panel Upgrades, Standby Generators & EV Chargers](https://lionheartadvertising.com/blog/electrician-seo-200a-panels-generators-ev-chargers)
+- [Water Damage Restoration SEO: Escape $150 Clicks & TPA Fee Splits](https://lionheartadvertising.com/blog/water-damage-restoration-seo-escape-tpa-splits)
+- [Luxury Remodeling & Pool Builder SEO: Win $50K+ Coastal Projects Consistently](https://lionheartadvertising.com/blog/luxury-remodeling-pool-builder-seo-coastal-projects)
+- [Pest Control Route-Density SEO & 24/7 Wildlife Dispatch Playbook](https://lionheartadvertising.com/blog/pest-control-route-density-seo-wildlife-dispatch)
+- [Tree Service & Estate Landscaping SEO With Instant SMS Photo Quotes](https://lionheartadvertising.com/blog/tree-service-estate-landscaping-seo-sms-photo-quotes)
+- [Garage Door Repair SEO & Google Guaranteed LSA Spam Defense Guide](https://lionheartadvertising.com/blog/garage-door-repair-seo-google-lsa-spam-defense)
+- [Concrete, Pavers & Epoxy Garage SEO: Turn Project Photos Into $15K Bookings](https://lionheartadvertising.com/blog/concrete-pavers-epoxy-garage-seo-photo-quoting)
+- [Fencing, Pool Screen Enclosure & Gutter SEO With Automated HOA Follow-Up AI](https://lionheartadvertising.com/blog/fencing-pool-screen-enclosure-seo-hoa-follow-up)
+- [Luxury Appliance Repair & 24/7 Locksmith SEO: From Sub-Zero to Ring-Two](https://lionheartadvertising.com/blog/luxury-appliance-repair-locksmith-seo-ring-two)
+- [Why Missed Calls Quietly Destroy Google Local Services Ads (LSA) Rankings](https://lionheartadvertising.com/blog/missed-calls-destroy-google-lsa-rankings-contractors)
+- [Dental Implant & Invisalign SEO: Book High-Value Patients 24/7 in English & Spanish](https://lionheartadvertising.com/blog/dental-implant-invisalign-seo-bilingual-ai-booking)
+- [How AI Appointment Confirmations & Waitlist Backfill Cut Clinic No-Shows](https://lionheartadvertising.com/blog/ai-appointment-confirmations-cut-clinic-no-shows)
+- [Med-Spa SEO & 90-Day Automated Rebooking Concierge for Botox & Lasers](https://lionheartadvertising.com/blog/med-spa-seo-90-day-automated-rebooking-concierge)
+- [Medical, Chiropractic & Physical Therapy Local SEO Without Phone Trees](https://lionheartadvertising.com/blog/medical-chiropractic-pt-local-seo-no-phone-trees)
+- [Law Firm SEO & 24/7 Bilingual Legal Intake: Beat $120+ PPC Clicks](https://lionheartadvertising.com/blog/law-firm-seo-bilingual-legal-intake-beat-high-ppc)
+- [How Attorneys Earn Named Citations in ChatGPT & Google AI Overviews](https://lionheartadvertising.com/blog/how-attorneys-earn-chatgpt-google-ai-overview-citations)
+- [Marine Mechanic, Seawall & Luxury Auto SEO Across NJ & South Florida Waters](https://lionheartadvertising.com/blog/marine-mechanic-seawall-luxury-auto-local-seo)
+- [Luxury Real Estate SEO & Custom Brokerage CRMs: Beyond Generic IDX Templates](https://lionheartadvertising.com/blog/luxury-real-estate-seo-custom-brokerage-crm-platforms)
+- [How Bilingual Local SEO & GBP Funnels Pack Local Shops, Salons & Venues](https://lionheartadvertising.com/blog/bilingual-local-seo-gbp-funnels-local-shops-venues)
+- [In-Home Senior Care SEO: Win Direct Private-Pay Families Without Brokers](https://lionheartadvertising.com/blog/in-home-senior-care-seo-direct-private-pay-families)
+- [Moving Company & Junk Removal SEO: Outrank Brokers & National Franchises](https://lionheartadvertising.com/blog/moving-company-junk-removal-seo-outrank-brokers)
+- [How Volume Calculators & Anti-Fraud CRM Routing Lower Moving & Hauling CPL](https://lionheartadvertising.com/blog/volume-calculators-anti-fraud-crm-routing-moving-cpl)
+- [Independent Insurance, CPA & Wealth Advisor YMYL SEO & ChatGPT GEO Guide](https://lionheartadvertising.com/blog/insurance-cpa-wealth-advisor-ymyl-seo-geo-guide)
+- [Independent Funeral Home & Cremation SEO With Calm 24/7 First-Call Intake](https://lionheartadvertising.com/blog/funeral-home-cremation-seo-calm-first-call-intake)
+- [Commercial Refrigeration, Fire & IT Dispatch SEO: Win Recurring B2B Contracts](https://lionheartadvertising.com/blog/commercial-refrigeration-fire-it-dispatch-b2b-seo)
 
 ## All 9 Free DIY Outsourcing Blueprints
 - [How to Claim & Verify Your Google Business Profile](https://lionheartadvertising.com/diy/claim-google-map)

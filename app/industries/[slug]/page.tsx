@@ -8,7 +8,7 @@ import { getIndustryEnhancement } from '@/lib/industry-seo-enhancements'
 import { allServicesSummary } from '@/lib/services-data'
 import { caseStudiesBySlug } from '@/lib/case-studies-data'
 import { locationsBySlug } from '@/lib/locations-data'
-import { blogPostsBySlug } from '@/lib/blog-data'
+import { allBlogPosts, blogPostsBySlug } from '@/lib/blog-data'
 import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
@@ -49,7 +49,11 @@ export default async function IndustryDetailPage({ params }: PageProps) {
   const enh = getIndustryEnhancement(ind.slug)
   const pageUrl = `${siteUrl}/industries/${ind.slug}`
   const featuredLocations = ind.featuredLocationSlugs.map((s) => locationsBySlug[s]).filter(Boolean)
-  const relatedBlogs = ind.relatedBlogSlugs.map((s) => blogPostsBySlug[s]).filter(Boolean)
+  const industryTargetedBlogs = allBlogPosts.filter((p) => p.industrySlug === ind.slug)
+  const fallbackBlogs = ind.relatedBlogSlugs.map((s) => blogPostsBySlug[s]).filter(Boolean)
+  const relatedBlogs = Array.from(
+    new Map([...industryTargetedBlogs, ...fallbackBlogs].map((p) => [p.slug, p])).values(),
+  ).slice(0, 6)
   const siblingIndustries = ind.relatedIndustrySlugs.map((s) => industriesBySlug[s]).filter(Boolean)
 
   const mergedServiceSlugs = Array.from(

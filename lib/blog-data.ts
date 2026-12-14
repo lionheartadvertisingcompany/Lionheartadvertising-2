@@ -3,6 +3,12 @@ import { blogPostsPart2 } from './blog-posts-2'
 import { blogPostsPart3 } from './blog-posts-3'
 import { blogPostsPart4 } from './blog-posts-4'
 import { blogPostsPart5 } from './blog-posts-5'
+import { blogPostsPart6 } from './blog-posts-6'
+import { blogPostsPart7 } from './blog-posts-7'
+import { blogPostsPart8 } from './blog-posts-8'
+import { blogPostsPart9 } from './blog-posts-9'
+import { blogPostsPart10 } from './blog-posts-10'
+import { blogPostsPart11 } from './blog-posts-11'
 import type { BlogPost } from './blog-types'
 
 export type { BlogPost, BlogSection, BlogFaq } from './blog-types'
@@ -13,6 +19,12 @@ export const allBlogPosts: BlogPost[] = [
   ...blogPostsPart3,
   ...blogPostsPart4,
   ...blogPostsPart5,
+  ...blogPostsPart6,
+  ...blogPostsPart7,
+  ...blogPostsPart8,
+  ...blogPostsPart9,
+  ...blogPostsPart10,
+  ...blogPostsPart11,
 ]
 
 export const blogPostsBySlug: Record<string, BlogPost> = Object.fromEntries(

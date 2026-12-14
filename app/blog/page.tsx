@@ -13,9 +13,9 @@ const pageUrl = `${SITE_URL}/blog`
 
 export const metadata = buildPageMetadata({
   path: '/blog',
-  title: 'DIY Marketing Library: 23 SEO, AEO & Lead Gen Guides',
+  title: 'DIY & Industry Marketing Library: 53 SEO, AEO & AI Guides',
   description:
-    'Free DIY marketing library with 23 plain-English guides and 9 step-by-step SOPs to improve Google Maps, site speed, ChatGPT search, and missed calls.',
+    'Free marketing library with 53 plain-English DIY & industry guides plus 9 step-by-step SOPs for Google Maps, ChatGPT AI visibility, and 24/7 call rescue.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
@@ -24,7 +24,7 @@ const blogFaqs = [
   {
     question: 'Can I really follow these guides and fix my Google Maps, website, and calls myself?',
     answer:
-      'Yes. Every guide is organized into 5 clear DIY tracks, Site & Speed, Google & Maps, ChatGPT & AI, Calls & Follow-Up, and Ads & Tracking, paired directly with our 9 free step-by-step SOP checklists. You can implement the beginner fixes in 30 to 60 minutes without buying an agency retainer.',
+      'Yes. Every guide is organized into 7 clear tracks — 5 core DIY tracks (Site & Speed, Google & Maps, ChatGPT & AI, Calls & Follow-Up, Ads & Tracking) plus 2 industry playbook tracks covering Home Trades and Healthcare, Legal, Commercial & Local Pros — paired directly with our 9 free step-by-step SOP checklists and downloadable 2:3 visual blueprints.',
   },
   {
     question: 'Where should a local business owner start first if they feel overwhelmed?',
@@ -71,9 +71,9 @@ export default function BlogIndexPage() {
         '@type': ['CollectionPage', 'Blog'],
         '@id': `${pageUrl}#blog`,
         url: pageUrl,
-        name: 'Lion Heart Advertising DIY Marketing Learning Library',
+        name: 'Lion Heart Advertising DIY & Industry Marketing Library',
         description:
-          '23 plain-English DIY guides and 9 step-by-step SOPs covering local SEO, Google Maps, ChatGPT AI visibility, 24/7 missed-call recovery, and website speed.',
+          '53 plain-English DIY and industry marketing guides with visual Pinterest blueprints and 9 step-by-step SOPs covering local SEO, Google Maps, ChatGPT AI visibility, and 24/7 missed-call recovery.',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         publisher: { '@id': `${SITE_URL}/#agency` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
@@ -122,7 +122,7 @@ export default function BlogIndexPage() {
             </nav>
 
             <p className="lh-eyebrow">
-              FREE DIY LEARNING LIBRARY · 23 PLAIN-ENGLISH GUIDES + 9 STEP-BY-STEP SOPS
+              FREE DIY &amp; INDUSTRY LIBRARY · 53 ILLUSTRATED GUIDES + 9 STEP-BY-STEP SOPS
             </p>
             <h1 className="lh-h1-ink max-w-3xl">
               Learn &amp; Build Your Own Local Growth System.
@@ -184,7 +184,7 @@ export default function BlogIndexPage() {
               </p>
               <h3>DIY vs. Done-For-You: How to Decide What Fits Your Schedule</h3>
               <p>
-                If you have a few hours each week and enjoy owning every detail, use these twenty-three guides and nine checklists 100% free. If your calendar is already packed running crews, seeing patients, or quoting jobs, and you want the technical SEO, AEO/GEO schema, fast Next.js website, and <Link href="/services/ai-voice-receptionist">24/7 bilingual AI Voice Receptionist</Link> built and automated for you month-to-month, reach out whenever you&apos;re ready.
+                If you have a few hours each week and enjoy owning every detail, use these fifty-three guides, visual blueprints, and nine checklists 100% free. If your calendar is already packed running crews, seeing patients, or quoting jobs, and you want the technical SEO, AEO/GEO schema, fast Next.js website, and <Link href="/services/ai-voice-receptionist">24/7 bilingual AI Voice Receptionist</Link> built and automated for you month-to-month, reach out whenever you&apos;re ready.
               </p>
             </article>
 

@@ -16,7 +16,7 @@ import {
 
 const baseUrl = 'https://lionheartadvertising.com'
 // Stable content release timestamp so Google Search Console & Bing Webmaster trust <lastmod>
-const SITE_LAST_MOD = new Date('2026-12-13T20:30:00Z')
+const SITE_LAST_MOD = new Date('2026-12-13T21:15:00Z')
 
 function imgUrls(...keys: (ImageManifestKey | undefined)[]): string[] {
   const seen = new Set<string>()
@@ -95,12 +95,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogRoutes: MetadataRoute.Sitemap = allBlogPosts.map((post) => {
     const blogEnh = getBlogEnhancement(post.slug, post.serviceSlug)
+    const pinImages = post.pinterestPinPath ? [`${baseUrl}${post.pinterestPinPath}`] : []
     return {
       url: `${baseUrl}/blog/${post.slug}`,
       lastModified: new Date(post.datePublished),
       changeFrequency: 'monthly',
       priority: 0.84,
-      images: imgUrls(post.imageKey, blogEnh.midVisualKey),
+      images: [...imgUrls(post.imageKey, blogEnh.midVisualKey), ...pinImages],
     }
   })
 

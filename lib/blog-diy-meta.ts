@@ -4,6 +4,8 @@ export type DiyTrackId =
   | 'ai-search'
   | 'phone-leads'
   | 'ads-tracking'
+  | 'home-trades'
+  | 'pro-services'
 
 export interface DiyTrackDefinition {
   id: DiyTrackId
@@ -68,6 +70,24 @@ export const DIY_TRACKS: DiyTrackDefinition[] = [
     whoItsFor: 'Business owners spending on Google, Bing, or video ads who want honest CPL and close-rate numbers.',
     whyItMatters: 'Measuring cost per booked job, not vanity clicks, stops wasted ad spend and reveals what actually scales.',
     companionDiySlugs: ['local-ads-video', 'clean-phone-number'],
+  },
+  {
+    id: 'home-trades',
+    number: '06',
+    shortLabel: 'Home Trades',
+    title: 'Industry Playbooks: Home Trades & Field Services',
+    whoItsFor: 'Roofers, HVAC, plumbers, electricians, restoration crews, remodelers, pest, tree, garage door, concrete, fencing, and locksmith owners.',
+    whyItMatters: 'Each illustrated guide pairs industry-specific SEO, Google LSA spam defense, and 24/7 dispatch AI with a printable 2:3 visual blueprint.',
+    companionDiySlugs: ['claim-google-map', 'local-ads-video', 'image-optimization'],
+  },
+  {
+    id: 'pro-services',
+    number: '07',
+    shortLabel: 'Pro & Local',
+    title: 'Industry Playbooks: Clinics, Law, Real Estate & Commercial',
+    whoItsFor: 'Dental practices, med-spas, physicians, attorneys, marine/auto shops, brokerages, senior care, movers, CPAs, funeral homes, and B2B fleets.',
+    whyItMatters: 'Each illustrated playbook maps high-trust E-E-A-T SEO, bilingual patient/client intake, and custom CRM/AI workflows into one visual blueprint.',
+    companionDiySlugs: ['local-seo', 'on-page', 'write-press-release'],
   },
 ]
 
@@ -213,6 +233,188 @@ export const BLOG_DIY_META: Record<string, BlogDiyMeta> = {
     diyOutcome: 'Deploy bilingual EN/ES 24/7 voice intake, missed-call SMS rescue, and Spanish Map Pack signals in 5 days.',
     diyLevel: 'Beginner DIY',
     diyTime: '5-day plan',
+  },
+  // Track 06: Home Trades & Field Services (15 Industry Playbooks)
+  'roofing-seo-storm-call-ai-stop-buying-shared-leads': {
+    trackId: 'home-trades',
+    diyOutcome: 'Replace $90 shared roofing aggregator leads with direct 25-mile Map Pack rankings and ring-two storm dispatch AI.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '1 hr playbook',
+  },
+  'roofing-cost-calculators-double-qualified-estimates': {
+    trackId: 'home-trades',
+    diyOutcome: 'Add an interactive roof cost estimator above the fold to turn price-shopping clicks into pre-qualified inspections.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '1 hr blueprint',
+  },
+  'hvac-after-hours-dispatch-ai-capture-emergency-calls': {
+    trackId: 'home-trades',
+    diyOutcome: 'Capture 2 AM no-cool and no-heat emergency calls on ring two without burning out your on-call technicians.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '45 min setup',
+  },
+  'hvac-shoulder-season-tune-ups-crm-reactivation': {
+    trackId: 'home-trades',
+    diyOutcome: 'Turn past AC repairs into booked spring and fall maintenance memberships using automated 3-step CRM check-ins.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '45 min DIY',
+  },
+  'plumbing-map-pack-seo-ring-two-emergency-rescue': {
+    trackId: 'home-trades',
+    diyOutcome: 'Rank for urgent drain, water heater, and sewer searches while routing burst-pipe callers to booked trucks in under 60 seconds.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '1 hr playbook',
+  },
+  'electrician-seo-200a-panels-generators-ev-chargers': {
+    trackId: 'home-trades',
+    diyOutcome: 'Target high-ticket 200A panel upgrades, whole-home standby generators, and Level-2 EV charger installs over low-margin service calls.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '1 hr blueprint',
+  },
+  'water-damage-restoration-seo-escape-tpa-splits': {
+    trackId: 'home-trades',
+    diyOutcome: 'Build direct organic and Map Pack emergency water-mitigation calls so you stop surrendering 20-30% margin to TPA networks.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '1 hr playbook',
+  },
+  'luxury-remodeling-pool-builder-seo-coastal-projects': {
+    trackId: 'home-trades',
+    diyOutcome: 'Attract $50K-$250K coastal kitchen, impact-window, and pool projects with project-gallery schema and instant SMS follow-up.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '1 hr blueprint',
+  },
+  'pest-control-route-density-seo-wildlife-dispatch': {
+    trackId: 'home-trades',
+    diyOutcome: 'Cluster recurring quarterly pest accounts inside profitable ZIP codes while converting emergency wildlife calls 24/7.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '45 min DIY',
+  },
+  'tree-service-estate-landscaping-seo-sms-photo-quotes': {
+    trackId: 'home-trades',
+    diyOutcome: 'Let homeowners text tree and yard photos directly from Google Maps so estimators quote high-margin jobs without wasted windshield time.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '45 min setup',
+  },
+  'garage-door-repair-seo-google-lsa-spam-defense': {
+    trackId: 'home-trades',
+    diyOutcome: 'Protect your Google Guaranteed LSA budget with weekly spam-lead disputes, broken-spring pages, and 100% call answer speed.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '1 hr checklist',
+  },
+  'concrete-pavers-epoxy-garage-seo-photo-quoting': {
+    trackId: 'home-trades',
+    diyOutcome: 'Turn geo-EXIF driveway paver and epoxy garage galleries into $10K-$25K direct leads with instant square-footage intake.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '1 hr DIY',
+  },
+  'fencing-pool-screen-enclosure-seo-hoa-follow-up': {
+    trackId: 'home-trades',
+    diyOutcome: 'Win hurricane screen enclosure, fence, and gutter contracts by automating polite HOA and permit-wait follow-up sequences.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '45 min DIY',
+  },
+  'luxury-appliance-repair-locksmith-seo-ring-two': {
+    trackId: 'home-trades',
+    diyOutcome: 'Capture Sub-Zero, Viking, and emergency lockout callers on ring two while passing strict Google verification rules.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '1 hr playbook',
+  },
+  'missed-calls-destroy-google-lsa-rankings-contractors': {
+    trackId: 'home-trades',
+    diyOutcome: 'Audit your Google Local Services Ads call-answer score and deploy instant ring-two AI pickup to hold the #1 Guaranteed slot.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '30 min audit',
+  },
+  // Track 07: Healthcare, Legal, Commercial & Local Pros (15 Industry Playbooks)
+  'dental-implant-invisalign-seo-bilingual-ai-booking': {
+    trackId: 'pro-services',
+    diyOutcome: 'Book high-value dental implant, veneer, and Invisalign consultations 24/7 in English and Spanish without overloading your front desk.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '1 hr playbook',
+  },
+  'ai-appointment-confirmations-cut-clinic-no-shows': {
+    trackId: 'pro-services',
+    diyOutcome: 'Deploy 24-hour and 2-hour bilingual confirmation flows plus instant waitlist backfill to protect open clinic chair revenue.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '45 min setup',
+  },
+  'med-spa-seo-90-day-automated-rebooking-concierge': {
+    trackId: 'pro-services',
+    diyOutcome: 'Answer Instagram DMs in under 30 seconds and trigger automated 90-day neurotoxin and laser rebooking loops.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '45 min DIY',
+  },
+  'medical-chiropractic-pt-local-seo-no-phone-trees': {
+    trackId: 'pro-services',
+    diyOutcome: 'Replace frustrating hold loops with instant intake routing and condition-specific local pages patients actually read.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '1 hr blueprint',
+  },
+  'law-firm-seo-bilingual-legal-intake-beat-high-ppc': {
+    trackId: 'pro-services',
+    diyOutcome: 'Lower $120+ legal PPC dependency with authoritative practice hubs, bilingual 24/7 intake screening, and AI call scoring.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '1 hr playbook',
+  },
+  'how-attorneys-earn-chatgpt-google-ai-overview-citations': {
+    trackId: 'pro-services',
+    diyOutcome: 'Structure attorney credentials, Person schema, and plain-English legal FAQs so ChatGPT and Google AI Overviews cite your firm.',
+    diyLevel: 'Technical DIY',
+    diyTime: '1 hr blueprint',
+  },
+  'marine-mechanic-seawall-luxury-auto-local-seo': {
+    trackId: 'pro-services',
+    diyOutcome: 'Capture waterfront dock, outboard repair, PPF, and exotic auto owners across coastal NJ harbors and Palm Beach marinas.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '1 hr playbook',
+  },
+  'luxury-real-estate-seo-custom-brokerage-crm-platforms': {
+    trackId: 'pro-services',
+    diyOutcome: 'Replace generic IDX templates with neighborhood authority pages, instant showing sync, and owned brokerage CRM workflows.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '1 hr blueprint',
+  },
+  'bilingual-local-seo-gbp-funnels-local-shops-venues': {
+    trackId: 'pro-services',
+    diyOutcome: 'Turn local searches into daily walk-ins and direct calls using bilingual UX, click-to-directions GBP funnels, and 5-star reviews.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '45 min DIY',
+  },
+  'in-home-senior-care-seo-direct-private-pay-families': {
+    trackId: 'pro-services',
+    diyOutcome: 'Reach families researching home care directly on Google and ChatGPT so you stop paying steep referral-aggregator placement fees.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '1 hr playbook',
+  },
+  'moving-company-junk-removal-seo-outrank-brokers': {
+    trackId: 'pro-services',
+    diyOutcome: 'Outrank moving brokers and national junk franchises using 25-mile city pages, USDOT trust signals, and geo-EXIF truck photos.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '1 hr blueprint',
+  },
+  'volume-calculators-anti-fraud-crm-routing-moving-cpl': {
+    trackId: 'pro-services',
+    diyOutcome: 'Cut moving and junk removal CPL with interactive load/room calculators, disposable-email spam filters, and direct CRM routing.',
+    diyLevel: 'Technical DIY',
+    diyTime: '1 hr blueprint',
+  },
+  'insurance-cpa-wealth-advisor-ymyl-seo-geo-guide': {
+    trackId: 'pro-services',
+    diyOutcome: 'Meet strict Google YMYL and AI search trust requirements using verified author bios, Person schema, and plain-English tax/policy FAQs.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '1 hr playbook',
+  },
+  'funeral-home-cremation-seo-calm-first-call-intake': {
+    trackId: 'pro-services',
+    diyOutcome: 'Serve grieving families with transparent local cremation guides, calm 24/7 first-call answering, and dignified Map Pack accuracy.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '45 min playbook',
+  },
+  'commercial-refrigeration-fire-it-dispatch-b2b-seo': {
+    trackId: 'pro-services',
+    diyOutcome: 'Win recurring commercial SLA maintenance contracts by pairing compliance-focused B2B SEO with zero-voicemail emergency dispatch.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '1 hr blueprint',
   },
 }
 

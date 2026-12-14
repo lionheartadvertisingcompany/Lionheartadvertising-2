@@ -84,7 +84,7 @@ export function BlogDirectory({ posts, diySopsBySlug }: BlogDirectoryProps) {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Search guides (Maps, ChatGPT, calls, speed)..."
+              placeholder="Search guides (Roofing, HVAC, Dental, Maps, ChatGPT)..."
               className="min-h-12 w-full rounded-md border border-[#071a2f]/25 bg-[#faf8f4] px-4 py-2.5 text-base text-[#071a2f] placeholder:text-[#4a6075] focus:border-[#0504aa] focus:bg-white focus:outline-none"
             />
           </div>
@@ -97,7 +97,7 @@ export function BlogDirectory({ posts, diySopsBySlug }: BlogDirectoryProps) {
         <div
           role="tablist"
           aria-label="Filter DIY guides by learning track"
-          className="lh-tab-scroll -mb-5 flex items-center gap-5 overflow-x-auto pb-0.5 sm:gap-7"
+          className="lh-tab-scroll -mb-5 flex items-center gap-x-5 gap-y-1 overflow-x-auto pb-0.5 md:flex-wrap md:overflow-visible sm:gap-x-6"
         >
           <button
             type="button"
@@ -177,7 +177,7 @@ export function BlogDirectory({ posts, diySopsBySlug }: BlogDirectoryProps) {
             }}
             className="lh-btn-outline mt-5"
           >
-            Show All 23 DIY Guides
+            Show All {posts.length} Guides
           </button>
         </div>
       )}

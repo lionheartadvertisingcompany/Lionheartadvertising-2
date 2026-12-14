@@ -15,6 +15,7 @@ import { SiteHeader } from '@/components/site-header'
 import { SiteFooter } from '@/components/site-footer'
 import { GeoPicture } from '@/components/geo-picture'
 import { InlineAuditCapture } from '@/components/inline-audit-capture'
+import { PinterestVisualCard } from '@/components/pinterest-visual-card'
 
 interface PageProps {
   params: Promise<{ slug: string }>
@@ -59,13 +60,44 @@ export default async function BlogPostPage({ params }: PageProps) {
   const relatedLocations = post.relatedLocationSlugs
     .map((s) => locationsBySlug[s])
     .filter(Boolean)
-  const relatedIndustries = blogEnh.industrySlugs
+  const mergedIndustrySlugs = Array.from(
+    new Set([...(post.industrySlug ? [post.industrySlug] : []), ...blogEnh.industrySlugs]),
+  )
+  const relatedIndustries = mergedIndustrySlugs
     .map((s) => industriesBySlug[s])
     .filter(Boolean)
   const relatedShowcases = blogEnh.showcaseSlugs
     .map((s) => caseStudiesBySlug[s])
     .filter(Boolean)
   const relatedDiy = diyData[post.relatedDiySlug]
+
+  const pinImageSchema = post.pinterestPinPath
+    ? [
+        {
+          '@type': 'ImageObject',
+          '@id': `${pageUrl}#pinterest-pin`,
+          url: `${SITE_URL}${post.pinterestPinPath}`,
+          contentUrl: `${SITE_URL}${post.pinterestPinPath}`,
+          width: 1000,
+          height: 1500,
+          caption: post.pinterestPinAlt || post.title,
+          creator: { '@type': 'Organization', name: 'Lion Heart Advertising' },
+          creditText: 'Lion Heart Advertising',
+          copyrightNotice: '© 2009–2026 Lion Heart Advertising',
+          license: `${SITE_URL}/terms#image-license`,
+          acquireLicensePage: `${SITE_URL}/contact`,
+          contentLocation: {
+            '@type': 'Place',
+            name: `${hero.geo.city}, ${hero.geo.state} ${hero.geo.zip}`,
+            geo: {
+              '@type': 'GeoCoordinates',
+              latitude: hero.geo.lat,
+              longitude: hero.geo.lng,
+            },
+          },
+        },
+      ]
+    : []
 
   const structuredData = {
     '@context': 'https://schema.org',
@@ -92,6 +124,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       },
       buildImageObjectSchema(post.imageKey, pageUrl, '#primaryimage'),
       buildImageObjectSchema(blogEnh.midVisualKey, pageUrl, '#editorial-visual-1'),
+      ...pinImageSchema,
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -279,6 +312,17 @@ export default async function BlogPostPage({ params }: PageProps) {
               ))}
             </article>
 
+            {/* Shareable 2:3 Pinterest Visual Explainer Card */}
+            {post.pinterestPinPath && (
+              <PinterestVisualCard
+                slug={post.slug}
+                title={post.title}
+                pinPublicPath={post.pinterestPinPath}
+                pinAlt={post.pinterestPinAlt || `${post.title} — 3-step visual blueprint by Lion Heart Advertising`}
+                summary={post.pinterestSummary || post.excerpt}
+              />
+            )}
+
             {/* E-E-A-T Editorial Attribution Hairline Box */}
             <aside
               aria-label="Editorial Author Attribution"
@@ -438,7 +482,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                   <h2 className="lh-h2">Recommended Next Reading</h2>
                 </div>
                 <Link href="/blog" className="lh-text-link">
-                  Browse All 23 DIY Guides →
+                  Browse All {allBlogPosts.length} DIY &amp; Industry Guides →
                 </Link>
               </div>
 
