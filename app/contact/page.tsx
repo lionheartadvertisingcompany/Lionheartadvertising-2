@@ -121,6 +121,8 @@ export default function ContactPage() {
         '@type': ['LocalBusiness', 'AdvertisingAgency', 'ProfessionalService'],
         '@id': `${siteUrl}/#office-nj`,
         name: 'Lion Heart Advertising (New Jersey Headquarters)',
+        description:
+          'Lion Heart Advertising New Jersey Headquarters in Atlantic Highlands, NJ (07716) serving a 25-mile Monmouth, Middlesex, Ocean, and Staten Island radius with SEO, AEO, GEO, Next.js web design, and 24/7 AI Voice.',
         url: pageUrl,
         telephone: '+1-732-757-4841',
         email: CONTACT_EMAIL,
@@ -176,6 +178,8 @@ export default function ContactPage() {
         '@type': ['LocalBusiness', 'AdvertisingAgency', 'ProfessionalService'],
         '@id': `${siteUrl}/#office-fl`,
         name: 'Lion Heart Advertising (South Florida Hub)',
+        description:
+          'Lion Heart Advertising South Florida Hub in Delray Beach, FL (33445) serving a 20-mile Palm Beach and North Broward radius with SEO, AEO, GEO, Next.js web design, and 24/7 bilingual AI Voice.',
         url: pageUrl,
         telephone: '+1-732-757-4841',
         email: CONTACT_EMAIL,

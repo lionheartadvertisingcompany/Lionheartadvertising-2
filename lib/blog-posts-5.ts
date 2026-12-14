@@ -240,7 +240,7 @@ export const blogPostsPart5: BlogPost[] = [
     slug: 'south-florida-bilingual-spanish-lead-capture-5-day-fix',
     imageKey: 'blog-bilingual-spanish-capture',
     title: 'Why South Florida & NJ Service Companies Lose Spanish-Speaking Leads Before Ring 4 (And the 5-Day Fix)',
-    metaTitle: 'Capture Spanish-Speaking Service Leads in 5 Days | Lion Heart',
+    metaTitle: 'Capture Spanish Service Leads in 5 Days | Lion Heart',
     metaDesc:
       'Stop losing high-intent Spanish-speaking callers across Palm Beach, Broward, and Central NJ before ring four with bilingual AI voice, SMS, and local SEO.',
     category: 'AI Voice & Bilingual Growth',

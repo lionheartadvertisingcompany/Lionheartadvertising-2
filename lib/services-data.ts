@@ -1244,7 +1244,7 @@ export const servicesData: Record<string, ServiceData> = {
   'ai-appointment-confirmation-no-show': {
     slug: 'ai-appointment-confirmation-no-show',
     heroImageKey: 'hero-ai-appointment-confirm',
-    metaTitle: 'AI Appointment Confirmation & No-Show Prevention | Lion Heart',
+    metaTitle: 'AI Appointment Confirmation & Reminders | Lion Heart',
     metaDesc:
       'Cut clinic and estimator no-shows with automated 24-hour and 2-hour AI voice and SMS confirmations, live rescheduling, and waitlist backfill in NJ and FL.',
     tagline: 'CALENDAR PROTECTION // VOICE & SMS REMINDERS • WAITLIST BACKFILL',
@@ -1410,7 +1410,7 @@ export const servicesData: Record<string, ServiceData> = {
   'geo-exif-gbp-velocity': {
     slug: 'geo-exif-gbp-velocity',
     heroImageKey: 'hero-geo-exif-gbp',
-    metaTitle: 'Automated Geo-EXIF Google Business Profile Engine | Lion Heart',
+    metaTitle: 'Automated Geo-EXIF GBP Velocity Engine | Lion Heart',
     metaDesc:
       'Grow local Google Map Pack reach across your 20-mile radius with weekly GBP posts, Q&A seeding, and GPS EXIF-tagged job photos across NJ and South FL.',
     tagline: 'GOOGLE MAP PACK VELOCITY // WEEKLY GBP • GEO-EXIF • Q&A',

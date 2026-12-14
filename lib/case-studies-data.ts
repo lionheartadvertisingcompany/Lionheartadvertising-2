@@ -175,7 +175,7 @@ export const allCaseStudies: CaseStudyData[] = [
     },
     metaTitle: 'Barba Shop WPB Case Study: Bilingual Local SEO | Lion Heart',
     metaDesc:
-      'How Lion Heart built Barba Shop in West Palm Beach FL: bilingual EN/ES and Sign Language Next.js site, call-to-book flow, BarberShop schema, and GBP funnel.',
+      'How Lion Heart built Barba Shop in West Palm Beach FL: bilingual EN/ES & Sign Language Next.js site, call-to-book flow, and GBP funnel.',
     h1: 'Barba Shop West Palm Beach: Bilingual Next.js Launch, Call-to-Book UX & GBP Funnel',
     eyebrow: 'VERIFIED CASE STUDY · WEST PALM BEACH BILINGUAL LOCAL SEO & WEB DESIGN',
     lead: 'How we crafted a Vintage Heritage bilingual English, Spanish, and Sign Language Next.js website aligned with a real call-to-book workflow and direct Google Business Profile routing across Palm Beach County.',
@@ -279,7 +279,7 @@ export const allCaseStudies: CaseStudyData[] = [
     },
     metaTitle: 'Diversified Roofing Case Study: 96 PSI & AI CRM | Lion Heart',
     metaDesc:
-      'How Lion Heart rebuilt Diversified Roofing Solutions in Jupiter FL: 280 Next.js pages, 93-96 PageSpeed, roof calculators, GoHighLevel AI, and 385 GBP photos.',
+      'How Lion Heart rebuilt Diversified Roofing in Jupiter FL: 280 Next.js pages, 93-96 PageSpeed, roof calculators, GoHighLevel AI & 385 GBP photos.',
     h1: 'Diversified Roofing Solutions: 280-Page Next.js Rebuild, Roof Calculators, AI CRM & 96 Mobile PSI',
     eyebrow: 'VERIFIED CASE STUDY · FL CONTRACTOR #CCC1330205 · FULL-STACK GROWTH ENGINE',
     lead: 'How we migrated a South Florida roofing contractor off a bloated legacy WordPress setup onto a 280-page Next.js 16 authority site with satellite cost calculators, 24/7 Voice & Conversation AI, direct GoHighLevel API v2 sync, and a 385-photo GBP overhaul.',
@@ -376,7 +376,7 @@ export const allCaseStudies: CaseStudyData[] = [
     secondaryMetric: '> $50 Lower Paid CPA Per Conversion',
     metaTitle: 'AASTRO Roofing Case Study: +300% SEO Lift | Lion Heart',
     metaDesc:
-      'How Lion Heart Advertising expanded AASTRO Roofing organic keyword rankings by 300% across South Florida while cutting paid Cost Per Acquisition by over $50.',
+      'How Lion Heart expanded AASTRO Roofing organic keyword rankings by 300% across South Florida while cutting paid Cost Per Acquisition by over $50.',
     h1: 'AASTRO Roofing: +300% Organic Ranking Lift and Over $50 Lower Paid CPA',
     eyebrow: 'VERIFIED CASE STUDY · SOUTH FLORIDA ROOFING SEO & SEM',
     lead: 'How technical Local SEO, 20-mile territory architecture, and tight paid-search restructuring scaled residential roofing calls while cutting cost per conversion by more than $50.',
@@ -683,7 +683,7 @@ export const allCaseStudies: CaseStudyData[] = [
       height: 240,
       alt: 'Palm Beach Truck Scale official dark-navy and bronze emblem logo',
     },
-    metaTitle: 'Palm Beach Truck Scale: Local SEO & 5-Schema AEO | Lion Heart',
+    metaTitle: 'Palm Beach Truck Scale: Local SEO & AEO | Lion Heart',
     metaDesc:
       'How Lion Heart upgraded Palm Beach Truck Weigh Scale in West Palm Beach with GBP alignment, 5 sitewide JSON-LD schemas, and zero kiosk downtime.',
     h1: 'Palm Beach Truck Weigh Scale: Non-Disruptive Local SEO, GBP Alignment & AI Search Architecture',
@@ -786,9 +786,9 @@ export const allCaseStudies: CaseStudyData[] = [
     secondaryMetric: '6-Tool SaaS Consolidation Prototype',
     liveUrl: 'https://techservicetoday.com',
     liveUrlLabel: 'Client Corporate Site: techservicetoday.com ↗',
-    metaTitle: 'Tech Service Today: Custom Next.js Field Dispatch | Lion Heart',
+    metaTitle: 'Tech Service Today: Next.js Field Dispatch | Lion Heart',
     metaDesc:
-      'Interactive Next.js 15, Leaflet GPS, and Haversine skill-matching field IT dispatch prototype built for Boynton Beach FL nationwide firm Tech Service Today.',
+      'Interactive Next.js 15, Leaflet GPS & Haversine skill-matching IT dispatch prototype built for Boynton Beach nationwide firm Tech Service Today.',
     h1: 'Tech Service Today: Custom Enterprise IT Field Dispatch & Operations Platform Prototype',
     eyebrow: 'CUSTOM APP PROTOTYPE · NEXT.JS 15, LEAFLET GPS & SAAS CONSOLIDATION',
     lead: 'How Lion Heart Advertising architected an interactive Next.js 15 and Leaflet GPS dispatch platform prototype unifying six operational workflows for Boynton Beach nationwide IT field-services dispatcher Tech Service Today.',
@@ -892,7 +892,7 @@ export const allCaseStudies: CaseStudyData[] = [
       height: 180,
       alt: 'Safebound Realty brushed-gold emblem logo on dark charcoal',
     },
-    metaTitle: 'Safebound Realty: Custom Brokerage CRM & AI Suite | Lion Heart',
+    metaTitle: 'Safebound Realty: Brokerage CRM & AI Suite | Lion Heart',
     metaDesc:
       'How Lion Heart built an 84-page Next.js luxury brokerage, custom Supabase CRM, client portal, Gemini AI suite, and Form Simplicity partner app.',
     h1: 'Safebound Realty: Full-Stack Luxury Brokerage Platform, Custom CRM, Client Portal & Gemini AI Suite',

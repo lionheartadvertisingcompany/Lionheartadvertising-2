@@ -140,7 +140,7 @@ export const metadata = buildPageMetadata({
   path: '/founder',
   title: 'Peter DiMaira | Founder of Lion Heart | SEO & AI Architect',
   description:
-    'Meet Peter DiMaira, Founder of Lion Heart Advertising. Growth marketing executive, SEO specialist & AI systems architect with 20,000+ hours scaling revenue.',
+    'Meet Peter DiMaira, Founder of Lion Heart Advertising—growth executive, SEO specialist & AI architect with 20,000+ hours scaling revenue.',
   image: hero.publicPath,
   imageAlt: FOUNDER_PROFILE_CONFIG.headshotAlt,
 })

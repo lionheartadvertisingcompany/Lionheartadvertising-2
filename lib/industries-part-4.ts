@@ -11,7 +11,7 @@ export const industriesPart4: IndustryData[] = [
     avgTicketRange: '$3,500 – $14,000+ / Family',
     missedCallCostNote:
       'A first-need call at 2:00 AM cannot hit voicemail or a cold generic call center. Immediate, calm human-sounding intake protects family trust and community reputation.',
-    metaTitle: 'Funeral Home & Cremation SEO & 24/7 Voice Intake | Lion Heart',
+    metaTitle: 'Funeral Home & Cremation SEO & AI Voice | Lion Heart',
     metaDesc:
       'Local SEO, Google Map Pack trust, pre-need visibility, and dignified 24/7 first-call voice intake for funeral homes and cremation providers in NJ and FL.',
     h1: 'Funeral Home & Cremation Local SEO, AEO & Dignified 24/7 Voice Intake',
@@ -102,7 +102,7 @@ export const industriesPart4: IndustryData[] = [
     avgTicketRange: '$6,000 – $45,000 / Project',
     missedCallCostNote:
       'Crews pouring concrete, laying travertine pavers, or grinding epoxy slabs cannot touch phones all day. One missed driveway call equals $12,000+ handed straight to the next listing.',
-    metaTitle: 'Concrete, Paver & Epoxy Floor Contractor SEO & AI | Lion Heart',
+    metaTitle: 'Concrete, Paver & Epoxy Floor SEO & AI | Lion Heart',
     metaDesc:
       'Capture $6K–$45K paver driveway, concrete patio, asphalt, and epoxy garage floor leads across NJ & FL with Local SEO, GEO, and 24/7 AI quote intake.',
     h1: 'Concrete, Pavers, Asphalt & Epoxy Flooring SEO, GEO & 24/7 AI Quote Capture',
@@ -273,9 +273,9 @@ export const industriesPart4: IndustryData[] = [
     avgTicketRange: '$1,500 Emergency / $8K–$60K+ Annual PM',
     missedCallCostNote:
       'A restaurant manager staring at a 52-degree walk-in cooler at 2:00 AM calls once. Winning that emergency rescue turns into a multi-year preventive maintenance contract.',
-    metaTitle: 'Commercial Refrigeration, Fire & Security B2B SEO | Lion Heart',
+    metaTitle: 'Commercial Refrigeration, Fire & Security SEO | Lion Heart',
     metaDesc:
-      'Capture 2 AM walk-in cooler rescues, hood fire-suppression inspections, and commercial access control contracts in NJ & FL with B2B GEO, Bing SEO, and AI dispatch.',
+      'Capture 2 AM walk-in cooler calls, hood fire inspections, and access control contracts in NJ & FL with B2B GEO, Bing SEO, and AI dispatch.',
     h1: 'Commercial Refrigeration, Fire Suppression & Security Access Control SEO & 24/7 AI Dispatch',
     eyebrow: 'B2B FACILITY TRADES · NJ & SOUTH FLORIDA CORRIDORS',
     heroLead:
@@ -357,9 +357,9 @@ export const industriesPart4: IndustryData[] = [
     avgTicketRange: '$225 – $1,800 / Ticket (High Daily Volume)',
     missedCallCostNote:
       'Locked-out drivers, leaking washers, and warm Sub-Zero refrigerators never leave voicemails. The first local business to answer on ring two wins 80%+ of same-day jobs.',
-    metaTitle: 'Appliance Repair, Locksmith & Tile SEO & AI Voice | Lion Heart',
+    metaTitle: 'Appliance Repair, Locksmith & Tile SEO | Lion Heart',
     metaDesc:
-      'Capture daily same-day calls for luxury appliance repair, 24/7 locksmiths, and carpet/tile restoration across NJ & FL with Map Pack SEO, LSA, and AI dispatch.',
+      'Capture same-day calls for appliance repair, 24/7 locksmiths, and carpet/tile restoration across NJ & FL with Map Pack SEO, LSA & AI dispatch.',
     h1: 'Appliance Repair, 24/7 Locksmiths & Carpet/Tile Restoration Local SEO & AI Dispatch',
     eyebrow: 'INSTANT-INTENT DAILY VOLUME · NJ & SOUTH FLORIDA',
     heroLead:
