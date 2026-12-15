@@ -102,8 +102,8 @@ export const industriesPart2: IndustryData[] = [
     relatedIndustrySlugs: [
       'med-spa-aesthetics-dermatology',
       'medical-chiropractic-wellness',
+      'home-care-senior-living',
       'law-firms-legal-intake',
-      'remodeling-impact-windows-pools',
     ],
   },
   {
@@ -206,8 +206,8 @@ export const industriesPart2: IndustryData[] = [
     relatedIndustrySlugs: [
       'dental-orthodontics',
       'medical-chiropractic-wellness',
-      'remodeling-impact-windows-pools',
       'real-estate-commercial-hospitality',
+      'marine-yacht-auto-services',
     ],
   },
   {
@@ -310,8 +310,8 @@ export const industriesPart2: IndustryData[] = [
     relatedIndustrySlugs: [
       'dental-orthodontics',
       'med-spa-aesthetics-dermatology',
-      'law-firms-legal-intake',
-      'real-estate-commercial-hospitality',
+      'home-care-senior-living',
+      'funeral-homes-cremation',
     ],
   },
   {
@@ -413,10 +413,10 @@ export const industriesPart2: IndustryData[] = [
       'benefits-of-bing-ads-microsoft-advertising-guide',
     ],
     relatedIndustrySlugs: [
-      'dental-orthodontics',
-      'medical-chiropractic-wellness',
+      'insurance-cpa-financial-advisors',
+      'funeral-homes-cremation',
       'real-estate-commercial-hospitality',
-      'water-fire-mold-restoration',
+      'dental-orthodontics',
     ],
   },
   {
@@ -518,10 +518,10 @@ export const industriesPart2: IndustryData[] = [
       'short-form-commercial-video-ads-that-actually-convert',
     ],
     relatedIndustrySlugs: [
-      'remodeling-impact-windows-pools',
-      'electrical-generators-solar',
       'real-estate-commercial-hospitality',
-      'roofing-storm-restoration',
+      'med-spa-aesthetics-dermatology',
+      'commercial-refrigeration-fire-security',
+      'moving-junk-removal-dumpsters',
     ],
   },
   {
@@ -623,10 +623,10 @@ export const industriesPart2: IndustryData[] = [
       'human-voice-content-clusters-beating-generic-ai-slop',
     ],
     relatedIndustrySlugs: [
-      'remodeling-impact-windows-pools',
+      'moving-junk-removal-dumpsters',
       'marine-yacht-auto-services',
+      'insurance-cpa-financial-advisors',
       'law-firms-legal-intake',
-      'med-spa-aesthetics-dermatology',
     ],
   },
 ]

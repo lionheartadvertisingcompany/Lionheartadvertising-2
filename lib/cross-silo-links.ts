@@ -151,7 +151,7 @@ export const serviceInterlinks: Record<string, ServiceInterlinkConfig> = {
     ],
   },
   'branding-design': {
-    industrySlugs: ['real-estate-commercial-hospitality', 'med-spa-aesthetics-dermatology', 'remodeling-impact-windows-pools', 'dental-orthodontics'],
+    industrySlugs: ['real-estate-commercial-hospitality', 'med-spa-aesthetics-dermatology', 'marine-yacht-auto-services', 'remodeling-impact-windows-pools'],
     showcaseSlugs: ['safebound-realty', 'barba-shop', 'best-american-van-lines'],
     midVisualKey: 'visual-legal-financial-advisory-office',
     midVisualCaption: 'Cohesive editorial typography, WCAG AA color systems, and transparent brand assets strengthen conversion trust without risking SEO ranking drops during rebrands.',
@@ -195,7 +195,7 @@ export const serviceInterlinks: Record<string, ServiceInterlinkConfig> = {
     ],
   },
   'video-production': {
-    industrySlugs: ['remodeling-impact-windows-pools', 'real-estate-commercial-hospitality', 'med-spa-aesthetics-dermatology', 'roofing-storm-restoration'],
+    industrySlugs: ['remodeling-impact-windows-pools', 'marine-yacht-auto-services', 'med-spa-aesthetics-dermatology', 'roofing-storm-restoration'],
     showcaseSlugs: ['diversified-roofing', 'safebound-realty', 'barba-shop'],
     midVisualKey: 'visual-home-trades-field-crews',
     midVisualCaption: 'Direct-response commercial spots, vertical 9:16 Reels/Shorts, and VideoObject JSON-LD schema build local authority across YouTube, Meta, and GBP.',
@@ -250,7 +250,7 @@ export const serviceInterlinks: Record<string, ServiceInterlinkConfig> = {
     ],
   },
   'reputation-review-management': {
-    industrySlugs: ['dental-orthodontics', 'plumbing-drain-septic', 'home-care-senior-living', 'appliance-repair-locksmith-restoration'],
+    industrySlugs: ['dental-orthodontics', 'funeral-homes-cremation', 'home-care-senior-living', 'appliance-repair-locksmith-restoration'],
     showcaseSlugs: ['barba-shop', 'diversified-roofing', 'aastro-roofing'],
     midVisualKey: 'visual-map-pack-25-mile-nj',
     midVisualCaption: 'Automated post-job 5-star Google review requests and town-tagged owner replies strengthen Map Pack prominence and AI recommendation trust continuously.',

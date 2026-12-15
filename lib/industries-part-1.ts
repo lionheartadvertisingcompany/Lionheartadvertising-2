@@ -108,10 +108,10 @@ export const industriesPart1: IndustryData[] = [
       'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
     ],
     relatedIndustrySlugs: [
-      'hvac-air-conditioning',
       'water-fire-mold-restoration',
       'remodeling-impact-windows-pools',
-      'electrical-generators-solar',
+      'fencing-screen-enclosures-gutters',
+      'hvac-air-conditioning',
     ],
   },
   {
@@ -214,10 +214,10 @@ export const industriesPart1: IndustryData[] = [
       'custom-ai-employees-crm-automation-small-business-roi',
     ],
     relatedIndustrySlugs: [
-      'roofing-storm-restoration',
       'plumbing-drain-septic',
       'electrical-generators-solar',
-      'water-fire-mold-restoration',
+      'commercial-refrigeration-fire-security',
+      'roofing-storm-restoration',
     ],
   },
   {
@@ -321,7 +321,7 @@ export const industriesPart1: IndustryData[] = [
     relatedIndustrySlugs: [
       'hvac-air-conditioning',
       'water-fire-mold-restoration',
-      'roofing-storm-restoration',
+      'appliance-repair-locksmith-restoration',
       'electrical-generators-solar',
     ],
   },
@@ -424,10 +424,10 @@ export const industriesPart1: IndustryData[] = [
       'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
     ],
     relatedIndustrySlugs: [
-      'roofing-storm-restoration',
       'hvac-air-conditioning',
-      'remodeling-impact-windows-pools',
       'plumbing-drain-septic',
+      'garage-doors-gate-automation',
+      'commercial-refrigeration-fire-security',
     ],
   },
   {
@@ -531,8 +531,8 @@ export const industriesPart1: IndustryData[] = [
     relatedIndustrySlugs: [
       'roofing-storm-restoration',
       'plumbing-drain-septic',
-      'hvac-air-conditioning',
-      'remodeling-impact-windows-pools',
+      'appliance-repair-locksmith-restoration',
+      'pest-control-wildlife',
     ],
   },
   {
@@ -635,9 +635,9 @@ export const industriesPart1: IndustryData[] = [
     ],
     relatedIndustrySlugs: [
       'roofing-storm-restoration',
-      'electrical-generators-solar',
-      'marine-yacht-auto-services',
-      'real-estate-commercial-hospitality',
+      'concrete-pavers-epoxy-flooring',
+      'fencing-screen-enclosures-gutters',
+      'tree-service-estate-landscaping',
     ],
   },
 ]

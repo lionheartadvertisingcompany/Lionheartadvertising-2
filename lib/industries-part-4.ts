@@ -90,7 +90,12 @@ export const industriesPart4: IndustryData[] = [
       'south-florida-bilingual-spanish-lead-capture-5-day-fix',
       'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
     ],
-    relatedIndustrySlugs: ['home-care-senior-living', 'law-firms-legal-intake'],
+    relatedIndustrySlugs: [
+      'home-care-senior-living',
+      'law-firms-legal-intake',
+      'insurance-cpa-financial-advisors',
+      'medical-chiropractic-wellness',
+    ],
   },
   {
     slug: 'concrete-pavers-epoxy-flooring',
@@ -175,7 +180,12 @@ export const industriesPart4: IndustryData[] = [
       'high-converting-local-service-landing-page-ux-checklist',
       'custom-ai-employees-crm-automation-small-business-roi',
     ],
-    relatedIndustrySlugs: ['remodeling-impact-windows-pools', 'fencing-screen-enclosures-gutters'],
+    relatedIndustrySlugs: [
+      'remodeling-impact-windows-pools',
+      'tree-service-estate-landscaping',
+      'garage-doors-gate-automation',
+      'moving-junk-removal-dumpsters',
+    ],
   },
   {
     slug: 'fencing-screen-enclosures-gutters',
@@ -262,7 +272,12 @@ export const industriesPart4: IndustryData[] = [
       'local-seo-google-map-pack-20-mile-radius-monmouth-county',
       'custom-ai-employees-crm-automation-small-business-roi',
     ],
-    relatedIndustrySlugs: ['concrete-pavers-epoxy-flooring', 'remodeling-impact-windows-pools'],
+    relatedIndustrySlugs: [
+      'roofing-storm-restoration',
+      'remodeling-impact-windows-pools',
+      'pest-control-wildlife',
+      'garage-doors-gate-automation',
+    ],
   },
   {
     slug: 'commercial-refrigeration-fire-security',
@@ -346,7 +361,12 @@ export const industriesPart4: IndustryData[] = [
       'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
       'custom-ai-employees-crm-automation-small-business-roi',
     ],
-    relatedIndustrySlugs: ['hvac-air-conditioning', 'electrical-generators-solar'],
+    relatedIndustrySlugs: [
+      'hvac-air-conditioning',
+      'electrical-generators-solar',
+      'appliance-repair-locksmith-restoration',
+      'marine-yacht-auto-services',
+    ],
   },
   {
     slug: 'appliance-repair-locksmith-restoration',
@@ -432,6 +452,11 @@ export const industriesPart4: IndustryData[] = [
       'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
       'south-florida-bilingual-spanish-lead-capture-5-day-fix',
     ],
-    relatedIndustrySlugs: ['garage-doors-gate-automation', 'plumbing-drain-septic'],
+    relatedIndustrySlugs: [
+      'plumbing-drain-septic',
+      'garage-doors-gate-automation',
+      'water-fire-mold-restoration',
+      'commercial-refrigeration-fire-security',
+    ],
   },
 ]

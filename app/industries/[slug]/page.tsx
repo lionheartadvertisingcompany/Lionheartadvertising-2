@@ -5,6 +5,8 @@ import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
 import { allIndustries, industriesBySlug } from '@/lib/industries-data'
 import { getIndustryEnhancement } from '@/lib/industry-seo-enhancements'
+import { getIndustryApplications } from '@/lib/industry-applications'
+import { buildFounderPersonSchema, FOUNDER_ENTITY_ID, FOUNDER_PROFILE_CONFIG } from '@/lib/authors'
 import { allServicesSummary } from '@/lib/services-data'
 import { caseStudiesBySlug } from '@/lib/case-studies-data'
 import { locationsBySlug } from '@/lib/locations-data'
@@ -47,6 +49,8 @@ export default async function IndustryDetailPage({ params }: PageProps) {
   if (!ind) notFound()
 
   const enh = getIndustryEnhancement(ind.slug)
+  const appPlan = getIndustryApplications(ind.slug)
+  const founderSchema = buildFounderPersonSchema()
   const pageUrl = `${siteUrl}/industries/${ind.slug}`
   const featuredLocations = ind.featuredLocationSlugs.map((s) => locationsBySlug[s]).filter(Boolean)
   const industryTargetedBlogs = allBlogPosts.filter((p) => p.industrySlug === ind.slug)
@@ -57,7 +61,11 @@ export default async function IndustryDetailPage({ params }: PageProps) {
   const siblingIndustries = ind.relatedIndustrySlugs.map((s) => industriesBySlug[s]).filter(Boolean)
 
   const mergedServiceSlugs = Array.from(
-    new Set([...ind.relatedServiceSlugs, ...enh.expandedServiceSlugs]),
+    new Set([
+      ...appPlan.applications.map((a) => a.serviceSlug),
+      ...ind.relatedServiceSlugs,
+      ...enh.expandedServiceSlugs,
+    ]),
   )
   const matchedServices = mergedServiceSlugs
     .map((s) => allServicesSummary.find((item) => item.slug === s))
@@ -71,16 +79,39 @@ export default async function IndustryDetailPage({ params }: PageProps) {
   const structuredData = {
     '@context': 'https://schema.org',
     '@graph': [
+      ...(founderSchema ? [founderSchema] : []),
       {
         '@type': 'WebPage',
         '@id': `${pageUrl}#webpage`,
         url: pageUrl,
         name: ind.h1,
         description: ind.metaDesc,
+        inLanguage: 'en-US',
+        datePublished: '2026-06-15',
+        dateModified: '2026-12-15',
         isPartOf: { '@id': `${siteUrl}/#website` },
         about: { '@id': `${siteUrl}/#agency` },
+        author: { '@id': FOUNDER_ENTITY_ID },
+        reviewedBy: { '@id': FOUNDER_ENTITY_ID },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
-        speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose p:first-of-type']),
+        speakable: buildSpeakableSchema([
+          'h1',
+          '#direct-answer p',
+          '#industry-applications > p',
+          '.lh-prose p:first-of-type',
+        ]),
+        mentions: [
+          ...appPlan.applications.map((app) => ({
+            '@type': 'Service',
+            name: app.headline,
+            url: `${siteUrl}/services/${app.serviceSlug}`,
+          })),
+          ...siblingIndustries.map((sib) => ({
+            '@type': 'WebPage',
+            name: sib.name,
+            url: `${siteUrl}/industries/${sib.slug}`,
+          })),
+        ],
       },
       buildImageObjectSchema(ind.heroImageKey, pageUrl, '#primaryimage'),
       buildImageObjectSchema(enh.midVisualKey, pageUrl, '#editorial-visual-1'),
@@ -89,6 +120,7 @@ export default async function IndustryDetailPage({ params }: PageProps) {
         '@type': 'Service',
         '@id': `${pageUrl}#service`,
         name: `${enh.primaryKeyword} for ${ind.name}`,
+        description: appPlan.introSummary,
         provider: { '@id': `${siteUrl}/#agency` },
         areaServed: [
           { '@type': 'AdministrativeArea', name: 'Monmouth County, NJ' },
@@ -100,6 +132,19 @@ export default async function IndustryDetailPage({ params }: PageProps) {
           { '@type': 'Country', name: 'United States' },
         ],
         audience: { '@type': 'Audience', audienceType: ind.name },
+        hasOfferCatalog: {
+          '@type': 'OfferCatalog',
+          name: `Lion Heart ${ind.shortName} Growth Stack`,
+          itemListElement: appPlan.applications.map((app) => ({
+            '@type': 'Offer',
+            itemOffered: {
+              '@type': 'Service',
+              name: app.headline,
+              description: app.howItApplies,
+              url: `${siteUrl}/services/${app.serviceSlug}`,
+            },
+          })),
+        },
         offers: [
           {
             '@type': 'Offer',
@@ -171,6 +216,13 @@ export default async function IndustryDetailPage({ params }: PageProps) {
                 <p className="mt-4 font-mono text-xs font-semibold uppercase tracking-wider text-[#7a631f]">
                   {ind.missedCallCostNote}
                 </p>
+                <p className="mt-3 border-t border-[#071a2f]/10 pt-3 text-xs text-[#33485c]">
+                  Engineered &amp; reviewed by{' '}
+                  <Link href="/founder" className="font-bold text-[#0504aa] hover:underline">
+                    {FOUNDER_PROFILE_CONFIG.name}
+                  </Link>{' '}
+                  ({FOUNDER_PROFILE_CONFIG.jobTitle}) · Est. July 18, 2009 · Updated Dec 15, 2026
+                </p>
               </div>
 
               <div className="rounded-2xl border border-[#dd9933]/30 bg-[#071a2f] p-6 text-white shadow-sm lg:col-span-5">
@@ -193,6 +245,69 @@ export default async function IndustryDetailPage({ params }: PageProps) {
                     <dd className="text-right font-semibold text-[#ec7834]">$499/mo (No Lock-In)</dd>
                   </div>
                 </dl>
+              </div>
+            </div>
+
+            {/* Tailored Business-Specific Service Applications */}
+            <div id="industry-applications" className="mt-10 border-t border-[#071a2f]/10 pt-10">
+              <p className="lh-eyebrow">
+                {`TAILORED GROWTH STACK // BUILT FOR ${ind.shortName.toUpperCase()}`}
+              </p>
+              <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-[#071a2f] sm:text-3xl">
+                {`How Lion Heart Applies to Your ${ind.shortName} Business`}
+              </h2>
+              <p className="mt-3 max-w-3xl text-base leading-relaxed text-[#263b50]">
+                {appPlan.introSummary}
+              </p>
+
+              <div className="mt-7 grid gap-5 md:grid-cols-2">
+                {appPlan.applications.map((item) => (
+                  <article
+                    key={`${item.serviceSlug}-${item.pillarTag}`}
+                    className="lh-card flex flex-col justify-between p-6"
+                  >
+                    <div>
+                      <span className="font-mono text-[0.6875rem] font-bold uppercase tracking-wider text-[#7a631f]">
+                        {item.pillarTag}
+                      </span>
+                      <h3 className="mt-1.5 text-lg font-extrabold leading-snug text-[#071a2f]">
+                        {item.headline}
+                      </h3>
+                      <p className="mt-3 text-sm leading-relaxed text-[#33485c]">
+                        <strong className="text-[#071a2f]">The Bottleneck:</strong> {item.painPoint}
+                      </p>
+                      <p className="mt-2.5 text-sm leading-relaxed text-[#1c3145]">
+                        <strong className="text-[#071a2f]">How We Apply It:</strong> {item.howItApplies}
+                      </p>
+                      <p className="mt-2.5 rounded-md bg-[#faf8f4] px-3 py-2 text-xs font-medium text-[#263b50]">
+                        <strong className="text-[#071a2f]">First 30 Days:</strong> {item.first30DaysOutcome}
+                      </p>
+                    </div>
+                    <div className="mt-4 border-t border-[#071a2f]/10 pt-3">
+                      <Link
+                        href={`/services/${item.serviceSlug}`}
+                        className="inline-flex min-h-[44px] items-center text-sm font-bold text-[#0504aa] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
+                      >
+                        {item.ctaLabel}
+                      </Link>
+                    </div>
+                  </article>
+                ))}
+              </div>
+
+              <div className="mt-6 flex flex-col items-start justify-between gap-4 rounded-xl border border-[#071a2f]/14 bg-white p-5 sm:flex-row sm:items-center">
+                <div>
+                  <p className="font-mono text-[0.6875rem] font-bold uppercase tracking-wider text-[#7a631f]">
+                    RECOMMENDED NEXT STEP FOR {ind.shortName.toUpperCase()}
+                  </p>
+                  <p className="mt-1 text-sm text-[#263b50]">{appPlan.recommendedAction.note}</p>
+                </div>
+                <Link
+                  href={appPlan.recommendedAction.href}
+                  className="lh-btn-outline shrink-0"
+                >
+                  {appPlan.recommendedAction.label}
+                </Link>
               </div>
             </div>
           </div>
@@ -404,6 +519,34 @@ export default async function IndustryDetailPage({ params }: PageProps) {
                 </div>
               </div>
             )}
+
+            {/* E-E-A-T Editorial Reviewer & Engineering Attribution */}
+            <aside
+              aria-label="Editorial Review and Technical Verification"
+              className="mt-12 rounded-xl border border-[#071a2f]/14 bg-[#faf8f4] p-6"
+            >
+              <p className="font-mono text-[0.6875rem] font-bold uppercase tracking-wider text-[#7a631f]">
+                E-E-A-T TECHNICAL REVIEW // VERIFIED IN-HOUSE PLAYBOOK
+              </p>
+              <div className="mt-3 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <div className="max-w-xl">
+                  <p className="text-base font-extrabold text-[#071a2f]">
+                    {FOUNDER_PROFILE_CONFIG.name} · {FOUNDER_PROFILE_CONFIG.jobTitle}
+                  </p>
+                  <p className="mt-1.5 text-sm leading-relaxed text-[#33485c]">
+                    Authored and technically verified by Lion Heart Advertising (founded July 18, 2009) across our Atlantic Highlands, NJ and Delray Beach, FL operations. Every recommendation reflects live call-tracking logs, Google Search Console and Bing Webmaster telemetry, and production builds you can inspect directly.
+                  </p>
+                </div>
+                <div className="flex shrink-0 flex-wrap gap-3">
+                  <Link href="/founder" className="lh-btn-outline">
+                    Founder Credentials →
+                  </Link>
+                  <Link href="/about" className="lh-btn-outline">
+                    About Our Agency →
+                  </Link>
+                </div>
+              </div>
+            </aside>
 
             {/* Visible Semantic FAQ Accordion */}
             <div className="mt-14 border-t border-[#071a2f]/10 pt-12">

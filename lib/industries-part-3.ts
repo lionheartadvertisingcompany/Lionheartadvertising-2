@@ -94,7 +94,12 @@ export const industriesPart3: IndustryData[] = [
       'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
       'bilingual-ai-receptionist-60-second-missed-call-text-back',
     ],
-    relatedIndustrySlugs: ['medical-chiropractic-wellness', 'dental-orthodontics', 'insurance-cpa-financial-advisors'],
+    relatedIndustrySlugs: [
+      'medical-chiropractic-wellness',
+      'funeral-homes-cremation',
+      'dental-orthodontics',
+      'insurance-cpa-financial-advisors',
+    ],
   },
 
   {
@@ -189,7 +194,12 @@ export const industriesPart3: IndustryData[] = [
       'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
       'what-is-lead-generation-comprehensive-guide',
     ],
-    relatedIndustrySlugs: ['tree-service-estate-landscaping', 'roofing-storm-restoration', 'plumbing-drain-septic'],
+    relatedIndustrySlugs: [
+      'tree-service-estate-landscaping',
+      'water-fire-mold-restoration',
+      'fencing-screen-enclosures-gutters',
+      'moving-junk-removal-dumpsters',
+    ],
   },
 
   {
@@ -278,7 +288,12 @@ export const industriesPart3: IndustryData[] = [
       'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
       'custom-ai-employees-crm-automation-small-business-roi',
     ],
-    relatedIndustrySlugs: ['remodeling-impact-windows-pools', 'pest-control-wildlife', 'roofing-storm-restoration'],
+    relatedIndustrySlugs: [
+      'pest-control-wildlife',
+      'concrete-pavers-epoxy-flooring',
+      'remodeling-impact-windows-pools',
+      'fencing-screen-enclosures-gutters',
+    ],
   },
 
   {
@@ -367,7 +382,12 @@ export const industriesPart3: IndustryData[] = [
       'local-seo-google-map-pack-20-mile-radius-monmouth-county',
       'what-is-lead-generation-comprehensive-guide',
     ],
-    relatedIndustrySlugs: ['electrical-generators-solar', 'roofing-storm-restoration', 'remodeling-impact-windows-pools'],
+    relatedIndustrySlugs: [
+      'electrical-generators-solar',
+      'appliance-repair-locksmith-restoration',
+      'concrete-pavers-epoxy-flooring',
+      'fencing-screen-enclosures-gutters',
+    ],
   },
 
   {
@@ -455,7 +475,12 @@ export const industriesPart3: IndustryData[] = [
       'benefits-of-bing-ads-microsoft-advertising-guide',
       'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
     ],
-    relatedIndustrySlugs: ['roofing-storm-restoration', 'real-estate-commercial-hospitality', 'tree-service-estate-landscaping'],
+    relatedIndustrySlugs: [
+      'real-estate-commercial-hospitality',
+      'concrete-pavers-epoxy-flooring',
+      'pest-control-wildlife',
+      'commercial-refrigeration-fire-security',
+    ],
   },
 
   {
@@ -544,6 +569,11 @@ export const industriesPart3: IndustryData[] = [
       'benefits-of-bing-ads-microsoft-advertising-guide',
       'corporate-brand-identity-trust-signals-higher-conversion',
     ],
-    relatedIndustrySlugs: ['law-firms-legal-intake', 'home-care-senior-living', 'real-estate-commercial-hospitality'],
+    relatedIndustrySlugs: [
+      'law-firms-legal-intake',
+      'real-estate-commercial-hospitality',
+      'home-care-senior-living',
+      'funeral-homes-cremation',
+    ],
   },
 ]
