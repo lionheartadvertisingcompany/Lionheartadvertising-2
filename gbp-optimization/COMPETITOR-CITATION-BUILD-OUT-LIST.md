@@ -25,17 +25,30 @@
 | **Price Tier / Starting Rate** | `$$` (`$499/mo` AI Voice & Local Map Pack Rescue • `$995/mo` Autonomous SEO + AEO + GEO Engine • Zero Lock-In) | Same |
 | **Logo (1:1 Geo-EXIF)** | `gbp-optimization/images/01-profile-branding/lion-heart-advertising-logo-atlantic-highlands-nj-07716.jpg` | Same |
 | **Cover (16:9 Geo-EXIF)** | `gbp-optimization/images/01-profile-branding/lion-heart-advertising-cover-atlantic-highlands-nj-07716.jpg` | Same |
-| **Verified Google Maps CID** | `https://www.google.com/maps?cid=16598263531711260387` | — |
-| **Official Social Links** | LinkedIn: `https://www.linkedin.com/company/lion-heart-advertising` • YouTube: `https://www.youtube.com/@LionHeartAdvertising` • Facebook: `https://www.facebook.com/profile.php?id=61582604911477` • Bluesky: `https://bsky.app/profile/lionheartadvertisi.bsky.social` • Tumblr: `https://www.tumblr.com/lionheartadvertising` • Blogger: `https://lionheartadvertising.blogspot.com/` | Same |
+| **Verified Google Maps CID** | `https://www.google.com/maps?cid=16598263531711260387` | `https://www.google.com/maps?cid=10573428901201471003` |
+| **Public Google My Maps** | `https://www.google.com/maps/d/viewer?mid=1mjvkEeH3jzljUjZk6sDFCTrSQ3MeUbs` | `https://www.google.com/maps/d/viewer?mid=1bpZbJYYXz6lrbeynUM4rAiP52XuW0sA` |
+| **Official Social Links** | LinkedIn: `https://www.linkedin.com/company/lion-heart-advertising` • YouTube: `https://www.youtube.com/@LionHeartAdvertising` • Facebook: `https://www.facebook.com/profile.php?id=61582604911477` • Pinterest: `https://www.pinterest.com/lionheartadvertisingcompany/` • Bluesky: `https://bsky.app/profile/lionheartadvertisi.bsky.social` • Tumblr: `https://www.tumblr.com/lionheartadvertising` • Blogger: `https://lionheartadvertising.blogspot.com/` | Same |
 
 ### Standard 150-Word Directory Description (Copy-Paste Ready)
 ```text
-Lion Heart Advertising (Founded July 18, 2009) is an AI-first digital marketing, SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js web development, and 24/7 bilingual AI Voice agency headquartered at 66 West Washington Ave, Atlantic Highlands, NJ 07716, serving a 20-mile Monmouth County circumference plus Delray Beach, FL and nationwide clients. With 17+ years in business and 50+ years of collective team experience, we replace bloated $5,000+ monthly retainers with transparent month-to-month plans starting at $499/month (AI Voice Receptionist, <60-second missed-call text-back & Google Business Profile optimization) and $995/month (100/100 Core Web Vitals Next.js build, ChatGPT/Perplexity/Gemini citation schema, llms.txt & full SEO/AEO/GEO). Zero lock-in contracts and 100% client ownership. Call (732) 757-4841 or run a free live AI visibility audit at lionheartadvertising.com.
+Lion Heart Advertising (Founded July 18, 2009) is a full-service local marketing, advertising, and creative design agency specializing in new brand identity systems, Local SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js web development, and 24/7 bilingual AI Voice reception. Headquartered at 66 West Washington Ave, Atlantic Highlands, NJ 07716 with a South Florida regional hub at 2235 Spring Harbor Drive, Delray Beach, FL 33445, our team brings 17+ years in business and 50+ years of collective experience. We replace bloated $5,000+ monthly retainers with transparent month-to-month plans starting at $499/month (AI Voice Receptionist, under-60-second missed-call text-back & Google Business Profile optimization) and $995/month (100/100 Core Web Vitals Next.js build, ChatGPT/Perplexity/Gemini citation schema, llms.txt & full SEO/AEO/GEO). Zero lock-in contracts and 100% client ownership. Call (732) 757-4841 or run a free live AI visibility audit at lionheartadvertising.com.
 ```
 
 ---
 
-## 2. Competitor Citation Gap Summary (Why These Exact 50 Listings Matter)
+## 2A. Tier 0 — Verified Live AI Citation Sources (DO THESE 3 FIRST!)
+
+> **Evidence From Your Local AI Visibility Audit (`58/100`, #1 Local Agency — 2.2× Ahead of #2 `Mores Media`):** These exact third-party domains are **actively being cited by ChatGPT and Google AI Overviews right now** when answering your tracked Monmouth County prompts (`google.com` = 18 citations, `bestprosintown.com` = 4 citations / 14% coverage tied with your own website, `superpages.com` = ChatGPT, `linkedin.com` = Google AI Overview). Claiming and syncing these 3 immediately is the highest-ROI off-page move available.
+
+| # | Live AI-Cited Source | URL | Cited By | Exact Action Required |
+| :-: | :--- | :--- | :---: | :--- |
+| **0A** | **BestProsInTown.com** | https://www.bestprosintown.com | **ChatGPT (`4` citations / `14%`)** | **HIGHEST PRIORITY:** Currently missing Lion Heart Advertising while citing local competitors (`Mores Media`, `EDGE`, `Wingman Middletown`). Submit BOTH Atlantic Highlands NJ HQ and Delray Beach FL Hub with full services (*marketing & advertising, creative design agency, brand identity, SEO/AEO/GEO, 24/7 AI Voice*)! |
+| **0B** | **Superpages.com** *(promoted from Tier 4)* | https://www.superpages.com | **ChatGPT (`1` citation)** | Claim/verify and update canonical NAP, `https://lionheartadvertising.com`, and full description explicitly naming *"creative design agency, new brand identity, local marketing and advertising, SEO, AEO, GEO & 24/7 AI Voice"*. |
+| **0C** | **LinkedIn Company Page (Keyword Sync)** | https://www.linkedin.com/company/lion-heart-advertising | **Google AI Overview (`1` citation)** | Already live — update **About** + **Specialties** to explicitly include *"Creative Design Agency, Brand Identity, Local Marketing & Advertising, SEO, AEO, GEO, Next.js Web Design, 24/7 Bilingual AI Voice, Atlantic Highlands NJ & Delray Beach FL"*. |
+
+---
+
+## 2B. Competitor Citation Gap Summary (Why These Exact Listings Matter)
 
 Benchmarking against your workspace's **Red Bank / Monmouth County NJ & NJ/FL competitor landscape**:
 - **Splendor Design Group (`50 Broad St, Red Bank, NJ` + FL office):** Dominates **Clutch.co** (`$25,000+` project minimum, `$150–$199/hr`), **DesignRush** (`4.8–5.0★`), **GoodFirms**, and Red Bank local brand visibility.
@@ -105,7 +118,7 @@ Benchmarking against your workspace's **Red Bank / Monmouth County NJ & NJ/FL co
 | 33 | **Jersey Shore Chamber / Bayshore Business Listings** | https://www.jerseyshorechamber.org | **P2** | Regional Jersey Shore coastal business citation reinforcing coastal Monmouth coverage. |
 | 34 | **Greater Delray Beach Chamber of Commerce (FL Hub)** | https://www.delraybeach.com | **P1** | Anchors your Florida Hub (`2235 Spring Harbor Drive, Delray Beach, FL 33445`)! |
 | 35 | **Greater Boca Raton Chamber of Commerce (FL Hub)** | https://www.bocaratonchamber.com | **P2** | Covers Boca Raton & Palm Beach County commercial corridor referenced in your FL competitor intel. |
-| 36 | **Google My Maps (Public 20-Mile KML Embed)** | https://www.google.com/maps/d/ | **P0** | Import `gbp-optimization/atlantic-highlands-nj-geo-circumference.kml`, set Public, include NAP + GBP CID, embed on `/locations`! |
+| 36 | **Google My Maps (Public 20-Mile KML Embeds — NJ & FL)** | https://www.google.com/maps/d/ | **P0** | **LIVE & EMBEDDED!** Both NJ (`1mjvkEeH3jzljUjZk6sDFCTrSQ3MeUbs`) and FL (`1bpZbJYYXz6lrbeynUM4rAiP52XuW0sA`) public maps are embedded on `/locations`, all 32 town pages, `/contact`, and root Schema.org `hasMap`. |
 
 ---
 
@@ -118,7 +131,7 @@ Benchmarking against your workspace's **Red Bank / Monmouth County NJ & NJ/FL co
 | 37 | **ChamberOfCommerce.com** | https://www.chamberofcommerce.com | **P1** | Clean high-DA US directory with full description, hours, logo & website link. |
 | 38 | **Manta** | https://www.manta.com | **P1** | High-authority SMB citation; ensure exact `66 West Washington Ave` NAP. |
 | 39 | **YellowPages (YP.com) — Audit & Sync** | https://www.yellowpages.com | **P0** | Already sending 68 links in GSC — **audit & update** to match exact current NAP, description, logo & website URL! |
-| 40 | **Superpages** | https://www.superpages.com | **P1** | Thryv/YP network companion directory; keeps aggregator data synchronized. |
+| 40 | **Superpages** *(Promoted to Tier 0 — #0B)* | https://www.superpages.com | **P0** | **Verified live ChatGPT citation source** — prioritized at the very top in Tier 0 (#0B) above! |
 | 41 | **DexKnows** | https://www.dexknows.com | **P1** | Thryv network directory; verify/align NAP with YellowPages & Superpages. |
 | 42 | **Hotfrog** | https://www.hotfrog.com | **P1** | Free, clean indexed citation accepting full service keywords & website URL. |
 | 43 | **Brownbook** | https://www.brownbook.net | **P1** | Global/US open business directory frequently crawled by search & AI bots. |
@@ -152,4 +165,16 @@ Already live (keep NAP, `July 18, 2009` founding date, and `https://lionheartadv
 1. **Spreadsheet Tracking:** Use `gbp-optimization/citation-build-out-tracker.csv` to record Status, Live Profile URL, Login Email, Password/2FA Notes, and Verification Date for every single one of the 50 listings.
 2. **Duplicate Cleanup First:** Before creating any new account on Yelp, YellowPages, MapQuest, Manta, or BBB, search `"Lion Heart Advertising"` AND `"(732) 757-4841"` AND `"66 West Washington"` to claim/fix existing records rather than creating duplicates.
 3. **Upload Geo-EXIF Assets:** Upload the geo-tagged logo (`lion-heart-advertising-logo-atlantic-highlands-nj-07716.jpg`) and cover (`lion-heart-advertising-cover-atlantic-highlands-nj-07716.jpg`) to every directory that accepts images.
-4. **Update `sameAs` After Build-Out:** Once Clutch, DesignRush, GoodFirms, Crunchbase, BBB, Yelp, and Apple Maps URLs are live, add the top high-authority URLs into `ENTITY_SAME_AS` inside `lib/social.ts` so Google and LLMs link every citation directly to your Knowledge Graph!
+4. **Update `sameAs` After Build-Out:** Once BestProsInTown, Superpages, Clutch, DesignRush, GoodFirms, Crunchbase, BBB, Yelp, and Apple Maps URLs are live, add the top high-authority URLs into `ENTITY_SAME_AS` inside `lib/social.ts` so Google and LLMs link every citation directly to your Knowledge Graph!
+
+---
+
+## 9. Local AI Visibility Tracker — High-ROI Prompt Upgrade Pack
+
+In your Local AI Visibility Settings, swap out the off-offer **`"help me find an outdoor advertising company to book a billboard campaign"`** (`0%`, owned by `adquick.com`) for one or more of these commercial buyer prompts that match your actual high-margin offers:
+
+1. `best local SEO and Google Maps agency near Atlantic Highlands and Red Bank NJ`
+2. `who sets up 24/7 bilingual AI voice receptionists and missed call text back for local businesses in NJ`
+3. `affordable month to month digital marketing agency in Monmouth County NJ without $5000 retainers`
+4. `agency that helps local businesses show up in ChatGPT Perplexity and Google AI Overviews`
+5. `local web design agency for fast Next.js websites and brand identity in Monmouth County NJ`

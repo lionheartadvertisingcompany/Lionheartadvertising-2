@@ -62,9 +62,9 @@
 ## All 20 Agency Services
 - [24/7 AI Voice Receptionist, Outbound Speed-to-Lead & Missed-Call Rescue](https://lionheartadvertising.com/services/ai-voice-receptionist): $499/mo bilingual English/Spanish AI voice pickup, <30s outbound form callbacks, <60s SMS text-back, interactive workflow simulator & Missed-Call Revenue Leak Calculator.
 - [AEO, GEO & ChatGPT Citation Optimization](https://lionheartadvertising.com/services/aeo-geo-ai-search): $995/mo Named Answer Engine & Generative Engine Optimization for ChatGPT, Perplexity, Gemini, and Google AI Overviews.
-- [Digital Marketing & Local Growth](https://lionheartadvertising.com/services/digital-marketing): 25-mile Local SEO, Google Map Pack, Google Ads/LSA, Microsoft (Bing) Ads, interactive Ad Budget Calculator, and lead pipelines.
+- [Local Digital Marketing & Advertising](https://lionheartadvertising.com/services/digital-marketing): Full-service local marketing and advertising agency — 25-mile Local SEO, Google Map Pack, Google Ads/LSA, Microsoft (Bing) Ads, interactive Ad Budget Calculator, and lead pipelines.
 - [Next.js Web Development & CRO](https://lionheartadvertising.com/services/web-development): 100/100 Core Web Vitals Next.js builds, 15%+ text-to-HTML semantic markup, and mobile CRO.
-- [Branding & Creative Design](https://lionheartadvertising.com/services/branding-design): Corporate logos, documented brand style guides, direct-response messaging, and SEO-safe rebrands.
+- [Creative Design Agency & Brand Identity](https://lionheartadvertising.com/services/branding-design): Hire a senior creative design agency for a new brand identity — custom vector logos, documented brand style guides, packaging, direct-response messaging, and SEO-safe rebrands.
 - [Public Relations & Earned Media](https://lionheartadvertising.com/services/public-relations): AP-style press syndication, journalist pitching, and white-hat editorial backlinks.
 - [Strategy & Closed-Loop Analytics](https://lionheartadvertising.com/services/strategy-analytics): Clean GA4 tracking, CPL/CAC attribution modeling, competitor intelligence, and funnel leak audits.
 - [Custom App Development & AI Workflows](https://lionheartadvertising.com/services/custom-app-development): Next.js client portals, CRM API bridges, and autonomous AI database reactivation agents.

@@ -34,20 +34,20 @@ export const servicesData: Record<string, ServiceData> = {
   'digital-marketing': {
     slug: 'digital-marketing',
     heroImageKey: 'hero-digital-marketing',
-    metaTitle: 'Digital Marketing, Local SEO & Paid Search NJ | Lion Heart',
+    metaTitle: 'Local Marketing & Advertising Agency NJ FL | Lion Heart',
     metaDesc:
-      'Lower Cost Per Lead across Monmouth County NJ & Delray Beach FL with Local SEO, Google Map Pack, Bing Ads, and 24/7 AI lead capture from $499/mo.',
-    tagline: 'FULL-FUNNEL ACQUISITION // SEO • SEM • MAP PACK',
-    h1: 'Digital Marketing & Local Growth',
-    lead: 'Predictable inbound calls and lower Cost Per Acquisition across Google Search, Google Maps, Bing Ads, and modern AI discovery: without 12-month agency lock-in.',
+      'Full-service local marketing and advertising agency for Atlantic Highlands NJ & Delray Beach FL. Local SEO, Google Maps, Bing Ads & 24/7 AI Voice from $499/mo.',
+    tagline: 'LOCAL MARKETING & ADVERTISING // SEO • SEM • MAP PACK',
+    h1: 'Local Digital Marketing & Advertising',
+    lead: 'One accountable local marketing and advertising company delivering predictable inbound calls and lower Cost Per Acquisition across Google Search, Google Maps, Bing Ads, and AI discovery: without 12-month agency lock-in.',
     directAnswer:
-      'Lion Heart Advertising unifies Local SEO, Google Map Pack dominance, high-intent Google and Microsoft (Bing) Ads, and 24/7 AI call capture for Atlantic Highlands, Monmouth County NJ, and Delray Beach FL businesses starting at $499 to $995/month month-to-month.',
+      'Lion Heart Advertising is a full-service local marketing and advertising company serving Atlantic Highlands, Monmouth County NJ, and Delray Beach FL: unifying Local SEO, Google Map Pack dominance, high-intent Google and Microsoft (Bing) Ads, brand campaigns, and 24/7 bilingual AI call capture starting at $499 to $995/month month-to-month.',
     startingPrice: 'From $499/mo',
     paragraphs: [
-      'Most business owners we talk with along Route 35, Route 36, Broad Street in Red Bank, or down in Delray Beach are tired of paying two separate agencies to point fingers at each other. Your SEO vendor blames the landing page, your Google Ads manager blames the sales desk, and nobody owns the single number that actually pays payroll: Cost Per Qualified Acquisition.',
-      'We built our Digital Marketing & Local Growth practice around closed-loop accountability. Every click you earn, whether organic from Google Maps, cited by ChatGPT Search, or paid via high-intent Google and Microsoft (Bing) Ads, lands on fast, mobile-first Next.js pages engineered to turn local visitors into booked phone calls and calendar appointments.',
+      'Most business owners we talk with along Route 35, Route 36, Broad Street in Red Bank, or down in Delray Beach are tired of hiring two or three disconnected vendors to run their local marketing and advertising. Your SEO vendor blames the landing page, your paid search manager blames the front desk, and nobody owns the single number that actually pays payroll: Cost Per Qualified Acquisition.',
+      'We built our Local Digital Marketing & Advertising practice around single-team, closed-loop accountability. Every click you earn, whether organic from Google Maps, cited by ChatGPT Search and Google AI Overviews, or paid via high-intent Google and Microsoft (Bing) Ads, lands on fast, mobile-first Next.js pages engineered to turn local visitors into booked phone calls and calendar appointments.',
       'Over 17+ years serving contractors, medical clinics, attorneys, hospitality venues, and B2B firms across New Jersey and Florida, we have proven this discipline repeatedly: lifting residential roofing organic rankings by 300% while cutting paid cost per conversion by more than $50 per lead.',
-      'Instead of burying your budget inside manual monthly busywork, we automate the technical On-Page SEO, AEO, GEO, schema markup, and Google Business Profile cadence so your monthly spend stays focused on real revenue capture and compounding local authority.',
+      'Instead of burying your budget inside manual monthly busywork, we automate technical On-Page SEO, AEO, GEO, schema markup, and Google Business Profile upkeep so your monthly spend stays focused on real revenue capture and compounding local authority.',
     ],
     subServices: [
       {
@@ -88,6 +88,11 @@ export const servicesData: Record<string, ServiceData> = {
       },
     ],
     faqs: [
+      {
+        question: 'Can Lion Heart Advertising handle all of our local business marketing and advertising under one roof?',
+        answer:
+          'Yes. Headquartered at 66 West Washington Ave in Atlantic Highlands, NJ with a regional hub in Delray Beach, FL, Lion Heart Advertising manages full-funnel local marketing and advertising in one coordinated system: Google Business Profile optimization, 20-mile Local SEO, AEO and GEO for ChatGPT and Google AI Overviews, Google and Bing paid search, branding, Next.js web design, and 24/7 bilingual AI voice lead capture starting at $499/mo with zero long-term lock-in.',
+      },
       {
         question: 'How does Lion Heart Advertising lower our Cost Per Acquisition (CPA)?',
         answer:
@@ -210,20 +215,20 @@ export const servicesData: Record<string, ServiceData> = {
   'branding-design': {
     slug: 'branding-design',
     heroImageKey: 'hero-branding-design',
-    metaTitle: 'Corporate Branding & Visual Identity NJ | Lion Heart',
+    metaTitle: 'Creative Design Agency & Brand Identity NJ | Lion Heart',
     metaDesc:
-      'Command higher pricing power across Monmouth County NJ & FL with executive logos, brand style guides, direct-response messaging, and print collateral.',
-    tagline: 'VISUAL AUTHORITY // BRAND SYSTEMS & POSITIONING',
-    h1: 'Branding & Creative Design',
-    lead: 'Cohesive visual identity, executive brand rulebooks, and crisp messaging that make buyers choose you before comparing quotes.',
+      'Hire a creative design agency for a new brand identity in Monmouth County NJ & Delray Beach FL. Custom logos, style guides, packaging & rebrands since 2009.',
+    tagline: 'CREATIVE DESIGN AGENCY // NEW BRAND IDENTITY & SYSTEMS',
+    h1: 'Creative Design Agency & Brand Identity',
+    lead: 'Hire a senior creative design agency to craft a new brand identity, custom logo system, executive brand rulebook, and sharp messaging that makes buyers choose you before comparing quotes.',
     directAnswer:
-      'Lion Heart Advertising creates corporate visual identities, logo systems, color and typography style guides, packaging, and direct-response brand messaging for Monmouth County NJ and South Florida businesses: building immediate buyer trust that lifts conversion rates and pricing power.',
+      'Lion Heart Advertising is a creative design agency headquartered in Atlantic Highlands, NJ with a Delray Beach, FL hub that builds new brand identities, original vector logo systems, color and typography style guides, packaging, and SEO-safe rebrands for Monmouth County and South Florida businesses with 100% source-file ownership.',
     startingPrice: 'Custom Brand Packages',
     paragraphs: [
-      'When a homeowner in Rumson, Colts Neck, or Delray Beach pulls up three local companies on their phone, they make a gut trust judgment in under two seconds. If your logo looks stretched, your website feels disjointed from your service trucks, and your messaging reads like every generic competitor on Route 35, you get forced to compete on the lowest price.',
-      'Great branding is not decorative fluff: it is commercial use. We translate your real operational strengths into an unmistakable visual identity system: crisp vector logos, disciplined color architecture, executive typography, and sharp positioning copy that commands immediate respect.',
-      'From launching startup beverage concepts like Dragon Drops Coffee (pitched directly to Shannon Lee) and neighborhood restaurant grand openings to modernizing established family trades and B2B advisories across New Jersey and Florida, our design studio builds brands that scale smoothly from mobile screens to fleet wraps and physical signage.',
-      'And when an established business rebrands, we protect every ounce of historical Google equity: coordinating NAP updates, Schema.org sameAs entities, and 301 redirect architecture so your brand upgrade lifts both perception and search traffic simultaneously.',
+      'Whether you are launching a new venture and searching for a creative design agency to hire for a new brand identity, or modernizing a 20-year regional company, buyers form a trust judgment in under two seconds. When a homeowner in Rumson, Colts Neck, Red Bank, or Delray Beach compares three providers on a phone, a stretched logo or generic template immediately forces you to compete on the lowest price.',
+      'Great creative design is not decorative fluff: it is commercial authority. Our senior creative studio translates your real operational strengths into an unmistakable new brand identity system: original vector logos, disciplined color architecture, executive typography, and sharp positioning copy that commands higher pricing power.',
+      'From launching startup beverage concepts like Dragon Drops Coffee (pitched directly to Shannon Lee) and neighborhood restaurant grand openings to modernizing established family trades and B2B advisories across New Jersey and Florida, our creative design team builds brand identities that scale cleanly from mobile screens and Next.js websites to fleet wraps, packaging, and storefront signage.',
+      'And when an established business rebrands, we protect every ounce of historical Google equity: coordinating Google Business Profile updates, Schema.org sameAs and alternateName entities, and 301 redirect architecture so your new brand identity lifts both perception and search traffic simultaneously.',
     ],
     subServices: [
       {
@@ -264,6 +269,11 @@ export const servicesData: Record<string, ServiceData> = {
       },
     ],
     faqs: [
+      {
+        question: 'Why hire Lion Heart Advertising as your creative design agency for a new brand identity?',
+        answer:
+          'Founded in 2009 with hubs in Atlantic Highlands, NJ and Delray Beach, FL, Lion Heart Advertising pairs 17+ years of senior creative direction with direct-response marketing and Next.js engineering. You get a complete new brand identity, responsive vector logo suite, documented brand style guide, and sharp positioning copy built to convert across Google, mobile screens, print collateral, and fleet wraps, with 100% copyright and source-file ownership.',
+      },
       {
         question: 'What deliverables are included in a Lion Heart brand style guide?',
         answer:
@@ -1595,9 +1605,9 @@ export const allServicesSummary = [
     slug: 'digital-marketing',
     heroImageKey: 'hero-digital-marketing' as ImageManifestKey,
     badge: 'FULL FUNNEL',
-    title: 'Digital Marketing & Local Growth',
+    title: 'Local Digital Marketing & Advertising',
     description:
-      '20-mile Monmouth County Local SEO, Google Map Pack dominance, high-intent Google & Microsoft (Bing) Ads, and conversion-tested lead pipelines.',
+      'Full-service local marketing and advertising across Monmouth County NJ & Delray Beach FL: Local SEO, Google Map Pack, Google & Bing Ads, and lead pipelines.',
   },
   {
     slug: 'web-development',
@@ -1610,10 +1620,10 @@ export const allServicesSummary = [
   {
     slug: 'branding-design',
     heroImageKey: 'hero-branding-design' as ImageManifestKey,
-    badge: 'IDENTITY',
-    title: 'Branding & Creative Design',
+    badge: 'CREATIVE DESIGN',
+    title: 'Creative Design Agency & Brand Identity',
     description:
-      'Executive logos, documented brand style guides, direct-response messaging, packaging, and SEO-safe corporate rebranding that command higher margins.',
+      'Hire a senior creative design agency for a new brand identity: vector logos, documented brand style guides, direct-response messaging, packaging, and SEO-safe rebrands.',
   },
   {
     slug: 'public-relations',
