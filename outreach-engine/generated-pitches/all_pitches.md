@@ -31,12 +31,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Barry,
 
-Quick snapshot from the data in case it saves you a click:
+Quick update since my last note with fresh primary numbers we just published:
 
-- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
-- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+- In our Dec 16 live crawl of 50 real NJ and South Florida service websites (43 reachable): 79.1% fail a 10% Text-to-HTML floor, 74.4% lack FAQPage AEO schema, 34.9% omit LocalBusiness JSON-LD, 69.8% have no /llms.txt, and only 2.3% (1 of 43) signal Spanish.
+- Full anonymized 50-site NJ/FL audit tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+- Dual-leak playbook + calculator: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
 
-Here is the live resource if useful for Search Engine Roundtable: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
+Figured those fresh numbers might save you research time at Search Engine Roundtable.
 
 Best,
 Peter
@@ -84,12 +85,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Kate,
 
-Quick snapshot from the data in case it saves you a click:
+Quick update since my last note with fresh primary numbers we just published:
 
-- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
-- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+- In our Dec 16 live crawl of 50 real NJ and South Florida service websites (43 reachable): 79.1% fail a 10% Text-to-HTML floor, 74.4% lack FAQPage AEO schema, 34.9% omit LocalBusiness JSON-LD, 69.8% have no /llms.txt, and only 2.3% (1 of 43) signal Spanish.
+- Full anonymized 50-site NJ/FL audit tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+- Dual-leak playbook + calculator: https://lionheartadvertising.com/research/2026-nj-fl-contractor-ai-visibility-missed-call-study
 
-Here is the live resource if useful for BrightLocal: https://lionheartadvertising.com/research/2026-nj-fl-contractor-ai-visibility-missed-call-study
+Figured those fresh numbers might save you research time at BrightLocal.
 
 Best,
 Peter
@@ -137,12 +139,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Miriam,
 
-Quick snapshot from the data in case it saves you a click:
+Quick update since my last note with fresh primary numbers we just published:
 
-- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
-- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+- In our Dec 16 live crawl of 50 real NJ and South Florida service websites (43 reachable): 79.1% fail a 10% Text-to-HTML floor, 74.4% lack FAQPage AEO schema, 34.9% omit LocalBusiness JSON-LD, 69.8% have no /llms.txt, and only 2.3% (1 of 43) signal Spanish.
+- Full anonymized 50-site NJ/FL audit tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+- Dual-leak playbook + calculator: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
 
-Here is the live resource if useful for Whitespark: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
+Figured those fresh numbers might save you research time at Whitespark.
 
 Best,
 Peter
@@ -190,12 +193,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Greg,
 
-Quick snapshot from the data in case it saves you a click:
+Quick update since my last note with fresh primary numbers we just published:
 
-- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
-- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+- In our Dec 16 live crawl of 50 real NJ and South Florida service websites (43 reachable): 79.1% fail a 10% Text-to-HTML floor, 74.4% lack FAQPage AEO schema, 34.9% omit LocalBusiness JSON-LD, 69.8% have no /llms.txt, and only 2.3% (1 of 43) signal Spanish.
+- Full anonymized 50-site NJ/FL audit tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+- Dual-leak playbook + calculator: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
 
-Here is the live resource if useful for Near Media: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
+Figured those fresh numbers might save you research time at Near Media.
 
 Best,
 Peter
@@ -243,12 +247,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Louise,
 
-Quick snapshot from the data in case it saves you a click:
+Quick update since my last note with fresh primary numbers we just published:
 
-- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
-- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+- In our Dec 16 live crawl of 50 real NJ and South Florida service websites (43 reachable): 79.1% fail a 10% Text-to-HTML floor, 74.4% lack FAQPage AEO schema, 34.9% omit LocalBusiness JSON-LD, 69.8% have no /llms.txt, and only 2.3% (1 of 43) signal Spanish.
+- Full anonymized 50-site NJ/FL audit tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+- Dual-leak playbook + calculator: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
 
-Here is the live resource if useful for Ahrefs Blog: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
+Figured those fresh numbers might save you research time at Ahrefs Blog.
 
 Best,
 Peter
@@ -296,13 +301,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Meghan,
 
-Here is the 3-bullet outline I had in mind for Moz Blog readers:
+Quick update with fresh primary data for Moz Blog readers so you can see the exact angle:
 
-1. Why top-three Map Pack pins still lose calls (Pew 8% vs 15% CTR drop + Invoca 52% answer rate).
-2. What wins local AI citations (Yext 86% brand-managed split, Bing IndexNow, clean HTML).
-3. Ring-two guardrails so real emergencies warm-transfer instead of hitting dead voicemail.
+1. In our Dec 16 live crawl of 50 real NJ and South Florida service websites (43 reachable): 79.1% fail a 10% Text-to-HTML floor, 74.4% lack FAQPage AEO schema, 34.9% omit LocalBusiness JSON-LD, 69.8% have no /llms.txt, and only 2.3% (1 of 43) signal Spanish.
+2. Full anonymized 50-site NJ/FL study tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+3. Practical ring-two guardrails so urgent calls warm-transfer instead of hitting dead voicemail.
 
-Happy to tailor the trade examples to your editorial calendar.
+Happy to tailor the column directly to your upcoming editorial calendar.
 
 Best,
 Peter
@@ -348,13 +353,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi MarTech team,
 
-Here is the 3-bullet outline I had in mind for MarTech readers:
+Quick update with fresh primary data for MarTech readers so you can see the exact angle:
 
-1. Why top-three Map Pack pins still lose calls (Pew 8% vs 15% CTR drop + Invoca 52% answer rate).
-2. What wins local AI citations (Yext 86% brand-managed split, Bing IndexNow, clean HTML).
-3. Ring-two guardrails so real emergencies warm-transfer instead of hitting dead voicemail.
+1. In our Dec 16 live crawl of 50 real NJ and South Florida service websites (43 reachable): 79.1% fail a 10% Text-to-HTML floor, 74.4% lack FAQPage AEO schema, 34.9% omit LocalBusiness JSON-LD, 69.8% have no /llms.txt, and only 2.3% (1 of 43) signal Spanish.
+2. Full anonymized 50-site NJ/FL study tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+3. Practical ring-two guardrails so urgent calls warm-transfer instead of hitting dead voicemail.
 
-Happy to tailor the trade examples to your editorial calendar.
+Happy to tailor the column directly to your upcoming editorial calendar.
 
 Best,
 Peter
@@ -400,12 +405,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi AgencyAnalytics team,
 
-Quick snapshot from the data in case it saves you a click:
+Quick update since my last note with fresh primary numbers we just published:
 
-- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
-- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+- In our Dec 16 live crawl of 50 real NJ and South Florida service websites (43 reachable): 79.1% fail a 10% Text-to-HTML floor, 74.4% lack FAQPage AEO schema, 34.9% omit LocalBusiness JSON-LD, 69.8% have no /llms.txt, and only 2.3% (1 of 43) signal Spanish.
+- Full anonymized 50-site NJ/FL audit tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+- Dual-leak playbook + calculator: https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator
 
-Here is the live resource if useful for AgencyAnalytics: https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator
+Figured those fresh numbers might save you research time at AgencyAnalytics.
 
 Best,
 Peter
@@ -453,7 +459,11 @@ Founder, Lion Heart Advertising
 ```text
 Hi Zoe,
 
-One quick add: we paired that guide with a free, ungated calculator (https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator) so readers can compare Google Ads CPC against organic SEO and missed-call losses in 60 seconds.
+One quick add: we just published fresh primary crawl data that pairs cleanly with this update:
+
+- In our Dec 16 live crawl of 50 real NJ and South Florida service websites (43 reachable): 79.1% fail a 10% Text-to-HTML floor, 74.4% lack FAQPage AEO schema, 34.9% omit LocalBusiness JSON-LD, 69.8% have no /llms.txt, and only 2.3% (1 of 43) signal Spanish.
+- Full 50-site NJ/FL study: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+- Free ungated SEO vs. PPC ROI calculator: https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator
 
 Happy to send a two-sentence updated blurb if that saves your editor time.
 
@@ -501,12 +511,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Allisa,
 
-Quick snapshot from the data in case it saves you a click:
+Quick update since my last note with fresh primary numbers we just published:
 
-- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
-- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+- In our Dec 16 live crawl of 50 real NJ and South Florida service websites (43 reachable): 79.1% fail a 10% Text-to-HTML floor, 74.4% lack FAQPage AEO schema, 34.9% omit LocalBusiness JSON-LD, 69.8% have no /llms.txt, and only 2.3% (1 of 43) signal Spanish.
+- Full anonymized 50-site NJ/FL audit tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+- Dual-leak playbook + calculator: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
 
-Here is the live resource if useful for Zapier Blog: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
+Figured those fresh numbers might save you research time at Zapier Blog.
 
 Best,
 Peter
@@ -554,13 +565,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Maria,
 
-Here is the 3-bullet outline I had in mind for ACHR NEWS readers:
+Quick update with fresh primary data for ACHR NEWS readers so you can see the exact angle:
 
-1. Why top-three Map Pack pins still lose calls (Pew 8% vs 15% CTR drop + Invoca 52% answer rate).
-2. What wins local AI citations (Yext 86% brand-managed split, Bing IndexNow, clean HTML).
-3. Ring-two guardrails so real emergencies warm-transfer instead of hitting dead voicemail.
+1. In our Dec 16 live crawl of 50 NJ and South Florida service sites (10 HVAC shops): 90.0% run WordPress averaging 345 KB of raw HTML, 80.0% lack FAQPage AEO schema and /llms.txt, and 80.0% fail a 10% Text-to-HTML floor.
+2. Full anonymized 50-site NJ/FL study tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+3. Practical ring-two guardrails so urgent calls warm-transfer instead of hitting dead voicemail.
 
-Happy to tailor the trade examples to your editorial calendar.
+Happy to tailor the column directly to your upcoming editorial calendar.
 
 Best,
 Peter
@@ -606,12 +617,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Hannah,
 
-Quick snapshot from the data in case it saves you a click:
+Quick update since my last note with fresh primary numbers we just published:
 
-- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
-- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+- In our Dec 16 live crawl of 50 NJ and South Florida service sites (8 reachable plumbers): 62.5% lack FAQPage AEO schema and fail a 10% Text-to-HTML floor, 37.5% omit LocalBusiness JSON-LD, and 0.0% surface a Spanish homepage indicator.
+- Full anonymized 50-site NJ/FL audit tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+- Dual-leak playbook + calculator: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
 
-Here is the live resource if useful for Plumbing & Mechanical (PM Mag): https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
+Figured those fresh numbers might save you research time at Plumbing & Mechanical (PM Mag).
 
 Best,
 Peter
@@ -659,13 +671,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Jill,
 
-Here is the 3-bullet outline I had in mind for Roofing Contractor readers:
+Quick update with fresh primary data for Roofing Contractor readers so you can see the exact angle:
 
-1. Why top-three Map Pack pins still lose calls (Pew 8% vs 15% CTR drop + Invoca 52% answer rate).
-2. What wins local AI citations (Yext 86% brand-managed split, Bing IndexNow, clean HTML).
-3. Ring-two guardrails so real emergencies warm-transfer instead of hitting dead voicemail.
+1. In our Dec 16 live crawl of 50 NJ and South Florida service sites (9 reachable roofers): 88.9% fail a 10% Text-to-HTML floor (213 KB avg HTML), 55.6% lack FAQPage AEO schema, and 0.0% surface a Spanish homepage indicator.
+2. Full anonymized 50-site NJ/FL study tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+3. Practical ring-two guardrails so urgent calls warm-transfer instead of hitting dead voicemail.
 
-Happy to tailor the trade examples to your editorial calendar.
+Happy to tailor the column directly to your upcoming editorial calendar.
 
 Best,
 Peter
@@ -711,13 +723,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Nicole,
 
-Here is the 3-bullet outline I had in mind for Contracting Business readers:
+Quick update with fresh primary data for Contracting Business readers so you can see the exact angle:
 
-1. Why top-three Map Pack pins still lose calls (Pew 8% vs 15% CTR drop + Invoca 52% answer rate).
-2. What wins local AI citations (Yext 86% brand-managed split, Bing IndexNow, clean HTML).
-3. Ring-two guardrails so real emergencies warm-transfer instead of hitting dead voicemail.
+1. In our Dec 16 live crawl of 50 NJ and South Florida service sites (10 HVAC shops): 90.0% run WordPress averaging 345 KB of raw HTML, 80.0% lack FAQPage AEO schema and /llms.txt, and 80.0% fail a 10% Text-to-HTML floor.
+2. Full anonymized 50-site NJ/FL study tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+3. Practical ring-two guardrails so urgent calls warm-transfer instead of hitting dead voicemail.
 
-Happy to tailor the trade examples to your editorial calendar.
+Happy to tailor the column directly to your upcoming editorial calendar.
 
 Best,
 Peter
@@ -763,13 +775,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Steve,
 
-Here is the 3-bullet outline I had in mind for Contractor Magazine readers:
+Quick update with fresh primary data for Contractor Magazine readers so you can see the exact angle:
 
-1. Why top-three Map Pack pins still lose calls (Pew 8% vs 15% CTR drop + Invoca 52% answer rate).
-2. What wins local AI citations (Yext 86% brand-managed split, Bing IndexNow, clean HTML).
-3. Ring-two guardrails so real emergencies warm-transfer instead of hitting dead voicemail.
+1. In our Dec 16 live crawl of 50 NJ and South Florida service sites (9 reachable roofers): 88.9% fail a 10% Text-to-HTML floor (213 KB avg HTML), 55.6% lack FAQPage AEO schema, and 0.0% surface a Spanish homepage indicator.
+2. Full anonymized 50-site NJ/FL study tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+3. Practical ring-two guardrails so urgent calls warm-transfer instead of hitting dead voicemail.
 
-Happy to tailor the trade examples to your editorial calendar.
+Happy to tailor the column directly to your upcoming editorial calendar.
 
 Best,
 Peter
@@ -921,12 +933,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi CallRail Blog team,
 
-Quick snapshot from the data in case it saves you a click:
+Quick update since my last note with fresh primary numbers we just published:
 
-- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
-- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+- In our Dec 16 live crawl of 50 real NJ and South Florida service websites (43 reachable): 79.1% fail a 10% Text-to-HTML floor, 74.4% lack FAQPage AEO schema, 34.9% omit LocalBusiness JSON-LD, 69.8% have no /llms.txt, and only 2.3% (1 of 43) signal Spanish.
+- Full anonymized 50-site NJ/FL audit tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+- Dual-leak playbook + calculator: https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator
 
-Here is the live resource if useful for CallRail Blog: https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator
+Figured those fresh numbers might save you research time at CallRail Blog.
 
 Best,
 Peter
@@ -974,12 +987,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Samantha,
 
-Quick snapshot from the data in case it saves you a click:
+Quick update since my last note with fresh primary numbers we just published:
 
-- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
-- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+- In our Dec 16 live crawl of 50 real NJ and South Florida service websites (43 reachable): 79.1% fail a 10% Text-to-HTML floor, 74.4% lack FAQPage AEO schema, 34.9% omit LocalBusiness JSON-LD, 69.8% have no /llms.txt, and only 2.3% (1 of 43) signal Spanish.
+- Full anonymized 50-site NJ/FL audit tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+- Dual-leak playbook + calculator: https://lionheartadvertising.com/demos/ai-voice
 
-Here is the live resource if useful for Invoca Blog: https://lionheartadvertising.com/demos/ai-voice
+Figured those fresh numbers might save you research time at Invoca Blog.
 
 Best,
 Peter
@@ -1027,13 +1041,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Andrew,
 
-Here is the 3-bullet outline I had in mind for DentistryIQ readers:
+Quick update with fresh primary data for DentistryIQ readers so you can see the exact angle:
 
-1. Why top-three Map Pack pins still lose calls (Pew 8% vs 15% CTR drop + Invoca 52% answer rate).
-2. What wins local AI citations (Yext 86% brand-managed split, Bing IndexNow, clean HTML).
-3. Ring-two guardrails so real emergencies warm-transfer instead of hitting dead voicemail.
+1. In our Dec 16 live crawl of 50 NJ and South Florida service sites (7 reachable dental/implant practices): 85.7% lack FAQPage AEO schema and /llms.txt, 85.7% fail a 10% Text-to-HTML floor, and 0.0% signal Spanish on their homepage.
+2. Full anonymized 50-site NJ/FL study tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+3. Practical ring-two guardrails so urgent calls warm-transfer instead of hitting dead voicemail.
 
-Happy to tailor the trade examples to your editorial calendar.
+Happy to tailor the column directly to your upcoming editorial calendar.
 
 Best,
 Peter
@@ -1079,7 +1093,11 @@ Founder, Lion Heart Advertising
 ```text
 Hi Attorney at Work team,
 
-One quick add: we paired that guide with a free, ungated calculator (https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator) so readers can compare Google Ads CPC against organic SEO and missed-call losses in 60 seconds.
+One quick add: we just published fresh primary crawl data that pairs cleanly with this update:
+
+- In our Dec 16 live crawl of 50 NJ and South Florida service sites (9 reachable PI/family law firms): 88.9% lack FAQPage AEO schema, 55.6% omit LocalBusiness/LegalService JSON-LD, 88.9% run WordPress, and 0.0% signal Spanish on their homepage.
+- Full 50-site NJ/FL study: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+- Free ungated SEO vs. PPC ROI calculator: https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator
 
 Happy to send a two-sentence updated blurb if that saves your editor time.
 
@@ -1233,7 +1251,11 @@ Founder, Lion Heart Advertising
 ```text
 Hi Max,
 
-One quick add: we paired that guide with a free, ungated calculator (https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator) so readers can compare Google Ads CPC against organic SEO and missed-call losses in 60 seconds.
+One quick add: we just published fresh primary crawl data that pairs cleanly with this update:
+
+- In our Dec 16 live crawl of 50 real NJ and South Florida service websites (43 reachable): 79.1% fail a 10% Text-to-HTML floor, 74.4% lack FAQPage AEO schema, 34.9% omit LocalBusiness JSON-LD, 69.8% have no /llms.txt, and only 2.3% (1 of 43) signal Spanish.
+- Full 50-site NJ/FL study: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+- Free ungated SEO vs. PPC ROI calculator: https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator
 
 Happy to send a two-sentence updated blurb if that saves your editor time.
 
@@ -1281,12 +1303,13 @@ Founder, Lion Heart Advertising
 ```text
 Hi Tom,
 
-Quick snapshot from the data in case it saves you a click:
+Quick update since my last note with fresh primary numbers we just published:
 
-- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
-- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+- In our Dec 16 live crawl of 25 real Monmouth and Middlesex County service websites (20 reachable): 85.0% lack FAQPage AEO schema, 80.0% fail a 10% Text-to-HTML floor, 40.0% omit LocalBusiness JSON-LD, and 0.0% surface a Spanish homepage indicator.
+- Full anonymized 50-site NJ/FL audit tables: https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit
+- Dual-leak playbook + calculator: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
 
-Here is the live resource if useful for ROI-NJ: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
+Figured those fresh numbers might save you research time at ROI-NJ.
 
 Best,
 Peter

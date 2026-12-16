@@ -167,6 +167,12 @@ export const BLOG_DIY_META: Record<string, BlogDiyMeta> = {
     diyLevel: 'Intermediate DIY',
     diyTime: '45 min audit',
   },
+  '2026-nj-south-florida-local-service-ai-readiness-audit': {
+    trackId: 'ai-search',
+    diyOutcome: 'Benchmark your site against 50 live-crawled NJ and South Florida service competitors on schema, speed, /llms.txt, and bilingual signals.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '15 min benchmark',
+  },
   'human-voice-content-clusters-beating-generic-ai-slop': {
     trackId: 'ai-search',
     diyOutcome: 'Turn real customer phone questions into helpful local guides that outrank generic AI articles.',

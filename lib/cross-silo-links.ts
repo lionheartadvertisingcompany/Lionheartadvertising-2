@@ -342,6 +342,15 @@ export function getBlogEnhancement(slug: string, serviceSlug: string): Editorial
       showcaseSlugs: ['big-apple-shopping-bazaar', 'best-american-van-lines', 'diversified-roofing'],
     }
   }
+  if (slug === '2026-nj-south-florida-local-service-ai-readiness-audit') {
+    return {
+      midVisualKey: 'visual-nextjs-speed-architecture',
+      midVisualCaption:
+        'Live crawl telemetry across 50 real NJ and South Florida service sites shows 79.1% fail a 10% Text-to-HTML floor while sub-second Next.js eliminates markup bloat.',
+      industrySlugs: ['hvac-air-conditioning', 'law-firms-legal-intake', 'dental-orthodontics'],
+      showcaseSlugs: ['diversified-roofing', 'safebound-junk-removal', 'movers-to-trust'],
+    }
+  }
   if (slug === 'aeo-geo-local-service-businesses-dual-leak-playbook') {
     return {
       midVisualKey: 'visual-ai-voice-dispatch-24-7',

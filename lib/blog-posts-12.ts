@@ -173,11 +173,155 @@ export const blogPostsPart12: BlogPost[] = [
       },
     ],
     relatedBlogSlugs: [
+      '2026-nj-south-florida-local-service-ai-readiness-audit',
       'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
       'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
-      'missed-calls-destroy-google-lsa-rankings-contractors',
     ],
     relatedLocationSlugs: ['atlantic-highlands-nj', 'delray-beach-fl', 'boca-raton-fl'],
     relatedDiySlug: 'keyword-research',
+  },
+  {
+    slug: '2026-nj-south-florida-local-service-ai-readiness-audit',
+    imageKey: 'blog-06-llms-txt-schema-markup',
+    title: '2026 NJ & South Florida Local Service AI-Readiness Study: 50 Real Sites Audited',
+    metaTitle: '2026 NJ & FL Local AI Readiness Study: 50 Sites Audited',
+    metaDesc:
+      'We crawled 50 real NJ and South Florida service sites: 79.1% fail Text-to-HTML, 74.4% lack FAQ schema, and 2.3% signal Spanish. Full vertical data inside.',
+    category: 'AEO / GEO & AI Search',
+    serviceSlug: 'aeo-geo-ai-search',
+    serviceLabel: 'AEO, GEO & ChatGPT Citation Optimization',
+    secondaryServiceSlug: 'web-development',
+    secondaryServiceLabel: 'High-Speed Next.js Web Engineering',
+    datePublished: '2026-12-16',
+    dateDisplay: 'December 16, 2026',
+    readingTime: '8 min read',
+    author: 'Peter DiMaira',
+    industrySlug: 'hvac-air-conditioning',
+    citations: [
+      'https://www.yext.com/about/news-media/ai-citations-release',
+      'https://www.brightlocal.com/research/local-ai-visibility-study/',
+      'https://ahrefs.com/blog/ai-overview-brand-correlation/',
+      'https://www.pewresearch.org/short-reads/2025/07/22/google-users-are-less-likely-to-click-on-links-when-an-ai-summary-appears-in-the-results/',
+    ],
+    excerpt:
+      'Most AI search advice for local trades relies on theory. On December 16, 2026, we ran a live programmatic crawl of 50 real Monmouth/Middlesex NJ and Palm Beach/North Broward FL service websites across 5 verticals. Here is what actually broke.',
+    directAnswer:
+      'In Lion Heart Advertising\'s December 2026 live crawl of 50 real local service websites across Coastal New Jersey and South Florida (43 cleanly reachable HTTP-200 domains across Roofing, HVAC, Plumbing, Dental, and Law), 79.1% failed a 10% Text-to-HTML efficiency floor, 74.4% lacked FAQPage AEO schema, 34.9% omitted LocalBusiness JSON-LD entirely, 69.8% had no real /llms.txt file, and only 2.3% (1 of 43) surfaced an explicit Spanish-language indicator on their homepage.',
+    sections: [
+      {
+        heading: 'How Did We Audit 50 Real NJ and South Florida Service Businesses?',
+        paragraphs: [
+          'Instead of recycling national agency guesses, we selected 50 real, independent local service companies split evenly across our two operating corridors: 25 businesses across Monmouth and Middlesex County, NJ (Red Bank, Middletown, Holmdel, Freehold, Edison) and 25 across Palm Beach and North Broward County, FL (Delray Beach, Boca Raton, Boynton Beach, West Palm Beach, Coral Springs).',
+          'Each territory included 5 independent operators across 5 high-ticket verticals: Roofing & Storm Restoration, HVAC & Air Conditioning, Plumbing, Dental Implants & Orthodontics, and Personal Injury & Family Law. We excluded national lead aggregators and directories. On December 16, 2026, our automated technical crawler inspected each homepage, /llms.txt endpoint (strictly rejecting soft-404 HTML pages), and /robots.txt AI-bot directives. Out of 50 tested domains, 43 returned clean HTTP 200 responses and form the verified sample below (7 sites returning firewall 403s or timeouts were excluded cleanly rather than guessed).',
+        ],
+        bullets: [
+          'Total sample tested: 50 independent local businesses (25 NJ + 25 FL; 10 per vertical).',
+          'Clean HTTP 200 crawlable dataset analyzed: n = 43 (20 NJ + 23 FL).',
+          'Signals measured programmatically: server TTFB (ms), raw HTML weight (KB), visible Text-to-HTML ratio (%), CMS stack, LocalBusiness/trade JSON-LD, FAQPage JSON-LD, verified non-HTML /llms.txt, robots.txt AI crawler blocks, and homepage Spanish indicators.',
+          'All businesses are anonymized by Study ID (MS-001 through MS-230) so the study spotlights systemic technical gaps without singling out individual local owners.',
+        ],
+      },
+      {
+        heading: 'What Were the Headline Technical AI-Readiness Gaps Across All 43 Sites?',
+        paragraphs: [
+          'Four out of five audited local service sites bury their core service text inside bloated markup and miss structured AEO markup completely. While 60.5% (26 of 43) run WordPress (including 9 heavy Elementor builds), only 2.3% (1 of 43) run Next.js. Average server Time to First Byte (TTFB) hit 392 milliseconds (446 ms in South Florida and 330 ms in New Jersey), more than 4x slower than Lion Heart Advertising\'s live 95 ms TTFB.',
+          'The biggest surprise was the bilingual blind spot. Despite massive Spanish-speaking homeowner and patient populations across Palm Beach County, Broward County, and Middlesex/Monmouth County, only 1 out of 43 reachable homepages (2.3% overall; 4.3% in South Florida and 0.0% in New Jersey) displayed an explicit Spanish or bilingual indicator above the fold or in homepage HTML.',
+        ],
+        table: {
+          headers: [
+            'AI-Readiness Technical Metric',
+            'Overall (n=43)',
+            'Coastal NJ (n=20)',
+            'South FL (n=23)',
+            'Lion Heart Production Baseline',
+          ],
+          rows: [
+            ['Sub-10% Text-to-HTML Bloat', '79.1% (avg 9.3%)', '80.0%', '78.3%', '0% fail (11.3% avg across 164 routes)'],
+            ['Missing FAQPage AEO Schema', '74.4% (32/43)', '85.0%', '65.2%', '0% missing on core pages'],
+            ['Missing LocalBusiness / Trade JSON-LD', '34.9% (15/43)', '40.0%', '30.4%', '0% missing (connected @graph)'],
+            ['Real /llms.txt Published', '30.2% (13/43)', '25.0%', '34.8%', '100% route parity (162/162)'],
+            ['Homepage Bilingual Spanish Signal', '2.3% (1/43)', '0.0%', '4.3%', 'Native EN/ES pages & 24/7 AI Voice'],
+            ['Average Server TTFB', '392 ms', '330 ms', '446 ms', '95 ms live / 9 ms local prod'],
+            ['Average Raw HTML Payload', '216 KB', '192 KB', '237 KB', 'Lightweight static/SSR Next.js'],
+          ],
+        },
+      },
+      {
+        heading: 'Which Local Service Verticals Are Most Vulnerable in AI Search?',
+        paragraphs: [
+          'Breaking the 43 crawlable sites down by trade exposes sharp category differences. Personal Injury & Family Law firms and Dental Implant practices pay the highest Google Ads clicks in NJ and South Florida ($60 to $150+ CPC), yet posted the worst structured-data hygiene: 88.9% of law firms and 85.7% of dental practices had zero FAQPage schema, and 55.6% of law firms lacked valid LegalService or LocalBusiness JSON-LD.',
+          'HVAC companies carried the heaviest markup bloat of any trade: 90.0% run WordPress with an average raw homepage HTML weight of 345 KB (peaking above 500 to 635 KB on bloated builder installs) and 80.0% missing FAQPage schema and /llms.txt files. Roofing contractors showed the highest early /llms.txt adoption (44.4%), largely driven by modern SEO plugin rollouts, yet 88.9% still failed the 10% Text-to-HTML cleanliness benchmark.',
+        ],
+        table: {
+          headers: [
+            'Vertical (Reachable / 10)',
+            'Missing Local Schema',
+            'Missing FAQ Schema',
+            'Real /llms.txt',
+            'Text/HTML < 10%',
+            'WordPress Share',
+            'Avg HTML KB',
+            'Spanish Signal',
+          ],
+          rows: [
+            ['Dental Implants & Ortho (7/10)', '28.6%', '85.7%', '14.3%', '85.7%', '57.1%', '176 KB', '0.0%'],
+            ['HVAC & Air Conditioning (10/10)', '20.0%', '80.0%', '20.0%', '80.0%', '90.0%', '345 KB', '10.0%'],
+            ['PI & Family Law Firms (9/10)', '55.6%', '88.9%', '33.3%', '77.8%', '88.9%', '142 KB', '0.0%'],
+            ['Plumbing & Drain (8/10)', '37.5%', '62.5%', '37.5%', '62.5%', '12.5%', '176 KB', '0.0%'],
+            ['Roofing & Restoration (9/10)', '33.3%', '55.6%', '44.4%', '88.9%', '44.4%', '213 KB', '0.0%'],
+          ],
+        },
+      },
+      {
+        heading: 'Why Does This Technical Gap Matter Directly for ChatGPT and Google AI Overviews?',
+        paragraphs: [
+          'Yext\'s study of 6.8 million AI citations proves 86% of local AI citations originate from sources businesses control directly: 44% from first-party websites and 42% from structured directories. BrightLocal similarly found that individual business websites account for roughly 93% of unique domains cited in local AI prompts.',
+          'When a local service company feeds ChatGPT Search (OAI-SearchBot), PerplexityBot, or Google AI Overviews a 500 KB WordPress page with a 2.1% Text-to-HTML ratio, zero FAQPage Q&As, missing LocalBusiness JSON-LD, and English-only copy, retrieval parsers struggle to extract clear service scope, pricing bands, and geographic boundaries. Meanwhile, only 2.3% (1 of 43) explicitly blocked AI bots in robots.txt: meaning 97.7% of local sites let AI crawlers in the door, then hand them messy, unstructured HTML.',
+        ],
+        callout:
+          'Key researcher takeaway: Winning local AI citations in Monmouth County or Palm Beach County does not require Fortune 500 domain authority. Because 74% to 79% of direct local competitors still ship bloated HTML without AEO schema or bilingual signals, shipping a clean Next.js architecture with connected JSON-LD, /llms.txt, and Bing IndexNow creates an immediate structural advantage.',
+      },
+      {
+        heading: 'What Are the 4 Fastest Technical Fixes for Any Local Operator?',
+        paragraphs: [
+          'Every defect uncovered in our 50-site NJ and South Florida crawl is fixable within 14 days without rebuilding your brand from scratch. Prioritize the highest-impact technical bottlenecks in order.',
+        ],
+        bullets: [
+          '1. Cut Markup Bloat Above 10% Text-to-HTML: Replace heavy Elementor/Divi wrappers or migrate core money pages to static/SSR Next.js so raw HTML drops under 100 KB and mobile PageSpeed clears 95+.',
+          '2. Ship Connected LocalBusiness + FAQPage JSON-LD: Link your exact trade subtype (RoofingContractor, HVACBusiness, Plumber, Dentist, LegalService), street address, geo coordinates, service radius, and visible FAQ answers inside one @graph.',
+          '3. Publish a Verified /llms.txt & Automate Bing IndexNow: Give OAI-SearchBot, PerplexityBot, and ClaudeBot a concise markdown map of your services, towns, pricing, and proof pages, then ping Bing IndexNow whenever pages update.',
+          '4. Close the 2.3% Bilingual Gap: Add clean Spanish service context and automatic English/Spanish 24/7 AI voice intake so Spanish-speaking homeowners in NJ and South Florida never hit an English dead end.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Were any numbers in this 50-business NJ and South Florida study modeled or estimated?',
+        answer:
+          'No. Every percentage in this study comes directly from live programmatic HTTP, HTML, JSON-LD, /llms.txt, and /robots.txt crawls executed on December 16, 2026 across 50 real, independent NJ and South Florida businesses (43 clean HTTP-200 responses analyzed; 7 firewall/timeout domains excluded transparently).',
+      },
+      {
+        question: 'Why did 30.2% of local sites already have an /llms.txt file while 74.4% lacked FAQ schema?',
+        answer:
+          'Several popular WordPress SEO plugins began auto-generating basic /llms.txt stubs in 2025 and 2026. However, those auto-generated files do not fix bloated 300+ KB page-builder markup, missing LocalBusiness attributes, or missing FAQPage Q&A blocks required for clean answer extraction.',
+      },
+      {
+        question: 'Which trade had the worst technical AI-readiness score in the pilot crawl?',
+        answer:
+          'Personal Injury & Family Law firms and Dental Implant practices showed the largest schema gaps (88.9% and 85.7% missing FAQPage schema, with 55.6% of law firms missing LocalBusiness/LegalService JSON-LD), while HVAC contractors carried the heaviest WordPress markup bloat (90.0% WordPress, 345 KB average HTML).',
+      },
+      {
+        question: 'How can I check where my own website stands on these exact metrics right now?',
+        answer:
+          'Run your domain through Lion Heart Advertising\'s free, ungated Live Site & AI Visibility Audit Scanner on our homepage to inspect your real-time speed, Text-to-HTML ratio, schema markup, and /llms.txt readiness in under 60 seconds.',
+      },
+    ],
+    relatedBlogSlugs: [
+      'aeo-geo-local-service-businesses-dual-leak-playbook',
+      'llms-txt-schema-markup-guide-for-local-businesses',
+      'nextjs-vs-wordpress-core-web-vitals-text-to-html-ratio',
+    ],
+    relatedLocationSlugs: ['atlantic-highlands-nj', 'delray-beach-fl', 'red-bank-nj'],
+    relatedDiySlug: 'on-page',
   },
 ]

@@ -45,6 +45,7 @@ export function getBlogPostsByService(serviceSlug: string): BlogPost[] {
 
 const FL_PRIORITY_SLUGS = [
   'aeo-geo-local-service-businesses-dual-leak-playbook',
+  '2026-nj-south-florida-local-service-ai-readiness-audit',
   'bilingual-ai-receptionist-60-second-missed-call-text-back',
   'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
   'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
