@@ -1,10 +1,11 @@
 # Generated Personalized Outreach Pitches — Lion Heart Advertising
 
-Total Prospects Merged: **25** | Max Touch-1 Words Observed: **98** (Hard Cap: < 110)
+Total Prospects Merged: **25** | Max Touch-1 Words Observed: **96** (Hard Cap: < 110)
 
 ---
 ## P01 — Search Engine Roundtable (`seroundtable.com`)
 - **Contact:** Barry Schwartz (Founder & Editor)
+- **Channel:** Submission Form | **Verified Email:** `Use Submission Form` | **Portal:** https://www.seroundtable.com/contact.php
 - **Angle:** Linkable Asset Pitch | **Vertical:** Local SEO & AI Search
 - **Target URL:** https://www.seroundtable.com/google-ai-overview-local-pack-drops-40773.html
 - **Subject:** `quick data note on AI Overviews` | **Touch 1 Word Count:** `93` words
@@ -57,6 +58,7 @@ Peter DiMaira
 ---
 ## P02 — BrightLocal (`brightlocal.com`)
 - **Contact:** Kate Herbert-Smith (Content & Research Editor)
+- **Channel:** Submission Form | **Verified Email:** `Use Submission Form` | **Portal:** https://www.brightlocal.com/contact-us/
 - **Angle:** Linkable Asset Pitch | **Vertical:** Local SEO & AI Search
 - **Target URL:** https://www.brightlocal.com/blog/ai-search-using-listings-sources/
 - **Subject:** `quick data note on local AI listings` | **Touch 1 Word Count:** `92` words
@@ -109,6 +111,7 @@ Peter DiMaira
 ---
 ## P03 — Whitespark (`whitespark.ca`)
 - **Contact:** Miriam Ellis (Local Search Research Lead)
+- **Channel:** Submission Form | **Verified Email:** `Use Submission Form` | **Portal:** https://whitespark.ca/contact/
 - **Angle:** Linkable Asset Pitch | **Vertical:** Local SEO & AI Search
 - **Target URL:** https://whitespark.ca/blog/study-how-keywords-in-business-names-currently-impact-google-local-pack-rank-and-ai-search/
 - **Subject:** `quick data note on local AI rankings` | **Touch 1 Word Count:** `92` words
@@ -161,6 +164,7 @@ Peter DiMaira
 ---
 ## P04 — Near Media (`nearmedia.co`)
 - **Contact:** Greg Sterling (Co-Founder & Local Search Analyst)
+- **Channel:** Direct Email | **Verified Email:** `dm@nearmedia.co` | **Portal:** https://nearmedia.co/contact/
 - **Angle:** Linkable Asset Pitch | **Vertical:** Local SEO & AI Search
 - **Target URL:** https://www.nearmedia.co/ep-275-rankings-up-calls-down-what-ai-visibility-is-really-worth-to-local-businesses-part-2/
 - **Subject:** `quick data note on AI visibility vs calls` | **Touch 1 Word Count:** `93` words
@@ -171,7 +175,7 @@ Hi Greg,
 
 Your Episode 275 talk with Mike and David on 'Rankings Up, Calls Down' nailed what every contractor feels when Maps stay steady and phones go quiet.
 
-We put together our 2026 Coastal Mystery-Shop Audit (250 NJ/FL Contractors), pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
+We put together our 2026 Dual-Leak Local AEO & Missed-Call Playbook, pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
 
 Zero fluff, just real numbers and a working model readers can test.
 
@@ -191,7 +195,7 @@ Quick snapshot from the data in case it saves you a click:
 - Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
 - Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
 
-Here is the live resource if useful for Near Media: https://lionheartadvertising.com/research/2026-nj-fl-contractor-ai-visibility-missed-call-study
+Here is the live resource if useful for Near Media: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
 
 Best,
 Peter
@@ -213,6 +217,7 @@ Peter DiMaira
 ---
 ## P05 — Ahrefs Blog (`ahrefs.com`)
 - **Contact:** Louise Linehan (Content Marketing & Data Researcher)
+- **Channel:** Direct Email | **Verified Email:** `pr@ahrefs.com` | **Portal:** https://ahrefs.com/contact
 - **Angle:** Linkable Asset Pitch | **Vertical:** Local SEO & AI Search
 - **Target URL:** https://ahrefs.com/blog/how-to-rank-in-ai-overviews/
 - **Subject:** `quick data note on AI Overviews` | **Touch 1 Word Count:** `92` words
@@ -265,6 +270,7 @@ Peter DiMaira
 ---
 ## P06 — Moz Blog (`moz.com`)
 - **Contact:** Meghan Pahinui (Blog Editor (Moz Editorial Desk))
+- **Channel:** Submission Form | **Verified Email:** `Use Submission Form` | **Portal:** https://moz.com/help
 - **Angle:** Editorial Guest Contribution | **Vertical:** Local SEO & AI Search
 - **Target URL:** https://moz.com/blog/ai-overviews-are-they-affecting-your-search-results-whiteboard-friday
 - **Subject:** `practitioner piece for Moz Blog?` | **Touch 1 Word Count:** `93` words
@@ -316,6 +322,7 @@ lionheartadvertising.com/founder
 ---
 ## P07 — MarTech (`martech.org`)
 - **Contact:** Editorial Team (Contributor Desk (Third Door Media))
+- **Channel:** Direct Email | **Verified Email:** `editors@martech.org` | **Portal:** https://martech.org/contact/
 - **Angle:** Editorial Guest Contribution | **Vertical:** Local SEO & AI Search
 - **Target URL:** https://martech.org/geo-is-following-the-same-path-as-early-seo/
 - **Subject:** `practitioner piece for MarTech?` | **Touch 1 Word Count:** `93` words
@@ -367,6 +374,7 @@ lionheartadvertising.com/founder
 ---
 ## P08 — AgencyAnalytics (`agencyanalytics.com`)
 - **Contact:** Editorial Team (Content Marketing & Agency Insights Team)
+- **Channel:** Direct Email | **Verified Email:** `press@agencyanalytics.com` | **Portal:** https://agencyanalytics.com/contact
 - **Angle:** Linkable Asset Pitch | **Vertical:** Local SEO & AI Search
 - **Target URL:** https://agencyanalytics.com/blog/latest-aeo-trends
 - **Subject:** `quick data note on GEO and AI search` | **Touch 1 Word Count:** `94` words
@@ -419,6 +427,7 @@ Peter DiMaira
 ---
 ## P09 — HubSpot Marketing Blog (`blog.hubspot.com`)
 - **Contact:** Zoe Ashbridge (Contributor / HubSpot Marketing Blog Editor)
+- **Channel:** Submission Form | **Verified Email:** `Use Submission Form` | **Portal:** https://blog.hubspot.com/
 - **Angle:** Broken Link | **Vertical:** Local SEO & AI Search
 - **Target URL:** https://blog.hubspot.com/marketing/local-seo
 - **Subject:** `quick 2024 GBP sunset note for local SEO` | **Touch 1 Word Count:** `82` words
@@ -466,6 +475,7 @@ lionheartadvertising.com
 ---
 ## P10 — Zapier Blog (`zapier.com`)
 - **Contact:** Allisa Boulette (Editorial Writer & Automation Content Desk)
+- **Channel:** Submission Form | **Verified Email:** `Use Submission Form` | **Portal:** https://zapier.com/blog/
 - **Angle:** Linkable Asset Pitch | **Vertical:** Field-Service & Call SaaS
 - **Target URL:** https://zapier.com/blog/generative-engine-optimization/
 - **Subject:** `quick data note on GEO and AI search` | **Touch 1 Word Count:** `93` words
@@ -517,14 +527,15 @@ Peter DiMaira
 
 ---
 ## P11 — ACHR NEWS (`achrnews.com`)
-- **Contact:** Editorial Team (Business Management & HVAC Technology Desk)
+- **Contact:** Maria Taylor (Senior Managing Editor (BNP Media))
+- **Channel:** Direct Email | **Verified Email:** `taylorm@bnpmedia.com` | **Portal:** https://www.achrnews.com/contactus
 - **Angle:** Editorial Guest Contribution | **Vertical:** Home Services Trade
 - **Target URL:** https://www.achrnews.com/articles/166230-how-is-ai-generative-search-impacting-hvac-companies-in-2026
-- **Subject:** `practitioner piece for ACHR NEWS?` | **Touch 1 Word Count:** `98` words
+- **Subject:** `practitioner piece for ACHR NEWS?` | **Touch 1 Word Count:** `96` words
 
 ### Touch 1 (Day 0)
 ```text
-Hi ACHR NEWS team,
+Hi Maria,
 
 Your 2026 piece on generative search hitting HVAC shops mirrors our NJ and FL audits, where contractors answer under 38% of peak calls and miss AI citations.
 
@@ -541,7 +552,7 @@ Founder, Lion Heart Advertising
 
 ### Touch 2 (Day +4)
 ```text
-Hi ACHR NEWS team,
+Hi Maria,
 
 Here is the 3-bullet outline I had in mind for ACHR NEWS readers:
 
@@ -557,7 +568,7 @@ Peter
 
 ### Touch 3 (Day +10)
 ```text
-Hi ACHR NEWS team,
+Hi Maria,
 
 Last ping to respect your queue. If guest slots are booked this quarter, feel free to keep me on file as a technical SEO / AI voice source whenever your writers need real NJ or South Florida contractor numbers on deadline.
 
@@ -568,18 +579,19 @@ lionheartadvertising.com/founder
 
 ---
 ## P12 — Plumbing & Mechanical (PM Mag) (`pmmag.com`)
-- **Contact:** Managing Editor (Business & Marketing Editorial Desk)
+- **Contact:** Hannah Belloli-Oster (Editor-in-Chief (BNP Media))
+- **Channel:** Direct Email | **Verified Email:** `bellolih@bnpmedia.com` | **Portal:** https://www.pmmag.com/contactus
 - **Angle:** Linkable Asset Pitch | **Vertical:** Home Services Trade
 - **Target URL:** https://www.pmmag.com/articles/107415-87-of-hvac-and-plumbing-contractors-are-invisible-when-homeowners-ask-ai
-- **Subject:** `quick data note on HVAC AI search` | **Touch 1 Word Count:** `97` words
+- **Subject:** `quick data note on HVAC AI search` | **Touch 1 Word Count:** `91` words
 
 ### Touch 1 (Day 0)
 ```text
-Hi Plumbing & Mechanical (PM Mag) team,
+Hi Hannah,
 
 Your report showing 87% of HVAC and plumbing contractors vanish in AI search is the exact wake-up call trade owners need alongside missed-call math.
 
-We put together our 2026 Coastal Mystery-Shop Audit (HVAC & Plumbing Cut), pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
+We put together our 2026 Dual-Leak Local AEO & Missed-Call Playbook, pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
 
 Zero fluff, just real numbers and a working model readers can test.
 
@@ -592,14 +604,14 @@ Founder, Lion Heart Advertising
 
 ### Touch 2 (Day +4)
 ```text
-Hi Plumbing & Mechanical (PM Mag) team,
+Hi Hannah,
 
 Quick snapshot from the data in case it saves you a click:
 
 - Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
 - Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
 
-Here is the live resource if useful for Plumbing & Mechanical (PM Mag): https://lionheartadvertising.com/research/2026-nj-fl-contractor-ai-visibility-missed-call-study
+Here is the live resource if useful for Plumbing & Mechanical (PM Mag): https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
 
 Best,
 Peter
@@ -607,7 +619,7 @@ Peter
 
 ### Touch 3 (Day +10)
 ```text
-Hi Plumbing & Mechanical (PM Mag) team,
+Hi Hannah,
 
 Last note so I do not crowd your inbox.
 
@@ -620,7 +632,8 @@ Peter DiMaira
 
 ---
 ## P13 — Roofing Contractor (`roofingcontractor.com`)
-- **Contact:** Jill Bloom (Group Publisher & Editorial Lead)
+- **Contact:** Jill Bloom (Group Publisher (BNP Media))
+- **Channel:** Direct Email | **Verified Email:** `bloomj@bnpmedia.com` | **Portal:** https://www.roofingcontractor.com/contactus
 - **Angle:** Editorial Guest Contribution | **Vertical:** Home Services Trade
 - **Target URL:** https://www.roofingcontractor.com/articles/99857-5-marketing-moves-for-qualified-leads-now
 - **Subject:** `practitioner piece for Roofing Contractor?` | **Touch 1 Word Count:** `96` words
@@ -671,7 +684,8 @@ lionheartadvertising.com/founder
 
 ---
 ## P14 — Contracting Business (`contractingbusiness.com`)
-- **Contact:** Nicole Krawcke (Editor-in-Chief & Podcast Host)
+- **Contact:** Nicole Krawcke (Head of Content & Podcast Host (Endeavor B2B))
+- **Channel:** Direct Email | **Verified Email:** `nkrawcke@endeavorb2b.com` | **Portal:** https://www.contractingbusiness.com/contact-us
 - **Angle:** Editorial Guest Contribution | **Vertical:** Home Services Trade
 - **Target URL:** https://www.contractingbusiness.com/contracting-business-success/podcast/55380055/hvac-contractor-growth-strategies-are-shifting-beyond-more-leads
 - **Subject:** `practitioner piece for Contracting Business?` | **Touch 1 Word Count:** `92` words
@@ -722,14 +736,15 @@ lionheartadvertising.com/founder
 
 ---
 ## P15 — Contractor Magazine (`contractormag.com`)
-- **Contact:** Editorial Team (Management & Best Practices Editors)
+- **Contact:** Steve Spaulding (Editor-in-Chief (Endeavor B2B))
+- **Channel:** Direct Email | **Verified Email:** `sspaulding@endeavorb2b.com` | **Portal:** https://www.contractormag.com/contact-us
 - **Angle:** Editorial Guest Contribution | **Vertical:** Home Services Trade
 - **Target URL:** https://www.contractormag.com/management/best-practices/article/55408181/when-everyone-has-the-same-ai-tools-what-is-the-competitive-advantage
-- **Subject:** `practitioner piece for Contractor Magazine?` | **Touch 1 Word Count:** `93` words
+- **Subject:** `practitioner piece for Contractor Magazine?` | **Touch 1 Word Count:** `91` words
 
 ### Touch 1 (Day 0)
 ```text
-Hi Contractor Magazine team,
+Hi Steve,
 
 Spencer Carney's point that generic AI tools build zero moat hits home: contractors win via emergency warm-transfer rules, dispatch sync, and clean entity data.
 
@@ -746,7 +761,7 @@ Founder, Lion Heart Advertising
 
 ### Touch 2 (Day +4)
 ```text
-Hi Contractor Magazine team,
+Hi Steve,
 
 Here is the 3-bullet outline I had in mind for Contractor Magazine readers:
 
@@ -762,7 +777,7 @@ Peter
 
 ### Touch 3 (Day +10)
 ```text
-Hi Contractor Magazine team,
+Hi Steve,
 
 Last ping to respect your queue. If guest slots are booked this quarter, feel free to keep me on file as a technical SEO / AI voice source whenever your writers need real NJ or South Florida contractor numbers on deadline.
 
@@ -774,6 +789,7 @@ lionheartadvertising.com/founder
 ---
 ## P16 — Housecall Pro (`housecallpro.com`)
 - **Contact:** Jorge Jimenez (Resources Author & Content Marketing Team)
+- **Channel:** Submission Form | **Verified Email:** `Use Submission Form` | **Portal:** https://www.housecallpro.com/contact-us/
 - **Angle:** Listicle Inclusion | **Vertical:** Field-Service & Call SaaS
 - **Target URL:** https://www.housecallpro.com/resources/best-ai-answering-services-contractors/
 - **Subject:** `bilingual option for Housecall Pro's AI receptionists guide?` | **Touch 1 Word Count:** `87` words
@@ -826,6 +842,7 @@ lionheartadvertising.com/demos/ai-voice
 ---
 ## P17 — Workiz Blog (`workiz.com`)
 - **Contact:** Editorial Team (Field Service Content Team)
+- **Channel:** Submission Form | **Verified Email:** `Use Submission Form` | **Portal:** https://www.workiz.com/contact-us/
 - **Angle:** Listicle Inclusion | **Vertical:** Field-Service & Call SaaS
 - **Target URL:** https://www.workiz.com/blog/hvac/hvac-answering-service/
 - **Subject:** `bilingual option for Workiz Blog's HVAC answering services guide?` | **Touch 1 Word Count:** `90` words
@@ -877,7 +894,8 @@ lionheartadvertising.com/demos/ai-voice
 
 ---
 ## P18 — CallRail Blog (`callrail.com`)
-- **Contact:** Editorial Team (Content & Call Analytics Research Team)
+- **Contact:** Media Relations Team (CallRail PR & Content Desk (Trevelino/Keller))
+- **Channel:** Direct Email | **Verified Email:** `msantaloci@trevelinokeller.com` | **Portal:** https://www.callrail.com/news
 - **Angle:** Linkable Asset Pitch | **Vertical:** Field-Service & Call SaaS
 - **Target URL:** https://www.callrail.com/blog/how-missed-calls-are-costing-your-business-more-than-your-think/
 - **Subject:** `quick data note on missed call costs` | **Touch 1 Word Count:** `94` words
@@ -929,7 +947,8 @@ Peter DiMaira
 
 ---
 ## P19 — Invoca Blog (`invoca.com`)
-- **Contact:** Samantha Sowinski (Senior Content Marketing Manager)
+- **Contact:** Samantha Sowinski (Senior Content Marketing Manager & Press Desk)
+- **Channel:** Direct Email | **Verified Email:** `press@invoca.com` | **Portal:** https://www.invoca.com/company/newsroom
 - **Angle:** Linkable Asset Pitch | **Vertical:** Field-Service & Call SaaS
 - **Target URL:** https://www.invoca.com/blog/what-is-ai-csr-how-home-services
 - **Subject:** `quick data note on AI receptionists` | **Touch 1 Word Count:** `96` words
@@ -981,14 +1000,15 @@ Peter DiMaira
 
 ---
 ## P20 — DentistryIQ (`dentistryiq.com`)
-- **Contact:** Editorial Team (Front Office & Practice Management Desk)
+- **Contact:** Andrew Johnston (Editor-in-Chief (Endeavor B2B))
+- **Channel:** Direct Email | **Verified Email:** `ajohnston@endeavorb2b.com` | **Portal:** https://www.dentistryiq.com/page/submission-guidelines
 - **Angle:** Editorial Guest Contribution | **Vertical:** Dental & Legal Trade
 - **Target URL:** https://www.dentistryiq.com/front-office/article/55303043/can-an-ai-receptionist-help-grow-your-practice-spoiler-yesheres-how
-- **Subject:** `practitioner piece for DentistryIQ?` | **Touch 1 Word Count:** `91` words
+- **Subject:** `practitioner piece for DentistryIQ?` | **Touch 1 Word Count:** `90` words
 
 ### Touch 1 (Day 0)
 ```text
-Hi DentistryIQ team,
+Hi Andrew,
 
 Your front-office AI receptionist piece hits a huge angle we see in NJ and South Florida practices: Spanish-speaking implant callers hanging up on hold queues.
 
@@ -1005,7 +1025,7 @@ Founder, Lion Heart Advertising
 
 ### Touch 2 (Day +4)
 ```text
-Hi DentistryIQ team,
+Hi Andrew,
 
 Here is the 3-bullet outline I had in mind for DentistryIQ readers:
 
@@ -1021,7 +1041,7 @@ Peter
 
 ### Touch 3 (Day +10)
 ```text
-Hi DentistryIQ team,
+Hi Andrew,
 
 Last ping to respect your queue. If guest slots are booked this quarter, feel free to keep me on file as a technical SEO / AI voice source whenever your writers need real NJ or South Florida contractor numbers on deadline.
 
@@ -1033,6 +1053,7 @@ lionheartadvertising.com/founder
 ---
 ## P21 — Attorney at Work (`attorneyatwork.com`)
 - **Contact:** Editorial Team (Managing Editors)
+- **Channel:** Direct Email | **Verified Email:** `editor@attorneyatwork.com` | **Portal:** https://www.attorneyatwork.com/contact/
 - **Angle:** Broken Link | **Vertical:** Dental & Legal Trade
 - **Target URL:** https://www.attorneyatwork.com/law-firm-marketing/seo-for-lawyers/
 - **Subject:** `quick 2024 GBP sunset note for law firm SEO` | **Touch 1 Word Count:** `88` words
@@ -1079,14 +1100,15 @@ lionheartadvertising.com
 
 ---
 ## P22 — Fit Small Business (`fitsmallbusiness.com`)
-- **Contact:** Editorial Team (Small Business Tech & Reviews Desk)
+- **Contact:** Charlette Buie (Content Director & Small Business Reviews Desk)
+- **Channel:** Submission Form | **Verified Email:** `Use Submission Form` | **Portal:** https://fitsmallbusiness.com/about-us/
 - **Angle:** Listicle Inclusion | **Vertical:** SMB Buying Guides & Regional Press
 - **Target URL:** https://fitsmallbusiness.com/best-ai-virtual-receptionists/
-- **Subject:** `bilingual option for Fit Small Business's AI receptionists guide?` | **Touch 1 Word Count:** `91` words
+- **Subject:** `bilingual option for Fit Small Business's AI receptionists guide?` | **Touch 1 Word Count:** `88` words
 
 ### Touch 1 (Day 0)
 ```text
-Hi Fit Small Business team,
+Hi Charlette,
 
 Your AI virtual receptionist roundup is one of the clearest SMB guides live; trade and clinic buyers would benefit from seeing a $499/mo bilingual flat-rate tier.
 
@@ -1103,7 +1125,7 @@ Founder, Lion Heart Advertising
 
 ### Touch 2 (Day +4)
 ```text
-Hi Fit Small Business team,
+Hi Charlette,
 
 To save your team research time on the next Fit Small Business update, here are the four specs buyers compare:
 
@@ -1120,7 +1142,7 @@ Peter
 
 ### Touch 3 (Day +10)
 ```text
-Hi Fit Small Business team,
+Hi Charlette,
 
 Closing the loop here. If Fit Small Business tests AI receptionists live for a future scoring update, I can spin up a free sandbox number for a mock HVAC or plumbing shop so your reviewers can test emergency warm transfers directly.
 
@@ -1132,6 +1154,7 @@ lionheartadvertising.com/demos/ai-voice
 ---
 ## P23 — Business.com (`business.com`)
 - **Contact:** Editorial Team (Software & AI Buying Guide Reviews Desk)
+- **Channel:** Direct Email | **Verified Email:** `connect@business.com` | **Portal:** https://www.business.com/about/
 - **Angle:** Listicle Inclusion | **Vertical:** SMB Buying Guides & Regional Press
 - **Target URL:** https://www.business.com/categories/best-ai-visibility/
 - **Subject:** `free live scanner for Business.com's AI visibility tools guide?` | **Touch 1 Word Count:** `88` words
@@ -1184,6 +1207,7 @@ lionheartadvertising.com/services/aeo-geo-ai-search
 ---
 ## P24 — Business News Daily (`businessnewsdaily.com`)
 - **Contact:** Max Freedman (Senior Writer & Small Business Editorial Desk)
+- **Channel:** Direct Email | **Verified Email:** `info@businessnewsdaily.com` | **Portal:** https://www.businessnewsdaily.com/about-us
 - **Angle:** Broken Link | **Vertical:** SMB Buying Guides & Regional Press
 - **Target URL:** https://www.businessnewsdaily.com/819-adverte-locally-top-way.html
 - **Subject:** `quick 2024 GBP sunset note for local SEO` | **Touch 1 Word Count:** `85` words
@@ -1230,18 +1254,19 @@ lionheartadvertising.com
 
 ---
 ## P25 — ROI-NJ (`roi-nj.com`)
-- **Contact:** Editorial Board (AI & Technology Business Desk)
+- **Contact:** Tom Hughes (CEO & Publisher)
+- **Channel:** Direct Email | **Verified Email:** `thughes@roi-nj.com` | **Portal:** https://www.roi-nj.com/contact/
 - **Angle:** Linkable Asset Pitch | **Vertical:** SMB Buying Guides & Regional Press
 - **Target URL:** https://www.roi-nj.com/2026/03/10/roi-influencers/power-list/2026-power-list/ai-technology/roi-influencers-power-list-2026-ai-technology/
-- **Subject:** `quick data note on NJ AI adoption` | **Touch 1 Word Count:** `96` words
+- **Subject:** `quick data note on NJ AI adoption` | **Touch 1 Word Count:** `92` words
 
 ### Touch 1 (Day 0)
 ```text
-Hi ROI-NJ team,
+Hi Tom,
 
 Your 2026 AI Power List spotlights enterprise NJ adoption while main-street Monmouth and Middlesex service companies still miss half their calls and vanish in ChatGPT.
 
-We put together our 2026 NJ & FL 250-Contractor AI Visibility & Call Study, pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
+We put together our 2026 Dual-Leak Local AEO & Missed-Call Playbook, pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
 
 Zero fluff, just real numbers and a working model readers can test.
 
@@ -1254,14 +1279,14 @@ Founder, Lion Heart Advertising
 
 ### Touch 2 (Day +4)
 ```text
-Hi ROI-NJ team,
+Hi Tom,
 
 Quick snapshot from the data in case it saves you a click:
 
 - Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
 - Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
 
-Here is the live resource if useful for ROI-NJ: https://lionheartadvertising.com/research/2026-nj-fl-contractor-ai-visibility-missed-call-study
+Here is the live resource if useful for ROI-NJ: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
 
 Best,
 Peter
@@ -1269,7 +1294,7 @@ Peter
 
 ### Touch 3 (Day +10)
 ```text
-Hi ROI-NJ team,
+Hi Tom,
 
 Last note so I do not crowd your inbox.
 

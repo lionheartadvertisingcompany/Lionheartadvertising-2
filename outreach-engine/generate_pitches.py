@@ -66,6 +66,7 @@ GENERIC_DESK_NAMES = {
     "content team",
     "editorial reviews team",
     "front office editor",
+    "media relations team",
 }
 
 
@@ -315,6 +316,9 @@ def render_sequence(row: Dict[str, str]) -> Dict[str, str]:
         "publication_name": pub,
         "contact_name": row["contact_name"],
         "contact_editor_role": row["contact_editor_role"],
+        "contact_channel": row.get("contact_channel", "").strip(),
+        "verified_email": row.get("verified_email", "").strip(),
+        "submission_url": row.get("submission_url", "").strip(),
         "vertical_tier": row["vertical_tier"],
         "outreach_angle": angle,
         "target_url": target_url,
@@ -368,6 +372,7 @@ def write_outputs(pitches: List[Dict[str, str]], out_dir: Path) -> Tuple[Path, P
                 f"---",
                 f"## {p['prospect_id']} — {p['publication_name']} (`{p['domain']}`)",
                 f"- **Contact:** {p['contact_name']} ({p['contact_editor_role']})",
+                f"- **Channel:** {p['contact_channel']} | **Verified Email:** `{p['verified_email'] or 'Use Submission Form'}` | **Portal:** {p['submission_url']}",
                 f"- **Angle:** {p['outreach_angle']} | **Vertical:** {p['vertical_tier']}",
                 f"- **Target URL:** {p['target_url']}",
                 f"- **Subject:** `{p['subject']}` | **Touch 1 Word Count:** `{p['touch_1_words']}` words",
