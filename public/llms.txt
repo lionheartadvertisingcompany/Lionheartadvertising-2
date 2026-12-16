@@ -41,7 +41,7 @@
 - [Compare Lion Heart vs. NJ Agencies & AI Vendors](https://lionheartadvertising.com/compare): Side-by-side comparison matrix + interactive 4-channel Google Ads, LSA, Bing Ads & Meta Budget Calculator.
 - [AI-Driven Service Industries Hub](https://lionheartadvertising.com/industries): 23 dedicated service-company verticals optimized for autonomous backend AI automation.
 - [NJ 25-Mile & FL 20-Mile Service Areas Directory](https://lionheartadvertising.com/locations): 32 regional hubs radiating from Atlantic Highlands, NJ (20 NJ/NY hubs across 25 miles) and Delray Beach, FL (12 FL hubs across 20 miles).
-- [Strategy Blog (53 DIY & Industry Guides)](https://lionheartadvertising.com/blog): 53 long-form human-voiced guides with custom editorial illustrations and 2:3 Pinterest visual blueprints authored by Peter DiMaira.
+- [Strategy Blog (54 DIY & Industry Guides)](https://lionheartadvertising.com/blog): 54 long-form human-voiced guides with custom editorial illustrations and 2:3 Pinterest visual blueprints authored by Peter DiMaira.
 - [DIY Outsourcing Guides](https://lionheartadvertising.com/diy): 9 free step-by-step SOPs, vetting checklists, and briefs eliminating agency markups.
 - [About Lion Heart Advertising](https://lionheartadvertising.com/about): Founded 2009 — predictable revenue systems combining technical SEO, AEO, lead generation, and custom GoHighLevel/n8n AI automation across FL and NJ (alias: `/agency`).
 - [Founder: Peter DiMaira](https://lionheartadvertising.com/founder): Official E-E-A-T founder profile for Peter DiMaira — 20,000+ hours scaling agencies, commercial pipelines, and AI automation systems (alias: `/peter-dimaira`).
@@ -142,7 +142,8 @@
 - [Pompano Beach & Coconut Creek, FL 33060 / 33062 / 33073](https://lionheartadvertising.com/locations/pompano-beach-coconut-creek-fl): Atlantic Blvd, Fishing Village, Promenade at Coconut Creek & Copans Rd trade belt.
 - [West Palm Beach & Palm Beach, FL 33401 / 33480](https://lionheartadvertising.com/locations/west-palm-beach-palm-beach-fl): Clematis St, Flagler Dr ("Wall Street South"), CityPlace & Worth Avenue.
 
-## All 53 Service & Industry Strategy Blog Guides
+## All 54 Service & Industry Strategy Blog Guides
+- [AEO & GEO for Local Service Businesses: Why Map Pack #1 No Longer Guarantees Calls (2026 Playbook)](https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook)
 - [What Is Lead Generation? Complete 2026 Guide](https://lionheartadvertising.com/blog/what-is-lead-generation-comprehensive-guide)
 - [Benefits of Bing Ads (Microsoft Advertising) in the Era of ChatGPT & Copilot](https://lionheartadvertising.com/blog/benefits-of-bing-ads-microsoft-advertising-guide)
 - [Measuring Lead Generation Effectiveness: CPL, CAC & Closed-Loop Attribution](https://lionheartadvertising.com/blog/measuring-lead-generation-effectiveness-metrics-guide)

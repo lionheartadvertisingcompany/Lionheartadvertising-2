@@ -1,0 +1,1281 @@
+# Generated Personalized Outreach Pitches — Lion Heart Advertising
+
+Total Prospects Merged: **25** | Max Touch-1 Words Observed: **98** (Hard Cap: < 110)
+
+---
+## P01 — Search Engine Roundtable (`seroundtable.com`)
+- **Contact:** Barry Schwartz (Founder & Editor)
+- **Angle:** Linkable Asset Pitch | **Vertical:** Local SEO & AI Search
+- **Target URL:** https://www.seroundtable.com/google-ai-overview-local-pack-drops-40773.html
+- **Subject:** `quick data note on AI Overviews` | **Touch 1 Word Count:** `93` words
+
+### Touch 1 (Day 0)
+```text
+Hi Barry,
+
+Your post on Google AI Overviews cutting Local Pack visibility matches the call drop our NJ and FL service clients saw while holding top-three Maps pins.
+
+We put together our 2026 Dual-Leak Local AEO & Missed-Call Playbook, pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
+
+Zero fluff, just real numbers and a working model readers can test.
+
+Want me to send the direct link or a 3-bullet summary?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Barry,
+
+Quick snapshot from the data in case it saves you a click:
+
+- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
+- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+
+Here is the live resource if useful for Search Engine Roundtable: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Barry,
+
+Last note so I do not crowd your inbox.
+
+If you ever need a practitioner quote or raw NJ/South Florida local-service telemetry for a future Search Engine Roundtable story, reply anytime. I turn around source comments same day.
+
+Best,
+Peter DiMaira
+(732) 757-4841 | lionheartadvertising.com/founder
+```
+
+---
+## P02 — BrightLocal (`brightlocal.com`)
+- **Contact:** Kate Herbert-Smith (Content & Research Editor)
+- **Angle:** Linkable Asset Pitch | **Vertical:** Local SEO & AI Search
+- **Target URL:** https://www.brightlocal.com/blog/ai-search-using-listings-sources/
+- **Subject:** `quick data note on local AI listings` | **Touch 1 Word Count:** `92` words
+
+### Touch 1 (Day 0)
+```text
+Hi Kate,
+
+Your breakdown of how ChatGPT and Google AI Overviews pair structured listings with first-party pages mirrors what we track across 32 NJ and FL territories.
+
+We put together our 2026 Coastal Mystery-Shop Audit (250 NJ/FL Contractors), pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
+
+Zero fluff, just real numbers and a working model readers can test.
+
+Want me to send the direct link or a 3-bullet summary?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Kate,
+
+Quick snapshot from the data in case it saves you a click:
+
+- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
+- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+
+Here is the live resource if useful for BrightLocal: https://lionheartadvertising.com/research/2026-nj-fl-contractor-ai-visibility-missed-call-study
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Kate,
+
+Last note so I do not crowd your inbox.
+
+If you ever need a practitioner quote or raw NJ/South Florida local-service telemetry for a future BrightLocal story, reply anytime. I turn around source comments same day.
+
+Best,
+Peter DiMaira
+(732) 757-4841 | lionheartadvertising.com/founder
+```
+
+---
+## P03 — Whitespark (`whitespark.ca`)
+- **Contact:** Miriam Ellis (Local Search Research Lead)
+- **Angle:** Linkable Asset Pitch | **Vertical:** Local SEO & AI Search
+- **Target URL:** https://whitespark.ca/blog/study-how-keywords-in-business-names-currently-impact-google-local-pack-rank-and-ai-search/
+- **Subject:** `quick data note on local AI rankings` | **Touch 1 Word Count:** `92` words
+
+### Touch 1 (Day 0)
+```text
+Hi Miriam,
+
+Your 2026 study comparing Map Pack signals against AI search rankings explains why roofing and HVAC shops rank #1 on Maps yet disappear in ChatGPT.
+
+We put together our 2026 Dual-Leak Local AEO & Missed-Call Playbook, pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
+
+Zero fluff, just real numbers and a working model readers can test.
+
+Want me to send the direct link or a 3-bullet summary?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Miriam,
+
+Quick snapshot from the data in case it saves you a click:
+
+- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
+- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+
+Here is the live resource if useful for Whitespark: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Miriam,
+
+Last note so I do not crowd your inbox.
+
+If you ever need a practitioner quote or raw NJ/South Florida local-service telemetry for a future Whitespark story, reply anytime. I turn around source comments same day.
+
+Best,
+Peter DiMaira
+(732) 757-4841 | lionheartadvertising.com/founder
+```
+
+---
+## P04 — Near Media (`nearmedia.co`)
+- **Contact:** Greg Sterling (Co-Founder & Local Search Analyst)
+- **Angle:** Linkable Asset Pitch | **Vertical:** Local SEO & AI Search
+- **Target URL:** https://www.nearmedia.co/ep-275-rankings-up-calls-down-what-ai-visibility-is-really-worth-to-local-businesses-part-2/
+- **Subject:** `quick data note on AI visibility vs calls` | **Touch 1 Word Count:** `93` words
+
+### Touch 1 (Day 0)
+```text
+Hi Greg,
+
+Your Episode 275 talk with Mike and David on 'Rankings Up, Calls Down' nailed what every contractor feels when Maps stay steady and phones go quiet.
+
+We put together our 2026 Coastal Mystery-Shop Audit (250 NJ/FL Contractors), pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
+
+Zero fluff, just real numbers and a working model readers can test.
+
+Want me to send the direct link or a 3-bullet summary?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Greg,
+
+Quick snapshot from the data in case it saves you a click:
+
+- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
+- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+
+Here is the live resource if useful for Near Media: https://lionheartadvertising.com/research/2026-nj-fl-contractor-ai-visibility-missed-call-study
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Greg,
+
+Last note so I do not crowd your inbox.
+
+If you ever need a practitioner quote or raw NJ/South Florida local-service telemetry for a future Near Media story, reply anytime. I turn around source comments same day.
+
+Best,
+Peter DiMaira
+(732) 757-4841 | lionheartadvertising.com/founder
+```
+
+---
+## P05 — Ahrefs Blog (`ahrefs.com`)
+- **Contact:** Louise Linehan (Content Marketing & Data Researcher)
+- **Angle:** Linkable Asset Pitch | **Vertical:** Local SEO & AI Search
+- **Target URL:** https://ahrefs.com/blog/how-to-rank-in-ai-overviews/
+- **Subject:** `quick data note on AI Overviews` | **Touch 1 Word Count:** `92` words
+
+### Touch 1 (Day 0)
+```text
+Hi Louise,
+
+Your AI Overviews guide paired cleanly with Ahrefs' 75,000-brand mention study; we tested those exact signals across local service accounts in NJ and South Florida.
+
+We put together our 2026 Dual-Leak Local AEO & Missed-Call Playbook, pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
+
+Zero fluff, just real numbers and a working model readers can test.
+
+Want me to send the direct link or a 3-bullet summary?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Louise,
+
+Quick snapshot from the data in case it saves you a click:
+
+- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
+- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+
+Here is the live resource if useful for Ahrefs Blog: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Louise,
+
+Last note so I do not crowd your inbox.
+
+If you ever need a practitioner quote or raw NJ/South Florida local-service telemetry for a future Ahrefs Blog story, reply anytime. I turn around source comments same day.
+
+Best,
+Peter DiMaira
+(732) 757-4841 | lionheartadvertising.com/founder
+```
+
+---
+## P06 — Moz Blog (`moz.com`)
+- **Contact:** Meghan Pahinui (Blog Editor (Moz Editorial Desk))
+- **Angle:** Editorial Guest Contribution | **Vertical:** Local SEO & AI Search
+- **Target URL:** https://moz.com/blog/ai-overviews-are-they-affecting-your-search-results-whiteboard-friday
+- **Subject:** `practitioner piece for Moz Blog?` | **Touch 1 Word Count:** `93` words
+
+### Touch 1 (Day 0)
+```text
+Hi Meghan,
+
+Tom Capper's Whiteboard Friday on AI Overviews raised a sharp local question: what happens after earning the citation if 48% of contractor calls hit voicemail?
+
+Would Moz Blog consider a tight practitioner piece on "Next.js Semantic HTML, Bing IndexNow & Local AI Citations"?
+
+I have 20,000+ hours building local search and CRM stacks (scaling an agency $0 to $1.8M in 18 months plus a 280-page Next.js roofing rebuild at $45.81 CPA). Zero vendor pitch, just real call-log math and guardrails.
+
+Want a 3-bullet outline?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Meghan,
+
+Here is the 3-bullet outline I had in mind for Moz Blog readers:
+
+1. Why top-three Map Pack pins still lose calls (Pew 8% vs 15% CTR drop + Invoca 52% answer rate).
+2. What wins local AI citations (Yext 86% brand-managed split, Bing IndexNow, clean HTML).
+3. Ring-two guardrails so real emergencies warm-transfer instead of hitting dead voicemail.
+
+Happy to tailor the trade examples to your editorial calendar.
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Meghan,
+
+Last ping to respect your queue. If guest slots are booked this quarter, feel free to keep me on file as a technical SEO / AI voice source whenever your writers need real NJ or South Florida contractor numbers on deadline.
+
+Best,
+Peter DiMaira
+lionheartadvertising.com/founder
+```
+
+---
+## P07 — MarTech (`martech.org`)
+- **Contact:** Editorial Team (Contributor Desk (Third Door Media))
+- **Angle:** Editorial Guest Contribution | **Vertical:** Local SEO & AI Search
+- **Target URL:** https://martech.org/geo-is-following-the-same-path-as-early-seo/
+- **Subject:** `practitioner piece for MarTech?` | **Touch 1 Word Count:** `93` words
+
+### Touch 1 (Day 0)
+```text
+Hi MarTech team,
+
+Mike Maynard's point that GEO is repeating early SEO hype hits home: agencies charge $5,000 for schema PDFs while ignoring crawl speed and call attribution.
+
+Would MarTech consider a tight practitioner piece on "Cutting Through $5,000 GEO Retainer Hype for Local Brands"?
+
+I have 20,000+ hours building local search and CRM stacks (scaling an agency $0 to $1.8M in 18 months plus a 280-page Next.js roofing rebuild at $45.81 CPA). Zero vendor pitch, just real call-log math and guardrails.
+
+Want a 3-bullet outline?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi MarTech team,
+
+Here is the 3-bullet outline I had in mind for MarTech readers:
+
+1. Why top-three Map Pack pins still lose calls (Pew 8% vs 15% CTR drop + Invoca 52% answer rate).
+2. What wins local AI citations (Yext 86% brand-managed split, Bing IndexNow, clean HTML).
+3. Ring-two guardrails so real emergencies warm-transfer instead of hitting dead voicemail.
+
+Happy to tailor the trade examples to your editorial calendar.
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi MarTech team,
+
+Last ping to respect your queue. If guest slots are booked this quarter, feel free to keep me on file as a technical SEO / AI voice source whenever your writers need real NJ or South Florida contractor numbers on deadline.
+
+Best,
+Peter DiMaira
+lionheartadvertising.com/founder
+```
+
+---
+## P08 — AgencyAnalytics (`agencyanalytics.com`)
+- **Contact:** Editorial Team (Content Marketing & Agency Insights Team)
+- **Angle:** Linkable Asset Pitch | **Vertical:** Local SEO & AI Search
+- **Target URL:** https://agencyanalytics.com/blog/latest-aeo-trends
+- **Subject:** `quick data note on GEO and AI search` | **Touch 1 Word Count:** `94` words
+
+### Touch 1 (Day 0)
+```text
+Hi AgencyAnalytics team,
+
+Your agency AEO trends piece nails the reporting gap when local clients ask how AI visibility actually translates into booked jobs versus Google Ads CPC.
+
+We put together our SEO vs. Google Ads ROI & Missed-Call Calculator, pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
+
+Zero fluff, just real numbers and a working model readers can test.
+
+Want me to send the direct link or a 3-bullet summary?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi AgencyAnalytics team,
+
+Quick snapshot from the data in case it saves you a click:
+
+- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
+- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+
+Here is the live resource if useful for AgencyAnalytics: https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi AgencyAnalytics team,
+
+Last note so I do not crowd your inbox.
+
+If you ever need a practitioner quote or raw NJ/South Florida local-service telemetry for a future AgencyAnalytics story, reply anytime. I turn around source comments same day.
+
+Best,
+Peter DiMaira
+(732) 757-4841 | lionheartadvertising.com/founder
+```
+
+---
+## P09 — HubSpot Marketing Blog (`blog.hubspot.com`)
+- **Contact:** Zoe Ashbridge (Contributor / HubSpot Marketing Blog Editor)
+- **Angle:** Broken Link | **Vertical:** Local SEO & AI Search
+- **Target URL:** https://blog.hubspot.com/marketing/local-seo
+- **Subject:** `quick 2024 GBP sunset note for local SEO` | **Touch 1 Word Count:** `82` words
+
+### Touch 1 (Day 0)
+```text
+Hi Zoe,
+
+Reviewing your local SEO guide, I spotted lead-capture tips predating Google's permanent GBP Chat and Call History sunset alongside modern Bing IndexNow workflows.
+
+Google permanently retired GBP Chat and Call History in July 2024 (support.google.com/business/answer/14919056), so older local capture steps now hit a dead end.
+
+We published an updated 2026 replacement resource covering modern call capture, Bing IndexNow for ChatGPT Search, and verified Pew/Yext data: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
+
+Worth swapping in during your next refresh?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Zoe,
+
+One quick add: we paired that guide with a free, ungated calculator (https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator) so readers can compare Google Ads CPC against organic SEO and missed-call losses in 60 seconds.
+
+Happy to send a two-sentence updated blurb if that saves your editor time.
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Zoe,
+
+Final ping on the retired GBP Chat/Call History note in https://blog.hubspot.com/marketing/local-seo. Even if you skip our link, flagging that Google sunset saves readers time hunting for a tab Google removed.
+
+Take care,
+Peter DiMaira
+lionheartadvertising.com
+```
+
+---
+## P10 — Zapier Blog (`zapier.com`)
+- **Contact:** Allisa Boulette (Editorial Writer & Automation Content Desk)
+- **Angle:** Linkable Asset Pitch | **Vertical:** Field-Service & Call SaaS
+- **Target URL:** https://zapier.com/blog/generative-engine-optimization/
+- **Subject:** `quick data note on GEO and AI search` | **Touch 1 Word Count:** `93` words
+
+### Touch 1 (Day 0)
+```text
+Hi Allisa,
+
+Your GEO guide lays out sharp structure tips; we built a complementary production stack wiring n8n, GoHighLevel, Bing IndexNow, and 1.07s Voice AI CRM sync.
+
+We put together our 2026 Dual-Leak Local AEO & Voice Automation Playbook, pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
+
+Zero fluff, just real numbers and a working model readers can test.
+
+Want me to send the direct link or a 3-bullet summary?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Allisa,
+
+Quick snapshot from the data in case it saves you a click:
+
+- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
+- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+
+Here is the live resource if useful for Zapier Blog: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Allisa,
+
+Last note so I do not crowd your inbox.
+
+If you ever need a practitioner quote or raw NJ/South Florida local-service telemetry for a future Zapier Blog story, reply anytime. I turn around source comments same day.
+
+Best,
+Peter DiMaira
+(732) 757-4841 | lionheartadvertising.com/founder
+```
+
+---
+## P11 — ACHR NEWS (`achrnews.com`)
+- **Contact:** Editorial Team (Business Management & HVAC Technology Desk)
+- **Angle:** Editorial Guest Contribution | **Vertical:** Home Services Trade
+- **Target URL:** https://www.achrnews.com/articles/166230-how-is-ai-generative-search-impacting-hvac-companies-in-2026
+- **Subject:** `practitioner piece for ACHR NEWS?` | **Touch 1 Word Count:** `98` words
+
+### Touch 1 (Day 0)
+```text
+Hi ACHR NEWS team,
+
+Your 2026 piece on generative search hitting HVAC shops mirrors our NJ and FL audits, where contractors answer under 38% of peak calls and miss AI citations.
+
+Would ACHR NEWS consider a tight practitioner piece on "Plugging HVAC AI Invisibility & 2 AM No-Cool Missed Calls"?
+
+I have 20,000+ hours building local search and CRM stacks (scaling an agency $0 to $1.8M in 18 months plus a 280-page Next.js roofing rebuild at $45.81 CPA). Zero vendor pitch, just real call-log math and guardrails.
+
+Want a 3-bullet outline?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi ACHR NEWS team,
+
+Here is the 3-bullet outline I had in mind for ACHR NEWS readers:
+
+1. Why top-three Map Pack pins still lose calls (Pew 8% vs 15% CTR drop + Invoca 52% answer rate).
+2. What wins local AI citations (Yext 86% brand-managed split, Bing IndexNow, clean HTML).
+3. Ring-two guardrails so real emergencies warm-transfer instead of hitting dead voicemail.
+
+Happy to tailor the trade examples to your editorial calendar.
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi ACHR NEWS team,
+
+Last ping to respect your queue. If guest slots are booked this quarter, feel free to keep me on file as a technical SEO / AI voice source whenever your writers need real NJ or South Florida contractor numbers on deadline.
+
+Best,
+Peter DiMaira
+lionheartadvertising.com/founder
+```
+
+---
+## P12 — Plumbing & Mechanical (PM Mag) (`pmmag.com`)
+- **Contact:** Managing Editor (Business & Marketing Editorial Desk)
+- **Angle:** Linkable Asset Pitch | **Vertical:** Home Services Trade
+- **Target URL:** https://www.pmmag.com/articles/107415-87-of-hvac-and-plumbing-contractors-are-invisible-when-homeowners-ask-ai
+- **Subject:** `quick data note on HVAC AI search` | **Touch 1 Word Count:** `97` words
+
+### Touch 1 (Day 0)
+```text
+Hi Plumbing & Mechanical (PM Mag) team,
+
+Your report showing 87% of HVAC and plumbing contractors vanish in AI search is the exact wake-up call trade owners need alongside missed-call math.
+
+We put together our 2026 Coastal Mystery-Shop Audit (HVAC & Plumbing Cut), pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
+
+Zero fluff, just real numbers and a working model readers can test.
+
+Want me to send the direct link or a 3-bullet summary?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Plumbing & Mechanical (PM Mag) team,
+
+Quick snapshot from the data in case it saves you a click:
+
+- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
+- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+
+Here is the live resource if useful for Plumbing & Mechanical (PM Mag): https://lionheartadvertising.com/research/2026-nj-fl-contractor-ai-visibility-missed-call-study
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Plumbing & Mechanical (PM Mag) team,
+
+Last note so I do not crowd your inbox.
+
+If you ever need a practitioner quote or raw NJ/South Florida local-service telemetry for a future Plumbing & Mechanical (PM Mag) story, reply anytime. I turn around source comments same day.
+
+Best,
+Peter DiMaira
+(732) 757-4841 | lionheartadvertising.com/founder
+```
+
+---
+## P13 — Roofing Contractor (`roofingcontractor.com`)
+- **Contact:** Jill Bloom (Group Publisher & Editorial Lead)
+- **Angle:** Editorial Guest Contribution | **Vertical:** Home Services Trade
+- **Target URL:** https://www.roofingcontractor.com/articles/99857-5-marketing-moves-for-qualified-leads-now
+- **Subject:** `practitioner piece for Roofing Contractor?` | **Touch 1 Word Count:** `96` words
+
+### Touch 1 (Day 0)
+```text
+Hi Jill,
+
+Your piece on practical lead moves for roofers stood out because too many shops still buy $90+ shared leads while slow sites and missed storm calls eat margin.
+
+Would Roofing Contractor consider a tight practitioner piece on "$45.81 Blended Roofing CPA & 1.07s Storm-Call AI Capture"?
+
+I have 20,000+ hours building local search and CRM stacks (scaling an agency $0 to $1.8M in 18 months plus a 280-page Next.js roofing rebuild at $45.81 CPA). Zero vendor pitch, just real call-log math and guardrails.
+
+Want a 3-bullet outline?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Jill,
+
+Here is the 3-bullet outline I had in mind for Roofing Contractor readers:
+
+1. Why top-three Map Pack pins still lose calls (Pew 8% vs 15% CTR drop + Invoca 52% answer rate).
+2. What wins local AI citations (Yext 86% brand-managed split, Bing IndexNow, clean HTML).
+3. Ring-two guardrails so real emergencies warm-transfer instead of hitting dead voicemail.
+
+Happy to tailor the trade examples to your editorial calendar.
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Jill,
+
+Last ping to respect your queue. If guest slots are booked this quarter, feel free to keep me on file as a technical SEO / AI voice source whenever your writers need real NJ or South Florida contractor numbers on deadline.
+
+Best,
+Peter DiMaira
+lionheartadvertising.com/founder
+```
+
+---
+## P14 — Contracting Business (`contractingbusiness.com`)
+- **Contact:** Nicole Krawcke (Editor-in-Chief & Podcast Host)
+- **Angle:** Editorial Guest Contribution | **Vertical:** Home Services Trade
+- **Target URL:** https://www.contractingbusiness.com/contracting-business-success/podcast/55380055/hvac-contractor-growth-strategies-are-shifting-beyond-more-leads
+- **Subject:** `practitioner piece for Contracting Business?` | **Touch 1 Word Count:** `92` words
+
+### Touch 1 (Day 0)
+```text
+Hi Nicole,
+
+Your episode arguing that HVAC growth now hinges on converting existing demand rather than buying more clicks captures the exact shift to ring-two call capture.
+
+Would Contracting Business consider a tight practitioner piece on "Why Ring-Two Call Speed Protects Google LSA Rankings"?
+
+I have 20,000+ hours building local search and CRM stacks (scaling an agency $0 to $1.8M in 18 months plus a 280-page Next.js roofing rebuild at $45.81 CPA). Zero vendor pitch, just real call-log math and guardrails.
+
+Want a 3-bullet outline?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Nicole,
+
+Here is the 3-bullet outline I had in mind for Contracting Business readers:
+
+1. Why top-three Map Pack pins still lose calls (Pew 8% vs 15% CTR drop + Invoca 52% answer rate).
+2. What wins local AI citations (Yext 86% brand-managed split, Bing IndexNow, clean HTML).
+3. Ring-two guardrails so real emergencies warm-transfer instead of hitting dead voicemail.
+
+Happy to tailor the trade examples to your editorial calendar.
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Nicole,
+
+Last ping to respect your queue. If guest slots are booked this quarter, feel free to keep me on file as a technical SEO / AI voice source whenever your writers need real NJ or South Florida contractor numbers on deadline.
+
+Best,
+Peter DiMaira
+lionheartadvertising.com/founder
+```
+
+---
+## P15 — Contractor Magazine (`contractormag.com`)
+- **Contact:** Editorial Team (Management & Best Practices Editors)
+- **Angle:** Editorial Guest Contribution | **Vertical:** Home Services Trade
+- **Target URL:** https://www.contractormag.com/management/best-practices/article/55408181/when-everyone-has-the-same-ai-tools-what-is-the-competitive-advantage
+- **Subject:** `practitioner piece for Contractor Magazine?` | **Touch 1 Word Count:** `93` words
+
+### Touch 1 (Day 0)
+```text
+Hi Contractor Magazine team,
+
+Spencer Carney's point that generic AI tools build zero moat hits home: contractors win via emergency warm-transfer rules, dispatch sync, and clean entity data.
+
+Would Contractor Magazine consider a tight practitioner piece on "Operational Guardrails for Contractor AI Voice & AEO"?
+
+I have 20,000+ hours building local search and CRM stacks (scaling an agency $0 to $1.8M in 18 months plus a 280-page Next.js roofing rebuild at $45.81 CPA). Zero vendor pitch, just real call-log math and guardrails.
+
+Want a 3-bullet outline?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Contractor Magazine team,
+
+Here is the 3-bullet outline I had in mind for Contractor Magazine readers:
+
+1. Why top-three Map Pack pins still lose calls (Pew 8% vs 15% CTR drop + Invoca 52% answer rate).
+2. What wins local AI citations (Yext 86% brand-managed split, Bing IndexNow, clean HTML).
+3. Ring-two guardrails so real emergencies warm-transfer instead of hitting dead voicemail.
+
+Happy to tailor the trade examples to your editorial calendar.
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Contractor Magazine team,
+
+Last ping to respect your queue. If guest slots are booked this quarter, feel free to keep me on file as a technical SEO / AI voice source whenever your writers need real NJ or South Florida contractor numbers on deadline.
+
+Best,
+Peter DiMaira
+lionheartadvertising.com/founder
+```
+
+---
+## P16 — Housecall Pro (`housecallpro.com`)
+- **Contact:** Jorge Jimenez (Resources Author & Content Marketing Team)
+- **Angle:** Listicle Inclusion | **Vertical:** Field-Service & Call SaaS
+- **Target URL:** https://www.housecallpro.com/resources/best-ai-answering-services-contractors/
+- **Subject:** `bilingual option for Housecall Pro's AI receptionists guide?` | **Touch 1 Word Count:** `87` words
+
+### Touch 1 (Day 0)
+```text
+Hi Jorge,
+
+Your 2026 contractor AI answering guide breaks down flat-rate versus per-minute pricing well, though it does not list a flat-rate bilingual EN/ES option for trades.
+
+We run Lion Heart's $499/mo flat-rate bilingual EN/ES AI Voice + Map Pack system (month-to-month, zero per-minute storm overages, direct CRM sync).
+
+Readers can test six real trade calls with live transcripts on our open demo page without booking a sales call: https://lionheartadvertising.com/demos/ai-voice
+
+Would a quick spec sheet help for your next refresh?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Jorge,
+
+To save your team research time on the next Housecall Pro update, here are the four specs buyers compare:
+
+- Pricing: $499/mo flat, month-to-month, zero setup lock-in
+- Languages: Auto-detect English + Spanish without 'Press 2' trees
+- Speed: Sub-600ms response, <60s missed-call SMS, 1.07s CRM webhook sync
+- Trade fit: Roofing, HVAC, plumbing, dental, legal, senior care
+
+Full side-by-side matrix: https://lionheartadvertising.com/compare
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Jorge,
+
+Closing the loop here. If Housecall Pro tests AI receptionists live for a future scoring update, I can spin up a free sandbox number for a mock HVAC or plumbing shop so your reviewers can test emergency warm transfers directly.
+
+Best,
+Peter DiMaira
+lionheartadvertising.com/demos/ai-voice
+```
+
+---
+## P17 — Workiz Blog (`workiz.com`)
+- **Contact:** Editorial Team (Field Service Content Team)
+- **Angle:** Listicle Inclusion | **Vertical:** Field-Service & Call SaaS
+- **Target URL:** https://www.workiz.com/blog/hvac/hvac-answering-service/
+- **Subject:** `bilingual option for Workiz Blog's HVAC answering services guide?` | **Touch 1 Word Count:** `90` words
+
+### Touch 1 (Day 0)
+```text
+Hi Workiz Blog team,
+
+Your guide on booking 2 AM HVAC calls instead of taking messages nails why voicemail fails; a live bilingual AI demo gives readers a real test.
+
+We run Lion Heart's $499/mo flat-rate bilingual EN/ES AI Voice + Map Pack system (month-to-month, zero per-minute storm overages, direct CRM sync).
+
+Readers can test six real trade calls with live transcripts on our open demo page without booking a sales call: https://lionheartadvertising.com/demos/ai-voice
+
+Would a quick spec sheet help for your next refresh?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Workiz Blog team,
+
+To save your team research time on the next Workiz Blog update, here are the four specs buyers compare:
+
+- Pricing: $499/mo flat, month-to-month, zero setup lock-in
+- Languages: Auto-detect English + Spanish without 'Press 2' trees
+- Speed: Sub-600ms response, <60s missed-call SMS, 1.07s CRM webhook sync
+- Trade fit: Roofing, HVAC, plumbing, dental, legal, senior care
+
+Full side-by-side matrix: https://lionheartadvertising.com/compare
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Workiz Blog team,
+
+Closing the loop here. If Workiz Blog tests AI receptionists live for a future scoring update, I can spin up a free sandbox number for a mock HVAC or plumbing shop so your reviewers can test emergency warm transfers directly.
+
+Best,
+Peter DiMaira
+lionheartadvertising.com/demos/ai-voice
+```
+
+---
+## P18 — CallRail Blog (`callrail.com`)
+- **Contact:** Editorial Team (Content & Call Analytics Research Team)
+- **Angle:** Linkable Asset Pitch | **Vertical:** Field-Service & Call SaaS
+- **Target URL:** https://www.callrail.com/blog/how-missed-calls-are-costing-your-business-more-than-your-think/
+- **Subject:** `quick data note on missed call costs` | **Touch 1 Word Count:** `94` words
+
+### Touch 1 (Day 0)
+```text
+Hi CallRail Blog team,
+
+We cite CallRail's 82% competitor-defection stat in nearly every audit, and built an interactive calculator showing how missed calls inflate real Google Ads CPA.
+
+We put together our Interactive SEO vs. Google Ads & Missed-Call Calculator, pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
+
+Zero fluff, just real numbers and a working model readers can test.
+
+Want me to send the direct link or a 3-bullet summary?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi CallRail Blog team,
+
+Quick snapshot from the data in case it saves you a click:
+
+- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
+- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+
+Here is the live resource if useful for CallRail Blog: https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi CallRail Blog team,
+
+Last note so I do not crowd your inbox.
+
+If you ever need a practitioner quote or raw NJ/South Florida local-service telemetry for a future CallRail Blog story, reply anytime. I turn around source comments same day.
+
+Best,
+Peter DiMaira
+(732) 757-4841 | lionheartadvertising.com/founder
+```
+
+---
+## P19 — Invoca Blog (`invoca.com`)
+- **Contact:** Samantha Sowinski (Senior Content Marketing Manager)
+- **Angle:** Linkable Asset Pitch | **Vertical:** Field-Service & Call SaaS
+- **Target URL:** https://www.invoca.com/blog/what-is-ai-csr-how-home-services
+- **Subject:** `quick data note on AI receptionists` | **Touch 1 Word Count:** `96` words
+
+### Touch 1 (Day 0)
+```text
+Hi Samantha,
+
+Your AI CSR guide and Invoca's 2026 benchmark showing only 52% of home-service calls reach a human line up directly with our NJ and FL call audits.
+
+We put together our 2026 Dual-Leak Playbook & Live AI Voice Audio Lab, pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
+
+Zero fluff, just real numbers and a working model readers can test.
+
+Want me to send the direct link or a 3-bullet summary?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Samantha,
+
+Quick snapshot from the data in case it saves you a click:
+
+- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
+- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+
+Here is the live resource if useful for Invoca Blog: https://lionheartadvertising.com/demos/ai-voice
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Samantha,
+
+Last note so I do not crowd your inbox.
+
+If you ever need a practitioner quote or raw NJ/South Florida local-service telemetry for a future Invoca Blog story, reply anytime. I turn around source comments same day.
+
+Best,
+Peter DiMaira
+(732) 757-4841 | lionheartadvertising.com/founder
+```
+
+---
+## P20 — DentistryIQ (`dentistryiq.com`)
+- **Contact:** Editorial Team (Front Office & Practice Management Desk)
+- **Angle:** Editorial Guest Contribution | **Vertical:** Dental & Legal Trade
+- **Target URL:** https://www.dentistryiq.com/front-office/article/55303043/can-an-ai-receptionist-help-grow-your-practice-spoiler-yesheres-how
+- **Subject:** `practitioner piece for DentistryIQ?` | **Touch 1 Word Count:** `91` words
+
+### Touch 1 (Day 0)
+```text
+Hi DentistryIQ team,
+
+Your front-office AI receptionist piece hits a huge angle we see in NJ and South Florida practices: Spanish-speaking implant callers hanging up on hold queues.
+
+Would DentistryIQ consider a tight practitioner piece on "Zero-Hold Bilingual AI Scheduling for Dental Practices"?
+
+I have 20,000+ hours building local search and CRM stacks (scaling an agency $0 to $1.8M in 18 months plus a 280-page Next.js roofing rebuild at $45.81 CPA). Zero vendor pitch, just real call-log math and guardrails.
+
+Want a 3-bullet outline?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi DentistryIQ team,
+
+Here is the 3-bullet outline I had in mind for DentistryIQ readers:
+
+1. Why top-three Map Pack pins still lose calls (Pew 8% vs 15% CTR drop + Invoca 52% answer rate).
+2. What wins local AI citations (Yext 86% brand-managed split, Bing IndexNow, clean HTML).
+3. Ring-two guardrails so real emergencies warm-transfer instead of hitting dead voicemail.
+
+Happy to tailor the trade examples to your editorial calendar.
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi DentistryIQ team,
+
+Last ping to respect your queue. If guest slots are booked this quarter, feel free to keep me on file as a technical SEO / AI voice source whenever your writers need real NJ or South Florida contractor numbers on deadline.
+
+Best,
+Peter DiMaira
+lionheartadvertising.com/founder
+```
+
+---
+## P21 — Attorney at Work (`attorneyatwork.com`)
+- **Contact:** Editorial Team (Managing Editors)
+- **Angle:** Broken Link | **Vertical:** Dental & Legal Trade
+- **Target URL:** https://www.attorneyatwork.com/law-firm-marketing/seo-for-lawyers/
+- **Subject:** `quick 2024 GBP sunset note for law firm SEO` | **Touch 1 Word Count:** `88` words
+
+### Touch 1 (Day 0)
+```text
+Hi Attorney at Work team,
+
+Checking your evergreen law firm SEO guide, I noticed legacy GBP call/messaging steps Google retired in 2024 alongside a timely ChatGPT citation angle for PI firms.
+
+Google permanently retired GBP Chat and Call History in July 2024 (support.google.com/business/answer/14919056), so older local capture steps now hit a dead end.
+
+We published an updated 2026 replacement resource covering modern call capture, Bing IndexNow for ChatGPT Search, and verified Pew/Yext data: https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook
+
+Worth swapping in during your next refresh?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Attorney at Work team,
+
+One quick add: we paired that guide with a free, ungated calculator (https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator) so readers can compare Google Ads CPC against organic SEO and missed-call losses in 60 seconds.
+
+Happy to send a two-sentence updated blurb if that saves your editor time.
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Attorney at Work team,
+
+Final ping on the retired GBP Chat/Call History note in https://www.attorneyatwork.com/law-firm-marketing/seo-for-lawyers/. Even if you skip our link, flagging that Google sunset saves readers time hunting for a tab Google removed.
+
+Take care,
+Peter DiMaira
+lionheartadvertising.com
+```
+
+---
+## P22 — Fit Small Business (`fitsmallbusiness.com`)
+- **Contact:** Editorial Team (Small Business Tech & Reviews Desk)
+- **Angle:** Listicle Inclusion | **Vertical:** SMB Buying Guides & Regional Press
+- **Target URL:** https://fitsmallbusiness.com/best-ai-virtual-receptionists/
+- **Subject:** `bilingual option for Fit Small Business's AI receptionists guide?` | **Touch 1 Word Count:** `91` words
+
+### Touch 1 (Day 0)
+```text
+Hi Fit Small Business team,
+
+Your AI virtual receptionist roundup is one of the clearest SMB guides live; trade and clinic buyers would benefit from seeing a $499/mo bilingual flat-rate tier.
+
+We run Lion Heart's $499/mo flat-rate bilingual EN/ES AI Voice + Map Pack system (month-to-month, zero per-minute storm overages, direct CRM sync).
+
+Readers can test six real trade calls with live transcripts on our open demo page without booking a sales call: https://lionheartadvertising.com/demos/ai-voice
+
+Would a quick spec sheet help for your next refresh?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Fit Small Business team,
+
+To save your team research time on the next Fit Small Business update, here are the four specs buyers compare:
+
+- Pricing: $499/mo flat, month-to-month, zero setup lock-in
+- Languages: Auto-detect English + Spanish without 'Press 2' trees
+- Speed: Sub-600ms response, <60s missed-call SMS, 1.07s CRM webhook sync
+- Trade fit: Roofing, HVAC, plumbing, dental, legal, senior care
+
+Full side-by-side matrix: https://lionheartadvertising.com/compare
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Fit Small Business team,
+
+Closing the loop here. If Fit Small Business tests AI receptionists live for a future scoring update, I can spin up a free sandbox number for a mock HVAC or plumbing shop so your reviewers can test emergency warm transfers directly.
+
+Best,
+Peter DiMaira
+lionheartadvertising.com/demos/ai-voice
+```
+
+---
+## P23 — Business.com (`business.com`)
+- **Contact:** Editorial Team (Software & AI Buying Guide Reviews Desk)
+- **Angle:** Listicle Inclusion | **Vertical:** SMB Buying Guides & Regional Press
+- **Target URL:** https://www.business.com/categories/best-ai-visibility/
+- **Subject:** `free live scanner for Business.com's AI visibility tools guide?` | **Touch 1 Word Count:** `88` words
+
+### Touch 1 (Day 0)
+```text
+Hi Business.com team,
+
+Your 2026 AI visibility platform roundup covers enterprise trackers well; local service owners comparing tools also look for a free live scanner and month-to-month execution.
+
+We built a free, ungated live domain AI Visibility Scanner at lionheartadvertising.com alongside our $995/mo month-to-month SEO + AEO + GEO engine (100/100 CWV Next.js, JSON-LD entity graphs, llms.txt, and Bing IndexNow).
+
+Readers can test any URL live with zero signup wall: https://lionheartadvertising.com/services/aeo-geo-ai-search
+
+Would a quick spec summary help for your next update?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Business.com team,
+
+Quick specs to save your team research time on the next Business.com refresh:
+
+- Entry tool: Free ungated live site & AI visibility audit scanner
+- Managed engine: $995/mo month-to-month (vs $3,190/mo industry GEO median)
+- Coverage: Google AI Overviews, ChatGPT Search (Bing IndexNow), Perplexity, Gemini, Claude
+- Ownership: 100% client domain and Next.js codebase ownership
+
+Transparent agency comparison matrix: https://lionheartadvertising.com/compare
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Business.com team,
+
+Closing the loop here. If Business.com benchmarks local AEO/GEO tools for a future scoring update, happy to walk your reviewer through our live 4-pillar audit script and real client telemetry anytime.
+
+Best,
+Peter DiMaira
+lionheartadvertising.com/services/aeo-geo-ai-search
+```
+
+---
+## P24 — Business News Daily (`businessnewsdaily.com`)
+- **Contact:** Max Freedman (Senior Writer & Small Business Editorial Desk)
+- **Angle:** Broken Link | **Vertical:** SMB Buying Guides & Regional Press
+- **Target URL:** https://www.businessnewsdaily.com/819-adverte-locally-top-way.html
+- **Subject:** `quick 2024 GBP sunset note for local SEO` | **Touch 1 Word Count:** `85` words
+
+### Touch 1 (Day 0)
+```text
+Hi Max,
+
+Reading your local marketing guide, I caught older GBP workflow notes predating Google's 2024 Chat and Call History sunset plus the new AI Overview citation shift.
+
+Google permanently retired GBP Chat and Call History in July 2024 (support.google.com/business/answer/14919056), so older local capture steps now hit a dead end.
+
+We published an updated 2026 replacement resource covering modern call capture, Bing IndexNow for ChatGPT Search, and verified Pew/Yext data: https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator
+
+Worth swapping in during your next refresh?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi Max,
+
+One quick add: we paired that guide with a free, ungated calculator (https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator) so readers can compare Google Ads CPC against organic SEO and missed-call losses in 60 seconds.
+
+Happy to send a two-sentence updated blurb if that saves your editor time.
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi Max,
+
+Final ping on the retired GBP Chat/Call History note in https://www.businessnewsdaily.com/819-adverte-locally-top-way.html. Even if you skip our link, flagging that Google sunset saves readers time hunting for a tab Google removed.
+
+Take care,
+Peter DiMaira
+lionheartadvertising.com
+```
+
+---
+## P25 — ROI-NJ (`roi-nj.com`)
+- **Contact:** Editorial Board (AI & Technology Business Desk)
+- **Angle:** Linkable Asset Pitch | **Vertical:** SMB Buying Guides & Regional Press
+- **Target URL:** https://www.roi-nj.com/2026/03/10/roi-influencers/power-list/2026-power-list/ai-technology/roi-influencers-power-list-2026-ai-technology/
+- **Subject:** `quick data note on NJ AI adoption` | **Touch 1 Word Count:** `96` words
+
+### Touch 1 (Day 0)
+```text
+Hi ROI-NJ team,
+
+Your 2026 AI Power List spotlights enterprise NJ adoption while main-street Monmouth and Middlesex service companies still miss half their calls and vanish in ChatGPT.
+
+We put together our 2026 NJ & FL 250-Contractor AI Visibility & Call Study, pairing Pew, Yext, and Invoca benchmarks with live NJ and South Florida contractor telemetry (1.07s Voice AI CRM sync and $45.81 blended roofing CPA).
+
+Zero fluff, just real numbers and a working model readers can test.
+
+Want me to send the direct link or a 3-bullet summary?
+
+Best,
+Peter DiMaira
+Founder, Lion Heart Advertising
+```
+
+### Touch 2 (Day +4)
+```text
+Hi ROI-NJ team,
+
+Quick snapshot from the data in case it saves you a click:
+
+- Pew Research shows Google organic clicks drop from 15% to 8% when AI summaries appear.
+- Invoca's 2026 report shows only 52% of home-service calls reach a human (34% to 38% in HVAC), and under 3% leave voicemail.
+
+Here is the live resource if useful for ROI-NJ: https://lionheartadvertising.com/research/2026-nj-fl-contractor-ai-visibility-missed-call-study
+
+Best,
+Peter
+```
+
+### Touch 3 (Day +10)
+```text
+Hi ROI-NJ team,
+
+Last note so I do not crowd your inbox.
+
+If you ever need a practitioner quote or raw NJ/South Florida local-service telemetry for a future ROI-NJ story, reply anytime. I turn around source comments same day.
+
+Best,
+Peter DiMaira
+(732) 757-4841 | lionheartadvertising.com/founder
+```

@@ -110,11 +110,12 @@ export default async function BlogPostPage({ params }: PageProps) {
         description: post.metaDesc,
         articleSection: track.title,
         datePublished: post.datePublished,
-        dateModified: '2026-12-13',
+        dateModified: post.datePublished > '2026-12-13' ? post.datePublished : '2026-12-13',
         inLanguage: 'en-US',
         image: { '@id': `${pageUrl}#primaryimage` },
         author: buildArticleAuthorSchema(),
         publisher: { '@id': `${SITE_URL}/#agency` },
+        ...(post.citations && post.citations.length > 0 ? { citation: post.citations } : {}),
         about: {
           '@type': 'Service',
           name: post.serviceLabel,

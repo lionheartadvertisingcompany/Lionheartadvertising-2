@@ -342,6 +342,15 @@ export function getBlogEnhancement(slug: string, serviceSlug: string): Editorial
       showcaseSlugs: ['big-apple-shopping-bazaar', 'best-american-van-lines', 'diversified-roofing'],
     }
   }
+  if (slug === 'aeo-geo-local-service-businesses-dual-leak-playbook') {
+    return {
+      midVisualKey: 'visual-ai-voice-dispatch-24-7',
+      midVisualCaption:
+        'Pairing sub-second AEO/GEO entity architecture with ring-two 24/7 bilingual AI voice closes both upstream AI search invisibility and downstream missed-call revenue leaks.',
+      industrySlugs: ['roofing-storm-restoration', 'hvac-air-conditioning', 'plumbing-drain-septic'],
+      showcaseSlugs: ['diversified-roofing', 'aastro-roofing', 'movers-to-trust'],
+    }
+  }
   if (slug.includes('chatgpt') || slug.includes('llms-txt') || slug.includes('press-release') || slug.includes('backlinks')) {
     return {
       midVisualKey: 'visual-aeo-geo-chatgpt-citations',

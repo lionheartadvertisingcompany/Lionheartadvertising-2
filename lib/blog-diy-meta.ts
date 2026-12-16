@@ -161,6 +161,12 @@ export const BLOG_DIY_META: Record<string, BlogDiyMeta> = {
     diyLevel: 'Technical DIY',
     diyTime: '1 hr setup',
   },
+  'aeo-geo-local-service-businesses-dual-leak-playbook': {
+    trackId: 'ai-search',
+    diyOutcome: 'Audit both your AI search citations (ChatGPT/AIO) and missed-call losses, then apply a 5-step dual-engine fix.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '45 min audit',
+  },
   'human-voice-content-clusters-beating-generic-ai-slop': {
     trackId: 'ai-search',
     diyOutcome: 'Turn real customer phone questions into helpful local guides that outrank generic AI articles.',

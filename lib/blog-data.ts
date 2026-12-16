@@ -9,11 +9,13 @@ import { blogPostsPart8 } from './blog-posts-8'
 import { blogPostsPart9 } from './blog-posts-9'
 import { blogPostsPart10 } from './blog-posts-10'
 import { blogPostsPart11 } from './blog-posts-11'
+import { blogPostsPart12 } from './blog-posts-12'
 import type { BlogPost } from './blog-types'
 
 export type { BlogPost, BlogSection, BlogFaq } from './blog-types'
 
 export const allBlogPosts: BlogPost[] = [
+  ...blogPostsPart12,
   ...blogPostsPart1,
   ...blogPostsPart2,
   ...blogPostsPart3,
@@ -42,6 +44,7 @@ export function getBlogPostsByService(serviceSlug: string): BlogPost[] {
 }
 
 const FL_PRIORITY_SLUGS = [
+  'aeo-geo-local-service-businesses-dual-leak-playbook',
   'bilingual-ai-receptionist-60-second-missed-call-text-back',
   'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
   'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',

@@ -75,9 +75,9 @@ export const blogPostsPart2: BlogPost[] = [
       },
     ],
     relatedBlogSlugs: [
+      'aeo-geo-local-service-businesses-dual-leak-playbook',
       'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
       'nextjs-vs-wordpress-core-web-vitals-text-to-html-ratio',
-      'local-seo-google-map-pack-20-mile-radius-monmouth-county',
     ],
     relatedLocationSlugs: ['rumson-fair-haven-nj', 'atlantic-highlands-nj', 'holmdel-hazlet-nj'],
     relatedDiySlug: 'on-page',

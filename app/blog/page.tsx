@@ -13,9 +13,9 @@ const pageUrl = `${SITE_URL}/blog`
 
 export const metadata = buildPageMetadata({
   path: '/blog',
-  title: 'DIY & Industry Marketing Library: 53 SEO, AEO & AI Guides',
+  title: 'DIY & Industry Marketing Library: 54 SEO, AEO & AI Guides',
   description:
-    'Free marketing library with 53 plain-English DIY & industry guides plus 9 step-by-step SOPs for Google Maps, ChatGPT AI visibility, and 24/7 call rescue.',
+    'Free marketing library with 54 plain-English DIY & industry guides plus 9 step-by-step SOPs for Google Maps, ChatGPT AI visibility, and 24/7 call rescue.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
@@ -73,7 +73,7 @@ export default function BlogIndexPage() {
         url: pageUrl,
         name: 'Lion Heart Advertising DIY & Industry Marketing Library',
         description:
-          '53 plain-English DIY and industry marketing guides with visual Pinterest blueprints and 9 step-by-step SOPs covering local SEO, Google Maps, ChatGPT AI visibility, and 24/7 missed-call recovery.',
+          '54 plain-English DIY and industry marketing guides with visual Pinterest blueprints and 9 step-by-step SOPs covering local SEO, Google Maps, ChatGPT AI visibility, and 24/7 missed-call recovery.',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         publisher: { '@id': `${SITE_URL}/#agency` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
@@ -122,7 +122,7 @@ export default function BlogIndexPage() {
             </nav>
 
             <p className="lh-eyebrow">
-              FREE DIY &amp; INDUSTRY LIBRARY · 53 ILLUSTRATED GUIDES + 9 STEP-BY-STEP SOPS
+              FREE DIY &amp; INDUSTRY LIBRARY · 54 ILLUSTRATED GUIDES + 9 STEP-BY-STEP SOPS
             </p>
             <h1 className="lh-h1-ink max-w-3xl">
               Learn &amp; Build Your Own Local Growth System.
@@ -184,7 +184,7 @@ export default function BlogIndexPage() {
               </p>
               <h3>DIY vs. Done-For-You: How to Decide What Fits Your Schedule</h3>
               <p>
-                If you have a few hours each week and enjoy owning every detail, use these fifty-three guides, visual blueprints, and nine checklists 100% free. If your calendar is already packed running crews, seeing patients, or quoting jobs, and you want the technical SEO, AEO/GEO schema, fast Next.js website, and <Link href="/services/ai-voice-receptionist">24/7 bilingual AI Voice Receptionist</Link> built and automated for you month-to-month, reach out whenever you&apos;re ready.
+                If you have a few hours each week and enjoy owning every detail, use these fifty-four guides, visual blueprints, and nine checklists 100% free. If your calendar is already packed running crews, seeing patients, or quoting jobs, and you want the technical SEO, AEO/GEO schema, fast Next.js website, and <Link href="/services/ai-voice-receptionist">24/7 bilingual AI Voice Receptionist</Link> built and automated for you month-to-month, reach out whenever you&apos;re ready.
               </p>
             </article>
 
