@@ -22,7 +22,7 @@
 | **P03** | Whitespark | Miriam Ellis | https://whitespark.ca/contact/ | Linkable Asset Pitch | Contact Portal + LinkedIn Research Note |
 | **P06** | Moz Blog | Meghan Pahinui | https://moz.com/help | Editorial Contribution | LinkedIn / Editorial Relationship (YouMoz retired) |
 | **P09** | HubSpot Marketing Blog | Zoe Ashbridge / Editorial | https://blog.hubspot.com/guest-blogging-guidelines | Broken Link / Update + Pitch | Editorial Guidelines Intake / LinkedIn |
-| **P10** | Zapier Blog | Deb Tennen / Allisa Boulette | https://blog-guest-posting.zapier.app/ | Guest Workflow Pitch | Official 8-Field Zapier Pitch Form |
+| **P10** | Zapier Blog | Deb Tennen / Allisa Boulette | https://forms.gle/bFbQ5iUZcMpwSP7J6 | Guest Workflow Pitch | Active Replacement Google Form (replaces deprecated `blog-guest-posting.zapier.app`; Google sign-in required) |
 | **P16** | Housecall Pro | Jorge Jimenez / Content | https://www.housecallpro.com/contact-us/ | Listicle Inclusion | Contact Portal + LinkedIn Author Note |
 | **P17** | Workiz Blog | Editorial Team | https://www.workiz.com/contact-us/ | Listicle Inclusion | Contact Page (`info@workiz.com` listed on page) |
 | **P22** | Fit Small Business | Charlette Buie / Reviews | https://fitsmallbusiness.com/about-us/ | Listicle Inclusion | Editorial Review Request + LinkedIn |
@@ -177,9 +177,9 @@ Founder, Lion Heart Advertising
 
 ---
 
-## P10 - Zapier Blog (Deb Tennen / Allisa Boulette) - EXACT 8-FIELD FORM
-- **Official Live Pitch Portal:** https://blog-guest-posting.zapier.app/ (linked directly from https://zapier.com/blog/zapier-blog-guidelines/)
-- **Compliance Note:** Zapier explicitly rejects "best apps" roundups and prioritizes **first-hand practitioner workflows**. Every required field below maps 1-to-1 to the live form labels:
+## P10 - Zapier Blog (Deb Tennen / Allisa Boulette) - ACTIVE REPLACEMENT GOOGLE FORM
+- **Active Official Pitch Portal:** https://forms.gle/bFbQ5iUZcMpwSP7J6 *(Note: Live browser inspection on Dec 17 confirmed `https://blog-guest-posting.zapier.app/` displays "THIS FORM IS NO LONGER IN USE" and redirects contributors to `https://forms.gle/bFbQ5iUZcMpwSP7J6`, which requires Google sign-in.)*
+- **Compliance Note:** Zapier explicitly rejects "best apps" roundups and prioritizes **first-hand practitioner workflows**. Every field below is ready to copy-paste (or pre-fill once signed in):
 
 1. **Email (required):**
    `lionheartadvertisingcompany@gmail.com`
