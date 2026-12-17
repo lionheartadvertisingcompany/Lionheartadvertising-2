@@ -169,7 +169,7 @@ export const BLOG_DIY_META: Record<string, BlogDiyMeta> = {
   },
   '2026-nj-south-florida-local-service-ai-readiness-audit': {
     trackId: 'ai-search',
-    diyOutcome: 'Benchmark your site against 50 live-crawled NJ and South Florida service competitors on schema, speed, /llms.txt, and bilingual signals.',
+    diyOutcome: 'Benchmark your site against 100 live-crawled NJ and South Florida service competitors on schema, speed, /llms.txt, and bilingual signals.',
     diyLevel: 'Beginner DIY',
     diyTime: '15 min benchmark',
   },

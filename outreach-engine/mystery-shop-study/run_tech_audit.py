@@ -36,65 +36,115 @@ from typing import Dict, List, Tuple
 
 BASE_DIR = Path(__file__).resolve().parent
 TRACKER_CSV = BASE_DIR / "study_tracker_template.csv"
-REPORT_MD = BASE_DIR / "pilot-50-tech-audit-report.md"
+REPORT_MD = BASE_DIR / "study-100-tech-audit-report.md"
 
 PILOT_BUSINESSES: List[Tuple[str, str, str, str, str]] = [
     # (study_id, region, county_hub, vertical, domain)
-    # --- Roofing & Storm Restoration (NJ: MS-001..005, FL: MS-026..030) ---
+    # --- Roofing & Storm Restoration (NJ: MS-001..010, FL: MS-026..035) ---
     ("MS-001", "NJ (Monmouth/Middlesex)", "Red Bank / Monmouth, NJ", "Roofing & Storm Restoration", "certifiedroofspecialists.com"),
     ("MS-002", "NJ (Monmouth/Middlesex)", "Monmouth County, NJ", "Roofing & Storm Restoration", "joetheroofer.net"),
     ("MS-003", "NJ (Monmouth/Middlesex)", "Monmouth County, NJ", "Roofing & Storm Restoration", "doneperfectroofing.com"),
     ("MS-004", "NJ (Monmouth/Middlesex)", "Monmouth / Ocean, NJ", "Roofing & Storm Restoration", "jerseycoastroofinginc.com"),
     ("MS-005", "NJ (Monmouth/Middlesex)", "Red Bank / Monmouth, NJ", "Roofing & Storm Restoration", "progenconstructionnj.com"),
+    ("MS-006", "NJ (Monmouth/Middlesex)", "Wall / Point Pleasant, NJ", "Roofing & Storm Restoration", "paragonexteriorsnj.com"),
+    ("MS-007", "NJ (Monmouth/Middlesex)", "Wall / Point Pleasant, NJ", "Roofing & Storm Restoration", "allcountyexteriors.com"),
+    ("MS-008", "NJ (Monmouth/Middlesex)", "Brick, NJ", "Roofing & Storm Restoration", "garciafamilyroofingconstruction.com"),
+    ("MS-009", "NJ (Monmouth/Middlesex)", "Brick / Shore, NJ", "Roofing & Storm Restoration", "qualityroofpro.com"),
+    ("MS-010", "NJ (Monmouth/Middlesex)", "Long Branch, NJ", "Roofing & Storm Restoration", "mjlyonscorp.com"),
     ("MS-026", "FL (Palm Beach/Broward)", "Boca Raton / Delray, FL", "Roofing & Storm Restoration", "caldwellroofing.com"),
     ("MS-027", "FL (Palm Beach/Broward)", "Boynton Beach, FL", "Roofing & Storm Restoration", "herculesroofing.com"),
     ("MS-028", "FL (Palm Beach/Broward)", "Boynton / Delray, FL", "Roofing & Storm Restoration", "millenniummakeover.net"),
     ("MS-029", "FL (Palm Beach/Broward)", "Delray Beach, FL", "Roofing & Storm Restoration", "hermesroofing.com"),
     ("MS-030", "FL (Palm Beach/Broward)", "Boca Raton, FL", "Roofing & Storm Restoration", "rhiroofing.com"),
-    # --- HVAC & Air Conditioning (NJ: MS-051..055, FL: MS-076..080) ---
+    ("MS-031", "FL (Palm Beach/Broward)", "Wellington / Palm Beach, FL", "Roofing & Storm Restoration", "gulfstreamroofing.com"),
+    ("MS-032", "FL (Palm Beach/Broward)", "Wellington / Lake Worth, FL", "Roofing & Storm Restoration", "nealrfg.com"),
+    ("MS-033", "FL (Palm Beach/Broward)", "Coral Springs, FL", "Roofing & Storm Restoration", "doradoroofingfl.com"),
+    ("MS-034", "FL (Palm Beach/Broward)", "Pompano / Deerfield, FL", "Roofing & Storm Restoration", "bigalsroofing.com"),
+    ("MS-035", "FL (Palm Beach/Broward)", "Pompano / Broward, FL", "Roofing & Storm Restoration", "sciroof.com"),
+    # --- HVAC & Air Conditioning (NJ: MS-051..060, FL: MS-076..085) ---
     ("MS-051", "NJ (Monmouth/Middlesex)", "Holmdel / Monmouth, NJ", "HVAC & Air Conditioning", "candcair.com"),
     ("MS-052", "NJ (Monmouth/Middlesex)", "Red Bank / Shrewsbury, NJ", "HVAC & Air Conditioning", "tempcontrolnj.com"),
     ("MS-053", "NJ (Monmouth/Middlesex)", "Red Bank / Central NJ", "HVAC & Air Conditioning", "brownshc.com"),
     ("MS-054", "NJ (Monmouth/Middlesex)", "Monmouth / Middlesex, NJ", "HVAC & Air Conditioning", "allphase-hvac.com"),
     ("MS-055", "NJ (Monmouth/Middlesex)", "Red Bank / Monmouth, NJ", "HVAC & Air Conditioning", "princetonair.com"),
+    ("MS-056", "NJ (Monmouth/Middlesex)", "Brick, NJ", "HVAC & Air Conditioning", "bricktownshiphvac.com"),
+    ("MS-057", "NJ (Monmouth/Middlesex)", "Brick / Ocean, NJ", "HVAC & Air Conditioning", "atlanticshorehvac.com"),
+    ("MS-058", "NJ (Monmouth/Middlesex)", "Wall Township, NJ", "HVAC & Air Conditioning", "tomrostron.com"),
+    ("MS-059", "NJ (Monmouth/Middlesex)", "Wall Township, NJ", "HVAC & Air Conditioning", "aircarenj.com"),
+    ("MS-060", "NJ (Monmouth/Middlesex)", "Edison, NJ", "HVAC & Air Conditioning", "edisonhvac.com"),
     ("MS-076", "FL (Palm Beach/Broward)", "Boynton / Delray, FL", "HVAC & Air Conditioning", "boyntonac.com"),
     ("MS-077", "FL (Palm Beach/Broward)", "Delray / Boca Raton, FL", "HVAC & Air Conditioning", "qualityac.com"),
     ("MS-078", "FL (Palm Beach/Broward)", "Boynton / West Palm, FL", "HVAC & Air Conditioning", "edsairconditioning.com"),
     ("MS-079", "FL (Palm Beach/Broward)", "Delray / Boca Raton, FL", "HVAC & Air Conditioning", "airref.com"),
     ("MS-080", "FL (Palm Beach/Broward)", "Delray Beach, FL", "HVAC & Air Conditioning", "my-ccs.com"),
-    # --- Plumbing, Drain & Septic (NJ: MS-101..105, FL: MS-126..130) ---
+    ("MS-081", "FL (Palm Beach/Broward)", "Coral Springs, FL", "HVAC & Air Conditioning", "lindstromair.com"),
+    ("MS-082", "FL (Palm Beach/Broward)", "Pompano Beach, FL", "HVAC & Air Conditioning", "coastalcomfortac.com"),
+    ("MS-083", "FL (Palm Beach/Broward)", "Deerfield Beach, FL", "HVAC & Air Conditioning", "aboveairinc.com"),
+    ("MS-084", "FL (Palm Beach/Broward)", "Parkland, FL", "HVAC & Air Conditioning", "westendair.com"),
+    ("MS-085", "FL (Palm Beach/Broward)", "Lake Worth, FL", "HVAC & Air Conditioning", "smythair.com"),
+    # --- Plumbing, Drain & Septic (NJ: MS-101..110, FL: MS-126..135) ---
     ("MS-101", "NJ (Monmouth/Middlesex)", "Monmouth County, NJ", "Plumbing, Drain & Septic", "edtheplumberllc.com"),
     ("MS-102", "NJ (Monmouth/Middlesex)", "Edison / Freehold, NJ", "Plumbing, Drain & Septic", "nextlevelplumbingnj.com"),
     ("MS-103", "NJ (Monmouth/Middlesex)", "Freehold / Middletown, NJ", "Plumbing, Drain & Septic", "fsplumbingandheating.com"),
     ("MS-104", "NJ (Monmouth/Middlesex)", "Middletown, NJ", "Plumbing, Drain & Septic", "peoplesplumbingnj.com"),
     ("MS-105", "NJ (Monmouth/Middlesex)", "Holmdel / Monmouth, NJ", "Plumbing, Drain & Septic", "forceplumbingandheating.com"),
+    ("MS-106", "NJ (Monmouth/Middlesex)", "Brick / Monmouth, NJ", "Plumbing, Drain & Septic", "brickplumber.com"),
+    ("MS-107", "NJ (Monmouth/Middlesex)", "Old Bridge, NJ", "Plumbing, Drain & Septic", "a-general.com"),
+    ("MS-108", "NJ (Monmouth/Middlesex)", "Old Bridge / Central NJ", "Plumbing, Drain & Septic", "pac-plumbing.com"),
+    ("MS-109", "NJ (Monmouth/Middlesex)", "East Brunswick, NJ", "Plumbing, Drain & Septic", "richsplumbing.com"),
+    ("MS-110", "NJ (Monmouth/Middlesex)", "Asbury Park / Monmouth, NJ", "Plumbing, Drain & Septic", "familyfirstplumbingnj.com"),
     ("MS-126", "FL (Palm Beach/Broward)", "Delray / Palm Beach, FL", "Plumbing, Drain & Septic", "fsefl.com"),
     ("MS-127", "FL (Palm Beach/Broward)", "Palm Beach County, FL", "Plumbing, Drain & Septic", "plumbersouthfl.com"),
     ("MS-128", "FL (Palm Beach/Broward)", "Palm Beach County, FL", "Plumbing, Drain & Septic", "kcplumbinginc.com"),
     ("MS-129", "FL (Palm Beach/Broward)", "Coral Springs, FL", "Plumbing, Drain & Septic", "calldiamondplumbing.com"),
     ("MS-130", "FL (Palm Beach/Broward)", "Lake Worth / Palm Beach, FL", "Plumbing, Drain & Septic", "generalplumbing.com"),
-    # --- Dental Implants & Orthodontics (NJ: MS-151..155, FL: MS-176..180) ---
+    ("MS-131", "FL (Palm Beach/Broward)", "Wellington, FL", "Plumbing, Drain & Septic", "buckeyeplmg.com"),
+    ("MS-132", "FL (Palm Beach/Broward)", "Wellington, FL", "Plumbing, Drain & Septic", "westendplumbing.com"),
+    ("MS-133", "FL (Palm Beach/Broward)", "Wellington / Palm Beach, FL", "Plumbing, Drain & Septic", "osterplumbing.com"),
+    ("MS-134", "FL (Palm Beach/Broward)", "Pompano Beach, FL", "Plumbing, Drain & Septic", "dascorplumbing.com"),
+    ("MS-135", "FL (Palm Beach/Broward)", "Pompano Beach, FL", "Plumbing, Drain & Septic", "bradshawplumbingco.com"),
+    # --- Dental Implants & Orthodontics (NJ: MS-151..160, FL: MS-176..185) ---
     ("MS-151", "NJ (Monmouth/Middlesex)", "Red Bank, NJ", "Dental Implants & Orthodontics", "redbankdentistry.com"),
     ("MS-152", "NJ (Monmouth/Middlesex)", "Red Bank, NJ", "Dental Implants & Orthodontics", "redbankortho.com"),
     ("MS-153", "NJ (Monmouth/Middlesex)", "Red Bank / Holmdel, NJ", "Dental Implants & Orthodontics", "dentistinredbank.com"),
     ("MS-154", "NJ (Monmouth/Middlesex)", "Holmdel, NJ", "Dental Implants & Orthodontics", "holmdelortho.com"),
     ("MS-155", "NJ (Monmouth/Middlesex)", "Holmdel / Keyport, NJ", "Dental Implants & Orthodontics", "holmdeldds.net"),
+    ("MS-156", "NJ (Monmouth/Middlesex)", "East Brunswick, NJ", "Dental Implants & Orthodontics", "eastbrunswickdentist.com"),
+    ("MS-157", "NJ (Monmouth/Middlesex)", "East Brunswick, NJ", "Dental Implants & Orthodontics", "brunswickfamilydentalcenter.com"),
+    ("MS-158", "NJ (Monmouth/Middlesex)", "East Brunswick, NJ", "Dental Implants & Orthodontics", "brunswickperiodontics.com"),
+    ("MS-159", "NJ (Monmouth/Middlesex)", "East Brunswick, NJ", "Dental Implants & Orthodontics", "nuvasmile.com"),
+    ("MS-160", "NJ (Monmouth/Middlesex)", "Manalapan / Freehold, NJ", "Dental Implants & Orthodontics", "classicdentalarts.com"),
     ("MS-176", "FL (Palm Beach/Broward)", "Delray Beach, FL", "Dental Implants & Orthodontics", "implantsdentist.com"),
     ("MS-177", "FL (Palm Beach/Broward)", "Delray Beach, FL", "Dental Implants & Orthodontics", "delrayortho.com"),
     ("MS-178", "FL (Palm Beach/Broward)", "Delray / Boca Raton, FL", "Dental Implants & Orthodontics", "delray-dentist.com"),
     ("MS-179", "FL (Palm Beach/Broward)", "Boca Raton / Delray, FL", "Dental Implants & Orthodontics", "flsmile.com"),
     ("MS-180", "FL (Palm Beach/Broward)", "Boynton Beach, FL", "Dental Implants & Orthodontics", "dentologyfl.com"),
-    # --- Personal Injury & Family Law (NJ: MS-201..205, FL: MS-226..230) ---
+    ("MS-181", "FL (Palm Beach/Broward)", "Wellington, FL", "Dental Implants & Orthodontics", "wellingtonlaserdentistry.com"),
+    ("MS-182", "FL (Palm Beach/Broward)", "Wellington, FL", "Dental Implants & Orthodontics", "wellingtonperio.com"),
+    ("MS-183", "FL (Palm Beach/Broward)", "Wellington, FL", "Dental Implants & Orthodontics", "thefamilyorthodontist.com"),
+    ("MS-184", "FL (Palm Beach/Broward)", "Wellington, FL", "Dental Implants & Orthodontics", "orthomike.com"),
+    ("MS-185", "FL (Palm Beach/Broward)", "West Palm Beach, FL", "Dental Implants & Orthodontics", "westpalmbeachfamilydental.com"),
+    # --- Personal Injury & Family Law (NJ: MS-201..210, FL: MS-226..235) ---
     ("MS-201", "NJ (Monmouth/Middlesex)", "Red Bank / Monmouth, NJ", "Personal Injury & Family Law", "thesclawoffice.com"),
     ("MS-202", "NJ (Monmouth/Middlesex)", "Red Bank, NJ", "Personal Injury & Family Law", "redbanklaw.com"),
     ("MS-203", "NJ (Monmouth/Middlesex)", "Red Bank, NJ", "Personal Injury & Family Law", "chamlinlaw.com"),
     ("MS-204", "NJ (Monmouth/Middlesex)", "Red Bank / Central NJ", "Personal Injury & Family Law", "fsfm-law.com"),
     ("MS-205", "NJ (Monmouth/Middlesex)", "Freehold / Red Bank, NJ", "Personal Injury & Family Law", "divorcelawnj.com"),
+    ("MS-206", "NJ (Monmouth/Middlesex)", "Freehold, NJ", "Personal Injury & Family Law", "lomurrolaw.com"),
+    ("MS-207", "NJ (Monmouth/Middlesex)", "Toms River / Ocean, NJ", "Personal Injury & Family Law", "denoiatambasco.com"),
+    ("MS-208", "NJ (Monmouth/Middlesex)", "Woodbridge, NJ", "Personal Injury & Family Law", "sico.law"),
+    ("MS-209", "NJ (Monmouth/Middlesex)", "Woodbridge / Edison, NJ", "Personal Injury & Family Law", "ndlawoffices.com"),
+    ("MS-210", "NJ (Monmouth/Middlesex)", "Asbury Park / Monmouth, NJ", "Personal Injury & Family Law", "villanideluca.com"),
     ("MS-226", "FL (Palm Beach/Broward)", "Delray Beach, FL", "Personal Injury & Family Law", "mclaughlinmorris.com"),
     ("MS-227", "FL (Palm Beach/Broward)", "Boca / Delray / WPB, FL", "Personal Injury & Family Law", "bgoldblattlaw.com"),
     ("MS-228", "FL (Palm Beach/Broward)", "Boca Raton, FL", "Personal Injury & Family Law", "seniorjustice.com"),
     ("MS-229", "FL (Palm Beach/Broward)", "Palm Beach / Broward, FL", "Personal Injury & Family Law", "mr-lawyers.com"),
     ("MS-230", "FL (Palm Beach/Broward)", "WPB / Boca / Delray, FL", "Personal Injury & Family Law", "glassmanlaw.net"),
+    ("MS-231", "FL (Palm Beach/Broward)", "West Palm Beach, FL", "Personal Injury & Family Law", "lesserlawfirm.com"),
+    ("MS-232", "FL (Palm Beach/Broward)", "Palm Beach / Broward, FL", "Personal Injury & Family Law", "iacullolaw.com"),
+    ("MS-233", "FL (Palm Beach/Broward)", "Broward / Palm Beach, FL", "Personal Injury & Family Law", "cabanaslawfirm.com"),
+    ("MS-234", "FL (Palm Beach/Broward)", "West Palm Beach, FL", "Personal Injury & Family Law", "goldlaw.com"),
+    ("MS-235", "FL (Palm Beach/Broward)", "Delray Beach, FL", "Personal Injury & Family Law", "beaulieulawgroup.com"),
 ]
 
 LOCAL_SCHEMA_TYPES = {
@@ -335,9 +385,9 @@ def write_report(results_list: List[Dict[str, str]]) -> None:
     avg_kb = sum(int(r["html_kb"]) for r in ok) / max(1, n_ok)
 
     lines = [
-        "# 2026 Coastal NJ & South Florida Technical AI-Readiness Pilot Audit (N = 50 Real Businesses)",
+        f"# 2026 Coastal NJ & South Florida Technical AI-Readiness Benchmark Study (N = {n_total} Real Businesses)",
         "",
-        "**Audit Date:** December 16, 2026 | **Methodology:** Live programmatic crawl of 50 real, independent local service websites (25 Monmouth/Middlesex NJ + 25 Palm Beach/North Broward FL across 5 trades) conducted by Lion Heart Advertising.",
+        f"**Audit Date:** December 17, 2026 | **Methodology:** Live programmatic crawl of {n_total} real, independent local service websites (50 Monmouth/Middlesex/Ocean NJ + 50 Palm Beach/North Broward FL across 5 trades) conducted by Lion Heart Advertising.",
         "",
         "> **Verification Note:** All statistics below are 100% live-observed HTTP/HTML/JSON-LD/`robots.txt`/`llms.txt` readings. Live weekday/Friday-evening phone call columns and manual AI prompt citation tests remain `pending` inside `study_tracker_template.csv` until field dialing is executed (zero fabricated observations).",
         "",
@@ -375,7 +425,7 @@ def write_report(results_list: List[Dict[str, str]]) -> None:
         g_kb = sum(int(r["html_kb"]) for r in grp) / max(1, g_n)
         g_es = sum(1 for r in grp if r["homepage_spanish_signal"] == "1")
         lines.append(
-            f"| {v} | {g_n}/10 | {pct(g_ns, g_n)} | {pct(g_nf, g_n)} | {pct(g_ll, g_n)} | "
+            f"| {v} | {g_n}/20 | {pct(g_ns, g_n)} | {pct(g_nf, g_n)} | {pct(g_ll, g_n)} | "
             f"{pct(g_lr, g_n)} | {pct(g_wp, g_n)} | {g_kb:.0f} KB | {pct(g_es, g_n)} |"
         )
 
@@ -398,7 +448,7 @@ def write_report(results_list: List[Dict[str, str]]) -> None:
         g_tt = sum(int(r["ttfb_ms"]) for r in grp) / max(1, g_n)
         g_es = sum(1 for r in grp if r["homepage_spanish_signal"] == "1")
         lines.append(
-            f"| {reg} | {g_n}/25 | {pct(g_ns, g_n)} | {pct(g_nf, g_n)} | {pct(g_ll, g_n)} | "
+            f"| {reg} | {g_n}/50 | {pct(g_ns, g_n)} | {pct(g_nf, g_n)} | {pct(g_ll, g_n)} | "
             f"{pct(g_lr, g_n)} | {g_tt:.0f} ms | {pct(g_es, g_n)} |"
         )
 
@@ -427,7 +477,7 @@ def write_report(results_list: List[Dict[str, str]]) -> None:
 def main() -> int:
     print(f"Running live technical AI-readiness audit on {len(PILOT_BUSINESSES)} real NJ & FL businesses...")
     results_map: Dict[str, Dict[str, str]] = {}
-    with ThreadPoolExecutor(max_workers=12) as pool:
+    with ThreadPoolExecutor(max_workers=16) as pool:
         futs = [pool.submit(audit_one, item) for item in PILOT_BUSINESSES]
         for fut in as_completed(futs):
             res = fut.result()

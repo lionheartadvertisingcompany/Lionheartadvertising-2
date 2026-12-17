@@ -346,7 +346,7 @@ export function getBlogEnhancement(slug: string, serviceSlug: string): Editorial
     return {
       midVisualKey: 'visual-nextjs-speed-architecture',
       midVisualCaption:
-        'Live crawl telemetry across 50 real NJ and South Florida service sites shows 79.1% fail a 10% Text-to-HTML floor while sub-second Next.js eliminates markup bloat.',
+        'Live crawl telemetry across 100 real NJ and South Florida service sites shows 81.4% fail a 10% Text-to-HTML floor while sub-second Next.js eliminates markup bloat.',
       industrySlugs: ['hvac-air-conditioning', 'law-firms-legal-intake', 'dental-orthodontics'],
       showcaseSlugs: ['diversified-roofing', 'safebound-junk-removal', 'movers-to-trust'],
     }

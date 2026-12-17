@@ -131,48 +131,48 @@ STUDY_URL = "https://lionheartadvertising.com/blog/2026-nj-south-florida-local-s
 
 
 def vertical_study_bullet(domain: str) -> str:
-    """Return a 100% verified verticalized finding from the live 50-site NJ/FL pilot crawl."""
+    """Return a 100% verified verticalized finding from the live 100-site NJ/FL study."""
     d = domain.lower()
     if d in {"achrnews.com", "contractingbusiness.com", "workiz.com"}:
         return (
-            "In our Dec 16 live crawl of 50 NJ and South Florida service sites (10 HVAC shops): "
-            "90.0% run WordPress averaging 345 KB of raw HTML, 80.0% lack FAQPage AEO schema and /llms.txt, "
-            "and 80.0% fail a 10% Text-to-HTML floor."
+            "In our Dec 17 live crawl of 100 real NJ and South Florida service sites (20 HVAC shops): "
+            "75.0% run WordPress averaging 250 KB of raw HTML, 85.0% lack FAQPage AEO schema, "
+            "65.0% lack /llms.txt, and 85.0% fail a 10% Text-to-HTML floor."
         )
     if d in {"roofingcontractor.com", "contractormag.com"}:
         return (
-            "In our Dec 16 live crawl of 50 NJ and South Florida service sites (9 reachable roofers): "
-            "88.9% fail a 10% Text-to-HTML floor (213 KB avg HTML), 55.6% lack FAQPage AEO schema, "
-            "and 0.0% surface a Spanish homepage indicator."
+            "In our Dec 17 live crawl of 100 real NJ and South Florida service sites (19 reachable roofers): "
+            "78.9% fail a 10% Text-to-HTML floor (186 KB avg HTML), 68.4% lack FAQPage AEO schema, "
+            "and only 5.3% surface a Spanish homepage indicator."
         )
     if d in {"pmmag.com", "housecallpro.com"}:
         return (
-            "In our Dec 16 live crawl of 50 NJ and South Florida service sites (8 reachable plumbers): "
-            "62.5% lack FAQPage AEO schema and fail a 10% Text-to-HTML floor, 37.5% omit LocalBusiness JSON-LD, "
+            "In our Dec 17 live crawl of 100 real NJ and South Florida service sites (17 reachable plumbers): "
+            "76.5% fail a 10% Text-to-HTML floor, 70.6% lack FAQPage AEO schema, 35.3% omit LocalBusiness JSON-LD, "
             "and 0.0% surface a Spanish homepage indicator."
         )
     if d in {"dentistryiq.com"}:
         return (
-            "In our Dec 16 live crawl of 50 NJ and South Florida service sites (7 reachable dental/implant practices): "
-            "85.7% lack FAQPage AEO schema and /llms.txt, 85.7% fail a 10% Text-to-HTML floor, "
-            "and 0.0% signal Spanish on their homepage."
+            "In our Dec 17 live crawl of 100 real NJ and South Florida service sites (15 reachable dental/implant practices): "
+            "80.0% lack FAQPage AEO schema, 80.0% fail a 10% Text-to-HTML floor (222 KB avg HTML), "
+            "53.3% lack /llms.txt, and only 6.7% signal Spanish."
         )
     if d in {"attorneyatwork.com"}:
         return (
-            "In our Dec 16 live crawl of 50 NJ and South Florida service sites (9 reachable PI/family law firms): "
-            "88.9% lack FAQPage AEO schema, 55.6% omit LocalBusiness/LegalService JSON-LD, "
-            "88.9% run WordPress, and 0.0% signal Spanish on their homepage."
+            "In our Dec 17 live crawl of 100 real NJ and South Florida service sites (15 reachable PI/family law firms): "
+            "93.3% lack FAQPage AEO schema, 86.7% fail a 10% Text-to-HTML floor, 93.3% run WordPress, "
+            "and 33.3% omit LocalBusiness/LegalService JSON-LD."
         )
     if d in {"roi-nj.com"}:
         return (
-            "In our Dec 16 live crawl of 25 real Monmouth and Middlesex County service websites (20 reachable): "
-            "85.0% lack FAQPage AEO schema, 80.0% fail a 10% Text-to-HTML floor, 40.0% omit LocalBusiness JSON-LD, "
-            "and 0.0% surface a Spanish homepage indicator."
+            "In our Dec 17 live crawl of 50 real Monmouth/Middlesex/Ocean NJ service websites (42 reachable): "
+            "83.3% lack FAQPage AEO schema, 81.0% fail a 10% Text-to-HTML floor (804 ms avg TTFB), "
+            "31.0% omit LocalBusiness JSON-LD, and only 2.4% surface a Spanish indicator."
         )
     return (
-        "In our Dec 16 live crawl of 50 real NJ and South Florida service websites (43 reachable): "
-        "79.1% fail a 10% Text-to-HTML floor, 74.4% lack FAQPage AEO schema, 34.9% omit LocalBusiness JSON-LD, "
-        "69.8% have no /llms.txt, and only 2.3% (1 of 43) signal Spanish."
+        "In our Dec 17 live crawl of 100 real NJ and South Florida service websites (86 reachable): "
+        "81.4% fail a 10% Text-to-HTML floor (avg 7.9%), 79.1% lack FAQPage AEO schema, 27.9% omit LocalBusiness JSON-LD, "
+        "806 ms avg TTFB, and only 5.8% (5 of 86) signal Spanish."
     )
 
 
@@ -205,7 +205,7 @@ def render_sequence(row: Dict[str, str]) -> Dict[str, str]:
             f"Hi {greeting},\n\n"
             f"Quick update since my last note with fresh primary numbers we just published:\n\n"
             f"- {study_stat}\n"
-            f"- Full anonymized 50-site NJ/FL audit tables: {STUDY_URL}\n"
+            f"- Full anonymized 100-site NJ/FL audit tables: {STUDY_URL}\n"
             f"- Dual-leak playbook + calculator: {asset_url}\n\n"
             f"Figured those fresh numbers might save you research time at {pub}.\n\n"
             f"Best,\n"
@@ -309,7 +309,7 @@ def render_sequence(row: Dict[str, str]) -> Dict[str, str]:
             f"Hi {greeting},\n\n"
             f"One quick add: we just published fresh primary crawl data that pairs cleanly with this update:\n\n"
             f"- {study_stat}\n"
-            f"- Full 50-site NJ/FL study: {STUDY_URL}\n"
+            f"- Full 100-site NJ/FL study: {STUDY_URL}\n"
             f"- Free ungated SEO vs. PPC ROI calculator: https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator\n\n"
             f"Happy to send a two-sentence updated blurb if that saves your editor time.\n\n"
             f"Best,\n"
@@ -342,7 +342,7 @@ def render_sequence(row: Dict[str, str]) -> Dict[str, str]:
             f"Hi {greeting},\n\n"
             f"Quick update with fresh primary data for {pub} readers so you can see the exact angle:\n\n"
             f"1. {study_stat}\n"
-            f"2. Full anonymized 50-site NJ/FL study tables: {STUDY_URL}\n"
+            f"2. Full anonymized 100-site NJ/FL study tables: {STUDY_URL}\n"
             f"3. Practical ring-two guardrails so urgent calls warm-transfer instead of hitting dead voicemail.\n\n"
             f"Happy to tailor the column directly to your upcoming editorial calendar.\n\n"
             f"Best,\n"
