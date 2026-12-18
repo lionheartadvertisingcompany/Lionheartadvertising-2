@@ -7,7 +7,7 @@ export const blogPostsPart12: BlogPost[] = [
     title: 'AEO & GEO for Local Service Businesses: Why Map Pack #1 No Longer Guarantees Calls (2026 Playbook)',
     metaTitle: 'AEO & GEO for Local Service Businesses: 2026 Call Playbook',
     metaDesc:
-      'Ranking #1 on Google Maps no longer guarantees booked jobs. Fix the double leak of AI search invisibility and missed calls with verified 2026 data and math.',
+      'Ranking #1 on Google Maps no longer guarantees booked jobs. Fix AI search invisibility and missed calls with verified 2026 data and ROI math.',
     category: 'AEO / GEO & AI Search',
     serviceSlug: 'aeo-geo-ai-search',
     serviceLabel: 'AEO, GEO & ChatGPT Citation Optimization',

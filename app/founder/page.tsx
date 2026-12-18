@@ -326,6 +326,13 @@ export default function FounderPage() {
                   <p>
                     Having worked from both coasts of his career in New Jersey (including Brookdale Community College in Holmdel and Monmouth County local business corridors) and South Florida (Boca Raton, Delray Beach, and West Palm Beach across Palm Beach County), Peter builds systems that business owners actually own. Clients keep 100% control of their domains, custom codebases, ad accounts, analytics properties, and customer databases with zero long-term lock-in contracts and transparent month-to-month accountability.
                   </p>
+                  <h3>Empirical Verification, Live Webmaster Telemetry, and Direct Accountability</h3>
+                  <p>
+                    Rather than relying on recycled agency slide decks or vanity traffic graphs, Peter runs Lion Heart Advertising on direct technical verification. Every client build and internal publication is audited against live Google Search Console coverage, Bing Webmaster Tools crawl diagnostics, IndexNow push verification, Core Web Vitals thresholds, and real inbound call recordings before a campaign is considered complete.
+                  </p>
+                  <p>
+                    That same research mindset drives our regional benchmark audits across Monmouth County, NJ and Palm Beach County, FL. By measuring real local competitor sites on mobile speed, structured entity data, answer-engine readiness, and live phone response times, Peter shows business owners exactly where revenue leaks occur and the exact technical sequence required to capture booked jobs without bloated monthly retainers.
+                  </p>
                 </article>
               </div>
             </div>

@@ -7,7 +7,7 @@ export const blogPostsPart11: BlogPost[] = [
     title: 'Moving Company & Junk Removal SEO: Outrank Brokers & National Franchises',
     metaTitle: 'Moving & Junk Removal SEO: Outrank Brokers & Chains',
     metaDesc:
-      'Beat moving brokers and national junk chains with 25-mile municipal SEO pages, verified USDOT/FMCSA trust signals, and geo-EXIF truck imagery across FL and NJ.',
+      'Beat moving brokers and national junk chains with 25-mile municipal SEO pages, verified USDOT/FMCSA signals, and geo-EXIF truck photos in FL and NJ.',
     category: 'Moving & Junk Removal',
     serviceSlug: 'web-development',
     serviceLabel: 'High-Speed Next.js Web Engineering',
@@ -295,7 +295,7 @@ export const blogPostsPart11: BlogPost[] = [
     title: 'Independent Funeral Home & Cremation SEO With Calm 24/7 First-Call Intake',
     metaTitle: 'Funeral Home & Cremation SEO With Calm 24/7 First-Call',
     metaDesc:
-      'Help independent family funeral homes outrank corporate chains with transparent cremation guides, dignified Google Maps accuracy, and calm 24/7 first-call support.',
+      'Help independent funeral homes outrank corporate chains with clear cremation guides, accurate Google Maps profiles, and calm 24/7 first-call support.',
     category: 'Funeral & Memorial Care',
     serviceSlug: 'digital-marketing',
     serviceLabel: 'Local SEO, AEO & Paid Search',

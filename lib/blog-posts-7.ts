@@ -7,7 +7,7 @@ export const blogPostsPart7: BlogPost[] = [
     title: 'Electrician SEO for 200A Panel Upgrades, Standby Generators & EV Chargers',
     metaTitle: 'Electrician SEO: 200A Panels, Generators & EV Chargers',
     metaDesc:
-      'Shift your electrical schedule from low-ticket outlet fixes to $3K-$18K 200A panel upgrades, standby generators, and Level-2 EV charger installs with targeted SEO.',
+      'Shift your electrical schedule from small outlet repairs to $3K-$18K 200A panel upgrades, standby generators, and EV chargers with targeted SEO.',
     category: 'Electrical & Home Trades',
     serviceSlug: 'digital-marketing',
     serviceLabel: 'Local SEO, AEO & Paid Search',
@@ -199,7 +199,7 @@ export const blogPostsPart7: BlogPost[] = [
     title: 'Luxury Remodeling & Pool Builder SEO: Win $50K+ Coastal Projects Consistently',
     metaTitle: 'Luxury Remodeling & Pool Builder SEO: Win $50K+ Builds',
     metaDesc:
-      'Attract $50K-$250K kitchen, impact-window, and custom pool projects across Rumson, Boca Raton, and Delray Beach with fast galleries, geo-EXIF proof, and SMS AI.',
+      'Attract $50K-$250K kitchen, impact-window, and pool builds across Rumson, Boca Raton, and Delray Beach with fast galleries, geo-EXIF proof, and SMS AI.',
     category: 'Remodeling & Design-Build',
     serviceSlug: 'web-development',
     serviceLabel: 'High-Speed Next.js Web Engineering',
@@ -295,7 +295,7 @@ export const blogPostsPart7: BlogPost[] = [
     title: 'Pest Control Route-Density SEO & 24/7 Wildlife Dispatch Playbook',
     metaTitle: 'Pest Control Route-Density SEO & 24/7 Wildlife AI',
     metaDesc:
-      'Stack recurring quarterly pest routes inside high-margin ZIP codes and capture urgent wildlife calls 24/7 with hyper-local SEO and instant AI voice booking.',
+      'Stack recurring quarterly pest routes inside high-margin ZIP codes and book urgent wildlife calls 24/7 with hyper-local SEO and AI voice pickup.',
     category: 'Pest & Home Trades',
     serviceSlug: 'digital-marketing',
     serviceLabel: 'Local SEO, AEO & Paid Search',

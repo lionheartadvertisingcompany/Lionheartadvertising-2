@@ -36,7 +36,7 @@ export const servicesData: Record<string, ServiceData> = {
     heroImageKey: 'hero-digital-marketing',
     metaTitle: 'Local Marketing & Advertising Agency NJ FL | Lion Heart',
     metaDesc:
-      'Full-service local marketing and advertising agency for Atlantic Highlands NJ & Delray Beach FL. Local SEO, Google Maps, Bing Ads & 24/7 AI Voice from $499/mo.',
+      'Local marketing & advertising agency for Atlantic Highlands NJ & Delray Beach FL. Local SEO, Google Maps, Bing Ads & 24/7 AI Voice from $499/mo.',
     tagline: 'LOCAL MARKETING & ADVERTISING // SEO • SEM • MAP PACK',
     h1: 'Local Digital Marketing & Advertising',
     lead: 'One accountable local marketing and advertising company delivering predictable inbound calls and lower Cost Per Acquisition across Google Search, Google Maps, Bing Ads, and AI discovery: without 12-month agency lock-in.',
@@ -217,7 +217,7 @@ export const servicesData: Record<string, ServiceData> = {
     heroImageKey: 'hero-branding-design',
     metaTitle: 'Creative Design Agency & Brand Identity NJ | Lion Heart',
     metaDesc:
-      'Hire a creative design agency for a new brand identity in Monmouth County NJ & Delray Beach FL. Custom logos, style guides, packaging & rebrands since 2009.',
+      'Creative design agency for brand identity in Monmouth County NJ & Delray Beach FL. Custom logos, style guides, packaging & rebrands since 2009.',
     tagline: 'CREATIVE DESIGN AGENCY // NEW BRAND IDENTITY & SYSTEMS',
     h1: 'Creative Design Agency & Brand Identity',
     lead: 'Hire a senior creative design agency to craft a new brand identity, custom logo system, executive brand rulebook, and sharp messaging that makes buyers choose you before comparing quotes.',

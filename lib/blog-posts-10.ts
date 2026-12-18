@@ -201,7 +201,7 @@ export const blogPostsPart10: BlogPost[] = [
     title: 'Luxury Real Estate SEO & Custom Brokerage CRMs: Beyond Generic IDX Templates',
     metaTitle: 'Luxury Real Estate SEO & Custom Brokerage CRM Platforms',
     metaDesc:
-      'Outrank generic IDX templates in South Florida and coastal NJ with editorial neighborhood SEO hubs, instant showing sync, and owned Next.js + Supabase CRMs.',
+      'Outrank IDX templates in South FL and coastal NJ with neighborhood SEO hubs, instant showing sync, and owned Next.js + Supabase CRMs.',
     category: 'Real Estate & Custom Software',
     serviceSlug: 'custom-app-development',
     serviceLabel: 'Custom Next.js Web Apps, CRMs & Portals',
@@ -297,7 +297,7 @@ export const blogPostsPart10: BlogPost[] = [
     title: 'How Bilingual Local SEO & GBP Funnels Pack Local Shops, Salons & Venues',
     metaTitle: 'Bilingual Local SEO & GBP Funnels for Local Shops & Venues',
     metaDesc:
-      'Turn mobile "near me" searches into daily calls and GPS walk-ins using bilingual English/Spanish UX, transparent pricing menus, and direct Google Profile funnels.',
+      'Turn mobile near-me searches into calls and walk-ins using bilingual English/Spanish UX, clear pricing menus, and direct Google Profile funnels.',
     category: 'Local Retail, Shops & Venues',
     serviceSlug: 'bilingual-hispanic-marketing',
     serviceLabel: 'Bilingual English & Spanish Local Marketing',

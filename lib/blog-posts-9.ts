@@ -104,7 +104,7 @@ export const blogPostsPart9: BlogPost[] = [
     title: 'How AI Appointment Confirmations & Waitlist Backfill Cut Clinic No-Shows',
     metaTitle: 'AI Appointment Confirmations: Cut Dental & Clinic No-Shows',
     metaDesc:
-      'Stop losing $250-$900 per empty chair hour. Use 24-hour and 2-hour bilingual SMS/voice confirmations plus instant waitlist backfill for dental and medical clinics.',
+      'Stop losing $250-$900 per empty chair hour. Use 24-hour and 2-hour bilingual SMS/voice reminders plus waitlist backfill for dental and medical clinics.',
     category: 'Clinic Operations & AI',
     serviceSlug: 'ai-appointment-confirmation-no-show',
     serviceLabel: 'AI Appointment Confirmation & No-Show Reduction',
@@ -201,7 +201,7 @@ export const blogPostsPart9: BlogPost[] = [
     title: 'Med-Spa SEO & 90-Day Automated Rebooking Concierge for Botox & Lasers',
     metaTitle: 'Med-Spa SEO & 90-Day Automated Rebooking for Botox/Lasers',
     metaDesc:
-      'Turn Instagram DMs into booked aesthetic consults in 30 seconds and automate 90-day Botox, filler, and laser rebooking loops across Boca Raton, Delray & NJ.',
+      'Turn Instagram DMs into booked aesthetic consults in 30 seconds and automate 90-day Botox, filler, and laser rebooking across Boca, Delray & NJ.',
     category: 'Med-Spa & Aesthetics',
     serviceSlug: 'ai-omnichannel-inbox',
     serviceLabel: '24/7 AI Omnichannel Inbox',
@@ -298,7 +298,7 @@ export const blogPostsPart9: BlogPost[] = [
     title: 'Medical, Chiropractic & Physical Therapy Local SEO Without Phone Trees',
     metaTitle: 'Medical, Chiro & PT Local SEO Without Phone Trees',
     metaDesc:
-      'Replace frustrating clinic phone trees with warm instant intake routing and condition-specific local SEO pages that attract NJ and FL patients searching in pain.',
+      'Replace clinic phone trees with warm instant intake routing and condition-specific local SEO pages that attract NJ and FL patients searching in pain.',
     category: 'Medical & Wellness',
     serviceSlug: 'ai-voice-receptionist',
     serviceLabel: '24/7 Bilingual AI Voice Receptionist',

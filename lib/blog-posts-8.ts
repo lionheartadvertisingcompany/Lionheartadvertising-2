@@ -7,7 +7,7 @@ export const blogPostsPart8: BlogPost[] = [
     title: 'Garage Door Repair SEO & Google Guaranteed LSA Spam Defense Guide',
     metaTitle: 'Garage Door SEO & Google Guaranteed LSA Spam Defense',
     metaDesc:
-      'Protect your garage door Google Guaranteed LSA budget from junk leads, pass strict verification, and capture broken-spring calls on ring two across NJ and FL.',
+      'Protect your garage door Google Guaranteed LSA budget from junk leads, pass verification, and answer broken-spring calls on ring two in NJ and FL.',
     category: 'Garage Doors & Home Trades',
     serviceSlug: 'google-lsa-management',
     serviceLabel: 'Google Local Services Ads (LSA) & Guaranteed Management',
@@ -198,7 +198,7 @@ export const blogPostsPart8: BlogPost[] = [
     title: 'Fencing, Pool Screen Enclosure & Gutter SEO With Automated HOA Follow-Up AI',
     metaTitle: 'Fencing, Pool Enclosure & Gutter SEO + HOA Follow-Up AI',
     metaDesc:
-      'Capture high-margin aluminum fence, hurricane screen enclosure, and 6-inch aluminum gutter installs while automating polite 45-day HOA and permit follow-ups.',
+      'Win aluminum fence, hurricane screen enclosure, and 6-inch gutter installs while automating polite 45-day HOA and permit follow-ups.',
     category: 'Exterior & Home Trades',
     serviceSlug: 'email-sms-retention',
     serviceLabel: 'Email, SMS & CRM Reactivation',
@@ -295,7 +295,7 @@ export const blogPostsPart8: BlogPost[] = [
     title: 'Luxury Appliance Repair & 24/7 Locksmith SEO: From Sub-Zero to Ring-Two',
     metaTitle: 'Luxury Appliance Repair & Locksmith SEO: Ring-Two AI',
     metaDesc:
-      'Capture high-ticket Sub-Zero, Viking, Miele, and emergency locksmith calls on ring two while passing strict Google verification rules in NJ and South Florida.',
+      'Book high-ticket Sub-Zero, Viking, Miele, and emergency locksmith calls on ring two while passing strict Google verification rules in NJ and FL.',
     category: 'Appliance & Locksmith Trades',
     serviceSlug: 'ai-voice-receptionist',
     serviceLabel: '24/7 Bilingual AI Voice Receptionist',
@@ -392,7 +392,7 @@ export const blogPostsPart8: BlogPost[] = [
     title: 'Why Missed Calls Quietly Destroy Google Local Services Ads (LSA) Rankings',
     metaTitle: 'Why Missed Calls Destroy Google LSA Contractor Rankings',
     metaDesc:
-      'Google Local Services Ads demotes contractors who let calls hit voicemail. Audit your LSA answer score and keep the #1 Guaranteed slot with ring-two AI pickup.',
+      'Google Local Services Ads demotes contractors who miss calls. Audit your LSA answer score and keep the #1 Guaranteed slot with ring-two AI pickup.',
     category: 'Google LSA & AI Voice',
     serviceSlug: 'google-lsa-management',
     serviceLabel: 'Google Local Services Ads (LSA) & Guaranteed Management',
