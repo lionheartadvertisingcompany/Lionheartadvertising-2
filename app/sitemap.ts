@@ -16,7 +16,7 @@ import {
 
 const baseUrl = 'https://lionheartadvertising.com'
 // Stable content release timestamp so Google Search Console & Bing Webmaster trust <lastmod>
-const SITE_LAST_MOD = new Date('2026-12-17T16:58:00Z')
+const SITE_LAST_MOD = new Date('2026-12-18T18:30:00Z')
 
 function imgUrls(...keys: (ImageManifestKey | undefined)[]): string[] {
   const seen = new Set<string>()
@@ -47,6 +47,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/services/aeo-geo-ai-search`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.95, images: imgUrls('hero-aeo-geo', 'visual-aeo-geo-chatgpt-citations') },
     { url: `${baseUrl}/demos/ai-voice`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.92, images: imgUrls('hero-ai-voice-demos', 'visual-ai-voice-dispatch-24-7') },
     { url: `${baseUrl}/tools/seo-vs-ppc-roi-calculator`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.9, images: imgUrls('hero-seo-vs-ppc-calculator', 'visual-nextjs-speed-architecture') },
+    { url: `${baseUrl}/tools/llms-txt-schema-checker`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.92, images: imgUrls('hero-aeo-geo', 'visual-aeo-geo-chatgpt-citations') },
+    { url: `${baseUrl}/reports/2027-nj-fl-local-ai-seo-benchmark`, lastModified: lastMod, changeFrequency: 'monthly', priority: 0.92, images: imgUrls('hero-aeo-geo', 'visual-aeo-geo-chatgpt-citations') },
+    { url: `${baseUrl}/editorial-standards`, lastModified: lastMod, changeFrequency: 'monthly', priority: 0.86, images: imgUrls('hero-trust') },
     { url: `${baseUrl}/compare`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.92, images: imgUrls('hero-compare', 'visual-aeo-geo-chatgpt-citations') },
     { url: `${baseUrl}/blog`, lastModified: lastMod, changeFrequency: 'weekly', priority: 0.9, images: imgUrls('hero-blog') },
     { url: `${baseUrl}/about`, lastModified: lastMod, changeFrequency: 'monthly', priority: 0.88, images: imgUrls('hero-agency') },

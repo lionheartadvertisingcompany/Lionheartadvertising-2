@@ -136,6 +136,8 @@ const structuredData = {
         'AI-first SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Next.js web design, and 24/7 bilingual AI Voice lead capture agency serving Monmouth County NJ, South Florida, and nationwide clients since 2009.',
       url: siteUrl,
       foundingDate: '2009-07-18',
+      publishingPrinciples: `${siteUrl}/editorial-standards`,
+      correctionsPolicy: `${siteUrl}/editorial-standards#corrections`,
       logo: `${siteUrl}/assets/logo-main.png`,
       image: {
         '@type': 'ImageObject',

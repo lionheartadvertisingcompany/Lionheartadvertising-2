@@ -475,22 +475,22 @@ export default function AboutPage() {
           heading="Inspect Our Leadership, Services & Proof"
           links={[
             {
+              href: '/editorial-standards',
+              tag: 'Publishing Standards',
+              title: 'Editorial Standards & Live Proof Ledger',
+              description: 'Inspect our Core Web Vitals verification, human-voice review rules, and 24-hour corrections policy.',
+            },
+            {
+              href: '/reports/2027-nj-fl-local-ai-seo-benchmark',
+              tag: '2027 Field Study',
+              title: 'NJ & FL Local AI & Technical SEO Benchmark',
+              description: 'Original live crawl telemetry across 63 Monmouth County NJ and Palm Beach FL service sites.',
+            },
+            {
               href: '/founder',
               tag: 'Founder Profile',
               title: 'Peter DiMaira: Founder & Chief Growth Architect',
               description: 'Review 20,000+ hours of verified SEO, agency scaling, and AI automation milestones.',
-            },
-            {
-              href: '/showcase',
-              tag: 'Verified Proof',
-              title: 'Client Case Studies & Turnarounds',
-              description: 'Inspect +300% organic rank increases and $50+ paid CPA drops across FL and NJ.',
-            },
-            {
-              href: '/services',
-              tag: '20 Services',
-              title: 'Full AI, SEO, AEO & Automation Portfolio',
-              description: 'Compare our $499/mo AI Voice plan, $995/mo Growth Engine, and custom systems.',
             },
           ]}
         />

@@ -465,22 +465,22 @@ export default function FounderPage() {
           heading="See the Systems Peter & Lion Heart Build"
           links={[
             {
-              href: '/about',
-              tag: 'About Us',
-              title: 'About Lion Heart Advertising',
-              description: 'Compare our end-to-end revenue systems against legacy retainers and view all regional hubs.',
+              href: '/reports/2027-nj-fl-local-ai-seo-benchmark',
+              tag: 'Primary Research',
+              title: '2027 NJ & FL Local AI & SEO Benchmark',
+              description: 'Original live crawl study led by Peter DiMaira auditing 63 active NJ and South FL local service websites.',
             },
             {
-              href: '/services/aeo-geo-ai-search',
-              tag: 'AEO & GEO',
-              title: 'Answer Engine & AI Search Optimization',
-              description: 'How we engineer entity graphs, Speakable markup, and llms.txt to win ChatGPT & AI Overviews.',
+              href: '/editorial-standards',
+              tag: 'Verification Policy',
+              title: 'Editorial Standards & Live Proof Ledger',
+              description: 'See our publishingPrinciples, Core Web Vitals proof, human-voice checks, and 24-hour corrections policy.',
             },
             {
-              href: '/blog',
-              tag: '23 Field Guides',
-              title: 'Read Peter’s DIY SEO & AI Guides',
-              description: 'Technical playbooks covering Map Pack, AEO, Core Web Vitals, and 24/7 AI Voice.',
+              href: '/tools/llms-txt-schema-checker',
+              tag: 'Free Public Tool',
+              title: 'llms.txt & Schema Citation Readiness Checker',
+              description: 'Inspect any domain for llms.txt, 7 AI bot rules, and connected JSON-LD E-E-A-T entities free.',
             },
           ]}
         />
