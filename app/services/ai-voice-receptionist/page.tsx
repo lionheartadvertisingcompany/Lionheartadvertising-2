@@ -9,9 +9,12 @@ import { MissedCallCalculator } from '@/components/missed-call-calculator'
 import { AiVoiceSimulator } from '@/components/ai-voice-simulator'
 import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
+import { YouTubeFacade } from '@/components/youtube-facade'
+import { buildVideoObjectSchema, getYouTubeVideoForRoute } from '@/lib/youtube-videos'
 
 const pageUrl = `${SITE_URL}/services/ai-voice-receptionist`
 const hero = getHeroImage('hero-ai-voice')
+const pageVideo = getYouTubeVideoForRoute('/services/ai-voice-receptionist')
 
 export const metadata: Metadata = buildPageMetadata({
   path: '/services/ai-voice-receptionist',
@@ -67,6 +70,7 @@ export default function AiVoiceReceptionistPage() {
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@id': `${pageUrl}#service` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        ...(pageVideo ? { video: { '@id': `${pageUrl}#video` } } : {}),
         speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose blockquote']),
       },
       {
@@ -85,6 +89,7 @@ export default function AiVoiceReceptionistPage() {
         },
       },
       buildImageObjectSchema('hero-ai-voice', pageUrl),
+      ...(pageVideo ? [buildVideoObjectSchema(pageVideo, pageUrl)] : []),
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -185,6 +190,8 @@ export default function AiVoiceReceptionistPage() {
                 <a href="tel:7327574841">(732) 757-4841</a>.
               </p>
             </article>
+
+            {pageVideo && <YouTubeFacade video={pageVideo} headingLevel="h2" />}
 
             <div className="mt-14 border-t border-[#071a2f]/10 pt-12">
               <p className="lh-eyebrow">FREQUENTLY ASKED QUESTIONS // AI VOICE &amp; SMS</p>

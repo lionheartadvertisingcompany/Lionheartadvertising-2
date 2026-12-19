@@ -15,6 +15,8 @@ import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { GeoPicture } from '@/components/geo-picture'
 import { InlineAuditCapture } from '@/components/inline-audit-capture'
+import { YouTubeFacade } from '@/components/youtube-facade'
+import { buildVideoObjectSchema, getYouTubeVideoForRoute } from '@/lib/youtube-videos'
 import { ServiceCalculator } from './calculator'
 
 interface PageProps {
@@ -50,6 +52,7 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
   const pageUrl = `${SITE_URL}/services/${slug}`
   const hero = getHeroImage(service.heroImageKey)
   const svcLinks = getServiceInterlinks(slug)
+  const pageVideo = getYouTubeVideoForRoute(`/services/${slug}`)
   const relatedBlogs = service.relatedBlogSlugs
     .map((s) => blogPostsBySlug[s])
     .filter(Boolean)
@@ -81,6 +84,7 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@id': `${pageUrl}#service` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        ...(pageVideo ? { video: { '@id': `${pageUrl}#video` } } : {}),
         speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose p:first-of-type']),
       },
       {
@@ -106,6 +110,7 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
       },
       buildImageObjectSchema(service.heroImageKey, pageUrl, '#primaryimage'),
       buildImageObjectSchema(svcLinks.midVisualKey, pageUrl, '#editorial-visual-1'),
+      ...(pageVideo ? [buildVideoObjectSchema(pageVideo, pageUrl)] : []),
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -242,6 +247,8 @@ export default async function ServiceDetailsPage({ params }: PageProps) {
                 <Link href="/contact">{service.h1} ROI roadmap</Link>.
               </blockquote>
             </article>
+
+            {pageVideo && <YouTubeFacade video={pageVideo} headingLevel="h2" />}
           </div>
         </section>
 

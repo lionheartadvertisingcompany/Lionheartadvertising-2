@@ -7,9 +7,12 @@ import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
+import { YouTubeFacade } from '@/components/youtube-facade'
+import { buildVideoObjectSchema, getYouTubeVideoForRoute } from '@/lib/youtube-videos'
 
 const hero = getHeroImage('hero-agency')
 const pageUrl = `${SITE_URL}/about`
+const aboutVideo = getYouTubeVideoForRoute('/about')
 
 const comparisonRows = [
   {
@@ -149,10 +152,12 @@ export default function AboutPage() {
         mainEntity: { '@id': `${SITE_URL}/#agency` },
         about: { '@id': FOUNDER_ENTITY_ID },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        ...(aboutVideo ? { video: { '@id': `${pageUrl}#video` } } : {}),
         speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose p:first-of-type']),
       },
       ...(founderSchema ? [founderSchema] : []),
       buildImageObjectSchema('hero-agency', pageUrl),
+      ...(aboutVideo ? [buildVideoObjectSchema(aboutVideo, pageUrl)] : []),
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -293,6 +298,12 @@ export default function AboutPage() {
             </div>
 
             {/* Founder Spotlight Band Linking Directly to /founder */}
+            {aboutVideo && (
+              <div className="mt-10 max-w-4xl">
+                <YouTubeFacade video={aboutVideo} headingLevel="h3" className="my-0" />
+              </div>
+            )}
+
             <div className="mt-12 grid items-center gap-8 rounded-xl border border-[#071a2f]/15 bg-[#faf8f4] p-6 sm:p-8 lg:grid-cols-12">
               <div className="lg:col-span-8">
                 <div className="flex flex-col gap-5 sm:flex-row sm:items-start">

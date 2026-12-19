@@ -7,9 +7,12 @@ import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
+import { YouTubeFacade } from '@/components/youtube-facade'
+import { buildVideoObjectSchema, getYouTubeVideoForRoute } from '@/lib/youtube-videos'
 
 const pageUrl = `${SITE_URL}/services/aeo-geo-ai-search`
 const hero = getHeroImage('hero-aeo-geo')
+const pageVideo = getYouTubeVideoForRoute('/services/aeo-geo-ai-search')
 
 export const metadata: Metadata = buildPageMetadata({
   path: '/services/aeo-geo-ai-search',
@@ -60,6 +63,7 @@ export default function AeoGeoAiSearchPage() {
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@id': `${pageUrl}#service` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        ...(pageVideo ? { video: { '@id': `${pageUrl}#video` } } : {}),
         speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose blockquote']),
       },
       {
@@ -78,6 +82,7 @@ export default function AeoGeoAiSearchPage() {
         },
       },
       buildImageObjectSchema('hero-aeo-geo', pageUrl),
+      ...(pageVideo ? [buildVideoObjectSchema(pageVideo, pageUrl)] : []),
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -183,6 +188,8 @@ export default function AeoGeoAiSearchPage() {
                 <a href="tel:7327574841">(732) 757-4841</a>.
               </p>
             </article>
+
+            {pageVideo && <YouTubeFacade video={pageVideo} headingLevel="h2" />}
 
             <div className="mt-14 border-t border-[#071a2f]/10 pt-12">
               <p className="lh-eyebrow">FREQUENTLY ASKED QUESTIONS // AEO, GEO &amp; AI CITATIONS</p>

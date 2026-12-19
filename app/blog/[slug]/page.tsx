@@ -16,6 +16,8 @@ import { SiteFooter } from '@/components/site-footer'
 import { GeoPicture } from '@/components/geo-picture'
 import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { PinterestVisualCard } from '@/components/pinterest-visual-card'
+import { YouTubeFacade } from '@/components/youtube-facade'
+import { buildVideoObjectSchema, getYouTubeVideoForRoute } from '@/lib/youtube-videos'
 
 interface PageProps {
   params: Promise<{ slug: string }>
@@ -53,6 +55,7 @@ export default async function BlogPostPage({ params }: PageProps) {
   const diyMeta = getBlogDiyMeta(post.slug)
   const track = getDiyTrack(diyMeta.trackId)
   const blogEnh = getBlogEnhancement(post.slug, post.serviceSlug)
+  const pageVideo = getYouTubeVideoForRoute(`/blog/${post.slug}`)
 
   const relatedPosts = post.relatedBlogSlugs
     .map((s) => blogPostsBySlug[s])
@@ -113,6 +116,7 @@ export default async function BlogPostPage({ params }: PageProps) {
         dateModified: post.datePublished > '2026-12-13' ? post.datePublished : '2026-12-13',
         inLanguage: 'en-US',
         image: { '@id': `${pageUrl}#primaryimage` },
+        ...(pageVideo ? { video: { '@id': `${pageUrl}#video` } } : {}),
         author: buildArticleAuthorSchema(),
         publisher: { '@id': `${SITE_URL}/#agency` },
         ...(post.citations && post.citations.length > 0 ? { citation: post.citations } : {}),
@@ -125,6 +129,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       },
       buildImageObjectSchema(post.imageKey, pageUrl, '#primaryimage'),
       buildImageObjectSchema(blogEnh.midVisualKey, pageUrl, '#editorial-visual-1'),
+      ...(pageVideo ? [buildVideoObjectSchema(pageVideo, pageUrl)] : []),
       ...pinImageSchema,
       {
         '@type': 'BreadcrumbList',
@@ -312,6 +317,9 @@ export default async function BlogPostPage({ params }: PageProps) {
                 </div>
               ))}
             </article>
+
+            {/* Core Web Vitals-Safe Lazy YouTube Video Walkthrough + VideoObject JSON-LD */}
+            {pageVideo && <YouTubeFacade video={pageVideo} headingLevel="h2" />}
 
             {/* Shareable 2:3 Pinterest Visual Explainer Card */}
             {post.pinterestPinPath && (

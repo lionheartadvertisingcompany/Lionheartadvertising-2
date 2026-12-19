@@ -7,9 +7,12 @@ import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { AiVoiceDemoPlayer } from '@/components/ai-voice-demo-player'
 import { InterlinkMesh } from '@/components/interlink-mesh'
+import { YouTubeFacade } from '@/components/youtube-facade'
+import { buildVideoObjectSchema, getYouTubeVideoForRoute } from '@/lib/youtube-videos'
 
 const hero = getHeroImage('hero-ai-voice-demos')
 const pageUrl = `${SITE_URL}/demos/ai-voice`
+const pageVideo = getYouTubeVideoForRoute('/demos/ai-voice')
 
 export const metadata: Metadata = buildPageMetadata({
   path: '/demos/ai-voice',
@@ -56,9 +59,11 @@ export default function AiVoiceDemosPage() {
           'Interactive live audio and real-time CRM transcript demonstrations of Lion Heart Advertising 24/7 English and Spanish AI Voice receptionists across six high-ticket service verticals.',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        ...(pageVideo ? { video: { '@id': `${pageUrl}#video` } } : {}),
         speakable: buildSpeakableSchema(['h1', '.lh-prose p:first-of-type', '.lh-prose blockquote']),
       },
       buildImageObjectSchema('hero-ai-voice-demos', pageUrl),
+      ...(pageVideo ? [buildVideoObjectSchema(pageVideo, pageUrl)] : []),
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -149,6 +154,8 @@ export default function AiVoiceDemosPage() {
                 <Link href="/locations">New Jersey or South Florida</Link> so you can test-call it directly from your cell phone before spending a dime.
               </p>
             </article>
+
+            {pageVideo && <YouTubeFacade video={pageVideo} headingLevel="h2" />}
 
             <div className="mt-14 border-t border-[#071a2f]/10 pt-12">
               <p className="lh-eyebrow">VOICE DEMO FAQ // STRAIGHT ANSWERS</p>
