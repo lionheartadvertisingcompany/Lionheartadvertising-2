@@ -1,4 +1,5 @@
 import { SITE_URL } from './seo'
+import { buildCredentialsJsonLd } from './credentials'
 
 /**
  * E-E-A-T Editorial & Founder Person Schema Configuration
@@ -106,7 +107,7 @@ export function buildArticleAuthorSchema() {
   }
 }
 
-export function buildFounderPersonSchema() {
+export function buildFounderPersonSchema(options?: { includeCredentials?: boolean }) {
   if (!FOUNDER_PROFILE_CONFIG.name) return null
   return {
     '@type': 'Person',
@@ -124,6 +125,7 @@ export function buildFounderPersonSchema() {
     },
     alumniOf: FOUNDER_PROFILE_CONFIG.alumniOf,
     knowsAbout: FOUNDER_PROFILE_CONFIG.knowsAbout,
+    ...(options?.includeCredentials ? { hasCredential: buildCredentialsJsonLd() } : {}),
     ...(FOUNDER_PROFILE_CONFIG.headshotJpgPath
       ? {
           image: {

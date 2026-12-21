@@ -7,6 +7,7 @@ import { SiteFooter } from '@/components/site-footer'
 import { PageHero } from '@/components/page-hero'
 import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { InterlinkMesh } from '@/components/interlink-mesh'
+import { VerifiedCredentialsGrid } from '@/components/verified-credentials-grid'
 
 const hero = getHeroImage('loc-west-palm-beach-palm-beach-fl')
 const pageUrl = `${SITE_URL}/founder`
@@ -146,7 +147,7 @@ export const metadata = buildPageMetadata({
 })
 
 export default function FounderPage() {
-  const founderSchema = buildFounderPersonSchema()
+  const founderSchema = buildFounderPersonSchema({ includeCredentials: true })
   const structuredData = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -157,7 +158,7 @@ export default function FounderPage() {
         name: 'Peter DiMaira | Founder of Lion Heart Advertising',
         description:
           'Official founder profile for Peter DiMaira, growth marketing executive, technical SEO specialist, and AI systems automation architect.',
-        dateModified: '2026-12-11',
+        dateModified: '2026-12-20',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         mainEntity: { '@id': FOUNDER_ENTITY_ID },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
@@ -333,6 +334,9 @@ export default function FounderPage() {
                   <p>
                     That same research mindset drives our regional benchmark audits across Monmouth County, NJ and Palm Beach County, FL. By measuring real local competitor sites on mobile speed, structured entity data, answer-engine readiness, and live phone response times, Peter shows business owners exactly where revenue leaks occur and the exact technical sequence required to capture booked jobs without bloated monthly retainers.
                   </p>
+                  <p>
+                    To back practical field work with independently audited platform credentials, Peter maintains eleven active third-party certifications: three Microsoft Advertising Credly-verified badges (Search, Display and Video, and Retail) plus eight Semrush Academy certifications spanning AI Search OS, AI Visibility Essentials, Technical SEO and AI Search Essentials, Local SEO Essentials, Off-Page SEO and AI Search Essentials, Content Marketing Essentials for SEO and AI Search, Keyword Research Essentials, and SEO Essentials with Semrush. Every credential links directly to its public Credly or Skilljar verification page below so prospective clients, journalists, and search quality raters can confirm active standing in one click.
+                  </p>
                 </article>
               </div>
             </div>
@@ -406,10 +410,13 @@ export default function FounderPage() {
               ))}
             </div>
 
+            {/* Verified Third-Party Certifications */}
+            <VerifiedCredentialsGrid />
+
             {/* Education & Credentials */}
             <div className="mt-14">
               <p className="lh-eyebrow">ACADEMIC &amp; TECHNICAL FOUNDATION</p>
-              <h2 className="lh-h2">Education &amp; Credentials</h2>
+              <h2 className="lh-h2">Academic Education</h2>
               <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
                 {educationCredentials.map((cred) => (
                   <div key={cred.degree} className="lh-card p-5">

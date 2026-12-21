@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { MICROSOFT_CREDENTIALS } from '@/lib/credentials'
 
 const engines = [
   'Google Maps',
@@ -14,6 +15,11 @@ const verifiedProofLinks = [
     label: '5.0 ★ Google Verified (7 Reviews)',
     href: 'https://www.google.com/maps?cid=16598263531711260387',
     external: true,
+  },
+  {
+    label: '11× Microsoft & Semrush Certified',
+    href: '/founder#verified-credentials',
+    external: false,
   },
   {
     label: '98–100 Mobile Core Web Vitals',
@@ -64,6 +70,28 @@ export function TrustBar() {
           <span className="mr-1 font-mono text-[0.7rem] font-bold uppercase tracking-widest text-[#7a631f]">
             VERIFIED PROOF:
           </span>
+          <div className="flex items-center gap-1.5 mr-1">
+            {MICROSOFT_CREDENTIALS.map((cred) => (
+              <a
+                key={cred.id}
+                href={cred.verifyUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                title={`Verify ${cred.title} on Credly`}
+                className="inline-flex size-11 items-center justify-center rounded-lg border border-[#071a2f]/15 bg-white p-1 transition hover:border-[#0504aa] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
+              >
+                <img
+                  src={cred.badgeImage}
+                  alt={cred.badgeAlt || cred.title}
+                  width={36}
+                  height={36}
+                  loading="lazy"
+                  decoding="async"
+                  className="size-9 object-contain"
+                />
+              </a>
+            ))}
+          </div>
           {verifiedProofLinks.map((item) =>
             item.external ? (
               <a
