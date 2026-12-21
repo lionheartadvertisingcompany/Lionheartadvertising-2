@@ -16,7 +16,7 @@ import {
 
 const baseUrl = 'https://lionheartadvertising.com'
 // Stable content release timestamp so Google Search Console & Bing Webmaster trust <lastmod>
-const SITE_LAST_MOD = new Date('2026-12-20T19:55:00Z')
+const SITE_LAST_MOD = new Date('2026-12-21T09:15:00Z')
 
 function imgUrls(...keys: (ImageManifestKey | undefined)[]): string[] {
   const seen = new Set<string>()

@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { MICROSOFT_CREDENTIALS } from '@/lib/credentials'
+import { MICROSOFT_CREDENTIALS, VERIFIED_CREDENTIALS } from '@/lib/credentials'
 
 const engines = [
   'Google Maps',
@@ -17,7 +17,7 @@ const verifiedProofLinks = [
     external: true,
   },
   {
-    label: '11× Microsoft & Semrush Certified',
+    label: `${VERIFIED_CREDENTIALS.length}× Microsoft & Semrush Certified`,
     href: '/founder#verified-credentials',
     external: false,
   },

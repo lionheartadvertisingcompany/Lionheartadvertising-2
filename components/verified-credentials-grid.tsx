@@ -1,6 +1,6 @@
 'use client'
 
-import { MICROSOFT_CREDENTIALS, SEMRUSH_CREDENTIALS } from '@/lib/credentials'
+import { MICROSOFT_CREDENTIALS, SEMRUSH_CREDENTIALS, VERIFIED_CREDENTIALS } from '@/lib/credentials'
 
 interface VerifiedCredentialsGridProps {
   id?: string
@@ -12,7 +12,7 @@ interface VerifiedCredentialsGridProps {
 
 export function VerifiedCredentialsGrid({
   id = 'verified-credentials',
-  eyebrow = 'PUBLICLY VERIFIABLE THIRD-PARTY CREDENTIALS · 11 ACTIVE CERTIFICATIONS',
+  eyebrow = `PUBLICLY VERIFIABLE THIRD-PARTY CREDENTIALS · ${VERIFIED_CREDENTIALS.length} ACTIVE CERTIFICATIONS`,
   heading = 'Verified Microsoft Advertising & Semrush Academy Certifications',
   subcopy = 'Every badge below is held directly by founder Peter DiMaira and links straight to its independent public verification record on Credly (Microsoft Advertising) or Skilljar (Semrush Academy).',
   compact = false,
@@ -85,12 +85,12 @@ export function VerifiedCredentialsGrid({
         </div>
       </div>
 
-      {/* Second Row: 8 Verified Semrush Academy Certifications */}
+      {/* Second Row: Verified Semrush Academy Certifications */}
       <div className="mt-9">
         <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#7a631f]">
-          SEMRUSH ACADEMY · 8 VERIFIED AI SEARCH, TECHNICAL &amp; LOCAL SEO CERTIFICATIONS
+          {`SEMRUSH ACADEMY · ${SEMRUSH_CREDENTIALS.length} VERIFIED AI SEARCH, TECHNICAL, ON-PAGE & LOCAL SEO CERTIFICATIONS`}
         </p>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {SEMRUSH_CREDENTIALS.map((cred) => (
             <article
               key={cred.id}

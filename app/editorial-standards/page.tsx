@@ -130,7 +130,7 @@ export default function EditorialStandardsPage() {
         description:
           'Official publishing principles, technical proof methodology, human-voice authorship policy, and corrections policy for Lion Heart Advertising.',
         datePublished: '2026-12-18',
-        dateModified: '2026-12-20',
+        dateModified: '2026-12-21',
         inLanguage: 'en-US',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@id': `${SITE_URL}/#agency` },
@@ -249,8 +249,8 @@ export default function EditorialStandardsPage() {
             <VerifiedCredentialsGrid
               id="certifications"
               compact
-              eyebrow="ACTIVE PUBLICLY VERIFIED CREDENTIALS · UPDATED DEC 20, 2026"
-              heading="11 Verified Microsoft Advertising & Semrush Academy Certifications"
+              eyebrow="ACTIVE PUBLICLY VERIFIED CREDENTIALS · UPDATED DEC 21, 2026"
+              heading="13 Verified Microsoft Advertising & Semrush Academy Certifications"
               subcopy="Per our certification integrity policy, every badge below is actively held by founder Peter DiMaira and links directly to its independent public verification URL on Credly or Skilljar."
             />
 
@@ -320,7 +320,7 @@ export default function EditorialStandardsPage() {
                   <strong>Visible Timestamps:</strong> Benchmark studies, technical guides, and sitemaps carry explicit publication and modification dates reflecting actual substantive updates.
                 </li>
                 <li>
-                  <strong>Strict Certification Integrity:</strong> Third-party certifications (such as Microsoft Advertising, Google Skillshop, or Semrush Academy credentials) are only displayed on our site after active completion and with a direct public verification link. All eleven active credentials held by founder Peter DiMaira (3 Microsoft Advertising Credly badges plus 8 Semrush Academy AI Search, Technical SEO, and Local SEO certificates) are published above and on our{' '}
+                  <strong>Strict Certification Integrity:</strong> Third-party certifications (such as Microsoft Advertising, Google Skillshop, or Semrush Academy credentials) are only displayed on our site after active completion and with a direct public verification link. All thirteen active credentials held by founder Peter DiMaira (3 Microsoft Advertising Credly badges plus 10 Semrush Academy AI Search, Technical, On-Page, and Local SEO certificates) are published above and on our{' '}
                   <Link href="/founder#verified-credentials">Founder Profile</Link> with direct links to each independent verification page.
                 </li>
               </ul>

@@ -158,7 +158,7 @@ export default function FounderPage() {
         name: 'Peter DiMaira | Founder of Lion Heart Advertising',
         description:
           'Official founder profile for Peter DiMaira, growth marketing executive, technical SEO specialist, and AI systems automation architect.',
-        dateModified: '2026-12-20',
+        dateModified: '2026-12-21',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         mainEntity: { '@id': FOUNDER_ENTITY_ID },
         primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
@@ -335,7 +335,7 @@ export default function FounderPage() {
                     That same research mindset drives our regional benchmark audits across Monmouth County, NJ and Palm Beach County, FL. By measuring real local competitor sites on mobile speed, structured entity data, answer-engine readiness, and live phone response times, Peter shows business owners exactly where revenue leaks occur and the exact technical sequence required to capture booked jobs without bloated monthly retainers.
                   </p>
                   <p>
-                    To back practical field work with independently audited platform credentials, Peter maintains eleven active third-party certifications: three Microsoft Advertising Credly-verified badges (Search, Display and Video, and Retail) plus eight Semrush Academy certifications spanning AI Search OS, AI Visibility Essentials, Technical SEO and AI Search Essentials, Local SEO Essentials, Off-Page SEO and AI Search Essentials, Content Marketing Essentials for SEO and AI Search, Keyword Research Essentials, and SEO Essentials with Semrush. Every credential links directly to its public Credly or Skilljar verification page below so prospective clients, journalists, and search quality raters can confirm active standing in one click.
+                    To back practical field work with independently audited platform credentials, Peter maintains thirteen active third-party certifications: three Microsoft Advertising Credly-verified badges (Search, Display and Video, and Retail) plus ten Semrush Academy certifications spanning AI Search OS, AI Visibility Essentials, AI Visibility Toolkit Crash Course, Technical SEO and AI Search Essentials, On-Page SEO and AI Search Essentials, Local SEO Essentials, Off-Page SEO and AI Search Essentials, Content Marketing Essentials for SEO and AI Search, Keyword Research Essentials, and SEO Essentials with Semrush. Every credential links directly to its public Credly or Skilljar verification page below so prospective clients, journalists, and search quality raters can confirm active standing in one click.
                   </p>
                 </article>
               </div>
