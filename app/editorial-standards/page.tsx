@@ -250,7 +250,7 @@ export default function EditorialStandardsPage() {
               id="certifications"
               compact
               eyebrow="ACTIVE PUBLICLY VERIFIED CREDENTIALS · UPDATED DEC 21, 2026"
-              heading="13 Verified Microsoft Advertising & Semrush Academy Certifications"
+              heading="14 Verified Microsoft Advertising & Semrush Academy Certifications"
               subcopy="Per our certification integrity policy, every badge below is actively held by founder Peter DiMaira and links directly to its independent public verification URL on Credly or Skilljar."
             />
 
@@ -320,7 +320,7 @@ export default function EditorialStandardsPage() {
                   <strong>Visible Timestamps:</strong> Benchmark studies, technical guides, and sitemaps carry explicit publication and modification dates reflecting actual substantive updates.
                 </li>
                 <li>
-                  <strong>Strict Certification Integrity:</strong> Third-party certifications (such as Microsoft Advertising, Google Skillshop, or Semrush Academy credentials) are only displayed on our site after active completion and with a direct public verification link. All thirteen active credentials held by founder Peter DiMaira (3 Microsoft Advertising Credly badges plus 10 Semrush Academy AI Search, Technical, On-Page, and Local SEO certificates) are published above and on our{' '}
+                  <strong>Strict Certification Integrity:</strong> Third-party certifications (such as Microsoft Advertising, Google Skillshop, or Semrush Academy credentials) are only displayed on our site after active completion and with a direct public verification link. All fourteen active credentials held by founder Peter DiMaira (Microsoft Advertising Certified Expert plus Search, Display and Video, and Retail Credly badges, alongside 10 Semrush Academy AI Search, Technical, On-Page, and Local SEO certificates) are published above and on our{' '}
                   <Link href="/founder#verified-credentials">Founder Profile</Link> with direct links to each independent verification page.
                 </li>
               </ul>

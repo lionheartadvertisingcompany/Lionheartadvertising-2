@@ -25,16 +25,20 @@ export function VerifiedCredentialsGrid({
         <p className="mt-2.5 text-base leading-relaxed text-[#33485c]">{subcopy}</p>
       </div>
 
-      {/* Featured Row: 3 Official Microsoft Advertising Credly Badges */}
+      {/* Featured Row: 4 Official Microsoft Advertising Credly Badges */}
       <div className="mt-7">
         <p className="font-mono text-xs font-bold uppercase tracking-widest text-[#7a631f]">
-          MICROSOFT ADVERTISING · CREDLY VERIFIED BADGES (SEARCH · DISPLAY &amp; VIDEO · RETAIL)
+          MICROSOFT ADVERTISING · 4 CREDLY VERIFIED BADGES (CERTIFIED EXPERT · SEARCH · DISPLAY &amp; VIDEO · RETAIL)
         </p>
-        <div className="mt-4 grid gap-5 md:grid-cols-3">
-          {MICROSOFT_CREDENTIALS.map((cred) => (
+        <div className="mt-4 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {MICROSOFT_CREDENTIALS.map((cred, idx) => (
             <article
               key={cred.id}
-              className="flex flex-col justify-between rounded-2xl border border-[#071a2f]/16 bg-white p-6 shadow-xs transition hover:border-[#0504aa]/45"
+              className={`flex flex-col justify-between rounded-2xl border bg-white p-5 shadow-xs transition hover:border-[#0504aa]/45 ${
+                idx === 0
+                  ? 'border-[#7a631f]/50 ring-1 ring-[#7a631f]/20'
+                  : 'border-[#071a2f]/16'
+              }`}
             >
               <div className="flex flex-col items-center text-center">
                 {cred.badgeImage && (
@@ -56,14 +60,20 @@ export function VerifiedCredentialsGrid({
                     />
                   </a>
                 )}
-                <span className="mt-3 inline-flex items-center gap-1.5 rounded bg-[#faf8f4] px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-[#7a631f] border border-[#071a2f]/12">
-                  Microsoft Advertising · Credly Verified
+                <span
+                  className={`mt-3 inline-flex items-center gap-1.5 rounded px-2.5 py-1 font-mono text-[10px] font-bold uppercase tracking-wider ${
+                    idx === 0
+                      ? 'bg-[#071a2f] text-[#e8b84b]'
+                      : 'border border-[#071a2f]/12 bg-[#faf8f4] text-[#7a631f]'
+                  }`}
+                >
+                  {idx === 0 ? 'Top-Tier Expert · Credly Verified' : 'Microsoft Advertising · Credly'}
                 </span>
-                <h3 className="mt-3 text-lg font-extrabold leading-snug text-[#071a2f]">
+                <h3 className="mt-3 text-base font-extrabold leading-snug text-[#071a2f]">
                   {cred.title}
                 </h3>
                 {!compact && (
-                  <p className="mt-2 text-sm leading-relaxed text-[#33485c]">{cred.summary}</p>
+                  <p className="mt-2 text-xs leading-relaxed text-[#33485c]">{cred.summary}</p>
                 )}
               </div>
 

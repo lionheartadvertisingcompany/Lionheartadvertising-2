@@ -26,6 +26,24 @@ export interface VerifiedCredential {
 
 export const MICROSOFT_CREDENTIALS: VerifiedCredential[] = [
   {
+    id: 'microsoft-advertising-certified-expert',
+    credentialCode: 'ed7e6614-3797-4332-a8a1-e76213c771ec',
+    title: 'Microsoft Advertising Certified Expert',
+    examTitle: 'Microsoft Advertising Certified Expert',
+    issuer: 'Microsoft Advertising',
+    issuerUrl: 'https://about.ads.microsoft.com',
+    verifierName: 'Credly',
+    category: 'Paid Search & Media',
+    issuedDate: '2026-12-21',
+    issuedDisplay: 'Dec 21, 2026',
+    expiresDate: '2027-12-21',
+    expiresDisplay: 'Dec 21, 2027',
+    verifyUrl: 'https://www.credly.com/badges/ed7e6614-3797-4332-a8a1-e76213c771ec/public_url',
+    summary: 'Top-tier Microsoft Advertising accreditation earned by demonstrating full-ecosystem mastery across Search, Display and Video, and Retail certifications.',
+    badgeImage: '/images/badges/microsoft-advertising-certified-expert.webp',
+    badgeAlt: 'Microsoft Advertising Certified Expert official verified badge issued to Peter DiMaira',
+  },
+  {
     id: 'microsoft-advertising-search',
     credentialCode: '540f4f74-7de0-49b9-90d8-58821ccb8c83',
     title: 'Microsoft Advertising Search Certification',
