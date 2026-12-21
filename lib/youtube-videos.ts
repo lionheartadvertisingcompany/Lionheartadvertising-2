@@ -204,6 +204,69 @@ const DAY_09_BING_ADS_2026: PublishedYouTubeVideo = {
   ],
 }
 
+const DAY_10_MOBILE_UX: PublishedYouTubeVideo = {
+  day: 10,
+  youtubeId: 'JUik-eOIuGw',
+  title: 'Mobile-First Local Service Landing Page UX Checklist That Doubles Leads',
+  schemaName: 'Local Service Landing Page UX Checklist That Doubles Leads',
+  description:
+    'Mobile screen walkthrough showing why over 75% of local buyers evaluate your company on a smartphone—and how above-the-fold service clarity, sticky thumb-zone call bars, verified proof, and sub-2-second loads lift conversion from 2.5% to 5%.',
+  thumbnailPath: '/images/youtube/day-10-mobile-landing-page-ux-checklist-thumb.jpg',
+  thumbnailAlt:
+    'Video thumbnail for mobile-first local service landing page UX and conversion rate optimization checklist',
+  uploadDate: '2026-12-19T13:30:00-05:00',
+  duration: 'PT47S',
+  durationLabel: '0:47',
+  format: 'short',
+  takeaways: [
+    'Lifting mobile conversion rate from 2.5% to 5% doubles booked inquiries without adding a dollar of ad spend.',
+    'Keep service scope, territory, primary CTA, and click-to-call visible inside the first smartphone viewport.',
+    'Use 44px+ tap targets, 16px+ form fields to stop iOS auto-zoom, and sticky thumb-zone call access during scroll.',
+  ],
+}
+
+const DAY_11_DIGITAL_PR: PublishedYouTubeVideo = {
+  day: 11,
+  youtubeId: 'J4o4CrO7gyI',
+  title: 'Digital PR Backlinks vs. Spammy Link Packages: What Passes Google & Ahrefs',
+  schemaName: 'Digital PR Backlinks vs Spammy Link Packages (What Passes Google)',
+  description:
+    'Side-by-side authority breakdown explaining why 500 cheap backlink-package spam links trigger Google SpamBrain filters while five earned editorial mentions from real local news outlets, chambers, and trade publications compound Google and ChatGPT trust for years.',
+  thumbnailPath: '/images/youtube/day-11-digital-pr-vs-spammy-backlinks-thumb.jpg',
+  thumbnailAlt:
+    'Video thumbnail comparing earned white-hat Digital PR backlinks against spammy link packages',
+  uploadDate: '2026-12-20T13:30:00-05:00',
+  duration: 'PT45S',
+  durationLabel: '0:45',
+  format: 'short',
+  takeaways: [
+    'Google SpamBrain and modern link audits ignore or devalue paid link farms, PBNs, and recycled guest-post blasts.',
+    'Five earned citations from real local newspapers, trade journals, and community organizations outlast 500 spam links.',
+    'Corroborated third-party press mentions directly strengthen Knowledge Graph and ChatGPT brand recommendations.',
+  ],
+}
+
+const DAY_12_VIDEO_SEO: PublishedYouTubeVideo = {
+  day: 12,
+  youtubeId: 'bvgBj1raa0Y',
+  title: 'YouTube Video SEO & VideoObject Schema: Rank Business Videos on Google',
+  schemaName: 'YouTube Video SEO & VideoObject Schema: Rank Videos on Google',
+  description:
+    'Walk through the five Video SEO switches that stop commercial videos from stalling at 40 views: buyer-question titles, timestamped chapters, transcripts, connected VideoObject JSON-LD schema, and Core Web Vitals-safe click-to-load embeds.',
+  thumbnailPath: '/images/youtube/day-12-youtube-video-seo-videoobject-schema-thumb.jpg',
+  thumbnailAlt:
+    'Video thumbnail explaining YouTube Video SEO, VideoObject JSON-LD schema, and lazy facade embeds',
+  uploadDate: '2026-12-21T14:30:00-05:00',
+  duration: 'PT51S',
+  durationLabel: '0:51',
+  format: 'short',
+  takeaways: [
+    'Front-load real buyer search questions in titles and filenames instead of raw camera file names.',
+    'Connect VideoObject JSON-LD with exact uploadDate, duration, thumbnailUrl, and publisher @id on the matching webpage.',
+    'Load a static 1280x720 thumbnail facade first and mount the YouTube iframe only on click so mobile speed stays near 100.',
+  ],
+}
+
 const COMMERCIAL_VIDEO_REEL: PublishedYouTubeVideo = {
   day: 8,
   youtubeId: 'llfQyRgEDO4',
@@ -239,10 +302,15 @@ export const YOUTUBE_VIDEOS_BY_ROUTE: Record<string, PublishedYouTubeVideo> = {
   '/blog/llms-txt-schema-markup-guide-for-local-businesses': DAY_06_LLMS_SCHEMA,
   '/blog/what-is-lead-generation-comprehensive-guide': DAY_08_LEAD_GEN_STACK,
   '/blog/benefits-of-bing-ads-microsoft-advertising-guide': DAY_09_BING_ADS_2026,
+  '/blog/high-converting-local-service-landing-page-ux-checklist': DAY_10_MOBILE_UX,
+  '/blog/earned-backlinks-digital-pr-vs-spammy-link-building': DAY_11_DIGITAL_PR,
+  '/blog/video-seo-youtube-schema-local-business-lead-generation': DAY_12_VIDEO_SEO,
   '/about': DAY_07_NO_5K_RETAINERS,
   '/services/ai-voice-receptionist': DAY_01_MISSED_CALLS,
   '/demos/ai-voice': DAY_01_MISSED_CALLS,
   '/services/aeo-geo-ai-search': DAY_02_CHATGPT_AEO,
+  '/services/web-development': DAY_10_MOBILE_UX,
+  '/services/public-relations': DAY_11_DIGITAL_PR,
   '/services/video-production': COMMERCIAL_VIDEO_REEL,
 }
 
