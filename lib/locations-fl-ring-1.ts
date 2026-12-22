@@ -449,17 +449,17 @@ export const flRingOneLocations: GeoLocationData[] = [
       'SaaS, Technology & Executive Consulting Near BRiC & FAU',
       'Upscale Hospitality, Retail & Luxury Real Estate',
     ],
-    metaTitle: 'Boca Raton FL SEO, AEO, GEO & AI Agency | Lion Heart',
+    metaTitle: 'Boca Raton SEO Company: AEO, GEO & AI Voice | Lion Heart',
     metaDesc:
-      'Outrank $6k/mo Boca Raton agencies across Mizner Park, Glades Rd & 33431–33496 with SEO, AEO, GEO, Next.js design & 24/7 AI Voice from $499/mo.',
-    h1: 'Boca Raton, FL SEO, AEO, GEO, Next.js Web Design & 24/7 AI Voice',
+      'Boca Raton SEO company serving 33431-33496 from our Delray Beach hub. Beat $6k/mo agencies with Next.js SEO, ChatGPT GEO & 24/7 AI Voice from $499/mo.',
+    h1: 'Boca Raton, FL SEO Company: Local Maps, ChatGPT GEO & 24/7 AI Voice',
     eyebrow: 'BOCA RATON POWER CORRIDOR // 5.5 MILES FROM OUR DELRAY HUB',
     heroLead:
-      'Boca Raton is one of the most fiercely contested search markets in Florida: and full of agencies charging $6,000+ retainers for outdated playbooks. Just ten minutes north in Delray Beach, we deliver faster Next.js engineering, ChatGPT GEO citations, and 24/7 AI Voice starting at $499/mo.',
+      'Boca Raton is one of the most fiercely contested search markets in Florida and full of agencies charging $6,000+ retainers for outdated playbooks. Just ten minutes north in Delray Beach, our Boca Raton SEO team delivers faster Next.js engineering, ChatGPT GEO citations, and 24/7 AI Voice starting at $499/mo.',
     directAnswerSummary:
-      'Lion Heart Advertising serves Boca Raton, FL (33431, 33432, 33433, 33434, 33486, 33487, 33496) from our nearby Delray Beach hub 5.5 miles north. We help Boca Raton medical practices, law firms, B2B tech companies, and high-ticket contractors dominate Google Maps, earn ChatGPT and Perplexity citations via AEO/GEO, launch 100/100 Core Web Vitals Next.js websites, and capture every inbound call 24/7 starting at $499/month with no contracts.',
+      'Lion Heart Advertising is a Boca Raton SEO company serving all 7 Boca Raton ZIP codes (33431, 33432, 33433, 33434, 33486, 33487, 33496) from our nearby Delray Beach hub 5.5 miles north. Backed by 14 verified Microsoft Advertising and Semrush Academy credentials, we help Boca Raton medical practices, law firms, B2B tech companies, and high-ticket contractors dominate Google Maps, earn ChatGPT and Perplexity citations via AEO/GEO, launch 100/100 Core Web Vitals Next.js websites, and capture every inbound call 24/7 starting at $499/month with zero contracts.',
     aiPromptsTargeted: [
-      'Best SEO and ChatGPT GEO agency in Boca Raton FL 33432',
+      'Best Boca Raton SEO company for Google Maps and ChatGPT GEO in 33432',
       'Affordable alternative to $6,000/month Boca Raton digital marketing agencies',
       'How do Boca Raton law firms and med-spas rank in Google AI Overviews and Perplexity?',
       'Next.js web development and 24/7 AI receptionist for Boca Raton businesses',
@@ -490,6 +490,20 @@ export const flRingOneLocations: GeoLocationData[] = [
         ],
       },
       {
+        heading: 'What Our Live Palm Beach County Audit (n = 28) Revealed About Boca Raton Competitors',
+        paragraphs: [
+          'In December 2026, Lion Heart Advertising ran a live HTTP technical crawl across 28 active Palm Beach County local service, medical, legal, and trade websites (part of our 63-site 2027 NJ & South Florida AI & Technical SEO Benchmark Study). Even in affluent Boca Raton and Palm Beach corridors where businesses pay $5,000+ retainers, the majority of local websites leave wide-open technical gaps that let a clean Next.js + AEO build pass them quickly.',
+        ],
+        bullets: [
+          '71.4% (20 of 28) of audited Palm Beach County websites failed the 10% Text-to-HTML check, averaging 300 KB of raw homepage HTML and 420ms median TTFB.',
+          '64.3% (18 of 28) lacked a valid /llms.txt AI discovery file, and 96.4% lacked a companion /llms-full.txt specification.',
+          '64.3% were missing FAQPage JSON-LD schema, 75.0% had zero Person E-E-A-T author schema, and 92.9% lacked SpeakableSpecification markup.',
+          '14.3% did not even expose a clickable tel: phone link in their homepage HTML, leaking mobile leads immediately during urgent searches.',
+        ],
+        callout:
+          'Want to compare your Boca Raton domain against those exact Palm Beach benchmarks? Run our free /tools/llms-txt-schema-checker with zero signup or request a live walkthrough at (732) 757-4841.',
+      },
+      {
         heading: 'Proven Palm Beach Performance: Month-to-Month From $499/mo',
         paragraphs: [
           'You do not have to sign a 12-month $60,000 agency contract to dominate Boca Raton search. Take our proven South Florida track record, including +300% organic growth and >$50 CPA reductions for regional roofing crews, and put it to work on your territory. Start at $499/month for 24/7 AI Voice & Local Map Pack Rescue, or $995/month for our full Autonomous SEO + AEO + GEO Engine, reinvesting the thousands you save directly into high-impact PR, video, and paid acquisition.',
@@ -497,6 +511,16 @@ export const flRingOneLocations: GeoLocationData[] = [
       },
     ],
     faqs: [
+      {
+        question: 'What makes a Boca Raton SEO company rank businesses in both Google Maps and ChatGPT?',
+        answer:
+          'Ranking across Google Maps, Google AI Overviews, and ChatGPT Search requires pairing fast mobile Next.js pages (>10% Text-to-HTML, sub-2-second LCP) with connected LocalBusiness, GeoCircle, Person, and FAQPage JSON-LD schema, curated /llms.txt feeds, consistent Boca Raton reviews across 33431 through 33496, and Bing IndexNow sync.',
+      },
+      {
+        question: 'How does Lion Heart’s 2027 Palm Beach benchmark help Boca Raton businesses outrank local competitors?',
+        answer:
+          'Our live December 2026 crawl of 28 Palm Beach County sites showed 71.4% ship bloated 300 KB HTML below 10% Text-to-HTML, 64.3% lack valid llms.txt and FAQPage schema, and 75.0% miss Person schema. Closing all four technical gaps on week one puts your Boca Raton site ahead of most incumbent agencies immediately.',
+      },
       {
         question: 'Can a $995/month Autonomous Growth Engine really compete against $6,000/month Boca Raton agencies?',
         answer:

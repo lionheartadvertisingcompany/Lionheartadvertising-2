@@ -106,6 +106,7 @@ export const industriesPart1: IndustryData[] = [
       'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
       'local-seo-google-map-pack-20-mile-radius-monmouth-county',
       'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
+      'water-damage-restoration-seo-escape-tpa-splits',
     ],
     relatedIndustrySlugs: [
       'water-fire-mold-restoration',
@@ -317,6 +318,7 @@ export const industriesPart1: IndustryData[] = [
       'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
       'high-converting-local-service-landing-page-ux-checklist',
       'local-seo-google-map-pack-20-mile-radius-monmouth-county',
+      'water-damage-restoration-seo-escape-tpa-splits',
     ],
     relatedIndustrySlugs: [
       'hvac-air-conditioning',
@@ -524,6 +526,7 @@ export const industriesPart1: IndustryData[] = [
     featuredLocationSlugs: ['boca-raton-fl', 'delray-beach-fl', 'sea-bright-monmouth-beach-nj', 'highlands-nj'],
     relatedServiceSlugs: ['ai-voice-receptionist', 'aeo-geo-ai-search', 'digital-marketing'],
     relatedBlogSlugs: [
+      'water-damage-restoration-seo-escape-tpa-splits',
       'why-missed-calls-cost-local-businesses-thousands-ai-voice-fix',
       'bilingual-ai-receptionist-60-second-missed-call-text-back',
       'nextjs-vs-wordpress-core-web-vitals-text-to-html-ratio',

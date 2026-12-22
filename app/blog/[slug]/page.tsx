@@ -113,7 +113,8 @@ export default async function BlogPostPage({ params }: PageProps) {
         description: post.metaDesc,
         articleSection: track.title,
         datePublished: post.datePublished,
-        dateModified: post.datePublished > '2026-12-13' ? post.datePublished : '2026-12-13',
+        dateModified:
+          post.dateModified || (post.datePublished > '2026-12-13' ? post.datePublished : '2026-12-13'),
         inLanguage: 'en-US',
         image: { '@id': `${pageUrl}#primaryimage` },
         ...(pageVideo ? { video: { '@id': `${pageUrl}#video` } } : {}),

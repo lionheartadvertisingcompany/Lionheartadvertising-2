@@ -1494,6 +1494,7 @@ export const servicesData: Record<string, ServiceData> = {
       'google-business-profile-suspension-recovery-guide-nj-fl',
       'local-seo-google-map-pack-20-mile-radius-monmouth-county',
       'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
+      'water-damage-restoration-seo-escape-tpa-splits',
     ],
     relatedServiceSlugs: ['reputation-review-management', 'digital-marketing', 'aeo-geo-ai-search'],
     relatedDiySlugs: ['claim-google-map', 'local-seo', 'image-optimization'],

@@ -93,6 +93,7 @@ export const blogPostsPart6: BlogPost[] = [
     ],
     relatedBlogSlugs: [
       'roofing-cost-calculators-double-qualified-estimates',
+      'water-damage-restoration-seo-escape-tpa-splits',
       'missed-calls-destroy-google-lsa-rankings-contractors',
       'local-seo-google-map-pack-20-mile-radius-monmouth-county',
     ],
@@ -476,6 +477,7 @@ export const blogPostsPart6: BlogPost[] = [
       },
     ],
     relatedBlogSlugs: [
+      'water-damage-restoration-seo-escape-tpa-splits',
       'google-business-profile-suspension-recovery-guide-nj-fl',
       'hvac-after-hours-dispatch-ai-capture-emergency-calls',
       'missed-calls-destroy-google-lsa-rankings-contractors',

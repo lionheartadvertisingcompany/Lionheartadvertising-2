@@ -5,18 +5,23 @@ export const blogPostsPart1: BlogPost[] = [
     slug: 'what-is-lead-generation-comprehensive-guide',
     imageKey: 'blog-01-what-is-lead-generation',
     title: 'What Is Lead Generation? A Practical 2026 Guide for Local & B2B Businesses',
-    metaTitle: 'What Is Lead Generation? Complete 2026 Guide | Lion Heart',
+    metaTitle: 'What Is Lead Generation? 2026 Growth Guide | Lion Heart',
     metaDesc:
-      'Learn what lead generation really means in 2026: inbound SEO, AEO, GEO, Google Maps, paid search, and 24/7 AI Voice conversion that lowers CPA.',
+      'Plain-English 2026 lead generation guide: inbound SEO, Google Maps, ChatGPT AEO, Bing/Google Ads, and 24/7 AI call capture that cuts Cost Per Lead.',
     category: 'Lead Generation & SEM',
     serviceSlug: 'digital-marketing',
     serviceLabel: 'Digital Marketing & Local Growth',
     secondaryServiceSlug: 'ai-voice-receptionist',
     secondaryServiceLabel: '24/7 AI Voice Receptionist',
     datePublished: '2026-12-08',
-    dateDisplay: 'December 8, 2026',
-    readingTime: '8 min read',
-    author: 'Lion Heart Strategy Team: Atlantic Highlands, NJ',
+    dateModified: '2026-12-21',
+    dateDisplay: 'December 21, 2026',
+    readingTime: '9 min read',
+    author: 'Peter DiMaira',
+    citations: [
+      'https://lionheartadvertising.com/reports/2027-nj-fl-local-ai-seo-benchmark',
+      'https://lionheartadvertising.com/tools/seo-vs-ppc-roi-calculator',
+    ],
     excerpt:
       'Skip textbook buzzwords. Here is how modern inbound and outbound lead generation actually fills local and B2B calendars across search, AI engines, and live 24/7 phone capture.',
     directAnswer:
@@ -65,13 +70,18 @@ export const blogPostsPart1: BlogPost[] = [
       {
         heading: 'Why Fixing Your Conversion Leak Beats Buying More Clicks',
         paragraphs: [
-          'Suppose a local service company across Red Bank, Middletown, and Atlantic Highlands spends $3,000 a month generating 60 qualified clicks and phone inquiries: but misses 35% of calls after 5:00 PM or during busy job-site hours. That company is literally lighting $1,050 of ad spend and tens of thousands in gross revenue on fire every single month.',
-          'Before you ask any agency to raise your monthly budget, plug the holes in your existing bucket: verify every form submits cleanly (no broken routing), confirm mobile Core Web Vitals load rapidly, publish clear pricing and territory answers for AI search engines, and activate 24/7 live call capture.',
-          'Ready to audit how your own lead pipeline looks across Google Maps, ChatGPT citations, and missed calls? Run our free live server-side AI Visibility Scanner on the homepage or call our Atlantic Highlands office directly at (732) 757-4841.',
+          'Suppose a local service company across Red Bank, Middletown, and Atlantic Highlands spends $3,000 a month generating 60 qualified clicks and phone inquiries, yet misses 35% of calls after 5:00 PM or during busy job-site hours. That company is burning $1,050 of ad spend and tens of thousands in gross revenue every single month.',
+          'Our December 2026 technical crawl of 63 NJ and South Florida service websites exposed how common silent lead leaks are: 71.4% shipped bloated pages below 10% Text-to-HTML (averaging 261 KB of raw HTML), and 15.9% lacked even a single clickable tel: phone link on their homepage. Plugging those leaks beats buying more ad clicks every time.',
+          'Before you ask any agency to raise your monthly budget, verify every form submits cleanly, confirm mobile Core Web Vitals load under 2 seconds, model your break-even Cost Per Lead with our free SEO vs. PPC ROI Calculator (/tools/seo-vs-ppc-roi-calculator), and activate 24/7 live call capture. Ready to inspect your domain right now? Run our free AI Visibility Scanner on the homepage or call our Atlantic Highlands office at (732) 757-4841.',
         ],
       },
     ],
     faqs: [
+      {
+        question: 'How do you calculate lead generation ROI and break-even Cost Per Lead?',
+        answer:
+          'Divide your monthly marketing spend by total qualified leads to get Cost Per Lead (CPL), then divide CPL by your close rate to find Customer Acquisition Cost (CAC). Compare CAC against average gross profit per booked job (or model owned SEO vs. paid ads side by side in our free /tools/seo-vs-ppc-roi-calculator).',
+      },
       {
         question: 'What is the most cost-effective lead generation strategy for a local business?',
         answer:
@@ -106,18 +116,23 @@ export const blogPostsPart1: BlogPost[] = [
     slug: 'benefits-of-bing-ads-microsoft-advertising-guide',
     imageKey: 'blog-02-benefits-of-bing-ads',
     title: 'The Benefits of Bing Ads (Microsoft Advertising) in the Era of ChatGPT & Copilot',
-    metaTitle: 'Benefits of Bing Ads & Microsoft Advertising | Lion Heart',
+    metaTitle: 'Benefits of Bing Ads for Small Business (2026) | Lion Heart',
     metaDesc:
-      'Discover why Microsoft Advertising (Bing Ads) delivers 30–45% lower CPCs, affluent desktop buyers, and strategic alignment with ChatGPT Search & Copilot.',
+      'Why use Bing Ads (Microsoft Advertising) in 2026: 30-45% lower CPCs, LinkedIn targeting, affluent desktop buyers, and ChatGPT/Copilot alignment.',
     category: 'Lead Generation & SEM',
     serviceSlug: 'digital-marketing',
     serviceLabel: 'Digital Marketing & Local Growth',
     secondaryServiceSlug: 'aeo-geo-ai-search',
     secondaryServiceLabel: 'AEO, GEO & AI Search',
     datePublished: '2026-12-06',
-    dateDisplay: 'December 6, 2026',
-    readingTime: '7 min read',
-    author: 'Lion Heart Strategy Team: Atlantic Highlands, NJ',
+    dateModified: '2026-12-21',
+    dateDisplay: 'December 21, 2026',
+    readingTime: '8 min read',
+    author: 'Peter DiMaira',
+    citations: [
+      'https://www.credly.com/badges/ed7e6614-3797-4332-a8a1-e76213c771ec/public_url',
+      'https://lionheartadvertising.com/founder',
+    ],
     excerpt:
       'Most competitors fight brutally over $45 Google Ads clicks while ignoring Microsoft Advertising completely. Here is why Bing Ads + Bing Webmaster Tools are a quiet untapped asset in 2026.',
     directAnswer:
@@ -134,7 +149,7 @@ export const blogPostsPart1: BlogPost[] = [
       {
         heading: 'Five Concrete Advantages of Bing Ads Over Google-Only Campaigns',
         paragraphs: [
-          'Microsoft Advertising is not meant to replace Google Ads: it is the highest-margin expansion layer you can bolt onto a proven Google Search campaign in under an hour:',
+          'As a verified Microsoft Advertising Certified Expert (holding active Credly credentials across Search, Display & Video, and Retail), founder Peter DiMaira uses Microsoft Advertising not to replace Google Ads, but as the highest-margin expansion layer you can bolt onto a proven Google Search campaign in under an hour:',
         ],
         bullets: [
           '30% to 45% Lower Cost Per Click (CPC): In competitive local verticals like roofing, HVAC, personal injury law, and B2B software, Google clicks routinely top $25 to $80. The exact same high-intent commercial keywords on Microsoft Advertising frequently clear at $10 to $35.',
@@ -143,6 +158,16 @@ export const blogPostsPart1: BlogPost[] = [
           'One-Click Google Ads Import With Cleaner Granular Controls: You can import proven campaigns directly from Google Ads, tighten device bid modifiers, lock down exact ZIP-code radius targeting, and keep strict negative keywords synchronized.',
           'Direct Ecosystem Tie-In to Copilot & ChatGPT Search: Optimizing your domain inside Bing Webmaster Tools, pushing instant updates via IndexNow, and running clean landing pages on Microsoft Advertising strengthens your presence across the exact Bing retrieval layer feeding Microsoft Copilot and ChatGPT Search.',
         ],
+        table: {
+          headers: ['Feature / Benefit', 'Microsoft Advertising (Bing Ads)', 'Google Ads'],
+          rows: [
+            ['Average Local Service CPC', 'Typically 30% to 45% lower auction cost', 'Highest competition and click inflation'],
+            ['B2B Audience Targeting', 'Native LinkedIn job title, industry & company bid boosts', 'No native LinkedIn profile targeting'],
+            ['Primary Device Mix', 'Strong Windows/Edge office desktop & affluent homeowners', 'Dominant mobile search share'],
+            ['AI Search Ecosystem', 'Aligned with Bing Webmaster, IndexNow, Copilot & ChatGPT', 'Aligned with Google Search & AI Overviews'],
+            ['Minimum Test Budget', '$500 to $1,500/month on exact & phrase commercial terms', '$1,500 to $5,000+/month in competitive trades'],
+          ],
+        },
       },
       {
         heading: 'How Do You Avoid Wasting Money on Microsoft Audience Network Clicks?',
@@ -162,6 +187,16 @@ export const blogPostsPart1: BlogPost[] = [
       },
     ],
     faqs: [
+      {
+        question: 'What are the main features and benefits of Bing Ads for small businesses?',
+        answer:
+          'Bing Ads (Microsoft Advertising) gives small businesses 30% to 45% lower CPCs than Google Ads, native LinkedIn job-title and industry bid modifiers, reach across Bing, Yahoo, AOL, DuckDuckGo, and Microsoft Edge desktops, one-click Google Ads campaign imports, and alignment with Bing Places and Microsoft Copilot.',
+      },
+      {
+        question: 'Why should a local business use Bing Advertising alongside Google Ads?',
+        answer:
+          'Running Microsoft Advertising alongside Google Ads lowers your blended Cost Per Lead by capturing high-income desktop searchers and corporate buyers that Google-only competitors ignore, while requiring only $500 to $1,500/month to validate exact-match commercial keywords.',
+      },
       {
         question: 'Is Bing Ads really cheaper than Google Ads for local service businesses?',
         answer:
@@ -363,18 +398,23 @@ export const blogPostsPart1: BlogPost[] = [
     slug: 'how-to-rank-in-chatgpt-perplexity-google-ai-overviews',
     imageKey: 'blog-05-rank-chatgpt-perplexity-aio',
     title: 'How Local Businesses Win ChatGPT, Perplexity & Google AI Overviews in 2026',
-    metaTitle: 'Rank in ChatGPT, Perplexity & AI Overviews | Lion Heart',
+    metaTitle: 'How to Rank in ChatGPT, Perplexity & AI Overviews (2026)',
     metaDesc:
-      'Step-by-step AEO & GEO playbook for Monmouth County NJ and local businesses to earn named brand recommendations in ChatGPT, Perplexity & Google AI.',
+      'Rank your local business in ChatGPT, Perplexity, and Google AI Overviews using llms.txt, connected JSON-LD schema, AI crawler rules, and 63-site data.',
     category: 'AEO / GEO & AI Search',
     serviceSlug: 'aeo-geo-ai-search',
     serviceLabel: 'AEO, GEO & AI Search',
     secondaryServiceSlug: 'content-creation',
     secondaryServiceLabel: 'Human-Voice Content Creation',
     datePublished: '2026-12-09',
-    dateDisplay: 'December 9, 2026',
-    readingTime: '9 min read',
-    author: 'Lion Heart Strategy Team: Atlantic Highlands, NJ',
+    dateModified: '2026-12-21',
+    dateDisplay: 'December 21, 2026',
+    readingTime: '10 min read',
+    author: 'Peter DiMaira',
+    citations: [
+      'https://lionheartadvertising.com/reports/2027-nj-fl-local-ai-seo-benchmark',
+      'https://lionheartadvertising.com/tools/llms-txt-schema-checker',
+    ],
     excerpt:
       'Buyers no longer open twelve browser tabs: they ask AI for three trusted local names. Here is the exact 4-layer AEO & GEO engineering blueprint that gets your business cited.',
     directAnswer:
@@ -419,12 +459,23 @@ export const blogPostsPart1: BlogPost[] = [
       {
         heading: 'How to Test Your Current AI Visibility in 30 Seconds',
         paragraphs: [
-          'Open ChatGPT (with Web Search on), Perplexity, and Google right now and type three real customer prompts for your core service plus your town (for example, "Best SEO and AI marketing agency near Atlantic Highlands NJ without $5,000 retainers"). Take a screenshot of who gets recommended: and notice why the AI cited them.',
-          'Then run our free live server-side AI Visibility Scanner right on the Lion Heart homepage to inspect your live robots.txt, llms.txt, Schema.org JSON-LD, and text-to-HTML ratio in real time: or call our Atlantic Highlands office at (732) 757-4841.',
+          'When we audited 63 active local service websites across Monmouth County NJ (n = 35) and Palm Beach County FL (n = 28) on December 18, 2026 (/reports/2027-nj-fl-local-ai-seo-benchmark), the competitive opening was unmistakable: 65.1% had no valid /llms.txt file, 98.4% lacked /llms-full.txt, 76.2% missed FAQPage schema, 74.6% missed Person author schema, 96.8% missed SpeakableSpecification, and 71.4% fell below 10% Text-to-HTML.',
+          'Open ChatGPT (with Web Search on), Perplexity, and Google right now and type three real customer prompts for your core service plus your town (for example, "Best SEO and AI marketing agency near Atlantic Highlands NJ without $5,000 retainers"). Take a screenshot of who gets recommended and notice why the AI cited them.',
+          'Next, run our free public llms.txt & Schema Citation Readiness Checker (/tools/llms-txt-schema-checker) with zero signup required to audit your live robots.txt across 7 AI crawlers, inspect your JSON-LD entity graph, check Text-to-HTML ratio, and download a custom starter llms.txt, or call our Atlantic Highlands office at (732) 757-4841.',
         ],
       },
     ],
     faqs: [
+      {
+        question: 'How many local business websites actually pass AI citation readiness checks today?',
+        answer:
+          'Very few. In Lion Heart Advertising’s December 2026 live crawl of 63 NJ and South Florida local service websites, 65.1% lacked a valid /llms.txt file, 98.4% lacked /llms-full.txt, 76.2% lacked FAQPage schema, 74.6% lacked Person schema, and 71.4% failed the 10% Text-to-HTML threshold, creating a wide first-mover advantage for businesses that wire all four layers cleanly.',
+      },
+      {
+        question: 'How can I test if ChatGPT and Perplexity can crawl my website right now?',
+        answer:
+          'Use our free zero-gate /tools/llms-txt-schema-checker to run a live HTTP check on your /robots.txt rules across GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Google-Extended, and Applebot-Extended alongside your /llms.txt and Schema.org JSON-LD graph.',
+      },
       {
         question: 'Does Answer Engine Optimization (AEO) hurt traditional Google SEO rankings?',
         answer:

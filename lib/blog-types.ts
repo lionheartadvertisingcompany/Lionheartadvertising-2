@@ -28,6 +28,7 @@ export interface BlogPost {
   secondaryServiceSlug: string
   secondaryServiceLabel: string
   datePublished: string
+  dateModified?: string
   dateDisplay: string
   readingTime: string
   author: string

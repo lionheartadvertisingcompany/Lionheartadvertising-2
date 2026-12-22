@@ -101,7 +101,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     const pinImages = post.pinterestPinPath ? [`${baseUrl}${post.pinterestPinPath}`] : []
     return {
       url: `${baseUrl}/blog/${post.slug}`,
-      lastModified: new Date(post.datePublished),
+      lastModified: new Date(post.dateModified || post.datePublished),
       changeFrequency: 'monthly',
       priority: 0.84,
       images: [...imgUrls(post.imageKey, blogEnh.midVisualKey), ...pinImages],

@@ -100,29 +100,31 @@ export const blogPostsPart7: BlogPost[] = [
   {
     slug: 'water-damage-restoration-seo-escape-tpa-splits',
     imageKey: 'blog-ind-07',
-    title: 'Water Damage Restoration SEO: Escape $150 Clicks & TPA Fee Splits',
-    metaTitle: 'Water Damage Restoration SEO: Escape $150 Clicks & TPAs',
+    title: 'Coastal & Water Damage Restoration SEO: Escape $150 Clicks & TPA Fee Splits',
+    metaTitle: 'Coastal & Water Damage Restoration SEO: Beat $150 Clicks',
     metaDesc:
-      'Build direct emergency water extraction, drying, and mold remediation calls across NJ and FL so your restoration crews keep full margin without TPA cuts.',
+      'Win direct coastal water extraction, storm dry-out, and mold remediation calls across NJ and FL without 20-30% TPA splits or $150 emergency clicks.',
     category: 'Restoration & Emergency Trades',
     serviceSlug: 'ai-voice-receptionist',
     serviceLabel: '24/7 Bilingual AI Voice Receptionist',
     secondaryServiceSlug: 'geo-exif-gbp-velocity',
     secondaryServiceLabel: 'Geo-EXIF Google Business Profile Velocity Engine',
     datePublished: '2026-12-13',
-    dateDisplay: 'December 13, 2026',
-    readingTime: '6 min read',
+    dateModified: '2026-12-21',
+    dateDisplay: 'December 21, 2026',
+    readingTime: '7 min read',
     author: 'Peter DiMaira',
     industrySlug: 'water-fire-mold-restoration',
+    citations: ['https://lionheartadvertising.com/reports/2027-nj-fl-local-ai-seo-benchmark'],
     pinterestPinPath: '/images/pins/water-damage-restoration-seo-escape-tpa-splits-pin.jpg',
     pinterestPinAlt:
       '3-step visual blueprint: Water damage restoration SEO helping crews escape $150 PPC clicks and TPA fee splits',
     pinterestSummary:
       'Visual 3-step guide showing water, fire, and mold restoration owners how to generate direct homeowner-first calls and cut dependency on Third-Party Administrator networks.',
     excerpt:
-      'Third-Party Administrator networks dictate your Xactimate line items, take steep program fees, and delay payouts for months while emergency Google Ads clicks top $150. Here is how independent restoration owners build their own direct emergency call engine.',
+      'Third-Party Administrator networks dictate your Xactimate line items, take steep program fees, and delay payouts for months while emergency Google Ads clicks top $150. Here is how coastal and inland restoration owners build their own direct emergency call engine.',
     directAnswer:
-      'Water damage restoration companies escape 20% to 30% TPA fee splits and $150 emergency ad clicks by owning top-3 Google Map Pack visibility across 25-mile coastal corridors, publishing IICRC-backed mitigation pages (burst pipes, flooded basements, sewage cleanup, hurricane dry-outs, and mold remediation), and answering every panic call on ring two with 24/7 bilingual AI dispatch.',
+      'Coastal and inland water damage restoration companies escape 20% to 30% TPA fee splits and $150 emergency ad clicks by owning top-3 Google Map Pack visibility across 25-mile storm corridors, publishing dedicated IICRC S500/S520 loss-category pages (burst pipes, tidal basement floods, condo AC leaks, sewage cleanup, and mold remediation), loading in under 1.8 seconds on weak storm cell signal, and answering every panic call on ring two with 24/7 bilingual AI dispatch.',
     sections: [
       {
         heading: 'Why Is Relying on TPA Networks and Emergency PPC a Fragile Restoration Model?',
@@ -165,10 +167,21 @@ export const blogPostsPart7: BlogPost[] = [
         heading: 'How Do Clean Geo-EXIF Photos & Reviews Protect Against Restoration GBP Suspensions?',
         paragraphs: [
           'Google scrutinizes restoration profiles heavily because lead-gen spammers flood the category with fake listings. Never stuff city names into your business title or use virtual office mailboxes. Keep your verified physical warehouse address or compliant Service-Area Business settings spotless, upload real geo-tagged photos of your drying fans, box trucks, and IICRC certificates weekly, and earn steady 5-star homeowner reviews citing fast arrival times.',
+          'Coastal restoration SEO also demands technical speed under degraded mobile networks. In our December 2026 benchmark of 63 live Monmouth County NJ and Palm Beach County FL local service websites, 71.4% failed the 10% Text-to-HTML check with bloated 261 KB average HTML pages, and 15.9% lacked a clickable tel: phone link. During a nor’easter along the Jersey Shore or a tropical storm across Boca Raton and Delray Beach, a lean sub-1.8-second Next.js site with an immediate tap-to-call bar captures frantic homeowners while bloated competitor sites time out on LTE.',
         ],
       },
     ],
     faqs: [
+      {
+        question: 'What makes coastal restoration SEO different from inland water-damage SEO?',
+        answer:
+          'Coastal restoration SEO targets saltwater intrusion, nor’easter basement floods, hurricane wind-driven rain, high-humidity mold growth, and high-rise condo AC condensate leaks across specific waterfront towns and ZIP codes. Pairing IICRC S500/S520 protocol pages with sub-1.8-second mobile speed and geo-EXIF field photos wins both Google Map Pack and ChatGPT Search recommendations during storm surges.',
+      },
+      {
+        question: 'How long does water damage restoration SEO take to replace TPA leads?',
+        answer:
+          'Most restoration companies see immediate missed-call recovery in week one with 24/7 ring-two AI dispatch, measurable Map Pack and long-tail mold/extraction call growth within 60 to 120 days, and meaningful TPA reduction across months 4 through 9 as city and loss-type authority compounds.',
+      },
       {
         question: 'Can we still help homeowners file insurance claims on direct organic water-loss calls?',
         answer:
@@ -190,7 +203,7 @@ export const blogPostsPart7: BlogPost[] = [
       'google-business-profile-suspension-recovery-guide-nj-fl',
       'roofing-seo-storm-call-ai-stop-buying-shared-leads',
     ],
-    relatedLocationSlugs: ['sea-bright-monmouth-beach-nj', 'atlantic-highlands-nj', 'pompano-beach-coconut-creek-fl'],
+    relatedLocationSlugs: ['sea-bright-monmouth-beach-nj', 'atlantic-highlands-nj', 'boca-raton-fl'],
     relatedDiySlug: 'claim-google-map',
   },
   {
