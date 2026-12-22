@@ -42,9 +42,9 @@ const checkerFaqs = [
 
 export const metadata = buildPageMetadata({
   path: '/tools/llms-txt-schema-checker',
-  title: 'Free llms.txt & Schema Citation Readiness Checker | Lion Heart',
+  title: 'Free llms.txt & Schema AI Readiness Checker | Lion Heart',
   description:
-    'Check any live website for valid llms.txt, llms-full.txt, 7 AI bot rules in robots.txt, E-E-A-T JSON-LD schema, and download a custom starter llms.txt free.',
+    'Test any live website for llms.txt, llms-full.txt, 7 AI crawler rules in robots.txt, and E-E-A-T JSON-LD schema, plus download a starter llms.txt free.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
@@ -159,6 +159,25 @@ export default function LlmsSchemaCheckerPage() {
                 </li>
                 <li>
                   <strong>Page-builder HTML bloat below 10% Text-to-HTML (71.4% failing):</strong> Heavy themes averaging 261 KB of raw HTML bury core answers under nested layout markup and slow mobile parsing.
+                </li>
+              </ul>
+
+              <h3>What Each of the Four AI Citation Layers Checks</h3>
+              <p>
+                Every live scan inspects your public server responses the same way search engines and retrieval bots read your domain. Fixing all four layers together prevents conflicting signals between your raw HTML, your structured data, and your Markdown summary files:
+              </p>
+              <ul>
+                <li>
+                  <strong>Layer 1: Curated /llms.txt and /llms-full.txt Markdown feeds.</strong> The checker verifies HTTP 200 delivery, plain text or Markdown content headers, structured headings, and real business facts instead of an empty directory list or accidental HTML error page.
+                </li>
+                <li>
+                  <strong>Layer 2: Explicit /robots.txt access for seven AI crawlers.</strong> Many hosting firewalls and legacy security plugins quietly block OAI-SearchBot, ChatGPT-User, GPTBot, PerplexityBot, ClaudeBot, Google-Extended, or Applebot-Extended by default. Confirming open crawl rules ensures answer engines fetch live pricing and office locations directly from your domain.
+                </li>
+                <li>
+                  <strong>Layer 3: Connected Schema.org JSON-LD entity nodes.</strong> Rather than dropping isolated snippets on random templates, connect your Organization or LocalBusiness record to verified PostalAddress and GeoCoordinates fields, a named Person author profile, visible-parity FAQPage answers, SpeakableSpecification selectors, and sameAs links matching your Google Business Profile.
+                </li>
+                <li>
+                  <strong>Layer 4: Fast server-rendered HTML above 10% Text-to-HTML.</strong> Clean semantic markup keeps page weight low on mobile devices and helps crawlers index your core copy without parsing hundreds of kilobytes of nested page-builder wrappers.
                 </li>
               </ul>
 

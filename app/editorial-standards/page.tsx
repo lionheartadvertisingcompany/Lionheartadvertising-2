@@ -112,7 +112,7 @@ export const metadata = buildPageMetadata({
   path: '/editorial-standards',
   title: 'Editorial Standards & Live Proof Policy | Lion Heart',
   description:
-    'Inspect Lion Heart Advertising’s editorial verification standards, Core Web Vitals proof ledger, human-voice rules, pricing transparency, and corrections policy.',
+    'Review Lion Heart Advertising editorial standards, live Core Web Vitals proof ledger, human-voice rules, transparent pricing, and corrections policy.',
   image: hero.publicPath,
   imageAlt: hero.alt,
 })
@@ -345,7 +345,7 @@ export default function EditorialStandardsPage() {
         </section>
 
         <InlineAuditCapture
-          contextLabel="Verified Technical Audit"
+          contextLabel="Verified Technical"
           defaultPlan="Autonomous SEO + AEO + GEO Engine ($995/mo)"
           sourceTag="editorial-standards"
           heading="Want the Same 100/100 Technical Audit Run on Your Website?"
