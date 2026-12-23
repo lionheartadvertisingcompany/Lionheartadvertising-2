@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Link from 'next/link'
 import { CALENDAR_BOOKING_URL } from '@/lib/booking'
 import { trackLeadConversion } from '@/lib/analytics'
 
@@ -42,6 +43,7 @@ export function InlineAuditCapture({
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
   const [phone, setPhone] = useState('')
+  const [smsConsent, setSmsConsent] = useState(false)
   const [err, setErr] = useState<string | null>(null)
   const [saving, setSaving] = useState(false)
   const [done, setDone] = useState(false)
@@ -74,6 +76,9 @@ export function InlineAuditCapture({
           phone,
           website,
           town: defaultTown,
+          industry: defaultIndustry,
+          bottleneck: leak,
+          smsConsent,
           plan: defaultIndustry ? `${defaultPlan} | ${defaultIndustry}` : defaultPlan,
           message: `Inline 2-Step Audit (${contextLabel}) — Top bottleneck: ${leak}`,
           source: sourceTag,
@@ -260,6 +265,37 @@ export function InlineAuditCapture({
                   onChange={(e) => setPhone(e.target.value)}
                   className={fieldCls}
                 />
+              </div>
+              <div className="space-y-1">
+                <label
+                  htmlFor={`ia-sms-${sourceTag}`}
+                  className="flex min-h-[44px] cursor-pointer items-start gap-3 rounded-md py-1 text-xs leading-relaxed text-[#33485c]"
+                >
+                  <input
+                    id={`ia-sms-${sourceTag}`}
+                    type="checkbox"
+                    checked={smsConsent}
+                    onChange={(e) => setSmsConsent(e.target.checked)}
+                    className="mt-0.5 size-5 shrink-0 cursor-pointer rounded border-[#071a2f]/30 accent-[#0504aa] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
+                  />
+                  <span>
+                    Optional: I agree to receive conversational SMS updates about this audit from Lion Heart Advertising. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help.
+                  </span>
+                </label>
+                <p className="flex flex-wrap items-center gap-x-4 pl-8 text-xs text-[#33485c]">
+                  <Link
+                    href="/privacy-policy"
+                    className="inline-flex min-h-[44px] items-center font-semibold text-[#0504aa] underline"
+                  >
+                    Privacy Policy →
+                  </Link>
+                  <Link
+                    href="/terms#sms-terms"
+                    className="inline-flex min-h-[44px] items-center font-semibold text-[#0504aa] underline"
+                  >
+                    SMS Terms →
+                  </Link>
+                </p>
               </div>
               {err && <p role="alert" className="text-sm font-semibold text-red-700">{err}</p>}
               <button type="submit" disabled={saving} className="lh-btn-primary w-full disabled:opacity-60">

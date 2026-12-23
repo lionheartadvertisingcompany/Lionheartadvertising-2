@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import { CALENDAR_BOOKING_URL } from '@/lib/booking'
 import { trackAiAuditScan, trackLeadConversion } from '@/lib/analytics'
 
 type MarketRegion = 'atlantic-highlands-nj' | 'delray-fl' | 'national'
@@ -60,6 +61,7 @@ export function AiAuditScanner() {
 
   const [leadEmail, setLeadEmail] = useState('')
   const [leadPhone, setLeadPhone] = useState('')
+  const [smsConsent, setSmsConsent] = useState(false)
   const [leadSaving, setLeadSaving] = useState(false)
   const [leadSent, setLeadSent] = useState(false)
 
@@ -123,6 +125,18 @@ export function AiAuditScanner() {
           town: result.regionLabel,
           website: result.domain,
           plan: 'Live AI & AEO Audit Follow-Up',
+          bottleneck: `AEO ${result.aeoScore}/100 · Schema ${result.schemaScore}/100 · Voice ${result.voiceScore}/100`,
+          smsConsent,
+          auditTelemetry: {
+            mode: result.mode,
+            aeoScore: result.aeoScore,
+            schemaScore: result.schemaScore,
+            voiceScore: result.voiceScore,
+            estimatedAnnualSavings: result.estimatedAnnualSavings,
+            hasLlmsTxt: result.telemetry?.hasLlmsTxt,
+            hasSitemap: result.telemetry?.hasSitemap,
+            textHtmlRatio: result.telemetry?.textHtmlRatio,
+          },
           message: summary,
           source: 'homepage-live-scanner',
         }),
@@ -352,9 +366,23 @@ export function AiAuditScanner() {
                   </div>
 
                   {leadSent ? (
-                    <div className="rounded-md border border-emerald-700/30 bg-emerald-50 p-4 text-sm font-semibold text-emerald-900">
-                      ✓ Sent. Our Atlantic Highlands / Delray Beach team received your live audit for{' '}
-                      <strong>{result.domain}</strong> and will follow up with your written fix plan.
+                    <div className="space-y-3 rounded-md border border-emerald-700/30 bg-emerald-50 p-4 text-sm font-semibold text-emerald-900">
+                      <p>
+                        ✓ Sent. Our Atlantic Highlands / Delray Beach team received your live audit for{' '}
+                        <strong>{result.domain}</strong> and will follow up with your written fix plan.
+                      </p>
+                      {CALENDAR_BOOKING_URL && (
+                        <div>
+                          <a
+                            href={CALENDAR_BOOKING_URL}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="lh-btn-primary"
+                          >
+                            Book Your 15-Min Walkthrough Slot ↗
+                          </a>
+                        </div>
+                      )}
                     </div>
                   ) : (
                     <form
@@ -392,6 +420,35 @@ export function AiAuditScanner() {
                           {leadSaving ? 'Sending...' : 'Send My Fix Plan\u00A0→'}
                         </button>
                       </div>
+                      <label
+                        htmlFor="scanner-sms-consent"
+                        className="mt-3 flex min-h-[44px] cursor-pointer items-start gap-3 py-1 text-xs leading-relaxed text-[#33485c]"
+                      >
+                        <input
+                          id="scanner-sms-consent"
+                          type="checkbox"
+                          checked={smsConsent}
+                          onChange={(e) => setSmsConsent(e.target.checked)}
+                          className="mt-0.5 size-5 shrink-0 cursor-pointer rounded border-[#071a2f]/30 accent-[#0504aa] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
+                        />
+                        <span>
+                          Optional: I consent to conversational SMS follow-up on this audit from Lion Heart Advertising. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help.
+                        </span>
+                      </label>
+                      <p className="flex flex-wrap items-center gap-x-4 pl-8 text-xs text-[#33485c]">
+                        <Link
+                          href="/privacy-policy"
+                          className="inline-flex min-h-[44px] items-center font-semibold text-[#0504aa] underline"
+                        >
+                          Privacy Policy →
+                        </Link>
+                        <Link
+                          href="/terms#sms-terms"
+                          className="inline-flex min-h-[44px] items-center font-semibold text-[#0504aa] underline"
+                        >
+                          SMS Terms →
+                        </Link>
+                      </p>
                     </form>
                   )}
 

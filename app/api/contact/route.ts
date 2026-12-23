@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server'
 import { buildLeadEmail } from '@/lib/lead-email-template'
+import { syncLeadToGhl, type AuditTelemetryPayload } from '@/lib/ghl'
 
 export const runtime = 'nodejs'
 
@@ -9,11 +10,14 @@ interface ContactPayload {
   phone?: string
   town?: string
   website?: string
+  industry?: string
+  bottleneck?: string
   plan?: string
   callWindow?: string
   message?: string
   smsConsent?: boolean
   source?: string
+  auditTelemetry?: AuditTelemetryPayload
   companyFax?: string // Honeypot field (should stay empty)
 }
 
@@ -31,7 +35,9 @@ export async function POST(request: Request) {
     const phone = String(body.phone || '').trim().slice(0, 40)
     const town = String(body.town || '').trim().slice(0, 120)
     const website = String(body.website || '').trim().slice(0, 200)
-    const plan = String(body.plan || '').trim().slice(0, 100)
+    const industry = String(body.industry || '').trim().slice(0, 120)
+    const bottleneck = String(body.bottleneck || '').trim().slice(0, 200)
+    const plan = String(body.plan || '').trim().slice(0, 120)
     const callWindow = String(body.callWindow || '').trim().slice(0, 120)
     const messageRaw = String(body.message || '').trim().slice(0, 3000)
     const smsConsent = Boolean(body.smsConsent)
@@ -69,14 +75,15 @@ export async function POST(request: Request) {
 
     const deliveryChannels: string[] = []
 
-    // 1. Optional Resend Email Delivery (set RESEND_API_KEY in Vercel env vars)
     const resendKey = process.env.RESEND_API_KEY
     const toEmail = process.env.CONTACT_TO_EMAIL || 'lionheartadvertisingcompany@gmail.com'
     const fromEmail = process.env.RESEND_FROM_EMAIL || 'Lion Heart Leads <onboarding@resend.dev>'
+    const webhookUrl = process.env.LEAD_WEBHOOK_URL
 
     let resendError: string | undefined
 
-    if (resendKey) {
+    const resendTask = async () => {
+      if (!resendKey) return
       const emailRes = await fetch('https://api.resend.com/emails', {
         method: 'POST',
         headers: {
@@ -105,14 +112,32 @@ export async function POST(request: Request) {
       }
     }
 
-    // 2. Optional CRM / Zapier / Slack Webhook (set LEAD_WEBHOOK_URL in Vercel env vars)
-    const webhookUrl = process.env.LEAD_WEBHOOK_URL
-    if (webhookUrl) {
+    const ghlTask = async () => {
+      const result = await syncLeadToGhl({
+        ...leadRecord,
+        sourceLabel: formattedEmail.sourceLabel,
+        industry: industry || undefined,
+        bottleneck: bottleneck || undefined,
+        auditTelemetry: body.auditTelemetry,
+      })
+      if (result.ok) {
+        deliveryChannels.push('ghl-crm')
+      } else if (result.configured && result.error) {
+        console.error('[LIONHEART_GHL_ERROR]', result.error)
+      }
+      return result
+    }
+
+    const webhookTask = async () => {
+      if (!webhookUrl) return
       const hookRes = await fetch(webhookUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           ...leadRecord,
+          industry: industry || undefined,
+          bottleneck: bottleneck || undefined,
+          auditTelemetry: body.auditTelemetry,
           formattedTimeEst: formattedEmail.formattedTime,
           sourceLabel: formattedEmail.sourceLabel,
           websiteHref: formattedEmail.websiteHref,
@@ -126,6 +151,8 @@ export async function POST(request: Request) {
       }
     }
 
+    const [, ghlResult] = await Promise.all([resendTask(), ghlTask(), webhookTask()])
+
     return NextResponse.json({
       ok: true,
       delivered: deliveryChannels.length > 0 ? deliveryChannels : ['logged'],
@@ -133,6 +160,12 @@ export async function POST(request: Request) {
       resendStatus: deliveryChannels.includes('resend-email')
         ? 'sent'
         : resendError || (resendKey ? 'failed' : 'missing_key'),
+      ghlConfigured: ghlResult.configured,
+      ghlStatus: ghlResult.ok
+        ? 'synced'
+        : ghlResult.configured
+          ? ghlResult.error || 'failed'
+          : 'missing_token',
       message:
         'Thank you — your audit and consultation request has been received. Our Atlantic Highlands / Delray Beach team will respond within one business day.',
     })

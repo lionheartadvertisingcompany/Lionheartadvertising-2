@@ -87,6 +87,22 @@ export default function TermsPage() {
               <p>
                 All original photographs, brand graphics, hero imagery, and case-study visuals published on <strong>lionheartadvertising.com</strong> are © 2009–2026 Lion Heart Advertising (all rights reserved) unless explicitly credited otherwise. Editorial, press, or commercial image reuse requires written permission and attribution to <strong>Lion Heart Advertising</strong>. To request media usage or licensing rights, submit a request via our <Link href="/contact">Contact page</Link> or call <a href="tel:7327574841">(732) 757-4841</a>.
               </p>
+
+              <h2 id="sms-terms">7. SMS / Text Messaging Terms &amp; Opt-Out Policy</h2>
+              <p>
+                When you check the optional SMS consent box on any <strong>lionheartadvertising.com</strong> intake form, live audit scanner, or calendar booking page, or text/call a Lion Heart Advertising business line requesting follow-up, you agree to receive conversational SMS messages from <strong>Lion Heart Advertising</strong> regarding your site audit, appointment reminders, or service inquiry.
+              </p>
+              <ul>
+                <li>
+                  <strong>Frequency &amp; Rates:</strong> Message frequency varies based on your inquiry and scheduled calls. Standard message and data rates from your wireless carrier may apply.
+                </li>
+                <li>
+                  <strong>Cancel Anytime:</strong> Reply <strong>STOP</strong> at any time to immediately unsubscribe from SMS messages. You will receive a single confirmation text and no further messages unless you opt in again.
+                </li>
+                <li>
+                  <strong>Support &amp; Carrier Notice:</strong> Reply <strong>HELP</strong> for assistance, call <a href="tel:7327574841">(732) 757-4841</a>, or use our <Link href="/contact">Contact page</Link>. Wireless carriers are not liable for delayed or undelivered messages. Mobile opt-in data and consent are never sold or shared with third parties for marketing; see Section 4 of our <Link href="/privacy-policy">Privacy Policy</Link>.
+                </li>
+              </ul>
             </article>
           </div>
         </section>

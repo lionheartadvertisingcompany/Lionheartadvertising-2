@@ -1,8 +1,11 @@
 /**
  * Instant Strategy Call Calendar Booking Configuration
  * ----------------------------------------------------
- * Drop your live Calendly or GoHighLevel booking link into `CALENDAR_BOOKING_URL`
- * to automatically unlock 1-click live slot selection on the post-submit screen
- * across /contact and inline vertical/town audit widgets.
+ * Defaults to Lion Heart Advertising's live GoHighLevel 15-Minute Strategy & AI
+ * Visibility Audit calendar (`mo2kN0aEr55WqdTATUAb`). Override anytime via
+ * `NEXT_PUBLIC_GHL_BOOKING_URL` in `.env.local` or Vercel Environment Variables.
  */
-export const CALENDAR_BOOKING_URL = '' // [INSERT VERIFIED CALENDLY OR GHL BOOKING URL]
+export const CALENDAR_BOOKING_URL = (
+  process.env.NEXT_PUBLIC_GHL_BOOKING_URL ||
+  'https://api.leadconnectorhq.com/widget/booking/mo2kN0aEr55WqdTATUAb'
+).trim()

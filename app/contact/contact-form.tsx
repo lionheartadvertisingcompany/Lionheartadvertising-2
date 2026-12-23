@@ -114,6 +114,7 @@ export function ContactForm() {
           phone,
           town,
           website,
+          industry,
           plan: `${plan} | ${industry}`,
           callWindow,
           message: finalMessage,
@@ -434,15 +435,21 @@ export function ContactForm() {
                     className="mt-0.5 size-5 shrink-0 cursor-pointer rounded border-[#071a2f]/30 accent-[#0504aa] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa]"
                   />
                   <span>
-                    I consent to receive SMS updates regarding my audit request from Lion Heart Advertising. Reply STOP to opt out.
+                    I consent to receive conversational SMS updates and appointment reminders regarding my audit request from Lion Heart Advertising. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out or HELP for help.
                   </span>
                 </label>
-                <p className="pl-8 text-xs text-[#33485c]">
+                <p className="flex flex-wrap items-center gap-x-4 pl-8 text-xs text-[#33485c]">
                   <Link
                     href="/privacy-policy"
-                    className="inline-flex min-h-[36px] items-center font-semibold text-[#0504aa] underline"
+                    className="inline-flex min-h-[44px] items-center font-semibold text-[#0504aa] underline"
                   >
-                    Read Privacy Policy →
+                    Privacy Policy →
+                  </Link>
+                  <Link
+                    href="/terms#sms-terms"
+                    className="inline-flex min-h-[44px] items-center font-semibold text-[#0504aa] underline"
+                  >
+                    SMS Terms →
                   </Link>
                 </p>
               </div>
