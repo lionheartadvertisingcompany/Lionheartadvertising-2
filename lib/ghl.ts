@@ -331,7 +331,12 @@ function buildAuditNoteBody(lead: GhlLeadInput): string {
 }
 
 export async function syncLeadToGhl(lead: GhlLeadInput): Promise<GhlSyncResult> {
-  const token = (process.env.GHL_API_TOKEN || '').trim()
+  const token = (
+    process.env.GHL_API_TOKEN ||
+    process.env.GHL_API ||
+    process.env.GHL_API_KEY ||
+    ''
+  ).trim()
   const locationId = (process.env.GHL_LOCATION_ID || DEFAULT_LOCATION_ID).trim()
 
   if (!token) {
