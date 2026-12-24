@@ -95,10 +95,9 @@ Lion Heart Advertising is a Delray Beach, FL digital marketing, SEO, AEO, GEO, a
 
 ---
 
-## 4. Official Verified Social & Entity Profiles (Wire All 8 Socials + Both GBP CIDs Inside BrightLocal)
+## 4. Official Verified Social & Entity Profiles (Wire All 12 Socials + Both GBP CIDs Inside BrightLocal)
 
-> *Synced 100% with `lib/social.ts` (`SOCIAL_PROFILES` + `ENTITY_SAME_AS`) and `app/layout.tsx`.*  
-> *Note: Instagram and TikTok are intentionally deferred for Phase 2 — leave those fields blank inside BrightLocal until official handles are created so no broken links get syndicated.*
+> *Synced 100% with `lib/social.ts` (`SOCIAL_PROFILES` + `ENTITY_SAME_AS`), `lib/authors.ts`, and `app/layout.tsx`.*
 
 | Platform | Verified Live URL (Matches `lib/social.ts` & `app/layout.tsx`) |
 | :--- | :--- |
@@ -106,7 +105,11 @@ Lion Heart Advertising is a Delray Beach, FL digital marketing, SEO, AEO, GEO, a
 | **Google Business Profile (FL Hub)** | `https://www.google.com/maps?cid=10573428901201471003` |
 | **LinkedIn** | `https://www.linkedin.com/company/lion-heart-advertising` |
 | **YouTube** | `https://www.youtube.com/@LionHeartAdvertising` |
+| **Instagram** | `https://www.instagram.com/lionheartadvertisingcom/` |
+| **TikTok** | `https://www.tiktok.com/@lionheartadvertising` |
+| **Threads** | `https://www.threads.com/@lionheartadvertisingcom` |
 | **Facebook** | `https://www.facebook.com/profile.php?id=61582604911477` |
+| **X (Twitter)** | `https://x.com/peterdimaira` |
 | **Pinterest** | `https://www.pinterest.com/lionheartadvertisingcompany/` |
 | **Bluesky** | `https://bsky.app/profile/lionheartadvertisi.bsky.social` |
 | **Reddit** | `https://www.reddit.com/user/No_Bumblebee8492/` |

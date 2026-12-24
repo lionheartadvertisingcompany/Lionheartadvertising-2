@@ -13,6 +13,7 @@ export const FOUNDER_PROFILE_CONFIG = {
   name: 'Peter DiMaira',
   jobTitle: 'Founder & Chief Growth Architect',
   linkedinUrl: 'https://www.linkedin.com/in/peter-dimaira-seo-specialist/',
+  xUrl: 'https://x.com/peterdimaira',
   profilePath: '/founder',
   headshotPath: '/images/peter-dimaira-digital-marketing-specialist.webp',
   headshotJpgPath: '/images/peter-dimaira-digital-marketing-specialist.jpg',
@@ -72,6 +73,7 @@ export const PRIMARY_EDITORIAL_AUTHOR: EditorialAuthor = FOUNDER_PROFILE_CONFIG.
       linkedinUrl: FOUNDER_PROFILE_CONFIG.linkedinUrl,
       sameAs: [
         ...(FOUNDER_PROFILE_CONFIG.linkedinUrl ? [FOUNDER_PROFILE_CONFIG.linkedinUrl] : []),
+        ...(FOUNDER_PROFILE_CONFIG.xUrl ? [FOUNDER_PROFILE_CONFIG.xUrl] : []),
         'https://www.linkedin.com/company/lion-heart-advertising',
       ],
     }
@@ -143,8 +145,9 @@ export function buildFounderPersonSchema(options?: { includeCredentials?: boolea
           },
         }
       : {}),
-    ...(FOUNDER_PROFILE_CONFIG.linkedinUrl
-      ? { sameAs: [FOUNDER_PROFILE_CONFIG.linkedinUrl] }
-      : {}),
+    sameAs: [
+      ...(FOUNDER_PROFILE_CONFIG.linkedinUrl ? [FOUNDER_PROFILE_CONFIG.linkedinUrl] : []),
+      ...(FOUNDER_PROFILE_CONFIG.xUrl ? [FOUNDER_PROFILE_CONFIG.xUrl] : []),
+    ],
   }
 }

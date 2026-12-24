@@ -49,7 +49,12 @@ export const SITE_CONFIG = {
     socialProfiles: [
       'https://www.linkedin.com/company/lion-heart-advertising',
       'https://www.youtube.com/@LionHeartAdvertising',
+      'https://www.instagram.com/lionheartadvertisingcom/',
+      'https://www.tiktok.com/@lionheartadvertising',
+      'https://www.threads.com/@lionheartadvertisingcom',
       'https://www.facebook.com/profile.php?id=61582604911477',
+      'https://x.com/peterdimaira',
+      'https://www.pinterest.com/lionheartadvertisingcompany/',
       'https://bsky.app/profile/lionheartadvertisi.bsky.social',
       'https://www.reddit.com/user/No_Bumblebee8492/',
       'https://www.tumblr.com/lionheartadvertising',

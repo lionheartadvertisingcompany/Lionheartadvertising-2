@@ -275,14 +275,22 @@ export default function FounderPage() {
                         Lion Heart Advertising
                       </Link>
                     </div>
-                    <div className="pt-2">
+                    <div className="space-y-2.5 pt-2">
                       <a
                         href={FOUNDER_PROFILE_CONFIG.linkedinUrl}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="noopener noreferrer me"
                         className="inline-flex min-h-11 w-full items-center justify-center rounded-lg border border-[#e8b84b]/60 bg-white/[0.06] px-4 py-2.5 text-sm font-bold text-[#e8b84b] transition-colors hover:bg-[#e8b84b] hover:text-[#071a2f]"
                       >
                         Verify on LinkedIn ↗
+                      </a>
+                      <a
+                        href={FOUNDER_PROFILE_CONFIG.xUrl}
+                        target="_blank"
+                        rel="noopener noreferrer me"
+                        className="inline-flex min-h-11 w-full items-center justify-center rounded-lg border border-white/25 bg-white/[0.04] px-4 py-2.5 text-sm font-bold text-white transition-colors hover:border-[#e8b84b] hover:text-[#e8b84b]"
+                      >
+                        Follow on X (@peterdimaira) ↗
                       </a>
                     </div>
                   </div>

@@ -346,10 +346,18 @@ export default function AboutPage() {
                   <a
                     href={FOUNDER_PROFILE_CONFIG.linkedinUrl}
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener noreferrer me"
                     className="lh-text-link"
                   >
                     Connect on LinkedIn ↗
+                  </a>
+                  <a
+                    href={FOUNDER_PROFILE_CONFIG.xUrl}
+                    target="_blank"
+                    rel="noopener noreferrer me"
+                    className="lh-text-link"
+                  >
+                    Follow on X (@peterdimaira) ↗
                   </a>
                 </div>
               </div>

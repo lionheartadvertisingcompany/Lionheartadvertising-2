@@ -67,6 +67,7 @@ export function buildPageMetadata({
     },
     twitter: {
       card: 'summary_large_image',
+      creator: '@peterdimaira',
       title,
       description,
       images: [shareImage],

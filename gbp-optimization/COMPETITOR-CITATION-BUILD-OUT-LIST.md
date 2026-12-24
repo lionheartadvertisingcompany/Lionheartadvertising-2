@@ -27,7 +27,7 @@
 | **Cover (16:9 Geo-EXIF)** | `gbp-optimization/images/01-profile-branding/lion-heart-advertising-cover-atlantic-highlands-nj-07716.jpg` | Same |
 | **Verified Google Maps CID** | `https://www.google.com/maps?cid=16598263531711260387` | `https://www.google.com/maps?cid=10573428901201471003` |
 | **Public Google My Maps** | `https://www.google.com/maps/d/viewer?mid=1mjvkEeH3jzljUjZk6sDFCTrSQ3MeUbs` | `https://www.google.com/maps/d/viewer?mid=1bpZbJYYXz6lrbeynUM4rAiP52XuW0sA` |
-| **Official Social Links** | LinkedIn: `https://www.linkedin.com/company/lion-heart-advertising` • YouTube: `https://www.youtube.com/@LionHeartAdvertising` • Facebook: `https://www.facebook.com/profile.php?id=61582604911477` • Pinterest: `https://www.pinterest.com/lionheartadvertisingcompany/` • Bluesky: `https://bsky.app/profile/lionheartadvertisi.bsky.social` • Tumblr: `https://www.tumblr.com/lionheartadvertising` • Blogger: `https://lionheartadvertising.blogspot.com/` | Same |
+| **Official Social Links** | LinkedIn: `https://www.linkedin.com/company/lion-heart-advertising` • YouTube: `https://www.youtube.com/@LionHeartAdvertising` • Instagram: `https://www.instagram.com/lionheartadvertisingcom/` • TikTok: `https://www.tiktok.com/@lionheartadvertising` • Threads: `https://www.threads.com/@lionheartadvertisingcom` • Facebook: `https://www.facebook.com/profile.php?id=61582604911477` • X: `https://x.com/peterdimaira` • Pinterest: `https://www.pinterest.com/lionheartadvertisingcompany/` • Bluesky: `https://bsky.app/profile/lionheartadvertisi.bsky.social` • Tumblr: `https://www.tumblr.com/lionheartadvertising` • Blogger: `https://lionheartadvertising.blogspot.com/` | Same |
 
 ### Standard 150-Word Directory Description (Copy-Paste Ready)
 ```text
@@ -157,7 +157,10 @@ Already live (keep NAP, `July 18, 2009` founding date, and `https://lionheartadv
 - **Tumblr:** `https://www.tumblr.com/lionheartadvertising`
 - **Blogger:** `https://lionheartadvertising.blogspot.com/`
 - **Reddit:** `https://www.reddit.com/user/No_Bumblebee8492/` *(plus consider owned `r/LionHeartAdvertising`)*
-- **Instagram Business (Next Social Create):** `@lionheartadvertising` linked to Facebook Page in Meta Business Suite.
+- **Instagram Business:** `https://www.instagram.com/lionheartadvertisingcom/`
+- **TikTok:** `https://www.tiktok.com/@lionheartadvertising`
+- **Threads:** `https://www.threads.com/@lionheartadvertisingcom`
+- **X (Twitter):** `https://x.com/peterdimaira`
 
 ---
 

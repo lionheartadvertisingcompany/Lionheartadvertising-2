@@ -95,6 +95,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
+    creator: '@peterdimaira',
     title: 'Lion Heart Advertising | NJ AI SEO, AEO & Voice Agency',
     description:
       'Automated SEO, AEO, GEO, AIO & 24/7 AI Voice Receptionists in Atlantic Highlands, Monmouth County NJ and Delray Beach, FL.',
