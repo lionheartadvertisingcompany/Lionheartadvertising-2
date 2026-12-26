@@ -369,15 +369,36 @@ export function AiVoiceDemoPlayer() {
   const [completed, setCompleted] = useState(false)
 
   const timerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
+  const audioRef = useRef<HTMLAudioElement | null>(null)
+  const preloadAudioRef = useRef<HTMLAudioElement | null>(null)
   const playingRef = useRef(false)
   const mutedRef = useRef(false)
 
   const scenario = SCENARIOS.find((s) => s.id === scenarioId) || SCENARIOS[0]
 
+  const getTurnAudioUrl = (scenId: string, idx: number) =>
+    `/audio/demos/${scenId}/turn-${idx}.mp3`
+
+  const clearAudio = () => {
+    if (audioRef.current) {
+      audioRef.current.onended = null
+      audioRef.current.onerror = null
+      audioRef.current.pause()
+      audioRef.current.src = ''
+      audioRef.current = null
+    }
+    if (preloadAudioRef.current) {
+      preloadAudioRef.current.src = ''
+      preloadAudioRef.current = null
+    }
+  }
+
   useEffect(() => {
     mutedRef.current = audioMuted
-    if (audioMuted && typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel()
+    if (audioMuted && audioRef.current) {
+      audioRef.current.muted = true
+    } else if (!audioMuted && audioRef.current) {
+      audioRef.current.muted = false
     }
   }, [audioMuted])
 
@@ -388,9 +409,7 @@ export function AiVoiceDemoPlayer() {
       clearTimeout(timerRef.current)
       timerRef.current = null
     }
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel()
-    }
+    clearAudio()
   }
 
   useEffect(() => {
@@ -400,6 +419,7 @@ export function AiVoiceDemoPlayer() {
   const speakOrAdvance = (scen: VoiceScenario, idx: number) => {
     if (!playingRef.current) return
     if (idx >= scen.turns.length) {
+      clearAudio()
       playingRef.current = false
       setIsPlaying(false)
       setCompleted(true)
@@ -410,25 +430,34 @@ export function AiVoiceDemoPlayer() {
     const turn = scen.turns[idx]
     const fallbackMs = Math.max(2400, Math.min(5800, turn.text.length * 46))
 
-    const canSpeak =
-      !mutedRef.current &&
-      typeof window !== 'undefined' &&
-      'speechSynthesis' in window &&
-      typeof SpeechSynthesisUtterance !== 'undefined'
-
-    if (canSpeak) {
+    if (!mutedRef.current && typeof window !== 'undefined' && typeof Audio !== 'undefined') {
       try {
-        window.speechSynthesis.cancel()
-        const utter = new SpeechSynthesisUtterance(turn.text)
-        utter.lang = scen.language
-        utter.rate = turn.speaker === 'ai' ? 1.03 : 0.98
-        utter.pitch = turn.speaker === 'ai' ? 1.06 : 0.94
+        // Reuse preloaded audio element if it matches this turn, otherwise create fresh
+        const nextUrl = getTurnAudioUrl(scen.id, idx)
+        let audio: HTMLAudioElement
+        if (preloadAudioRef.current && preloadAudioRef.current.dataset.turnUrl === nextUrl) {
+          audio = preloadAudioRef.current
+          preloadAudioRef.current = null
+        } else {
+          audio = new Audio(nextUrl)
+          audio.preload = 'auto'
+        }
 
-        const voices = window.speechSynthesis.getVoices()
-        const langPrefix = scen.language.slice(0, 2).toLowerCase()
-        const matched = voices.filter((v) => v.lang.toLowerCase().startsWith(langPrefix))
-        if (matched.length > 0) {
-          utter.voice = turn.speaker === 'ai' ? matched[0] : matched[Math.min(1, matched.length - 1)]
+        if (audioRef.current) {
+          audioRef.current.onended = null
+          audioRef.current.onerror = null
+          audioRef.current.pause()
+        }
+        audioRef.current = audio
+        audio.muted = mutedRef.current
+
+        // Preload upcoming turn while current clip plays for crisp natural turn-taking
+        if (idx + 1 < scen.turns.length) {
+          const upcomingUrl = getTurnAudioUrl(scen.id, idx + 1)
+          const pre = new Audio(upcomingUrl)
+          pre.preload = 'auto'
+          pre.dataset.turnUrl = upcomingUrl
+          preloadAudioRef.current = pre
         }
 
         let advanced = false
@@ -436,17 +465,25 @@ export function AiVoiceDemoPlayer() {
           if (advanced || !playingRef.current) return
           advanced = true
           if (timerRef.current) clearTimeout(timerRef.current)
-          timerRef.current = setTimeout(() => speakOrAdvance(scen, idx + 1), 420)
+          timerRef.current = setTimeout(() => speakOrAdvance(scen, idx + 1), 320)
         }
 
-        utter.onend = advanceOnce
-        utter.onerror = advanceOnce
-        // Safety fallback timer in case a browser speech engine stalls silently
-        timerRef.current = setTimeout(advanceOnce, fallbackMs + 4500)
-        window.speechSynthesis.speak(utter)
+        audio.onended = advanceOnce
+        audio.onerror = () => {
+          if (!playingRef.current) return
+          timerRef.current = setTimeout(advanceOnce, fallbackMs)
+        }
+
+        const playPromise = audio.play()
+        if (playPromise && typeof playPromise.catch === 'function') {
+          playPromise.catch(() => {
+            if (!playingRef.current) return
+            timerRef.current = setTimeout(advanceOnce, fallbackMs)
+          })
+        }
         return
       } catch {
-        // Gracefully fall back to visual timed transcript
+        // Gracefully fall back to visual timed transcript if audio cannot initialize
       }
     }
 
@@ -458,6 +495,14 @@ export function AiVoiceDemoPlayer() {
     setScenarioId(id)
     setActiveIndex(-1)
     setCompleted(false)
+  }
+
+  const handleJumpToTurn = (idx: number) => {
+    stopPlayback()
+    setCompleted(false)
+    playingRef.current = true
+    setIsPlaying(true)
+    speakOrAdvance(scenario, idx)
   }
 
   const handleTogglePlay = () => {
@@ -482,7 +527,7 @@ export function AiVoiceDemoPlayer() {
     <div className="rounded-2xl border border-[#071a2f]/15 bg-white p-5 shadow-lg sm:p-8">
       <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <p className="lh-eyebrow">LIVE INTERACTIVE SIMULATOR // 6 REAL SERVICE CALLS</p>
+          <p className="lh-eyebrow">STUDIO NEURAL VOICE LAB // 6 REAL SERVICE CALLS</p>
           <h2 className="mt-1 text-2xl font-extrabold tracking-tight text-[#071a2f] sm:text-3xl">
             Hear How Our AI Answers Calls &amp; Books Jobs in Under 2 Rings
           </h2>
@@ -494,7 +539,7 @@ export function AiVoiceDemoPlayer() {
           aria-pressed={audioMuted}
         >
           {audioMuted ? <VolumeX className="size-4" aria-hidden="true" /> : <Volume2 className="size-4 text-[#0504aa]" aria-hidden="true" />}
-          {audioMuted ? 'Transcript-Only Mode' : 'Voice Audio Enabled'}
+          {audioMuted ? 'Transcript-Only Mode' : 'HD Neural Audio On'}
         </button>
       </div>
 
@@ -589,19 +634,24 @@ export function AiVoiceDemoPlayer() {
               return (
                 <div
                   key={`${scenario.id}-${idx}`}
-                  onClick={() => {
-                    stopPlayback()
-                    setActiveIndex(idx)
+                  role="button"
+                  tabIndex={0}
+                  onClick={() => handleJumpToTurn(idx)}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault()
+                      handleJumpToTurn(idx)
+                    }
                   }}
                   className={
-                    'cursor-pointer rounded-xl border p-4 transition-all ' +
+                    'cursor-pointer rounded-xl border p-4 transition-all focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa] ' +
                     (isCurrent
                       ? 'border-[#0504aa] bg-[#0504aa]/5 shadow-sm ring-2 ring-[#0504aa]/15'
                       : isSpoken
                         ? turn.speaker === 'ai'
-                          ? 'border-[#071a2f]/12 bg-[#f5f7fb]'
-                          : 'border-[#071a2f]/10 bg-white'
-                        : 'border-[#071a2f]/8 bg-white/60 opacity-55')
+                          ? 'border-[#071a2f]/12 bg-[#f5f7fb] hover:border-[#0504aa]/40'
+                          : 'border-[#071a2f]/10 bg-white hover:border-[#0504aa]/40'
+                        : 'border-[#071a2f]/8 bg-white/60 opacity-55 hover:opacity-100')
                   }
                 >
                   <div className="flex items-center justify-between gap-2">
