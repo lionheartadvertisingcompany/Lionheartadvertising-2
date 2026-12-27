@@ -301,6 +301,7 @@ export const diyData: Record<string, DIYGuideData> = {
     burnParagraphs: [
       'When you ask a traditional agency to start SEO, they frequently charge $750 to $1,500 upfront for "Comprehensive Keyword Analysis." In reality, an analyst opens Semrush or Ahrefs, pastes three competitor domains, hits Export CSV, drops the top 50 rows into a branded slide deck, and bills you a grand.',
       'Even worse, agency decks routinely obsess over broad informational keywords with massive volume and zero local buying intent: sending you traffic from three states away that never turns into a single estimate.',
+      'In 2026 and 2027, smart local operators expand traditional keyword lists into full conversational buyer prompts. Homeowners across Monmouth County NJ and Palm Beach County FL no longer type only two-word fragments like "roofer NJ"; they ask ChatGPT, Perplexity, and Google AI Mode layered questions naming their town, project scope, insurance requirements, and pricing expectations. Capturing those exact high-intent buyer questions inside one clean spreadsheet costs under $40 when you brief a vetted researcher cleanly.',
     ],
     steps: [
       {
@@ -360,6 +361,11 @@ export const diyData: Record<string, DIYGuideData> = {
         answer:
           'Yes. Our $995/mo Autonomous SEO + AEO + GEO Engine includes complete local keyword/prompt architecture, human-voiced pillar copy, connected schema markup, and ongoing Search Console optimization.',
       },
+      {
+        question: 'How often should a local business refresh its keyword and AI prompt research?',
+        answer:
+          'Run a full competitor gap and Search Console query review once per quarter. Reviewing real queries inside Google Search Console and Bing Webmaster Tools reveals new neighborhood modifiers, seasonal emergency spikes, and high-converting question phrases your competitors missed.',
+      },
     ],
     relatedServiceSlug: 'content-creation',
     relatedBlogSlugs: [
@@ -384,6 +390,7 @@ export const diyData: Record<string, DIYGuideData> = {
     burnParagraphs: [
       'Countless B2B owners sign $2,500 to $4,000 monthly contracts with outbound lead agencies: only to discover two months later that even invoices to existing clients are landing in Gmail and Outlook spam folders. Why? Sloppy vendors blast unverified, recycled contact lists straight from your primary domain with zero warmup.',
       'When you control your own secondary outreach domain, verify every email before a single message sends, and keep copy crisp and human, your deliverability stays pristine and your acquisition cost drops by 70%.',
+      'Treat outbound email infrastructure like a commercial phone line: protect sender reputation first, validate every prospect record against real company websites and LinkedIn titles, cap daily sending limits cleanly per mailbox, and pair positive replies with immediate live phone callbacks or automated SMS scheduling so hot B2B conversations never go cold in an unmonitored inbox.',
     ],
     steps: [
       {
@@ -443,6 +450,11 @@ export const diyData: Record<string, DIYGuideData> = {
         question: 'Can Lion Heart automate follow-up on leads and past estimates for us?',
         answer:
           'Yes. Our Custom AI Employees and 24/7 AI Voice & SMS systems automatically follow up with incoming inquiries and revive dormant CRM quotes around the clock.',
+      },
+      {
+        question: 'How many cold emails per day is safe per warmed secondary inbox?',
+        answer:
+          'Keep daily cold outreach strictly between 25 and 40 emails per warmed mailbox, spaced across business hours with plain-text formatting and zero heavy image attachments. If you need higher volume, scale horizontally across additional properly warmed secondary domains rather than blasting 300 messages from one mailbox.',
       },
     ],
     relatedServiceSlug: 'custom-app-development',
@@ -720,6 +732,7 @@ export const diyData: Record<string, DIYGuideData> = {
     burnParagraphs: [
       'Traditional PR firms love treating press release distribution like an exclusive members-only club: charging $2,500 to $4,000 to draft a 500-word announcement and paste it into a wire distribution dashboard that costs a fraction of that fee.',
       'Wire editors and regional business journalists are not impressed by hype or exclamation marks; they look for clean Associated Press (AP) structure, verifiable local facts, and zero promotional fluff. Use this exact blueprint to write press-ready announcements that build real third-party citations for Google News and Generative Engine Optimization (GEO).',
+      'In 2026 and 2027, corroborated third-party brand mentions carry massive weight inside ChatGPT Search, Perplexity, and Google AI Overviews. Anchor every quarterly press release around a real local news hook (original county benchmark data, a free community tool launch, seasonal storm safety readiness, or a verifiable service expansion) rather than generic promotional discounts, and send the exact same factual brief straight to regional NJ and South Florida business reporters before syndicating on a wire.',
     ],
     steps: [
       {
@@ -779,6 +792,11 @@ export const diyData: Record<string, DIYGuideData> = {
         question: 'When should we upgrade to Lion Heart’s full Digital PR & Earned Media service?',
         answer:
           'Use DIY releases for routine milestones. When you want custom journalist pitching, local magazine features, podcast placements, and high-authority followed editorial backlinks that lift Ahrefs Domain Rating permanently, partner with our Digital PR team.',
+      },
+      {
+        question: 'How should I wire published press mentions into my website SEO and AEO setup?',
+        answer:
+          'Archive major press releases cleanly on your newsroom or case-study page, add authoritative media mentions and verified profile links into your LocalBusiness JSON-LD sameAs array, and cross-link the release back to the exact service page or public data study it references.',
       },
     ],
     relatedServiceSlug: 'public-relations',

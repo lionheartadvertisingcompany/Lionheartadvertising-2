@@ -527,7 +527,15 @@ export default function ContactPage() {
                 You do not need a formal RFP or lengthy brief to talk with us: your live domain URL or Google Business Profile name is plenty to start. If you want exact dollar-for-dollar ROI projections on our very first call, share three quick numbers: (1) roughly what you currently spend on agencies or paid search each month, (2) your average revenue per new client or completed job, and (3) the three to five surrounding towns or zip codes where you want your phone ringing most.
               </p>
               <p>
-                Prefer to see how our technical engine scores your site before picking up the phone? Run our <Link href="/#ai-audit">Free Instant Live AI &amp; AEO Visibility Scanner</Link> on the homepage, read our <Link href="/qa">12 Plain-English Agency Q&amp;As</Link>, or browse our <Link href="/blog">23 Strategy Field Guides</Link>.
+                Prefer to see how our technical engine scores your site before picking up the phone? Run our <Link href="/#ai-audit">Free Instant Live AI &amp; AEO Visibility Scanner</Link> on the homepage, check your structured schema and <code>llms.txt</code> readiness with our <Link href="/tools/llms-txt-schema-checker">Free llms.txt &amp; Schema Checker</Link>, read our <Link href="/qa">12 Plain-English Agency Q&amp;As</Link>, or browse our <Link href="/blog">85 Strategy Field Guides</Link>.
+              </p>
+
+              <h3>Zero-Downtime Onboarding &amp; Clear Day-by-Day Launch Milestones</h3>
+              <p>
+                Business owners frequently postpone switching agencies because they worry about losing email access, breaking their existing website URLs, or interrupting incoming phone calls during busy weeks. Our onboarding checklist eliminates every one of those migration risks. On Day 1, every registrar, hosting account, Google Business Profile, Google Search Console property, and analytics container stays directly inside your own business ownership while our engineers work as authorized admins.
+              </p>
+              <p>
+                For our $499/mo AI Voice &amp; Map Pack Rescue plan, conditional call forwarding keeps your exact existing business phone number on trucks, yard signs, and Google Maps while routing unanswered or after-hours rings to your custom bilingual English and Spanish AI receptionist inside five business days. For full $995/mo Autonomous SEO + AEO + GEO rebuilds and our $1,995 14-Day Launch Sprint, we stage the entire Next.js build on a private preview link, verify every 1-to-1 301 redirect and JSON-LD schema node, and switch DNS cleanly with zero dropped traffic.
               </p>
 
               <h3>Direct Accountability From Our Senior Engineering &amp; Growth Desk</h3>

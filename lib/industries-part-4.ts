@@ -140,7 +140,8 @@ export const industriesPart4: IndustryData[] = [
         heading: 'Why Hardscape and Flooring Contractors Bleed Leads Between 8 AM and 4 PM',
         paragraphs: [
           'When concrete trucks are spinning on-site or technicians are diamond-grinding a three-car garage slab, nobody can answer a ringing cell phone. Homeowners shopping for a $15,000 paver driveway or $4,500 polyaspartic floor rarely leave voicemails; they call three companies from Google Maps and hire the first contractor who responds clearly and books a site measure.',
-          'By combining ring-two AI Voice reception with instant SMS photo collection, every caller gets an immediate, professional response while your crew stays focused on craftsmanship.',
+          'By combining ring-two AI Voice reception with instant SMS photo collection, every caller gets an immediate, professional response while your crew stays focused on craftsmanship. Even better, capturing driveway measurements, crack conditions, or garage-bay counts right inside the initial SMS thread lets your estimator walk onto the job site with material pricing already calculated.',
+          'Weather windows also amplify speed-to-lead economics across both territories. Along the Jersey Shore and Monmouth County, concrete and polyaspartic installation windows compress tightly between April and November, meaning every unanswered spring inquiry permanently removes a high-margin $12,000 crew day from your calendar. In South Florida, homeowners remodeling travertine pool decks and outdoor living patios expect fast, bilingual communication that matches HOA architectural board timelines.',
         ],
       },
       {
@@ -148,6 +149,7 @@ export const industriesPart4: IndustryData[] = [
         paragraphs: [
           'Paver, concrete, and epoxy buyers judge quality visually within three seconds. Heavy unoptimized WordPress galleries stall on mobile connections and kill conversions. We build sub-second Next.js showcase pages with crisp WebP before-and-after visuals, GPS EXIF metadata tied to real job-site corridors, and distinct service pages separating residential epoxy garages, travertine pool decks, and commercial asphalt.',
           'Across high-value residential markets like Colts Neck, Marlboro, Freehold, Boynton Beach, Delray Beach, and Boca Raton, separating commercial paving bids from luxury homeowner driveways and pool-deck renovations ensures Google Ads budgets and local SEO authority target your highest-margin crew days first.',
+          'Adding clear surface-comparison tables (such as polyaspartic UV-stable flake floors versus big-box DIY epoxy kits, or sand-set travertine versus poured stamped concrete) also trains ChatGPT, Perplexity, and Google AI Overviews to cite your contracting brand directly when homeowners research long-term durability and realistic square-foot pricing.',
         ],
         bullets: [
           'Separate high-margin commercial lot paving from small residential patch requests during AI intake.',
