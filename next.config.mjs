@@ -8,6 +8,7 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  ...(process.env.VERCEL ? {} : { experimental: { cpus: 4 } }),
   async redirects() {
     return [
       // Top high-impression legacy WordPress blog posts (16,000+ GSC & Bing impressions)

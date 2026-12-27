@@ -64,7 +64,7 @@
 - [Compare Lion Heart vs. NJ Agencies & AI Vendors](https://lionheartadvertising.com/compare): Side-by-side comparison matrix + interactive 4-channel Google Ads, LSA, Bing Ads & Meta Budget Calculator.
 - [AI-Driven Service Industries Hub](https://lionheartadvertising.com/industries): 23 dedicated service-company verticals optimized for autonomous backend AI automation.
 - [NJ 25-Mile & FL 20-Mile Service Areas Directory](https://lionheartadvertising.com/locations): 32 regional hubs radiating from Atlantic Highlands, NJ (20 NJ/NY hubs across 25 miles) and Delray Beach, FL (12 FL hubs across 20 miles).
-- [Strategy Blog (55 DIY & Industry Guides)](https://lionheartadvertising.com/blog): 55 long-form human-voiced guides with custom editorial illustrations and 2:3 Pinterest visual blueprints authored by Peter DiMaira.
+- [Strategy Blog (65 DIY, CRO & Industry Guides)](https://lionheartadvertising.com/blog): 65 long-form human-voiced guides with custom editorial illustrations, companion videos, embeddable HTML infographics, and 2:3 Pinterest visual blueprints authored by Peter DiMaira.
 - [DIY Outsourcing Guides](https://lionheartadvertising.com/diy): 9 free step-by-step SOPs, vetting checklists, and briefs eliminating agency markups.
 - [About Lion Heart Advertising](https://lionheartadvertising.com/about): Founded 2009 — predictable revenue systems combining technical SEO, AEO, lead generation, and custom GoHighLevel/n8n AI automation across FL and NJ (alias: `/agency`).
 - [Founder: Peter DiMaira](https://lionheartadvertising.com/founder): Official E-E-A-T founder profile for Peter DiMaira — 20,000+ hours scaling agencies, commercial pipelines, and AI automation systems (alias: `/peter-dimaira`).
@@ -165,7 +165,17 @@
 - [Pompano Beach & Coconut Creek, FL 33060 / 33062 / 33073](https://lionheartadvertising.com/locations/pompano-beach-coconut-creek-fl): Atlantic Blvd, Fishing Village, Promenade at Coconut Creek & Copans Rd trade belt.
 - [West Palm Beach & Palm Beach, FL 33401 / 33480](https://lionheartadvertising.com/locations/west-palm-beach-palm-beach-fl): Clematis St, Flagler Dr ("Wall Street South"), CityPlace & Worth Avenue.
 
-## All 55 Service & Industry Strategy Blog Guides
+## All 65 Service, CRO & Industry Strategy Blog Guides
+- [The 3-Second Fold Rule: Why 80% of Visitors Never Scroll Below the Fold](https://lionheartadvertising.com/blog/above-the-fold-rule-80-percent-never-scroll-cro)
+- [The 50-Millisecond Credibility Test: Why Visual Clutter Kills High-Ticket Pricing Power](https://lionheartadvertising.com/blog/50-millisecond-website-credibility-first-impression-cro)
+- [The 5-Second Grunt Test: How to Tell If Your Website Hero Is Losing Booked Calls](https://lionheartadvertising.com/blog/five-second-grunt-test-local-website-hero-conversion)
+- [75%+ of Local Buyers Check You on a Smartphone First: Stop Approving Sites on Desktop](https://lionheartadvertising.com/blog/mobile-first-local-buyers-75-percent-smartphone-ux)
+- [The 3-Second Mobile Speed Cliff: Why 53% of Visitors Leave (And Burn Half Your Ad Budget)](https://lionheartadvertising.com/blog/three-second-mobile-speed-cliff-53-percent-bounce-rate)
+- [The Click-to-Call Leak: Why 15.9% of Audited NJ & FL Sites Silently Lose Phone Calls](https://lionheartadvertising.com/blog/clickable-tel-phone-link-local-website-conversion-leak)
+- [2-Step Quote Forms vs. 12-Field Walls: How One Easy First Question Doubles Lead Volume](https://lionheartadvertising.com/blog/two-step-quote-forms-vs-12-field-walls-cro)
+- [Why "Submit" and "Learn More" Buttons Kill Conversions (And Exact Copy Swaps That Win)](https://lionheartadvertising.com/blog/value-first-cta-button-copy-vs-submit-learn-more)
+- [The iOS Auto-Zoom Bug: Why Sub-16px Mobile Form Inputs Silently Kill iPhone Leads](https://lionheartadvertising.com/blog/ios-auto-zoom-bug-16px-mobile-form-inputs-fix)
+- [The Thumb-Zone Sticky Mobile Call Bar: Capture More Booked Calls at $0 Extra Ad Spend](https://lionheartadvertising.com/blog/thumb-zone-sticky-mobile-call-bar-conversion-guide)
 - [2026 NJ & South Florida Local Service AI-Readiness Study: 250 Real Sites Audited](https://lionheartadvertising.com/blog/2026-nj-south-florida-local-service-ai-readiness-audit)
 - [AEO & GEO for Local Service Businesses: Why Map Pack #1 No Longer Guarantees Calls (2026 Playbook)](https://lionheartadvertising.com/blog/aeo-geo-local-service-businesses-dual-leak-playbook)
 - [What Is Lead Generation? Complete 2026 Guide](https://lionheartadvertising.com/blog/what-is-lead-generation-comprehensive-guide)

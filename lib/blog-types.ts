@@ -16,6 +16,16 @@ export interface BlogFaq {
   answer: string
 }
 
+export interface BlogCompanionVideo {
+  title: string
+  description: string
+  videoUrl: string
+  posterUrl: string
+  durationIso: string
+  durationLabel: string
+  keyTakeaways?: string[]
+}
+
 export interface BlogPost {
   slug: string
   imageKey: ImageManifestKey
@@ -44,4 +54,5 @@ export interface BlogPost {
   pinterestPinPath?: string
   pinterestPinAlt?: string
   pinterestSummary?: string
+  companionVideo?: BlogCompanionVideo
 }

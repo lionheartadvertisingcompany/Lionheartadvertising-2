@@ -16,8 +16,37 @@ import { SiteFooter } from '@/components/site-footer'
 import { GeoPicture } from '@/components/geo-picture'
 import { InlineAuditCapture } from '@/components/inline-audit-capture'
 import { PinterestVisualCard } from '@/components/pinterest-visual-card'
+import { CompanionVideoCard } from '@/components/companion-video-card'
 import { YouTubeFacade } from '@/components/youtube-facade'
 import { buildVideoObjectSchema, getYouTubeVideoForRoute } from '@/lib/youtube-videos'
+import type { ReactNode } from 'react'
+
+function renderInlineRichText(text: string): ReactNode {
+  const linkRe = /\[([^\]]+)\]\((\/[a-zA-Z0-9\-_/#?=&.%]+)\)/g
+  if (!linkRe.test(text)) return text
+  linkRe.lastIndex = 0
+  const nodes: ReactNode[] = []
+  let lastIndex = 0
+  let match: RegExpExecArray | null
+  let keyIdx = 0
+  while ((match = linkRe.exec(text)) !== null) {
+    if (match.index > lastIndex) {
+      nodes.push(text.slice(lastIndex, match.index))
+    }
+    const label = match[1]
+    const href = match[2]
+    nodes.push(
+      <Link key={`il-${keyIdx++}`} href={href}>
+        {label}
+      </Link>,
+    )
+    lastIndex = match.index + match[0].length
+  }
+  if (lastIndex < text.length) {
+    nodes.push(text.slice(lastIndex))
+  }
+  return nodes
+}
 
 interface PageProps {
   params: Promise<{ slug: string }>
@@ -40,6 +69,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     type: 'article',
     image: hero.publicPath,
     imageAlt: hero.alt,
+    useCustomOgImage: post.imageKey.startsWith('blog-cro-'),
   })
 }
 
@@ -102,6 +132,31 @@ export default async function BlogPostPage({ params }: PageProps) {
       ]
     : []
 
+  const hasEmbeddedMediaSuite = Boolean(post.pinterestPinPath && post.companionVideo)
+
+  const companionVideoSchema =
+    !pageVideo && post.companionVideo
+      ? [
+          {
+            '@type': 'VideoObject',
+            '@id': `${pageUrl}#video`,
+            name: post.companionVideo.title,
+            description: post.companionVideo.description,
+            thumbnailUrl: [post.companionVideo.posterUrl],
+            uploadDate: `${post.datePublished}T12:00:00-05:00`,
+            duration: post.companionVideo.durationIso,
+            contentUrl: post.companionVideo.videoUrl,
+            embedUrl: pageUrl,
+            inLanguage: 'en-US',
+            isFamilyFriendly: true,
+            publisher: { '@id': `${SITE_URL}/#agency` },
+            creator: buildArticleAuthorSchema(),
+          },
+        ]
+      : []
+
+  const hasAnyVideo = Boolean(pageVideo || post.companionVideo)
+
   const structuredData = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -117,7 +172,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           post.dateModified || (post.datePublished > '2026-12-13' ? post.datePublished : '2026-12-13'),
         inLanguage: 'en-US',
         image: { '@id': `${pageUrl}#primaryimage` },
-        ...(pageVideo ? { video: { '@id': `${pageUrl}#video` } } : {}),
+        ...(hasAnyVideo ? { video: { '@id': `${pageUrl}#video` } } : {}),
         author: buildArticleAuthorSchema(),
         publisher: { '@id': `${SITE_URL}/#agency` },
         ...(post.citations && post.citations.length > 0 ? { citation: post.citations } : {}),
@@ -129,8 +184,9 @@ export default async function BlogPostPage({ params }: PageProps) {
         speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose p:first-of-type']),
       },
       buildImageObjectSchema(post.imageKey, pageUrl, '#primaryimage'),
-      buildImageObjectSchema(blogEnh.midVisualKey, pageUrl, '#editorial-visual-1'),
+      ...(!hasEmbeddedMediaSuite ? [buildImageObjectSchema(blogEnh.midVisualKey, pageUrl, '#editorial-visual-1')] : []),
       ...(pageVideo ? [buildVideoObjectSchema(pageVideo, pageUrl)] : []),
+      ...companionVideoSchema,
       ...pinImageSchema,
       {
         '@type': 'BreadcrumbList',
@@ -264,46 +320,71 @@ export default async function BlogPostPage({ params }: PageProps) {
               </figcaption>
             </figure>
 
-            {/* Long-Form Human-Voiced Guide Body with Mid-Article Geo-EXIF Break */}
-            <article className="lh-prose">
+            {/* Long-Form Human-Voiced Guide Body with Integrated Visual Explainer & Video */}
+            <article>
               {post.sections.map((section, sIdx) => (
                 <div key={section.heading}>
-                  <h2 id={`section-${sIdx + 1}`}>{section.heading}</h2>
-                  {section.paragraphs.map((p, idx) => (
-                    <p key={idx}>{p}</p>
-                  ))}
-                  {section.bullets && section.bullets.length > 0 && (
-                    <ul>
-                      {section.bullets.map((b) => (
-                        <li key={b}>{b}</li>
-                      ))}
-                    </ul>
-                  )}
-                  {section.table && (
-                    <div className="overflow-x-auto">
-                      <table>
-                        <thead>
-                          <tr>
-                            {section.table.headers.map((h) => (
-                              <th key={h}>{h}</th>
-                            ))}
-                          </tr>
-                        </thead>
-                        <tbody>
-                          {section.table.rows.map((row, rIdx) => (
-                            <tr key={rIdx}>
-                              {row.map((cell, cIdx) => (
-                                <td key={cIdx}>{cell}</td>
+                  <div
+                    className={
+                      sIdx === 0
+                        ? 'lh-prose'
+                        : 'lh-prose mt-10 border-t border-[#071a2f]/14 pt-6'
+                    }
+                  >
+                    <h2 id={`section-${sIdx + 1}`}>{section.heading}</h2>
+                    {section.paragraphs.map((p, idx) => (
+                      <p key={idx}>{renderInlineRichText(p)}</p>
+                    ))}
+                    {section.bullets && section.bullets.length > 0 && (
+                      <ul>
+                        {section.bullets.map((b) => (
+                          <li key={b}>{renderInlineRichText(b)}</li>
+                        ))}
+                      </ul>
+                    )}
+                    {section.table && (
+                      <div className="overflow-x-auto">
+                        <table>
+                          <thead>
+                            <tr>
+                              {section.table.headers.map((h) => (
+                                <th key={h}>{h}</th>
                               ))}
                             </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
-                  )}
-                  {section.callout && <blockquote>{section.callout}</blockquote>}
+                          </thead>
+                          <tbody>
+                            {section.table.rows.map((row, rIdx) => (
+                              <tr key={rIdx}>
+                                {row.map((cell, cIdx) => (
+                                  <td key={cIdx}>{cell}</td>
+                                ))}
+                              </tr>
+                            ))}
+                          </tbody>
+                        </table>
+                      </div>
+                    )}
+                    {section.callout && <blockquote>{renderInlineRichText(section.callout)}</blockquote>}
+                  </div>
 
-                  {sIdx === 1 && (
+                  {hasEmbeddedMediaSuite && sIdx === 0 && post.pinterestPinPath && (
+                    <PinterestVisualCard
+                      slug={post.slug}
+                      title={post.title}
+                      pinPublicPath={post.pinterestPinPath}
+                      pinAlt={
+                        post.pinterestPinAlt ||
+                        `${post.title} — visual explainer by Lion Heart Advertising`
+                      }
+                      summary={post.pinterestSummary || post.excerpt}
+                    />
+                  )}
+
+                  {hasEmbeddedMediaSuite && sIdx === 1 && post.companionVideo && (
+                    <CompanionVideoCard slug={post.slug} video={post.companionVideo} />
+                  )}
+
+                  {!hasEmbeddedMediaSuite && sIdx === 1 && (
                     <figure className="my-8 overflow-hidden rounded-md border border-[#071a2f]/15 bg-[#faf8f4]">
                       <GeoPicture
                         imageKey={blogEnh.midVisualKey}
@@ -322,8 +403,13 @@ export default async function BlogPostPage({ params }: PageProps) {
             {/* Core Web Vitals-Safe Lazy YouTube Video Walkthrough + VideoObject JSON-LD */}
             {pageVideo && <YouTubeFacade video={pageVideo} headingLevel="h2" />}
 
-            {/* Shareable 2:3 Pinterest Visual Explainer Card */}
-            {post.pinterestPinPath && (
+            {/* Standalone Companion Video if no Pinterest Pin */}
+            {!hasEmbeddedMediaSuite && post.companionVideo && (
+              <CompanionVideoCard slug={post.slug} video={post.companionVideo} />
+            )}
+
+            {/* Shareable 2:3 Pinterest Visual Explainer Card (for posts without inline media suite) */}
+            {!hasEmbeddedMediaSuite && post.pinterestPinPath && (
               <PinterestVisualCard
                 slug={post.slug}
                 title={post.title}

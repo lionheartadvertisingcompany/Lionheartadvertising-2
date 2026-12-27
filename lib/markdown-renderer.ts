@@ -231,6 +231,19 @@ export function renderRouteAsMarkdown(rawPath: string): string | null {
     const slug = cleaned.replace('/blog/', '')
     const post = blogPostsBySlug[slug]
     if (!post) return null
+    const expandRelLinks = (text: string) =>
+      text.replace(/\[([^\]]+)\]\((\/[a-zA-Z0-9\-_/#?=&.%]+)\)/g, `[$1](${SITE_URL}$2)`)
+    const mediaLines: string[] = []
+    if (post.pinterestPinPath || post.companionVideo) {
+      mediaLines.push('## Visual Explainer & Companion Video')
+      if (post.pinterestPinPath) {
+        mediaLines.push(`- **Shareable 2:3 Visual Infographic (Pinterest & HTML Embed Ready):** ${SITE_URL}${post.pinterestPinPath}`)
+      }
+      if (post.companionVideo) {
+        mediaLines.push(`- **Companion Video (${post.companionVideo.durationLabel}):** ${post.companionVideo.videoUrl}`)
+      }
+      mediaLines.push('')
+    }
     return [
       `# ${post.title}`,
       `Canonical URL: ${SITE_URL}/blog/${post.slug}`,
@@ -238,11 +251,12 @@ export function renderRouteAsMarkdown(rawPath: string): string | null {
       '',
       `> ${post.directAnswer}`,
       '',
+      ...mediaLines,
       ...post.sections.flatMap((sec) => [
         `## ${sec.heading}`,
-        ...sec.paragraphs,
-        ...(sec.callout ? [`> ${sec.callout}`] : []),
-        ...(sec.bullets ? sec.bullets.map((b) => `- ${b}`) : []),
+        ...sec.paragraphs.map(expandRelLinks),
+        ...(sec.callout ? [`> ${expandRelLinks(sec.callout)}`] : []),
+        ...(sec.bullets ? sec.bullets.map((b) => `- ${expandRelLinks(b)}`) : []),
         '',
       ]),
       '## Frequently Asked Questions',

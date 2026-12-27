@@ -92,6 +92,66 @@ export const DIY_TRACKS: DiyTrackDefinition[] = [
 ]
 
 export const BLOG_DIY_META: Record<string, BlogDiyMeta> = {
+  'above-the-fold-rule-80-percent-never-scroll-cro': {
+    trackId: 'foundation',
+    diyOutcome: 'Rebuild your opening mobile and desktop hero with headline, proof, and CTA above the fold.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '20 min DIY',
+  },
+  '50-millisecond-website-credibility-first-impression-cro': {
+    trackId: 'foundation',
+    diyOutcome: 'Remove visual clutter and blurry stock photos that weaken high-ticket pricing power in 0.05 seconds.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '20 min audit',
+  },
+  'five-second-grunt-test-local-website-hero-conversion': {
+    trackId: 'foundation',
+    diyOutcome: 'Run a 5-second phone test on strangers and rewrite vague hero slogans into plain booking clarity.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '15 min test',
+  },
+  'mobile-first-local-buyers-75-percent-smartphone-ux': {
+    trackId: 'foundation',
+    diyOutcome: 'Audit 7 mobile UX checkpoints on a real 390px smartphone screen instead of approving on desktop.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '25 min audit',
+  },
+  'three-second-mobile-speed-cliff-53-percent-bounce-rate': {
+    trackId: 'foundation',
+    diyOutcome: 'Stop burning half your ad spend on 5-second WordPress loads by hitting sub-2-second mobile LCP.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '45 min DIY',
+  },
+  'clickable-tel-phone-link-local-website-conversion-leak': {
+    trackId: 'foundation',
+    diyOutcome: 'Turn dead plain-text phone numbers into one-tap clickable tel: buttons with clean GA4 tracking.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '10 min fix',
+  },
+  'two-step-quote-forms-vs-12-field-walls-cro': {
+    trackId: 'foundation',
+    diyOutcome: 'Replace intimidating 12-field quote walls with a 2-step micro-commitment flow that doubles submissions.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '30 min setup',
+  },
+  'value-first-cta-button-copy-vs-submit-learn-more': {
+    trackId: 'foundation',
+    diyOutcome: 'Swap weak Submit and Learn More buttons for outcome-driven CTA copy plus honest risk reversal.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '15 min DIY',
+  },
+  'ios-auto-zoom-bug-16px-mobile-form-inputs-fix': {
+    trackId: 'foundation',
+    diyOutcome: 'Lock every mobile input, select, and textarea to 16px+ so iPhone Safari never breaks your form layout.',
+    diyLevel: 'Technical DIY',
+    diyTime: '10 min fix',
+  },
+  'thumb-zone-sticky-mobile-call-bar-conversion-guide': {
+    trackId: 'foundation',
+    diyOutcome: 'Add a scroll-triggered bottom thumb-zone Call + Audit bar on phones to lift calls at $0 extra ad spend.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '30 min build',
+  },
   'high-converting-local-service-landing-page-ux-checklist': {
     trackId: 'foundation',
     diyOutcome: 'Audit your mobile page layout, tap buttons, and above-the-fold clarity in 45 minutes.',

@@ -30,7 +30,7 @@ const columns = [
   {
     heading: 'DIY Library & Proof',
     links: [
-      { label: 'DIY Learning Blog (55 Guides)', href: '/blog' },
+      { label: 'DIY Learning Blog (65 Guides)', href: '/blog' },
       { label: '2027 NJ/FL AI SEO Benchmark', href: '/reports/2027-nj-fl-local-ai-seo-benchmark' },
       { label: 'Free llms.txt & Schema Checker', href: '/tools/llms-txt-schema-checker' },
       { label: 'SEO vs. PPC ROI Calculator', href: '/tools/seo-vs-ppc-roi-calculator' },
