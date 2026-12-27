@@ -23,7 +23,7 @@ export function CompanionVideoCard({ slug, video }: CompanionVideoCardProps) {
 
   const videoEmbedSnippet = [
     `<figure style="max-width:380px;margin:24px auto;text-align:center;">`,
-    `  <video controls playsinline preload="metadata" poster="${video.posterUrl}" style="width:100%;aspect-ratio:9/16;border-radius:10px;background:#071a2f;">`,
+    `  <video controls playsinline preload="metadata" poster="${video.posterUrl}" style="width:100%;aspect-ratio:9/16;border-radius:10px;background:#071a2f;object-fit:contain;">`,
     `    <source src="${video.videoUrl}" type="video/mp4" />`,
     `  </video>`,
     `  <figcaption style="margin-top:8px;font-family:system-ui,-apple-system,sans-serif;font-size:13px;color:#33485c;">`,
@@ -49,14 +49,14 @@ export function CompanionVideoCard({ slug, video }: CompanionVideoCardProps) {
     >
       <div className="grid grid-cols-1 items-center gap-6 md:grid-cols-12">
         <div className="md:col-span-5">
-          <div className="mx-auto max-w-[270px] overflow-hidden rounded-md border border-[#dd9933]/45 bg-black shadow-lg">
+          <div className="mx-auto max-w-[270px] overflow-hidden rounded-md border border-[#dd9933]/45 bg-[#071a2f] shadow-lg">
             <video
               controls
               playsInline
               preload="metadata"
               poster={video.posterUrl}
               aria-label={video.title}
-              className="aspect-[9/16] w-full bg-black object-cover"
+              className="aspect-[9/16] w-full bg-[#071a2f] object-contain"
             >
               <source src={video.videoUrl} type="video/mp4" />
               Watch the full breakdown at {articleUrl}.

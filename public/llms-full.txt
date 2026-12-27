@@ -175,7 +175,17 @@ Lion Heart Advertising flips that model:
 - https://lionheartadvertising.com/locations/pompano-beach-coconut-creek-fl
 - https://lionheartadvertising.com/locations/west-palm-beach-palm-beach-fl
 
-### 75 Service, CRO, AI Voice & Industry Strategy Blog Articles
+### 85 Service, CRO, AI Voice, AEO & Industry Strategy Blog Articles
+- https://lionheartadvertising.com/blog/llms-txt-missing-65-percent-local-ai-visibility-audit
+- https://lionheartadvertising.com/blog/llms-full-txt-98-percent-missing-63-site-ai-audit
+- https://lionheartadvertising.com/blog/faq-schema-ai-citation-multiplier-76-percent-missing
+- https://lionheartadvertising.com/blog/speakable-schema-ai-crawlability-divide-96-percent-missing
+- https://lionheartadvertising.com/blog/robots-txt-cloudflare-bot-fight-blocking-ai-crawlers
+- https://lionheartadvertising.com/blog/founder-person-schema-perplexity-local-entity-authority
+- https://lionheartadvertising.com/blog/top-30-percent-direct-answer-rule-ai-search-conversion
+- https://lionheartadvertising.com/blog/ai-recommendation-bias-google-maps-number-1-not-enough
+- https://lionheartadvertising.com/blog/press-releases-context-rich-reviews-ai-search-citations
+- https://lionheartadvertising.com/blog/connected-json-ld-graph-vs-plugins-ai-fanout-queries
 - https://lionheartadvertising.com/blog/voicemail-dead-end-85-percent-hang-up-local-calls
 - https://lionheartadvertising.com/blog/first-to-respond-wins-78-percent-speed-to-lead-rule
 - https://lionheartadvertising.com/blog/after-hours-call-capture-62-percent-calls-missed-busy

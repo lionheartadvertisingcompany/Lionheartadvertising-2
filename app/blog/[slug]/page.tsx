@@ -69,7 +69,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     type: 'article',
     image: hero.publicPath,
     imageAlt: hero.alt,
-    useCustomOgImage: post.imageKey.startsWith('blog-cro-') || post.imageKey.startsWith('blog-voice-'),
+    useCustomOgImage:
+      post.imageKey.startsWith('blog-cro-') ||
+      post.imageKey.startsWith('blog-voice-') ||
+      post.imageKey.startsWith('blog-aeo-'),
   })
 }
 

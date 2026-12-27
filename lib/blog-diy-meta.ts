@@ -92,6 +92,66 @@ export const DIY_TRACKS: DiyTrackDefinition[] = [
 ]
 
 export const BLOG_DIY_META: Record<string, BlogDiyMeta> = {
+  'llms-txt-missing-65-percent-local-ai-visibility-audit': {
+    trackId: 'ai-search',
+    diyOutcome: 'Write and deploy a production Markdown /llms.txt directory at your root domain in 15 minutes.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '15 min DIY',
+  },
+  'llms-full-txt-98-percent-missing-63-site-ai-audit': {
+    trackId: 'ai-search',
+    diyOutcome: 'Ship a complete /llms-full.txt single-file Markdown knowledge base to claim your local ZIP code.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '30 min DIY',
+  },
+  'faq-schema-ai-citation-multiplier-76-percent-missing': {
+    trackId: 'ai-search',
+    diyOutcome: 'Add visible buyer FAQ accordions, HTML comparison tables, and 1-to-1 FAQPage JSON-LD schema.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '25 min DIY',
+  },
+  'speakable-schema-ai-crawlability-divide-96-percent-missing': {
+    trackId: 'ai-search',
+    diyOutcome: 'Wire SpeakableSpecification CSS selectors to your H1 and Top-30% Direct Answer cleanly.',
+    diyLevel: 'Technical DIY',
+    diyTime: '20 min DIY',
+  },
+  'robots-txt-cloudflare-bot-fight-blocking-ai-crawlers': {
+    trackId: 'ai-search',
+    diyOutcome: 'Audit Cloudflare Bot Fight Mode, WordPress firewalls, and explicit robots.txt rules for 7 AI bots.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '15 min audit',
+  },
+  'founder-person-schema-perplexity-local-entity-authority': {
+    trackId: 'ai-search',
+    diyOutcome: 'Build a verified /founder entity page and linked Person JSON-LD node with credentials and sameAs links.',
+    diyLevel: 'Intermediate DIY',
+    diyTime: '25 min DIY',
+  },
+  'top-30-percent-direct-answer-rule-ai-search-conversion': {
+    trackId: 'ai-search',
+    diyOutcome: 'Rewrite the top 30% of your flagship pages using the 40-to-60-word BLUF Direct Answer formula.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '20 min DIY',
+  },
+  'ai-recommendation-bias-google-maps-number-1-not-enough': {
+    trackId: 'ai-search',
+    diyOutcome: 'Align Google Business Profile, Bing Places, Apple Business Connect, and site AEO to win AI shortlists.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '25 min audit',
+  },
+  'press-releases-context-rich-reviews-ai-search-citations': {
+    trackId: 'ai-search',
+    diyOutcome: 'Combine quarterly AP-style local press releases with context-rich service+town Google review replies.',
+    diyLevel: 'Beginner DIY',
+    diyTime: '20 min workflow',
+  },
+  'connected-json-ld-graph-vs-plugins-ai-fanout-queries': {
+    trackId: 'ai-search',
+    diyOutcome: 'Replace conflicting plugin snippets with one connected JSON-LD @graph linking services, geo, and founder.',
+    diyLevel: 'Technical DIY',
+    diyTime: '35 min audit',
+  },
   'above-the-fold-rule-80-percent-never-scroll-cro': {
     trackId: 'foundation',
     diyOutcome: 'Rebuild your opening mobile and desktop hero with headline, proof, and CTA above the fold.',

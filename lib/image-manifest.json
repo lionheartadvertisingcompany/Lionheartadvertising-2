@@ -3142,5 +3142,175 @@
       "Coral Springs FL Marketing",
       "Lion Heart Advertising"
     ]
+  },
+  "blog-aeo-01": {
+    "publicPath": "/images/blog/llms-txt-missing-65-percent-local-ai-visibility-audit.jpg",
+    "pagePath": "/blog/llms-txt-missing-65-percent-local-ai-visibility-audit",
+    "geoHub": "atlantic-highlands-nj",
+    "title": "The AI Visibility Audit: 65.1% Missing /llms.txt in NJ & FL | Lion Heart Advertising (Atlantic Highlands, NJ)",
+    "subject": "AEO Batch 3 Guide #21 \u2014 Lion Heart Advertising",
+    "alt": "The AI Visibility Audit donut chart showing 95 percent of local businesses invisible to AI agents compared to 5 percent optimized for AEO citations in ChatGPT and Perplexity",
+    "description": "Why 65.1% of 63 audited NJ & FL local sites lack /llms.txt and leave ChatGPT guessing. Published by Lion Heart Advertising serving Atlantic Highlands, NJ and surrounding NJ and South Florida local service markets.",
+    "keywords": [
+      "llms.txt Local Business",
+      "AI Visibility Audit",
+      "ChatGPT Local SEO",
+      "63 Site NJ FL Benchmark",
+      "Atlantic Highlands NJ AEO",
+      "Lion Heart Advertising"
+    ]
+  },
+  "blog-aeo-02": {
+    "publicPath": "/images/blog/llms-full-txt-98-percent-missing-63-site-ai-audit.jpg",
+    "pagePath": "/blog/llms-full-txt-98-percent-missing-63-site-ai-audit",
+    "geoHub": "red-bank-nj",
+    "title": "63-Site AI Audit: 98.4% (62 of 63) Missing /llms-full.txt | Lion Heart Advertising (Red Bank, NJ)",
+    "subject": "AEO Batch 3 Guide #22 \u2014 Lion Heart Advertising",
+    "alt": "The 63-Site AI Audit grid graphic showing 62 out of 63 local business sites missing full AI discovery files while only 1 site is ready for AI agents",
+    "description": "98.4% of audited NJ & FL sites lack /llms-full.txt (100% in Central NJ). Claim AI search first. Published by Lion Heart Advertising serving Red Bank, NJ and surrounding NJ and South Florida local service markets.",
+    "keywords": [
+      "llms-full.txt Guide",
+      "98.4 Percent Missing llms-full.txt",
+      "AI Discovery Files",
+      "Monmouth County NJ AEO",
+      "ChatGPT Search Indexing",
+      "Lion Heart Advertising"
+    ]
+  },
+  "blog-aeo-03": {
+    "publicPath": "/images/blog/faq-schema-ai-citation-multiplier-76-percent-missing.jpg",
+    "pagePath": "/blog/faq-schema-ai-citation-multiplier-76-percent-missing",
+    "geoHub": "middletown-nj",
+    "title": "FAQ Schema & Tables: The 4x AI Citation Multiplier (AEO) | Lion Heart Advertising (Middletown, NJ)",
+    "subject": "AEO Batch 3 Guide #23 \u2014 Lion Heart Advertising",
+    "alt": "The AI Citation Multiplier bar chart comparing plain text pages at 1x base citations against structured Q and A plus tables earning up to 4x more AI citations",
+    "description": "Structured Q&A schema and clean data tables outperform walls of prose in AI citations. Published by Lion Heart Advertising serving Middletown, NJ and surrounding NJ and South Florida local service markets.",
+    "keywords": [
+      "FAQPage JSON-LD Schema",
+      "AI Citation Multiplier",
+      "Structured Q&A Tables AEO",
+      "85.7 Percent Missing FAQ NJ",
+      "Middletown NJ SEO",
+      "Lion Heart Advertising"
+    ]
+  },
+  "blog-aeo-04": {
+    "publicPath": "/images/blog/speakable-schema-ai-crawlability-divide-96-percent-missing.jpg",
+    "pagePath": "/blog/speakable-schema-ai-crawlability-divide-96-percent-missing",
+    "geoHub": "holmdel-hazlet-nj",
+    "title": "Speakable Schema & AI Crawlability: 96.8% Miss It in NJ/FL | Lion Heart Advertising (Holmdel, NJ)",
+    "subject": "AEO Batch 3 Guide #24 \u2014 Lion Heart Advertising",
+    "alt": "The AI Crawlability Divide bar chart comparing full-audit-passing sites earning 340 monthly citations versus robots-only sites at 85 and failed sites at 12",
+    "description": "100% of Monmouth County sites missed Speakable schema. AI cannot quote what it cannot read. Published by Lion Heart Advertising serving Holmdel, NJ and surrounding NJ and South Florida local service markets.",
+    "keywords": [
+      "SpeakableSpecification Schema",
+      "AI Crawlability Divide",
+      "Voice Search Schema",
+      "Monmouth County NJ AEO",
+      "Technical AI SEO",
+      "Lion Heart Advertising"
+    ]
+  },
+  "blog-aeo-05": {
+    "publicPath": "/images/blog/robots-txt-cloudflare-bot-fight-blocking-ai-crawlers.jpg",
+    "pagePath": "/blog/robots-txt-cloudflare-bot-fight-blocking-ai-crawlers",
+    "geoHub": "delray-beach-fl",
+    "title": "robots.txt & Cloudflare Bot Fight: Blocking AI by Accident | Lion Heart Advertising (Delray Beach, FL)",
+    "subject": "AEO Batch 3 Guide #25 \u2014 Lion Heart Advertising",
+    "alt": "The Cloudflare Bot Fight Blindspot diagram showing 26 out of 29 Cloudflare sites blocking Perplexity AI crawlers by accident under default Bot Fight Mode",
+    "description": "Why default firewalls and WordPress security plugins block ChatGPT and Perplexity by accident. Published by Lion Heart Advertising serving Delray Beach, FL and surrounding NJ and South Florida local service markets.",
+    "keywords": [
+      "Cloudflare Bot Fight Mode AI",
+      "robots.txt Allow GPTBot",
+      "PerplexityBot Blocked Fix",
+      "AI Crawler Access",
+      "Delray Beach FL Technical SEO",
+      "Lion Heart Advertising"
+    ]
+  },
+  "blog-aeo-06": {
+    "publicPath": "/images/blog/founder-person-schema-perplexity-local-entity-authority.jpg",
+    "pagePath": "/blog/founder-person-schema-perplexity-local-entity-authority",
+    "geoHub": "rumson-fair-haven-nj",
+    "title": "Founder & Person Schema: How Perplexity Picks Local Experts | Lion Heart Advertising (Rumson, NJ)",
+    "subject": "AEO Batch 3 Guide #26 \u2014 Lion Heart Advertising",
+    "alt": "How Perplexity Finds Local Experts 3-step flowchart covering entity disambiguation, on-site structured evidence, and external citation proof",
+    "description": "AI engines distrust faceless companies. Attach verified Founder/Person schema and real proof. Published by Lion Heart Advertising serving Rumson, NJ and surrounding NJ and South Florida local service markets.",
+    "keywords": [
+      "Founder Person Schema",
+      "Perplexity Local SEO",
+      "Entity Disambiguation E-E-A-T",
+      "74.6 Percent Missing Person Schema",
+      "Rumson NJ SEO",
+      "Lion Heart Advertising"
+    ]
+  },
+  "blog-aeo-07": {
+    "publicPath": "/images/blog/top-30-percent-direct-answer-rule-ai-search-conversion.jpg",
+    "pagePath": "/blog/top-30-percent-direct-answer-rule-ai-search-conversion",
+    "geoHub": "boca-raton-fl",
+    "title": "The Top-30% Direct Answer Rule: Win High-Intent AI Clicks | Lion Heart Advertising (Boca Raton, FL)",
+    "subject": "AEO Batch 3 Guide #27 \u2014 Lion Heart Advertising",
+    "alt": "Higher Intent Fewer Clicks comparison contrasting 7.18 percent AI referral conversion rate against 6.08 percent organic search conversion rate at 1.18x higher conversion",
+    "description": "Put a tight 40-to-60-word Direct Answer in your top 30% to capture high-converting AI referrals. Published by Lion Heart Advertising serving Boca Raton, FL and surrounding NJ and South Florida local service markets.",
+    "keywords": [
+      "Top 30 Percent Direct Answer Rule",
+      "AI Referral Conversion Rate",
+      "Google AI Overviews Optimization",
+      "BLUF Copywriting AEO",
+      "Boca Raton FL AEO",
+      "Lion Heart Advertising"
+    ]
+  },
+  "blog-aeo-08": {
+    "publicPath": "/images/blog/ai-recommendation-bias-google-maps-number-1-not-enough.jpg",
+    "pagePath": "/blog/ai-recommendation-bias-google-maps-number-1-not-enough",
+    "geoHub": "delray-beach-fl",
+    "title": "AI Recommendation Bias: Why Google Maps #1 Is Not Enough | Lion Heart Advertising (Delray Beach, FL)",
+    "subject": "AEO Batch 3 Guide #28 \u2014 Lion Heart Advertising",
+    "alt": "The AI Recommendation Bias diagram showing traditional search displaying 10 blue links collapsing into one recommended winner answer inside AI search",
+    "description": "Why ranking #1 on Google Maps no longer guarantees the call when buyers ask ChatGPT first. Published by Lion Heart Advertising serving Delray Beach, FL and surrounding NJ and South Florida local service markets.",
+    "keywords": [
+      "AI Recommendation Bias",
+      "Google Maps vs ChatGPT Search",
+      "Best Roofer Delray Beach ChatGPT",
+      "Local GEO Strategy",
+      "Delray Beach FL Local SEO",
+      "Lion Heart Advertising"
+    ]
+  },
+  "blog-aeo-09": {
+    "publicPath": "/images/blog/press-releases-context-rich-reviews-ai-search-citations.jpg",
+    "pagePath": "/blog/press-releases-context-rich-reviews-ai-search-citations",
+    "geoHub": "west-palm-beach-palm-beach-fl",
+    "title": "Press Releases & Context-Rich Reviews as AI Citation Proof | Lion Heart Advertising (West Palm Beach, FL)",
+    "subject": "AEO Batch 3 Guide #29 \u2014 Lion Heart Advertising",
+    "alt": "Reviews as AI Training Data diagram comparing generic Thanks for business replies that teach AI nothing against context-rich Roof repair in Cherry Hill replies confirming AI citations",
+    "description": "Why AP-style press releases and context-rich service+town reviews feed 2027 AI recommendations. Published by Lion Heart Advertising serving West Palm Beach, FL and surrounding NJ and South Florida local service markets.",
+    "keywords": [
+      "Reviews as AI Training Data",
+      "Press Releases for AI Search GEO",
+      "Context Rich Google Review Replies",
+      "Third Party Brand Citations",
+      "West Palm Beach Digital PR",
+      "Lion Heart Advertising"
+    ]
+  },
+  "blog-aeo-10": {
+    "publicPath": "/images/blog/connected-json-ld-graph-vs-plugins-ai-fanout-queries.jpg",
+    "pagePath": "/blog/connected-json-ld-graph-vs-plugins-ai-fanout-queries",
+    "geoHub": "boynton-beach-fl",
+    "title": "Connected JSON-LD @graph vs. Plugins for AI Fanout Queries | Lion Heart Advertising (Boynton Beach, FL)",
+    "subject": "AEO Batch 3 Guide #30 \u2014 Lion Heart Advertising",
+    "alt": "Keywords vs AI Fanout Queries flowchart contrasting traditional single keyword SEO against AI engines running 10 plus background fanout checks across reviews, pricing, reputation, licensing, availability, and location",
+    "description": "AI splits one buyer prompt into 10+ verification checks. Connected JSON-LD @graph passes every one. Published by Lion Heart Advertising serving Boynton Beach, FL and surrounding NJ and South Florida local service markets.",
+    "keywords": [
+      "Connected JSON-LD Graph Schema",
+      "AI Fanout Queries AEO",
+      "WordPress Schema Plugins vs Graph",
+      "LocalBusiness GeoCircle Schema",
+      "Boynton Beach FL Technical SEO",
+      "Lion Heart Advertising"
+    ]
   }
 }
