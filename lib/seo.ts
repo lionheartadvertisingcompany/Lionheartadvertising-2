@@ -1,9 +1,19 @@
 import type { Metadata } from 'next'
+import ogCardsData from '@/lib/og-cards.json'
 
 export const SITE_URL = 'https://lionheartadvertising.com'
-export const DEFAULT_OG_IMAGE = '/assets/og-share-banner.jpg'
+export const DEFAULT_OG_IMAGE = '/images/og/home.jpg'
 export const DEFAULT_OG_ALT =
   'Lion Heart Advertising — Google Maps, ChatGPT & 24/7 AI Voice Agency (Atlantic Highlands, NJ & Delray Beach, FL)'
+
+interface OgCardEntry {
+  path: string
+  width: number
+  height: number
+  alt: string
+}
+
+const OG_CARDS = ogCardsData as Record<string, OgCardEntry>
 
 export function buildSpeakableSchema(
   cssSelectors: string[] = ['h1', '.lh-prose p:first-of-type', '.lh-prose blockquote'],
@@ -34,9 +44,19 @@ export function buildPageMetadata({
   useCustomOgImage = false,
 }: PageSeoOptions): Metadata {
   const normalizedPath = path === '/' ? '' : path.startsWith('/') ? path : `/${path}`
+  const routeKey = normalizedPath || '/'
   const canonicalUrl = `${SITE_URL}${normalizedPath}`
-  const shareImage = useCustomOgImage && image ? image : DEFAULT_OG_IMAGE
-  const shareAlt = useCustomOgImage && imageAlt ? imageAlt : DEFAULT_OG_ALT
+  const generatedCard = OG_CARDS[routeKey]
+  const shareImage =
+    useCustomOgImage && image
+      ? image
+      : generatedCard?.path || image || DEFAULT_OG_IMAGE
+  const shareWidth = useCustomOgImage && image ? 1280 : generatedCard?.width || 1200
+  const shareHeight = useCustomOgImage && image ? 720 : generatedCard?.height || 630
+  const shareAlt =
+    useCustomOgImage && imageAlt
+      ? imageAlt
+      : generatedCard?.alt || imageAlt || `${title} — Lion Heart Advertising`
 
   return {
     title: { absolute: title },
@@ -59,8 +79,8 @@ export function buildPageMetadata({
       images: [
         {
           url: shareImage,
-          width: 1200,
-          height: 630,
+          width: shareWidth,
+          height: shareHeight,
           alt: shareAlt,
         },
       ],
@@ -70,7 +90,12 @@ export function buildPageMetadata({
       creator: '@peterdimaira',
       title,
       description,
-      images: [shareImage],
+      images: [
+        {
+          url: shareImage,
+          alt: shareAlt,
+        },
+      ],
     },
   }
 }

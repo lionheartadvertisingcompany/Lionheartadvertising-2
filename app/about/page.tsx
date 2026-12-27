@@ -237,7 +237,7 @@ export default function AboutPage() {
                   key={item.metric}
                   className="rounded-xl border border-white/15 bg-white/[0.04] p-6"
                 >
-                  <p className="font-mono text-2xl font-extrabold tracking-tight text-[#e8b84b] sm:text-3xl">
+                  <p className="whitespace-nowrap font-mono text-2xl font-extrabold tracking-tight text-[#e8b84b] xl:text-[1.75rem]">
                     {item.metric}
                   </p>
                   <p className="mt-1.5 text-sm font-bold uppercase tracking-wider text-white">

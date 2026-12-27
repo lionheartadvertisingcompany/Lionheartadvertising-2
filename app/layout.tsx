@@ -86,7 +86,7 @@ export const metadata: Metadata = {
       'Atlantic Highlands, NJ & Delray Beach, FL agency for SEO, AEO, GEO, Next.js web design, and 24/7 AI Voice lead capture starting at $499/mo.',
     images: [
       {
-        url: '/assets/og-share-banner.jpg',
+        url: '/images/og/home.jpg',
         width: 1200,
         height: 630,
         alt: 'Lion Heart Advertising — Google Maps, ChatGPT & 24/7 AI Voice Agency (Atlantic Highlands, NJ & Delray Beach, FL)',
@@ -99,7 +99,7 @@ export const metadata: Metadata = {
     title: 'Lion Heart Advertising | NJ AI SEO, AEO & Voice Agency',
     description:
       'Automated SEO, AEO, GEO, AIO & 24/7 AI Voice Receptionists in Atlantic Highlands, Monmouth County NJ and Delray Beach, FL.',
-    images: ['/assets/og-share-banner.jpg'],
+    images: ['/images/og/home.jpg'],
   },
 }
 

@@ -198,7 +198,7 @@ export default async function IndustryDetailPage({ params }: PageProps) {
           title={ind.h1}
           lead={`${enh.searcherOutcomeHeadline} ${ind.heroLead}`}
           metaLine={`${ind.tier} • Avg Value: ${ind.avgTicketRange} • Month-to-Month From $499/mo`}
-          primaryCta={{ label: `Get My Free ${ind.shortName} Audit\u00A0↓`, href: '#inline-audit' }}
+          primaryCta={{ label: `Free ${ind.shortName} Audit\u00A0↓`, href: '#inline-audit' }}
           secondaryCta={{ label: 'Call (732) 757-4841', href: 'tel:7327574841', isTel: true }}
           riskReversal="Free 15-min live audit · Live in 5 business days · Month-to-month, zero lock-in · 100% ownership"
           quickProof={enh.aboveFoldStats}

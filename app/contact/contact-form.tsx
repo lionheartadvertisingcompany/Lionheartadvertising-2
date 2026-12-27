@@ -223,8 +223,10 @@ export function ContactForm() {
                   1. Pick your primary focus
                 </legend>
                 <div className="grid gap-2 sm:grid-cols-2">
-                  {PLAN_OPTIONS.map((opt) => {
+                  {PLAN_OPTIONS.map((opt, idx) => {
                     const active = plan === opt.value
+                    const isLastOdd =
+                      idx === PLAN_OPTIONS.length - 1 && PLAN_OPTIONS.length % 2 === 1
                     return (
                       <button
                         key={opt.key}
@@ -233,6 +235,7 @@ export function ContactForm() {
                         aria-pressed={active}
                         className={
                           'min-h-[46px] rounded-lg border px-3.5 py-2.5 text-left text-sm font-bold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0504aa] ' +
+                          (isLastOdd ? 'sm:col-span-2 ' : '') +
                           (active
                             ? 'border-[#071a2f] bg-[#071a2f] text-white'
                             : 'border-[#071a2f]/20 bg-[#faf8f4] text-[#071a2f] hover:border-[#0504aa]')
@@ -304,7 +307,7 @@ export function ContactForm() {
                   onClick={handleNextStep}
                   className="lh-btn-primary w-full"
                 >
-                  Continue to Step 2 (15 Seconds) →
+                  Continue to Step 2 →
                 </button>
                 <p className="text-center font-mono text-xs text-[#33485c]">
                   Zero hard-sell pitches · Month-to-month, zero lock-in · 100% asset ownership
