@@ -64,7 +64,7 @@
 - [Compare Lion Heart vs. NJ Agencies & AI Vendors](https://lionheartadvertising.com/compare): Side-by-side comparison matrix + interactive 4-channel Google Ads, LSA, Bing Ads & Meta Budget Calculator.
 - [AI-Driven Service Industries Hub](https://lionheartadvertising.com/industries): 23 dedicated service-company verticals optimized for autonomous backend AI automation.
 - [NJ 25-Mile & FL 20-Mile Service Areas Directory](https://lionheartadvertising.com/locations): 32 regional hubs radiating from Atlantic Highlands, NJ (20 NJ/NY hubs across 25 miles) and Delray Beach, FL (12 FL hubs across 20 miles).
-- [Strategy Blog (65 DIY, CRO & Industry Guides)](https://lionheartadvertising.com/blog): 65 long-form human-voiced guides with custom editorial illustrations, companion videos, embeddable HTML infographics, and 2:3 Pinterest visual blueprints authored by Peter DiMaira.
+- [Strategy Blog (75 DIY, CRO, AI Voice & Industry Guides)](https://lionheartadvertising.com/blog): 75 long-form human-voiced guides with custom editorial illustrations, companion videos, embeddable HTML infographics, and 2:3 Pinterest visual blueprints authored by Peter DiMaira.
 - [DIY Outsourcing Guides](https://lionheartadvertising.com/diy): 9 free step-by-step SOPs, vetting checklists, and briefs eliminating agency markups.
 - [About Lion Heart Advertising](https://lionheartadvertising.com/about): Founded 2009 — predictable revenue systems combining technical SEO, AEO, lead generation, and custom GoHighLevel/n8n AI automation across FL and NJ (alias: `/agency`).
 - [Founder: Peter DiMaira](https://lionheartadvertising.com/founder): Official E-E-A-T founder profile for Peter DiMaira — 20,000+ hours scaling agencies, commercial pipelines, and AI automation systems (alias: `/peter-dimaira`).
@@ -165,7 +165,17 @@
 - [Pompano Beach & Coconut Creek, FL 33060 / 33062 / 33073](https://lionheartadvertising.com/locations/pompano-beach-coconut-creek-fl): Atlantic Blvd, Fishing Village, Promenade at Coconut Creek & Copans Rd trade belt.
 - [West Palm Beach & Palm Beach, FL 33401 / 33480](https://lionheartadvertising.com/locations/west-palm-beach-palm-beach-fl): Clematis St, Flagler Dr ("Wall Street South"), CityPlace & Worth Avenue.
 
-## All 65 Service, CRO & Industry Strategy Blog Guides
+## All 75 Service, CRO, AI Voice & Industry Strategy Blog Guides
+- [The Voicemail Dead End: Why 85% of Callers Hang Up and Dial Your Next Competitor](https://lionheartadvertising.com/blog/voicemail-dead-end-85-percent-hang-up-local-calls)
+- [First to Respond Wins: Why 78% of Local Customers Hire the Fastest Business (Not the Best)](https://lionheartadvertising.com/blog/first-to-respond-wins-78-percent-speed-to-lead-rule)
+- [62% of Local Calls Hit After 5 PM or Busy Lines: Why Voicemail Is Your Most Expensive Employee](https://lionheartadvertising.com/blog/after-hours-call-capture-62-percent-calls-missed-busy)
+- [The 5-Minute Speed-to-Lead Cliff: Why Waiting 30 Minutes Drops Lead Odds by Over 20x](https://lionheartadvertising.com/blog/five-minute-speed-to-lead-cliff-20x-qualification-drop)
+- [The Missed-Call Math: How One Saved $15,000 Roofing or Remodeling Call Pays for 2.5 Years of AI Voice](https://lionheartadvertising.com/blog/missed-call-roi-math-15k-job-pays-years-ai-voice)
+- [The 60-Second SMS Save: How Instant Missed-Call Text-Back Stops Callers From Dialing Competitor #2](https://lionheartadvertising.com/blog/under-60-second-missed-call-sms-text-back-playbook)
+- [Why "Press 1 for Sales" Phone Trees Kill Urgent Local Calls (And What Books Jobs Instead)](https://lionheartadvertising.com/blog/why-press-1-phone-trees-kill-urgent-local-calls)
+- [24/7 Bilingual English & Spanish Call Capture in NJ & South Florida: Stop Losing Callers Before Ring 4](https://lionheartadvertising.com/blog/bilingual-english-spanish-24-7-call-capture-nj-fl)
+- [Conditional Call Forwarding: How to Add 24/7 AI Pickup and Keep Your Exact Existing Phone Number](https://lionheartadvertising.com/blog/conditional-call-forwarding-keep-your-existing-number)
+- [The 6:30 PM Mystery Shop Test: Call Your Own Number & Submit Your Web Form Tonight](https://lionheartadvertising.com/blog/mystery-shop-your-business-630pm-call-form-audit)
 - [The 3-Second Fold Rule: Why 80% of Visitors Never Scroll Below the Fold](https://lionheartadvertising.com/blog/above-the-fold-rule-80-percent-never-scroll-cro)
 - [The 50-Millisecond Credibility Test: Why Visual Clutter Kills High-Ticket Pricing Power](https://lionheartadvertising.com/blog/50-millisecond-website-credibility-first-impression-cro)
 - [The 5-Second Grunt Test: How to Tell If Your Website Hero Is Losing Booked Calls](https://lionheartadvertising.com/blog/five-second-grunt-test-local-website-hero-conversion)

@@ -12,11 +12,15 @@ import { blogPostsPart11 } from './blog-posts-11'
 import { blogPostsPart12 } from './blog-posts-12'
 import { blogPostsPart13 } from './blog-posts-13'
 import { blogPostsPart14 } from './blog-posts-14'
+import { blogPostsPart15 } from './blog-posts-15'
+import { blogPostsPart16 } from './blog-posts-16'
 import type { BlogPost } from './blog-types'
 
 export type { BlogPost, BlogSection, BlogFaq, BlogCompanionVideo } from './blog-types'
 
 export const allBlogPosts: BlogPost[] = [
+  ...blogPostsPart15,
+  ...blogPostsPart16,
   ...blogPostsPart13,
   ...blogPostsPart14,
   ...blogPostsPart12,
