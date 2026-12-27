@@ -49,7 +49,7 @@
 
 ### D. Answer Engine Optimization / GEO (Indig · King · Barnard · Gübür)
 - **Top-30% Answer-First Placement:** Place a concise, self-contained **40–60 word Direct Answer / Entity Overview** in the **top 30%** of `/` and every flagship service, industry, location, and blog page, wired into `SpeakableSpecification` CSS selectors.
-- **Connected Nested JSON-LD `@graph`:** Maintain valid, error-free `application/ld+json` linking `WebSite`, `AdvertisingAgency`/`LocalBusiness` (`@id: /#agency`), `Service`, `Offer`, `FAQPage`, `BreadcrumbList`, `ImageObject` (with GPS `contentLocation` and licensing fields), and `Person` (founder/author via `lib/authors.ts`). Never violate Google's self-serving review snippet policy on `LocalBusiness` homepages.
+- **Connected Nested JSON-LD `@graph`:** Maintain valid, error-free `application/ld+json` linking `WebSite`, `LocalBusiness` (`@id: /#agency`, with `additionalType: https://en.wikipedia.org/wiki/Advertising_agency`), `Service`, `Offer`, `FAQPage`, `BreadcrumbList`, `ImageObject` (with GPS `contentLocation` and licensing fields), and `Person` (founder/author via `lib/authors.ts`). Never use non-existent Schema.org types like `AdvertisingAgency` or violate Google's self-serving review snippet policy on `LocalBusiness` homepages.
 - **100% `llms.txt` Parity:** Any new or modified route MUST stay synced across `app/sitemap.ts`, `public/llms.txt`, `public/llms-full.txt`, and `search-ops/config.mjs`.
 
 ---

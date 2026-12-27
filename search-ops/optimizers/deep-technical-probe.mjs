@@ -116,8 +116,8 @@ function inspectJsonLdDeep(html, pageUrl) {
     const tList = Array.isArray(n['@type']) ? n['@type'] : [n['@type']]
     tList.forEach((t) => types.add(String(t)))
 
-    // Validate LocalBusiness / AdvertisingAgency properties
-    if (tList.includes('LocalBusiness') || tList.includes('AdvertisingAgency')) {
+    // Validate LocalBusiness properties
+    if (tList.includes('LocalBusiness')) {
       if (!n.openingHoursSpecification && !n.openingHours) {
         schemaIssues.push('LocalBusiness missing openingHours / openingHoursSpecification')
       }

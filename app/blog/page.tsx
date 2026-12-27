@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { buildPageMetadata, buildSpeakableSchema, SITE_URL } from '@/lib/seo'
 import { buildImageObjectSchema, getHeroImage } from '@/lib/hero-images'
+import { buildArticleAuthorSchema } from '@/lib/authors'
 import { allBlogPosts } from '@/lib/blog-data'
 import { getBlogDiyMeta } from '@/lib/blog-diy-meta'
 import { diyData } from '@/lib/diy-data'
@@ -82,6 +83,9 @@ export default function BlogIndexPage() {
           '@type': 'BlogPosting',
           headline: p.title,
           url: `${SITE_URL}/blog/${p.slug}`,
+          image: `${SITE_URL}${getHeroImage(p.imageKey).publicPath}`,
+          author: buildArticleAuthorSchema(),
+          publisher: { '@id': `${SITE_URL}/#agency` },
           datePublished: p.datePublished,
         })),
       },

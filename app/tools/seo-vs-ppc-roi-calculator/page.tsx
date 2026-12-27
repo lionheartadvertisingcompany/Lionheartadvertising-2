@@ -48,6 +48,18 @@ export default function SeoVsPpcCalculatorPage() {
     '@context': 'https://schema.org',
     '@graph': [
       {
+        '@type': 'WebPage',
+        '@id': `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: 'Google Ads CPC vs. Organic SEO & AEO Break-Even Calculator',
+        description:
+          'Compare 12-month Google Ads CPC costs against $995/mo autonomous SEO, AEO, and GEO compounding leads for NJ and FL service businesses. Free calculator.',
+        isPartOf: { '@id': `${SITE_URL}/#website` },
+        mainEntity: { '@id': `${pageUrl}#app` },
+        primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose p:first-of-type']),
+      },
+      {
         '@type': 'WebApplication',
         '@id': `${pageUrl}#app`,
         name: 'Google Ads CPC vs. Organic SEO & AEO Break-Even Calculator',
@@ -62,7 +74,6 @@ export default function SeoVsPpcCalculatorPage() {
         provider: { '@id': `${SITE_URL}/#agency` },
         description:
           'Interactive 12-month calculator comparing Google Ads Cost Per Click spend against compounding organic SEO, AEO, and GEO lead generation.',
-        speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose p:first-of-type']),
       },
       buildImageObjectSchema('hero-seo-vs-ppc-calculator', pageUrl),
       {

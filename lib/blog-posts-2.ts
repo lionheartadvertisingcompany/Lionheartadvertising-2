@@ -35,7 +35,7 @@ export const blogPostsPart2: BlogPost[] = [
           'Instead of scattering random script blocks across templates, connect every entity node through persistent @id anchors (such as https://yourdomain.com/#agency and https://yourdomain.com/#website) so machines traverse your entire business graph in a single pass:',
         ],
         bullets: [
-          'AdvertisingAgency / LocalBusiness + GeoCircle: Declare your exact street address, WGS-84 latitude/longitude, verified phone number, operating hours, Google Maps CID URL inside hasMap and sameAs, and a GeoCircle defining your exact service radius in meters (e.g., 32,187 meters = 20-mile Monmouth County circumference).',
+          'LocalBusiness + GeoCircle (with additionalType for your vertical): Declare your exact street address, WGS-84 latitude/longitude, verified phone number, operating hours, Google Maps CID URL inside hasMap and sameAs, and a GeoCircle defining your exact service radius in meters (e.g., 32,187 meters = 20-mile Monmouth County circumference).',
           'Service + Offer Nodes Linked to Provider @id: Spell out exact commercial services and transparent starting prices ($499/mo, $995/mo) with USD currency so Google and AI comparison engines surface accurate pricing instead of hallucinating.',
           'Geo-Anchored ImageObject Schema: Tie every hero and featured JPEG image to explicit width, height, caption, keywords, and contentLocation GeoCoordinates matching the exact EXIF/XMP metadata embedded inside the image file itself.',
           '1:1 Visible FAQPage & BreadcrumbList Schema: Every Question and Answer inside FAQPage JSON-LD must appear verbatim in visible page HTML: passing Google Search Console Rich Results validation with zero hidden-content violations.',

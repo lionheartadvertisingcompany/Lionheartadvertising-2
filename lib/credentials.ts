@@ -275,7 +275,7 @@ export function buildCredentialsJsonLd() {
     identifier: cred.credentialCode,
     url: cred.verifyUrl,
     dateCreated: cred.issuedDate,
-    validUntil: cred.expiresDate,
+    expires: cred.expiresDate,
     recognizedBy: {
       '@type': 'Organization',
       name: cred.issuer,

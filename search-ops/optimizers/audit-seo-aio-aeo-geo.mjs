@@ -120,7 +120,6 @@ function parseJsonLdBlocks(html) {
     hasServiceSchema: types.has('Service') || types.has('Offer'),
     hasLocalBusiness:
       types.has('LocalBusiness') ||
-      types.has('AdvertisingAgency') ||
       types.has('ProfessionalService'),
     hasBreadcrumb: types.has('BreadcrumbList'),
     hasGbpCid: rawJoined.includes('16598263531711260387'),
@@ -353,7 +352,7 @@ function analyzePageHtml(url, fetchRes, siteUrl) {
     issues.push({
       pillar: 'GEO',
       severity: 'warning',
-      message: 'Location page missing LocalBusiness/AdvertisingAgency JSON-LD',
+      message: 'Location page missing LocalBusiness JSON-LD',
     })
   }
 

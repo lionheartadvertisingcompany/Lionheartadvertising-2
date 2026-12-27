@@ -119,7 +119,8 @@ function parseJsonLd(html) {
     hasGeoCoords: types.has('GeoCoordinates') || rawAll.includes('"GeoCoordinates"'),
     hasFaqSchema: types.has('FAQPage') || types.has('Question'),
     hasServiceSchema: types.has('Service') || types.has('Offer'),
-    hasLocalBusiness: types.has('LocalBusiness') || types.has('AdvertisingAgency'),
+    hasLocalBusiness: types.has('LocalBusiness'),
+    invalidTypes: [...types].filter((t) => ['AdvertisingAgency', 'MarketingAgency'].includes(t)),
     hasBreadcrumb: types.has('BreadcrumbList'),
     hasImageObject: types.has('ImageObject'),
     hasBlogPosting: types.has('BlogPosting'),
@@ -262,6 +263,7 @@ async function main() {
     if (!isLegal && words < 300) issues.push(`Thin words (${words})`)
     if (!isLegal && textHtmlRatio < 10) issues.push(`Low Text/HTML (${textHtmlRatio}%)`)
     if (schema.invalid.length > 0) issues.push(`Invalid JSON-LD (${schema.invalid.length})`)
+    if (schema.invalidTypes.length > 0) issues.push(`Invalid Schema.org @type (${schema.invalidTypes.join(', ')})`)
     if (!landmarksOk) issues.push('Missing semantic landmarks')
     if (!isLegal && !schema.hasFaqSchema) issues.push('Missing FAQPage schema')
 

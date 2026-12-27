@@ -257,7 +257,7 @@ export async function POST(request: Request) {
     if (stats.h1Count === 1) schemaScore += 8
     if (
       stats.schemaTypes.some((t) =>
-        ['LocalBusiness', 'AdvertisingAgency', 'Organization', 'ProfessionalService', 'Service'].includes(t),
+        ['LocalBusiness', 'Organization', 'ProfessionalService', 'Service'].includes(t),
       )
     ) {
       schemaScore += 16

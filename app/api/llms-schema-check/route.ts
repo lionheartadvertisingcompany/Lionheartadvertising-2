@@ -165,7 +165,6 @@ function inspectJsonLd(html: string) {
   const orgOrLocalTypes = [
     'Organization',
     'LocalBusiness',
-    'AdvertisingAgency',
     'ProfessionalService',
     'HomeAndConstructionBusiness',
     'RoofingContractor',

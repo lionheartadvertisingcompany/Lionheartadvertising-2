@@ -244,7 +244,8 @@ Paste this validated `@graph` block inside `<script type="application/ld+json">`
       ]
     },
     {
-      "@type": "AdvertisingAgency",
+      "@type": "LocalBusiness",
+      "additionalType": "https://en.wikipedia.org/wiki/Advertising_agency",
       "@id": "https://lionheartadvertising.com/#agency",
       "name": "Lion Heart Advertising",
       "url": "https://lionheartadvertising.com",

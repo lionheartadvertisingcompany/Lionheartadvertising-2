@@ -55,6 +55,18 @@ export default function LlmsSchemaCheckerPage() {
     '@context': 'https://schema.org',
     '@graph': [
       {
+        '@type': 'WebPage',
+        '@id': `${pageUrl}#webpage`,
+        url: pageUrl,
+        name: 'Free llms.txt & Schema Citation Readiness Checker',
+        description:
+          'Test any live website for llms.txt, llms-full.txt, 7 AI crawler rules in robots.txt, and E-E-A-T JSON-LD schema, plus download a starter llms.txt free.',
+        isPartOf: { '@id': `${SITE_URL}/#website` },
+        mainEntity: { '@id': `${pageUrl}#app` },
+        primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose p:first-of-type']),
+      },
+      {
         '@type': 'WebApplication',
         '@id': `${pageUrl}#app`,
         name: 'Free llms.txt & Schema Citation Readiness Checker',
@@ -70,7 +82,6 @@ export default function LlmsSchemaCheckerPage() {
         provider: { '@id': `${SITE_URL}/#agency` },
         description:
           'Free live inspection utility auditing any public website for Markdown llms.txt, llms-full.txt, 7 AI crawler permissions in robots.txt, connected Schema.org JSON-LD E-E-A-T entities, and Text-to-HTML ratio.',
-        speakable: buildSpeakableSchema(['h1', '#direct-answer p', '.lh-prose p:first-of-type']),
       },
       ...(founderSchema ? [founderSchema] : []),
       buildImageObjectSchema('hero-aeo-geo', pageUrl),

@@ -81,8 +81,8 @@ export default function Benchmark2027ReportPage() {
         author: { '@id': FOUNDER_ENTITY_ID },
         publisher: { '@id': `${SITE_URL}/#agency` },
         isPartOf: { '@id': `${SITE_URL}/#website` },
-        mainEntityOfPage: pageUrl,
-        primaryImageOfPage: { '@id': `${pageUrl}#primaryimage` },
+        mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
+        image: { '@id': `${pageUrl}#primaryimage` },
         about: [
           { '@type': 'Thing', name: 'Answer Engine Optimization (AEO)' },
           { '@type': 'Thing', name: 'Generative Engine Optimization (GEO)' },
