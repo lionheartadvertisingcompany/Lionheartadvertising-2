@@ -480,6 +480,7 @@ export const diyData: Record<string, DIYGuideData> = {
     burnParagraphs: [
       'Two silent budget traps drain local trades and professional firms every year: "lead aggregators" selling the exact same homeowner inquiry to five competing companies at once, and agencies charging $4,000 to shoot a basic 30-second spokesperson clip.',
       'Google Local Service Ads put the green "Google Guaranteed" or "Google Screened" trust badge directly at the top of search results, charge only for real exclusive calls, and let you dispute non-lead spam calls for instant billing credits.',
+      'Pairing direct Google Guaranteed calls with short, authentic 30-to-60-second vertical and horizontal video cuts filmed right from your shop or job site closes the trust gap before the buyer ever dials. Homeowners in Monmouth County, NJ and Palm Beach County, FL want to see the real owner, license number, and truck on camera, not a polished stock commercial that looks identical to every franchise in town.',
     ],
     steps: [
       {
@@ -492,19 +493,25 @@ export const diyData: Record<string, DIYGuideData> = {
         number: '02',
         title: 'Link Your Google Business Profile Reviews & Enable Call Recording',
         description:
-          'Connect your existing Google Business Profile so your 5-star review count displays immediately inside your LSA badge. Google’s LSA ranking algorithm heavily rewards rapid call answer rates: meaning missed calls push your ad down immediately.',
+          'Connect your existing Google Business Profile so your 5-star review count displays immediately inside your LSA badge. Google’s LSA ranking algorithm heavily rewards rapid call answer rates, meaning missed calls push your ad down fast.',
       },
       {
         number: '03',
         title: 'Script a Tight 30-Second Direct-Response Commercial Video',
         description:
-          'Write a crisp 75-word script following four beats: (1) call out your local town & customer problem in the first 3 seconds, (2) show your clear solution, (3) drop one verifiable trust fact (years licensed, reviews, guarantee), and (4) give one direct call-to-action.',
+          'Write a crisp 75-word script following four beats: (1) call out your local town and customer problem in the first 3 seconds, (2) show your clear solution, (3) drop one verifiable trust fact (years licensed, reviews, or written warranty), and (4) give one direct call-to-action.',
       },
       {
         number: '04',
         title: 'Commission Clean Presenter & Vertical/Widescreen Edits',
         description:
-          'Hire a vetted video presenter and editor with clean lighting, crisp lapel audio, safe mobile text margins, and burned-in captions so your clip works cleanly across YouTube, Meta Reels, and your website.',
+          'Hire a vetted video presenter and editor with clean lighting, crisp lapel audio, safe mobile text margins, and burned-in captions so your clip works cleanly across YouTube, Meta Reels, TikTok, and your website.',
+      },
+      {
+        number: '05',
+        title: 'Audit LSA Call Recordings Weekly & Send Paid Clicks to One Focused Page',
+        description:
+          'Block 15 minutes every Friday to listen to incoming LSA recordings, mark booked jobs so Google optimizes toward high-ticket calls, and dispute robocalls or out-of-area inquiries for automatic credit. Whenever you run YouTube or Meta video ads alongside LSA, point clicks to a fast, single-offer landing page with a clickable phone button and a 2-step intake form rather than a cluttered homepage.',
       },
     ],
     legiitTitle: 'Commission Vetted Video Presenters & Commercial Editors Directly',
@@ -518,17 +525,24 @@ export const diyData: Record<string, DIYGuideData> = {
       'Video ad hooks the local buyer inside the first 3 seconds with clean, legible burned-in captions.',
       'Audio mix tested on a smartphone speaker so music never drowns out speech.',
       '24/7 live call answering enabled so Google LSA’s responsiveness algorithm rewards you with top placement.',
+      'Both 16:9 widescreen (YouTube/landing page) and 9:16 vertical (Reels/Shorts/TikTok) masters exported with safe caption margins.',
+      'Dedicated conversion landing page wired with clickable tel: links, 2-step form tracking, and verified trade license proof.',
     ],
     faqs: [
       {
         question: 'How are Google Local Service Ads different from standard Google Ads (PPC)?',
         answer:
-          'Standard Google Ads charge every time someone clicks your link: even competitors or researchers. Local Service Ads display the Google Guaranteed badge at the very top of results and charge only when a customer calls or messages directly.',
+          'Standard Google Ads charge every time someone clicks your link, even competitors or researchers. Local Service Ads display the Google Guaranteed badge at the very top of results and charge only when a customer calls or messages directly.',
       },
       {
         question: 'Why does missing phone calls ruin Google Local Service Ads performance?',
         answer:
-          'Google actively tracks your LSA call answer rate and responsiveness. Businesses that let LSA calls roll to voicemail get throttled in impressions fast: which is why pairing LSA with a 24/7 AI Voice Receptionist pays immediate dividends.',
+          'Google actively tracks your LSA call answer rate and responsiveness. Businesses that let LSA calls roll to voicemail get throttled in impressions fast, which is why pairing LSA with a 24/7 AI Voice Receptionist pays immediate dividends.',
+      },
+      {
+        question: 'How do I get billing credits for spam or wrong-service LSA calls?',
+        answer:
+          'Open your Local Services Ads Leads inbox each week, review the call recording or message transcript, and rate every non-qualified inquiry (robocalls, solicitations, out-of-area ZIPs, or services you do not offer) directly inside the Google dashboard. Google’s automated credit system reviews recorded mismatches and applies credits straight back to your monthly ad spend.',
       },
       {
         question: 'What specs should I demand from a freelance commercial video editor?',
