@@ -41,13 +41,13 @@ const verifiedProofItems = [
     external: true,
   },
   {
-    badge: 'ORIGINAL FIELD DATA',
+    badge: 'ORIGINAL FIELD DATA & PRESS',
     metric: '63 Live NJ & FL Sites Audited',
     detail:
-      'Our benchmark statistics come directly from dated, repeatable HTTP crawls across Monmouth County NJ and Palm Beach County FL local service businesses.',
-    linkLabel: 'Read 2027 Benchmark Study',
-    href: '/reports/2027-nj-fl-local-ai-seo-benchmark',
-    external: false,
+      'Our benchmark statistics come directly from dated, repeatable HTTP crawls across Monmouth County NJ and Palm Beach County FL, officially published via AP-style press release on PRLog.',
+    linkLabel: 'View PRLog Press Release ↗',
+    href: 'https://www.prlog.org/13193092-98-4-of-local-service-websites-lack-full-ai-discovery-files-new-benchmark-finds.html',
+    external: true,
   },
   {
     badge: 'ACCESSIBILITY & SECURITY',
@@ -130,7 +130,7 @@ export default function EditorialStandardsPage() {
         description:
           'Official publishing principles, technical proof methodology, human-voice authorship policy, and corrections policy for Lion Heart Advertising.',
         datePublished: '2026-12-18',
-        dateModified: '2026-12-21',
+        dateModified: '2026-12-30',
         inLanguage: 'en-US',
         isPartOf: { '@id': `${SITE_URL}/#website` },
         about: { '@id': `${SITE_URL}/#agency` },

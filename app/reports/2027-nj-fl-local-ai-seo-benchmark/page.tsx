@@ -76,8 +76,10 @@ export default function Benchmark2027ReportPage() {
         description:
           'Primary live HTTP benchmark auditing 63 local service-business websites across Monmouth County NJ (n = 35) and Palm Beach County FL (n = 28) for AI search readiness, llms.txt, connected Schema.org JSON-LD, robots.txt AI crawler access, and HTML efficiency.',
         datePublished: BENCHMARK_2027_META.crawledAt,
-        dateModified: BENCHMARK_2027_META.crawledAt,
+        dateModified: '2026-12-30',
         inLanguage: 'en-US',
+        sameAs:
+          'https://www.prlog.org/13193092-98-4-of-local-service-websites-lack-full-ai-discovery-files-new-benchmark-finds.html',
         author: { '@id': FOUNDER_ENTITY_ID },
         publisher: { '@id': `${SITE_URL}/#agency` },
         isPartOf: { '@id': `${SITE_URL}/#website` },
@@ -191,6 +193,17 @@ export default function Benchmark2027ReportPage() {
                   <Link href="/editorial-standards" className="font-bold text-[#0504aa] underline underline-offset-2">
                     Editorial &amp; Audit Standards
                   </Link>
+                </span>
+                <span>
+                  Official Press Release:{' '}
+                  <a
+                    href="https://www.prlog.org/13193092-98-4-of-local-service-websites-lack-full-ai-discovery-files-new-benchmark-finds.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-bold text-[#0504aa] underline underline-offset-2"
+                  >
+                    Published on PRLog ↗
+                  </a>
                 </span>
               </div>
             </div>
